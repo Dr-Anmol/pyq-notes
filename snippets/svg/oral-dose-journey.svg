@@ -1,0 +1,46 @@
+<svg viewBox="0 0 700 300" role="img" aria-label="Journey of an oral dose from tablet to systemic circulation with losses at each step">
+<defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5F5B53"/></marker>
+<marker id="ar2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B5523B"/></marker></defs>
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1E1B">KDT8 Ch 2 · Journey of an oral dose (where bioavailability is lost)</text>
+<!-- boxes -->
+<rect x="10" y="60" width="110" height="74" rx="10" fill="#EFEDE8" stroke="#C9C4B8"/>
+<text x="65" y="88" text-anchor="middle" font-size="14" font-weight="700" fill="#1F1E1B">Tablet</text>
+<text x="65" y="108" text-anchor="middle" font-size="12" fill="#5F5B53">disintegrates,</text>
+<text x="65" y="123" text-anchor="middle" font-size="12" fill="#5F5B53">dissolves</text>
+<rect x="150" y="60" width="120" height="74" rx="10" fill="#EFEDE8" stroke="#C9C4B8"/>
+<text x="210" y="88" text-anchor="middle" font-size="14" font-weight="700" fill="#1F1E1B">Gut lumen</text>
+<text x="210" y="108" text-anchor="middle" font-size="12" fill="#5F5B53">stomach and</text>
+<text x="210" y="123" text-anchor="middle" font-size="12" fill="#5F5B53">small intestine</text>
+<rect x="300" y="60" width="110" height="74" rx="10" fill="#F7EED9" stroke="#E2CF9F"/>
+<text x="355" y="88" text-anchor="middle" font-size="14" font-weight="700" fill="#1F1E1B">Gut wall</text>
+<text x="355" y="108" text-anchor="middle" font-size="12" fill="#8A6A1F">CYP3A4,</text>
+<text x="355" y="123" text-anchor="middle" font-size="12" fill="#8A6A1F">P-gp pump</text>
+<rect x="440" y="60" width="110" height="74" rx="10" fill="#F7EED9" stroke="#E2CF9F"/>
+<text x="495" y="88" text-anchor="middle" font-size="14" font-weight="700" fill="#1F1E1B">Liver</text>
+<text x="495" y="108" text-anchor="middle" font-size="12" fill="#8A6A1F">via portal vein:</text>
+<text x="495" y="123" text-anchor="middle" font-size="12" fill="#8A6A1F">first pass</text>
+<rect x="580" y="60" width="110" height="74" rx="10" fill="#E3F3EC" stroke="#A9D7C3"/>
+<text x="635" y="88" text-anchor="middle" font-size="14" font-weight="700" fill="#1F1E1B">Systemic</text>
+<text x="635" y="106" text-anchor="middle" font-size="14" font-weight="700" fill="#1F1E1B">blood</text>
+<text x="635" y="124" text-anchor="middle" font-size="12" fill="#2F7D66">= F (bioavailable)</text>
+<line x1="120" y1="97" x2="146" y2="97" stroke="#5F5B53" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="270" y1="97" x2="296" y2="97" stroke="#5F5B53" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="410" y1="97" x2="436" y2="97" stroke="#5F5B53" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="550" y1="97" x2="576" y2="97" stroke="#5F5B53" stroke-width="2" marker-end="url(#ar)"/>
+<!-- leaks -->
+<line x1="65" y1="134" x2="65" y2="172" stroke="#B5523B" stroke-width="2" marker-end="url(#ar2)"/>
+<line x1="210" y1="134" x2="210" y2="172" stroke="#B5523B" stroke-width="2" marker-end="url(#ar2)"/>
+<line x1="355" y1="134" x2="355" y2="172" stroke="#B5523B" stroke-width="2" marker-end="url(#ar2)"/>
+<line x1="495" y1="134" x2="495" y2="172" stroke="#B5523B" stroke-width="2" marker-end="url(#ar2)"/>
+<g font-size="12" fill="#B5523B" text-anchor="middle">
+<text x="65" y="190" font-weight="700">Not dissolved</text><text x="65" y="206">poor formulation,</text><text x="65" y="221">large particles</text><text x="65" y="236">→ lost in faeces</text>
+<text x="210" y="190" font-weight="700">Destroyed / bound</text><text x="210" y="206">acid (penicillin G),</text><text x="210" y="221">chelation (tetracycline</text><text x="210" y="236">+ Ca, Fe, antacids),</text><text x="210" y="251">fast transit</text>
+<text x="355" y="190" font-weight="700">Not absorbed</text><text x="355" y="206">ionised, water-</text><text x="355" y="221">soluble; pumped</text><text x="355" y="236">back by P-gp</text>
+<text x="495" y="190" font-weight="700">First-pass loss</text><text x="495" y="206">propranolol,</text><text x="495" y="221">lignocaine,</text><text x="495" y="236">nitroglycerin</text>
+</g>
+<text x="635" y="190" text-anchor="middle" font-size="12" fill="#2F7D66" font-weight="700">IV route skips</text>
+<text x="635" y="206" text-anchor="middle" font-size="12" fill="#2F7D66">every step: F = 100%</text>
+<text x="635" y="226" text-anchor="middle" font-size="12" fill="#2F7D66" font-weight="700">Sublingual skips</text>
+<text x="635" y="242" text-anchor="middle" font-size="12" fill="#2F7D66">gut and liver (GTN)</text>
+<text x="350" y="285" text-anchor="middle" font-size="12" fill="#6B6760">Schematic, not to scale. Red = factors that lower bioavailability.</text>
+</svg>

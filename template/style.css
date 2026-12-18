@@ -1,0 +1,58 @@
+@page{size:297mm 210mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+body{font-family:"Inter",sans-serif;color:#1c1c1c;font-size:9.6pt;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:297mm;height:210mm;padding:9mm 12mm 8mm;position:relative;overflow:hidden;break-after:page;display:flex;flex-direction:column}
+.run{display:flex;justify-content:space-between;font-size:7.5pt;color:#8a8a8a;border-bottom:.4pt solid #d6d6d6;padding-bottom:1.6mm;margin-bottom:3.5mm;letter-spacing:.01em}
+.run b{color:#1f5f8b;font-weight:600}
+.body{flex:1;display:grid;gap:6mm;min-height:0}
+.c2{grid-template-columns:1fr 1fr}.c3{grid-template-columns:1fr 1fr 1fr}.c32{grid-template-columns:1.25fr 1fr}.c23{grid-template-columns:1fr 1.3fr}.c121{grid-template-columns:1fr 1.15fr 1fr}
+.col{min-width:0;display:flex;flex-direction:column;gap:3mm}
+h1{font-family:"Inter Display","Inter",sans-serif;font-size:21pt;line-height:1.12;font-weight:650;letter-spacing:-.01em;margin:1mm 0 2mm}
+h1 q{quotes:"“" "”"}
+.meta{font-size:8.6pt;color:#555;display:flex;flex-wrap:wrap;gap:2mm 5mm;margin-bottom:4mm}
+.meta span b{color:#1c1c1c}
+.pri{color:#b23a1e;font-weight:700}.pri.h{color:#9a6a00}
+h2{font-family:"Inter Display","Inter",sans-serif;font-size:12.5pt;font-weight:650;margin-bottom:1.2mm;color:#111}
+h3{font-size:9.8pt;font-weight:650;margin:1.4mm 0 .8mm;color:#1f5f8b}
+p+p{margin-top:1.4mm}
+ul,ol{padding-left:4.6mm}li{margin:.5mm 0}
+.k{font-weight:650}
+.note{font-size:8pt;color:#6b6b6b}
+.tag{display:inline-block;font-size:7.4pt;font-weight:600;padding:.3mm 1.6mm;border-radius:2mm;background:#eef3f7;color:#1f5f8b;margin-right:1mm}
+figure{margin:0;display:flex;flex-direction:column;gap:1mm;min-height:0}
+figure img{width:100%;object-fit:cover;border-radius:1.2mm;display:block;background:#f3f3f3}
+figcaption{font-size:7.6pt;color:#555;line-height:1.3}
+figcaption b{color:#1c1c1c}
+.ph2{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+.ph3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm}
+table{border-collapse:collapse;width:100%;font-size:8.6pt}
+th,td{text-align:left;vertical-align:top;padding:1.1mm 1.6mm;border-bottom:.4pt solid #dcdcdc}
+th{font-weight:650;background:#f4f4f2;font-size:8.2pt}
+.rule{border-left:.8mm solid #1f5f8b;padding:1mm 0 1mm 3mm}
+.warn{border-left:.8mm solid #c2512f;padding:1mm 0 1mm 3mm}
+.upd{background:#fbf6e6;border-radius:1.5mm;padding:2.2mm 3mm}
+.india{background:#f1f6f3;border-radius:1.5mm;padding:2.2mm 3mm}
+.box{border:.4pt solid #d8d8d8;border-radius:1.5mm;padding:2.2mm 3mm}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:"Inter",sans-serif}
+/* exam answer */
+.exam{background:#fffdf6;border:.5pt solid #e6dcb8;border-radius:1.5mm;padding:4mm 5mm}
+.exam .hd{font-size:8pt;color:#7a6a2e;margin-bottom:1.5mm}
+.exam h2{font-size:12pt}
+.exam .reason{font-weight:650;margin:1.5mm 0 2mm}
+.exam .reason u{text-decoration-thickness:.5pt;text-underline-offset:1mm}
+.exam ol{padding-left:5mm}.exam li{margin:1mm 0}
+.exam .draw{border:.6pt dashed #b9ad84;border-radius:1.5mm;padding:2mm 3mm;margin:2mm 0;background:#fff}
+.lock{background:#f2f6fb;border-radius:1.5mm;padding:3mm 4mm}
+.self{border-top:.4pt solid #ccc;padding-top:2mm;font-size:8.2pt;color:#333}
+.self b{color:#111}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:1.2mm}
+.flow span{background:#f1f1ee;border-radius:1.2mm;padding:.8mm 2mm;font-size:8.4pt}
+.flow i{font-style:normal;color:#888}
+.pill{display:inline-block;background:#f1f1ee;border-radius:1mm;padding:0 1.4mm}
+.mint{color:#2F7D66}.coral{color:#B5523B}.amber{color:#8A6A1F}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:2.4mm}
+.grid4 .box b{display:block;font-size:8.8pt;margin-bottom:.4mm}
+.titleblock{margin-bottom:0}
+figure .credit{color:#8a8a8a}

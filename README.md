@@ -1,0 +1,34 @@
+# pharma-pyq-notes
+
+Landscape study PDFs for WBUHS pharmacology PYQs (explain why, mechanism, short notes):
+full explanation → exam answer → lock-it-in, with real Wikimedia photos and simple charts.
+
+```
+questions/unit1/GEN-B4.html   one file per question (front matter + <page> blocks)  → docs/FORMAT.md
+questions/_TEMPLATE-*.html    blank skeletons to copy
+template/style.css            the fixed design language
+snippets/svg/*.svg            reusable charts (<chart name="..."/>)
+library/photos/ + photos.yaml photo library with credits (<photo key="...">)
+tools/photos.py               find / download / credit / contact-sheet photos
+build.py + render.js          question files → PDF, overflow check, page previews
+```
+
+## Build
+
+```
+python3 build.py questions/unit1/GEN-B4.html questions/unit1/GEN-B5.html -o out/Unit1-ExplainWhy-04-05.pdf --preview
+```
+Needs Python 3 with PyYAML, Node with Playwright + Chromium, and the Inter font. Exit code 2 = a page overflows or an image is missing (the message names the page).
+
+## Photos
+
+```
+python3 tools/photos.py find steroid                       # already in the library?
+python3 tools/photos.py article "Digoxin" "Phenytoin"      # images used in Wikipedia articles
+python3 tools/photos.py get dig_ecg "File:DigToxCrop.jpg" 1000 --tags digoxin,ecg --desc "ECG in digoxin toxicity"
+python3 tools/photos.py sheet dig_ecg lithium -o /tmp/sheet.png   # look before using
+```
+Network hosts: commons.wikimedia.org, en.wikipedia.org, upload.wikimedia.org. Wikimedia rate-limits; the script waits and retries.
+Credits: each image keeps its Wikimedia author and licence in `library/photos.yaml`, printed under it in the PDF.
+
+Finished PDFs are not committed (`out/` is ignored); they are delivered to the Claude project's files.

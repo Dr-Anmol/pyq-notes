@@ -1,0 +1,18 @@
+<svg viewBox="0 0 470 250">
+<defs><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text x="235" y="16" text-anchor="middle" font-size="13" font-weight="650">Therapeutic window (KDT8 Ch 4)</text>
+<rect x="50" y="74" width="270" height="66" fill="#e6f2ec"/>
+<rect x="50" y="30" width="270" height="44" fill="#fbe6df"/>
+<line x1="50" y1="74" x2="330" y2="74" stroke="#B5523B" stroke-dasharray="5 4"/>
+<line x1="50" y1="140" x2="330" y2="140" stroke="#2F7D66" stroke-dasharray="5 4"/>
+<text x="336" y="52" font-size="11" fill="#B5523B" font-weight="650">Toxic</text>
+<text x="336" y="72" font-size="10.5" fill="#B5523B">min. toxic conc.</text>
+<text x="336" y="104" font-size="11" fill="#2F7D66" font-weight="650">Therapeutic</text>
+<text x="336" y="118" font-size="11" fill="#2F7D66" font-weight="650">window</text>
+<text x="336" y="144" font-size="10.5" fill="#2F7D66">min. effective conc.</text>
+<text x="336" y="186" font-size="11" fill="#777">Ineffective</text>
+<path d="M50,220 C70,120 82,96 98,96 C122,99 130,165 150,150 C165,112 178,97 192,98 C215,102 222,162 242,150 C256,112 268,98 282,99 C302,104 308,160 322,150" fill="none" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="50" y1="226" x2="330" y2="226" stroke="#555" marker-end="url(#b)"/><line x1="50" y1="226" x2="50" y2="26" stroke="#555" marker-end="url(#b)"/>
+<text x="190" y="244" text-anchor="middle" font-size="11" fill="#555">Time (repeated doses)</text>
+<text x="18" y="130" text-anchor="middle" font-size="11" fill="#555" transform="rotate(-90 18 130)">Plasma concentration</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 560 270">
+<defs><marker id="d" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text x="280" y="16" text-anchor="middle" font-size="13" font-weight="650">Plasma concentration after the same dose by different routes</text>
+<line x1="55" y1="78" x2="545" y2="78" stroke="#2F7D66" stroke-dasharray="5 4"/>
+<text x="540" y="72" text-anchor="end" font-size="10.5" fill="#2F7D66">minimum effective concentration</text>
+<path d="M55,34 C90,60 140,120 545,218" fill="none" stroke="#B5523B" stroke-width="2.8"/>
+
+<path d="M55,240 C75,120 95,72 120,70 C170,74 260,150 545,214" fill="none" stroke="#1f5f8b" stroke-width="2.4"/>
+
+<path d="M55,240 C95,170 130,118 170,112 C230,112 320,170 545,220" fill="none" stroke="#8A6A1F" stroke-width="2.2"/>
+
+<path d="M55,240 C120,220 170,140 230,132 C300,130 380,180 545,224" fill="none" stroke="#777" stroke-width="2.2"/>
+<g font-size="11" font-weight="650"><text x="380" y="104" fill="#B5523B">— IV bolus: peak at once</text><text x="380" y="120" fill="#1f5f8b">— IM: peak in minutes</text><text x="380" y="136" fill="#8A6A1F">— SC: slower</text><text x="380" y="152" fill="#555">— Oral: slowest, lower (first pass)</text></g>
+<line x1="55" y1="240" x2="550" y2="240" stroke="#555" marker-end="url(#d)"/><line x1="55" y1="240" x2="55" y2="26" stroke="#555" marker-end="url(#d)"/>
+<text x="300" y="260" text-anchor="middle" font-size="11" fill="#555">Time</text>
+<text x="22" y="140" text-anchor="middle" font-size="11" fill="#555" transform="rotate(-90 22 140)">Plasma concentration</text>
+</svg>

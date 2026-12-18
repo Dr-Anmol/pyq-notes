@@ -1,0 +1,176 @@
+---
+id: GEN-B5
+label: Q5
+unit: 1
+group: B
+type: Explain why
+marks: 5–6
+question: Plasma concentration of some drugs need to be monitored therapeutically.
+pyq: ×1 · 2014 P1
+priority: MUST
+priority_note: topic "Clearance, half-life, drug monitoring" ×8, TOP, HOT, last 2024
+kdt: KDT8 Ch 3 (kinetics, plasma concentration monitoring) · Ch 4 (therapeutic index)
+---
+<page layout="c121">
+
+<div class="col">
+<h2>🎯 The idea in one line</h2>
+<p>For most drugs we watch the <span class="k">effect</span>: BP for amlodipine, sugar for metformin, INR for warfarin. For a few drugs the effect can't be measured easily, people vary a lot, and the gap between a helpful and a toxic level is tiny. For those, we measure the <span class="k">drug level in the blood</span>. This is <b>therapeutic drug monitoring (TDM)</b>.</p>
+<h3>Analogy</h3>
+<p>On a wide highway you drive by feel. On a narrow ghat road to Darjeeling, with a cliff on one side and a wall on the other, you keep checking the speedometer. Narrow road = narrow therapeutic window; speedometer = blood level.</p>
+<h3>Where the analogy breaks</h3>
+<p>The speedometer reads the car, but the danger depends on the road. In the same way, a "normal" digoxin level can still be toxic if the patient has low potassium, because the heart is more sensitive. Treat the patient, not just the number.</p>
+</div>
+<div class="col">
+<h2>🧱 The biology behind it</h2>
+<p>For many drugs, the <span class="k">plasma concentration</span> reflects the concentration at the receptor, so it tracks the effect better than the dose does.</p>
+<chart name="therapeutic-window"/>
+<p class="note">Schematic. Aim: keep levels between the two lines. With a <b>narrow</b> window (lithium, digoxin), small changes push the level out, either way.</p>
+<p><span class="k">Therapeutic index</span> = median toxic dose ÷ median effective dose (TD₅₀/ED₅₀; LD₅₀/ED₅₀ in animals). A low index means a narrow safety margin.</p>
+</div>
+<div class="col">
+<h2>Why levels vary between people</h2>
+<div class="grid4">
+<div class="box"><b>Genes</b>CYP2C9, CYP2C19, slow or fast acetylators</div>
+<div class="box"><b>Kidney</b>Lithium, digoxin and aminoglycosides are excreted by it</div>
+<div class="box"><b>Liver</b>Phenytoin, theophylline and carbamazepine are metabolised there</div>
+<div class="box"><b>Other drugs</b>Enzyme inducers lower levels; inhibitors raise them</div>
+<div class="box"><b>Age, weight, pregnancy</b>Change distribution and clearance</div>
+<div class="box"><b>Adherence</b>Is the patient actually taking it?</div>
+</div>
+<photo key="tdm_graph" h="48mm" fit="contain"><b>Reading a TDM result.</b> A real-world example: a sample drawn just before a dose (trough) is compared with the target range, and the dose is adjusted.</photo>
+</div>
+</page>
+
+<page title="When monitoring is needed (KDT8)" layout="c32">
+
+<div class="col">
+<h2>⚙ When plasma levels must be measured</h2>
+<table>
+<tr><th style="width:30%">Situation</th><th>Why the level helps</th><th style="width:28%">Drugs</th></tr>
+<tr><td class="k">1. Low therapeutic index</td><td>Effective and toxic levels are close; toxicity can be fatal</td><td>Lithium, digoxin, aminoglycosides, antiarrhythmics</td></tr>
+<tr><td class="k">2. Large differences between patients</td><td>The same dose gives very different levels (genes, disease)</td><td>Tricyclic antidepressants, antiepileptics</td></tr>
+<tr><td class="k">3. Saturable (zero-order) kinetics</td><td>A small dose increase causes a <b>disproportionate</b> rise in level</td><td><b>Phenytoin</b></td></tr>
+<tr><td class="k">4. Effect hard to measure</td><td>You can't see "seizures prevented" or "rejection prevented" day to day</td><td>Antiepileptics, lithium (prophylaxis), cyclosporine, tacrolimus</td></tr>
+<tr><td class="k">5. Toxic signs look like the disease</td><td>Digoxin toxicity and heart failure both cause arrhythmia; phenytoin toxicity can cause seizures</td><td>Digoxin, phenytoin</td></tr>
+<tr><td class="k">6. Kidney or liver failure</td><td>Elimination falls, so levels build up</td><td>Aminoglycosides, vancomycin, digoxin, lithium</td></tr>
+<tr><td class="k">7. Checking adherence</td><td>Low level + poor response = not taking the drug?</td><td>Antiepileptics, lithium</td></tr>
+<tr><td class="k">8. Poisoning or interaction</td><td>Guides antidote and treatment</td><td>Paracetamol, salicylate, theophylline</td></tr>
+</table>
+<h3>When monitoring is NOT useful</h3>
+<ul>
+<li><b>Effect easily measured:</b> antihypertensives (BP), antidiabetics (blood glucose), oral anticoagulants (PT/INR), diuretics (urine output, weight), analgesics, general anaesthetics.</li>
+<li><b>"Hit and run" drugs</b>, whose effect outlasts the drug in blood: irreversible inhibitors such as omeprazole, MAO inhibitors, aspirin on platelets, reserpine.</li>
+<li><b>Drugs with active metabolites</b> or prodrugs: the parent level doesn't reflect the effect.</li>
+<li><b>Tolerance</b> develops (opioids), or the drug has a wide safety margin (penicillin).</li>
+</ul>
+</div>
+<div class="col">
+<h2>Why phenytoin is the classic example</h2>
+<chart name="phenytoin-saturation"/>
+<p class="note">Schematic. Within the therapeutic range, phenytoin's liver enzymes are near saturation, so elimination switches from first-order (constant fraction) to zero-order (constant amount). A 10–20% dose increase can double the level. 🔗 GEN-D31 Zero- vs first-order kinetics.</p>
+<div class="ph2">
+<photo key="lithium" h="40mm"><b>Lithium carbonate 300 mg.</b> Narrow window; level checked 12 h after the last dose.</photo>
+<photo key="digoxin_tab" h="40mm"><b>Digoxin 0.125 mg tablets.</b> Toxicity is worse with low K⁺ and kidney failure.</photo>
+</div>
+</div>
+</page>
+
+<page title="The drugs you must know · how to sample" layout="c32">
+
+<div class="col">
+<h2>📖 Drugs commonly monitored</h2>
+<table>
+<tr><th>Drug</th><th>Usual target range (approx.)</th><th>Toxic signs</th><th>When to sample</th></tr>
+<tr><td class="k">Lithium</td><td>~0.6–1.2 mEq/L (lower end for maintenance); toxic above ~1.5</td><td>Coarse tremor, vomiting, diarrhoea, ataxia, confusion, seizures</td><td>12 h after last dose, at steady state (~5 days)</td></tr>
+<tr><td class="k">Digoxin</td><td>~0.5–2 ng/mL (KDT range); ~0.5–0.9 now preferred in heart failure</td><td>Anorexia, vomiting, yellow vision, any arrhythmia (bigeminy, VT)</td><td>At least 6 h after a dose</td></tr>
+<tr><td class="k">Phenytoin</td><td>~10–20 µg/mL (total)</td><td>Nystagmus, ataxia, diplopia, sedation</td><td>Trough, just before next dose</td></tr>
+<tr><td class="k">Gentamicin</td><td>Peak ~5–10 µg/mL; trough &lt;2 (conventional dosing)</td><td>Ototoxicity (hearing, balance), nephrotoxicity</td><td>Peak 30 min after infusion; trough before next dose</td></tr>
+<tr><td class="k">Theophylline</td><td>~5–15 µg/mL (older texts 10–20)</td><td>Vomiting, tachycardia, arrhythmia, seizures</td><td>Steady state</td></tr>
+<tr><td class="k">Carbamazepine, valproate</td><td>~4–12 µg/mL; ~50–100 µg/mL</td><td>Diplopia, ataxia; sedation, tremor</td><td>Trough</td></tr>
+<tr><td class="k">Cyclosporine, tacrolimus</td><td>Set by transplant team</td><td>Nephrotoxicity, hypertension</td><td>Trough</td></tr>
+</table>
+<p class="note">Approximate textbook ranges, for learning. Laboratories and current guidelines differ; check before using any number for a patient.</p>
+<div class="rule" style="margin-top:1mm"><b>Two sampling rules:</b> (1) sample at <b>steady state</b>, about 4–5 half-lives after starting or changing the dose; (2) sample at a <b>fixed time</b> after the dose (trough = just before the next dose), otherwise the number can't be compared with the range.</div>
+</div>
+<div class="col">
+<div class="ph2">
+<photo key="venipuncture" h="46mm"><b>Venous blood sample</b> for a drug level.</photo>
+<photo key="vacutainer" h="46mm"><b>Sample tubes.</b> The lab uses the tube type it specifies for each assay.</photo>
+</div>
+<photo key="genta" h="38mm"><b>Gentamicin injection 40 mg/mL.</b> Excreted unchanged by the kidney: in kidney impairment, levels and toxicity rise.</photo>
+<photo key="dig_ecg" h="30mm" fit="contain"><b>ECG in digoxin toxicity.</b> A digoxin level and serum K⁺ guide whether to give digoxin-specific antibody (Fab) fragments.</photo>
+</div>
+</page>
+
+<page title="Patient · India · pearls" layout="c3">
+
+<div class="col">
+<h2>🩺 A patient in India</h2>
+<p><b>Mrs. Das, 48, from Kolkata,</b> has been stable on lithium for bipolar disorder for 3 years. She had a bout of diarrhoea, and a local doctor gave her ibuprofen for back pain. Four days later she has a <b>coarse tremor, vomiting and confusion</b>. Serum lithium: <b>2.1 mEq/L</b>.</p>
+<ul>
+<li><b>Diarrhoea → sodium and water loss</b> → the kidney reabsorbs more sodium, and lithium along with it.</li>
+<li><b>NSAIDs reduce renal lithium clearance</b> (less prostaglandin-driven kidney blood flow).</li>
+<li>Same dose, but the level crossed into the toxic zone. Only a <b>level</b> shows this clearly.</li>
+</ul>
+<p><b>Management:</b> stop lithium, give IV saline, check kidney function and electrolytes; haemodialysis if severe.</p>
+</div>
+<div class="col">
+<p><b>What I tell the patient:</b> "Drink enough water every day, more in summer. If you get vomiting, diarrhoea or fever, stop the tablet and come in. Don't take painkillers like ibuprofen or diclofenac, or water tablets, without asking me."</p>
+<p><b>What I monitor:</b> lithium level (every few months once stable, and after any dose change, illness or new drug), kidney function, thyroid function (lithium causes hypothyroidism), weight.</p>
+<p><b>Special groups:</b> elderly (lower clearance, so lower target); pregnancy (lithium needs specialist care; clearance rises in pregnancy and falls after delivery); kidney disease (avoid or reduce lithium and aminoglycosides).</p>
+<div class="india"><b>🇮🇳 India points</b><br>TDM is available mainly in medical college and tertiary hospital labs; in many district settings, clinical monitoring (symptoms, ECG, creatinine) must stand in. Lithium, phenytoin and digoxin are widely used, cheap essential drugs, so knowing when to order a level matters in every posting. The drug choices and target ranges are from standard texts, not a specific Indian guideline. ? not checked against a national document.</div>
+</div>
+<div class="col">
+<h2>💡 Pearls</h2>
+<ul>
+<li><b>TDM ≠ every drug.</b> If the effect is easy to measure (BP, sugar, INR), measure the effect instead.</li>
+<li><b>Free vs total level:</b> phenytoin is ~90% protein-bound. In low albumin (liver disease, malnutrition, pregnancy) the free (active) fraction rises, so a "normal" total level can be toxic.</li>
+<li><b>Digoxin + low K⁺</b>: potassium and digoxin compete for the same site on the Na⁺/K⁺-ATPase, so low K⁺ makes the heart more sensitive to digoxin. Always check K⁺ with a digoxin level.</li>
+<li>Lithium was discovered as a treatment for mania by John Cade (Australia, 1949).</li>
+</ul>
+<photo key="john_cade" h="34mm" pos="center 20%"><b>John Cade</b>, who introduced lithium for mania in 1949.</photo>
+<div class="upd"><b>📌 Since KDT8:</b> TDM is shifting from single levels to <b>AUC-guided dosing</b> for some drugs (e.g. vancomycin, US consensus guideline 2020). Lower digoxin targets in heart failure are now standard. Check current guideline.</div>
+</div>
+</page>
+
+<page title="✍ Exam answer (5–6 marks)" layout="c32">
+
+<div class="col">
+<div class="exam">
+<div class="hd">GEN-B5 · ×1 (2014 P1) · Group B · 5–6 marks · 🔴 MUST (topic)</div>
+<h2>Plasma concentration of some drugs need to be monitored therapeutically.</h2>
+<p class="reason"><u>Reason:</u> For some drugs the response correlates better with the plasma concentration than with the dose, the effect cannot be easily measured clinically, and the therapeutic and toxic concentrations are close. For these drugs, measuring plasma levels (<b>therapeutic drug monitoring, TDM</b>) is the only reliable way to individualise the dose and avoid toxicity.</p>
+<ol>
+<li><b>Low therapeutic index</b> (narrow safety margin): lithium, digoxin, aminoglycosides (gentamicin), antiarrhythmics.</li>
+<li><b>Wide inter-individual variation</b> in pharmacokinetics (genetic polymorphism, disease): tricyclic antidepressants, antiepileptics.</li>
+<li><b>Saturation (zero-order) kinetics:</b> <b>phenytoin</b>; a small dose increase gives a disproportionate rise in plasma level.</li>
+<li><b>Response not easily measurable:</b> antiepileptics (seizure prevention), lithium (prophylaxis of mania), <b>cyclosporine</b> (prevention of graft rejection).</li>
+<li><b>Toxicity mimics the disease:</b> digoxin (arrhythmia), phenytoin (seizures).</li>
+<li><b>Renal or hepatic failure</b>, <b>drug interactions</b>, suspected <b>poisoning</b>, and to check <b>patient compliance</b>.</li>
+</ol>
+<p><b>Not needed:</b> when the effect is easily measured (antihypertensives: BP; antidiabetics: blood glucose; warfarin: INR), for "hit and run" drugs (omeprazole, MAO inhibitors), for prodrugs and drugs with active metabolites.</p>
+<div class="draw"><b>Draw:</b> plasma concentration vs time with the minimum effective and minimum toxic concentration lines; label the <b>therapeutic window</b>.</div>
+<p><b>Hence</b>, TDM keeps levels of such drugs within the therapeutic window, maximising efficacy and preventing toxicity. Samples are taken at steady state, at a fixed time after the dose.</p>
+</div>
+</div>
+<div class="col">
+<div class="lock">
+<h2>🔁 Lock it in</h2>
+<p><b>Must-write keywords:</b> therapeutic drug monitoring · low therapeutic index · therapeutic window · zero-order kinetics (phenytoin) · lithium, digoxin, aminoglycosides, cyclosporine · steady state</p>
+<p style="margin-top:1.5mm"><b>Common mistake:</b> listing drugs without the <b>reason</b> each needs monitoring. Pair every drug with its criterion. Also, don't put warfarin in the TDM list: its effect (INR) is monitored, not its level.</p>
+<p style="margin-top:1.5mm"><b>Other PYQs on this topic:</b> GEN-D9 Therapeutic drug monitoring (2019) · GEN-A2 Clearance (2024) · GEN-D17 Plasma half-life · GEN-D18 Loading dose · GEN-D31 Zero- vs first-order kinetics (×2) · CNS-D7 Lithium (×3) · AMA-C9 Aminoglycosides</p>
+</div>
+<div class="box">
+<h3 style="margin-top:0">Check yourself</h3>
+<ol>
+<li>Why is warfarin monitored by INR rather than by its plasma level?</li>
+<li>A patient on phenytoin 300 mg/day has a level of 8 µg/mL. The dose is raised to 400 mg/day. Predict the new level.</li>
+<li>Why should a lithium sample be taken 12 hours after the last dose?</li>
+</ol>
+</div>
+<div class="self" style="margin-top:auto">
+<b>Answers.</b> (1) Its effect, clotting, can be measured directly and cheaply as PT/INR, and the effect lags behind the level (clotting factors take days to fall). (2) Much more than a proportional 10.7 µg/mL; it may enter the toxic range, because phenytoin follows saturable (zero-order) kinetics in this range. (3) Lithium levels peak and then redistribute after a dose; the standard ranges are defined for a 12-hour post-dose sample, so only that time can be compared.
+</div>
+</div>
+</page>

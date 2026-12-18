@@ -1,0 +1,10 @@
+<svg viewBox="0 0 620 150">
+<text x="0" y="16" font-size="12" font-weight="650">Where the drug goes</text>
+<text x="0" y="44" font-size="11" fill="#555">Tablet (systemic)</text>
+<rect x="150" y="32" width="150" height="18" rx="4" fill="#9fc3b3"/><text x="156" y="45" font-size="10" fill="#fff" font-weight="600">at the skin/eye</text>
+<rect x="302" y="32" width="300" height="18" rx="4" fill="#e7a690"/><text x="308" y="45" font-size="10" fill="#fff" font-weight="600">everywhere else: bone, muscle, gut, brain, adrenals</text>
+<text x="0" y="84" font-size="11" fill="#555">Cream / drop (topical)</text>
+<rect x="150" y="72" width="420" height="18" rx="4" fill="#2F7D66"/><text x="156" y="85" font-size="10" fill="#fff" font-weight="600">high concentration where the disease is</text>
+<rect x="572" y="72" width="30" height="18" rx="4" fill="#e7a690"/>
+<text x="0" y="122" font-size="10" fill="#777">Schematic, not to scale. Green = useful drug at the target; coral = drug causing side effects elsewhere.</text>
+</svg>
