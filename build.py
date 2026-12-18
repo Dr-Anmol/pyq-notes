@@ -9,7 +9,7 @@ The build adds: running header with ID and "Page i of n", the title block on the
 render.js then prints the PDF, reports any page whose content overflows, and (with --preview)
 writes PNGs of every page to out/preview/ so the pages can be checked by eye.
 """
-import html, os, re, subprocess, sys
+import html, os, re, shutil, subprocess, sys
 import yaml
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -89,7 +89,10 @@ def main(a):
     open(tmp, "w").write(doc)
     args = ["node", os.path.join(ROOT, "render.js"), tmp, os.path.abspath(outpdf)]
     if "--preview" in a: args.append(os.path.join(os.path.dirname(os.path.abspath(outpdf)), "preview"))
-    r = subprocess.run(args)
+    r = subprocess.run(args) if shutil.which("node") else None
+    if r is None or r.returncode not in (0, 2):  # no Node or no Node Playwright: try Python Playwright
+        print("render.js unavailable; trying render.py (Python Playwright)")
+        r = subprocess.run([sys.executable, os.path.join(ROOT, "render.py")] + args[2:])
     sys.exit(r.returncode)
 
 

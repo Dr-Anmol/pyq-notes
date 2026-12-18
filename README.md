@@ -1,23 +1,26 @@
-# pharma-pyq-notes
+# pyq-notes
 
-Landscape study PDFs for WBUHS pharmacology PYQs (explain why, mechanism, short notes):
+Landscape study PDFs for WBUHS 2nd-year MBBS PYQs (pharmacology now; pathology and microbiology next):
 full explanation → exam answer → lock-it-in, with real Wikimedia photos and simple charts.
 
 ```
+START.md                      read first: how any Claude uses this repo, per subject
+subjects/<subject>/           PROFILE.md (PDF recipe), TUTOR.md (teaching instructions), reference/ files
+progress/<subject>.md         what's done and what's next
 banks/text/*_pyq.md          PYQ banks: pharmacology, pathology, microbiology (exact wording, counts, years) → banks/README-banks.md
-questions/unit1/GEN-B4.html   one file per question (front matter + <page> blocks)  → docs/FORMAT.md
+questions/pharma/unit1/GEN-B4.html   one file per question (front matter + <page> blocks)  → docs/FORMAT.md
 questions/_TEMPLATE-*.html    blank skeletons to copy
 template/style.css            the fixed design language
 snippets/svg/*.svg            reusable charts (<chart name="..."/>)
 library/photos/ + photos.yaml photo library with credits (<photo key="...">)
 tools/photos.py               find / download / credit / contact-sheet photos
-build.py + render.js          question files → PDF, overflow check, page previews
+build.py + render.js/.py      question files → PDF, overflow check, page previews
 ```
 
 ## Build
 
 ```
-python3 build.py questions/unit1/GEN-B4.html questions/unit1/GEN-B5.html -o out/Unit1-ExplainWhy-04-05.pdf --preview
+python3 build.py questions/pharma/unit1/GEN-B4.html questions/pharma/unit1/GEN-B5.html -o out/Unit1-ExplainWhy-04-05.pdf --preview
 ```
 Needs Python 3 with PyYAML, Node with Playwright + Chromium, and the Inter font. Exit code 2 = a page overflows or an image is missing (the message names the page).
 

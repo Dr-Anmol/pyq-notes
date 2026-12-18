@@ -1,0 +1,37 @@
+# START HERE: pyq-notes
+
+Anmol's study repo for 2nd-year MBBS (WBUHS, Phase II, exam Feb 2027): **pharmacology, pathology and microbiology** previous-year questions (PYQs), and a builder that turns full answers into landscape study PDFs. Any Claude (a project thread, a plain chat, an agent) can use it the same way.
+
+## 0. Get the repo
+If this folder isn't already on disk:
+```
+git clone --depth 1 https://github.com/Dr-Anmol/pyq-notes
+# or, without git:
+curl -L -o pyq-notes.zip https://codeload.github.com/Dr-Anmol/pyq-notes/zip/refs/heads/main && unzip -q pyq-notes.zip
+```
+It's public; no sign-in needed.
+
+## 1. Find the subject, then read its folder
+| Subject | Profile (PDF recipe) | Teaching instructions | Reference files | Bank |
+|---|---|---|---|---|
+| Pharmacology | subjects/pharma/PROFILE.md | subjects/pharma/TUTOR.md | subjects/pharma/reference/ | banks/text/pharmacology_pyq.md |
+| Pathology | subjects/patho/PROFILE.md (draft) | (to come) | (to come) | banks/text/pathology_pyq.md |
+| Microbiology | subjects/micro/PROFILE.md (draft) | (to come) | (to come) | banks/text/microbiology_pyq.md |
+
+Never mix subjects in one PDF. Use another subject's bank only for a one-line cross-link ("🔗 Patho asks this as HAEM-A3"). Codes repeat across subjects, so prefix another bank's ID ("Patho CVS-A3").
+
+## 2. Where we are
+progress/<subject>.md says what's done and what comes next. Update it after every delivered PDF.
+
+## 3. Build a PDF
+1. Copy questions/_TEMPLATE-explain-why.html (or the template for the question type) to questions/<subject>/unit<N>/<ID>.html and fill it in, following docs/FORMAT.md and the subject's PROFILE.md.
+2. Photos: `python3 tools/photos.py find WORD` (library first), `article "Topic"`, `get KEY "File:..." WIDTH --tags .. --desc ..`. Check every new photo on a contact sheet (`sheet KEYS -o sheet.png`) before using it.
+3. `python3 build.py questions/<subject>/unit1/A.html ... -o out/NAME.pdf --preview`. Exit code 2 = overflow or missing image (the page is named). Look at out/preview/*.png.
+
+Needs: Python 3 + PyYAML; Node + Playwright with Chromium (or Python Playwright: build.py falls back to render.py); the Inter font if possible; network to commons.wikimedia.org, en.wikipedia.org and upload.wikimedia.org for new photos.
+
+## 4. Rules that always apply
+- Quote PYQs word for word with ID, ×N and years. Never invent a PYQ, year, count, page number, statistic, trial, approval, notification or brand. Items marked ADDED were never asked.
+- Say "I'm not certain" when true. India facts carry ✓ searched / F file / ? not checked.
+- Explanations very simple but complete; exam answers in an average student's style with ★ on the 3 key points; lots of real photos, diagrams and charts.
+- This repo is PUBLIC: never commit textbook PDFs, page scans or personal details.

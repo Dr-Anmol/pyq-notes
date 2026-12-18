@@ -1,6 +1,6 @@
 # Question file format and design language
 
-One file per PYQ: `questions/unit<N>/<ID>.html`. Each question starts on a new page; the build numbers pages per question.
+One file per PYQ: `questions/<subject>/unit<N>/<ID>.html` (subject = pharma, patho or micro). Each question starts on a new page; the build numbers pages per question.
 
 ## Front matter (plain `key: value` lines, no quotes)
 

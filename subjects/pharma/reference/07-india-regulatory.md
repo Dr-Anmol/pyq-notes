@@ -1,0 +1,69 @@
+# 07 India Regulatory - drug regulation and practice in India
+AS OF: 15 Nov 2026. Lines marked [checked] were verified against a primary or news source on that date. Lines marked [Oct file] come from the October 2026 compilation and were not rechecked. Verify anything before stating it as current.
+
+## 1. Schedules under the Drugs Rules 1945
+- Schedule H: prescription only; "Rx" symbol and warning.
+- Schedule H1 (from 2013): third-generation cephalosporins, carbapenems, newer fluoroquinolones, anti-TB drugs and certain habit-forming drugs (alprazolam, tramadol, codeine preparations, buprenorphine). The chemist keeps a register (prescriber, patient, drug, quantity) for 3 years; boxed warning on the label. [checked: buprenorphine is H1]
+- Pregabalin moved from H to H1 by G.S.R. 377(E), 13 May 2026. [checked]
+- Draft G.S.R. 745(E), 19 Aug 2026, proposes four more drugs for H1. Draft only: check whether it was finalised and which drugs. [checked: draft exists]
+- Schedule X: a list of 16 substances (barbiturates, amphetamine-type stimulants, methylphenidate, ketamine and others); separate licence, duplicate prescription with a retained copy, special storage. Buprenorphine is NOT in Schedule X. [checked]
+- Schedule G: "to be used under medical supervision".
+- Schedule K: exemptions. A Dec 2025 draft proposed removing cough syrups from the general-store exemption [Oct file]; a 3 Sep 2026 draft, G.S.R. 792(E), proposes adding levonorgestrel 0.75 mg and 1.5 mg tablets [checked: draft exists].
+- Schedule M (manufacturing standards): revised and phased in from 2024-25. [Oct file]
+- G.S.R. 607(E), 8 Jul 2026, restricts the sale of drug products containing alcohol; read the notification for scope. [checked: exists]
+- NDPS Act 1985: narcotic drugs and psychotropic substances. Tramadol has been a psychotropic substance under NDPS since 2018. Buprenorphine is a psychotropic substance under NDPS. [checked for buprenorphine]
+- India has no separate legal OTC category. [Oct file]
+
+## 2. Bans under Section 26A (milestones)
+- 2016: 344 combinations; after review, 328 banned and 6 restricted in Sept 2018.
+- 2 Jun 2023: 14 combinations (nimesulide + paracetamol dispersible, amoxicillin + bromhexine, chlorpheniramine + codeine syrup and others). [Oct file]
+- 12 Aug 2024: 156 combinations, S.O. 3285(E) to 3440(E). [checked]
+- 30 Dec 2024: nimesulide for animal use, S.O. 5633(E). [checked]
+- 29 Dec 2025: oral immediate-release nimesulide above 100 mg, S.O. 6091(E). The 100 mg strength is not covered. [checked: notification exists; read it for exact scope]
+- 11 Jun 2026: 16 combinations, S.O. 3068(E) to 3083(E): antibiotic + serratiopeptidase products, cefadroxil + probenecid, dicyclomine + paracetamol + clidinium, gliclazide + chromium, paracetamol + lignocaine, aspirin + ethoheptazine, aloe-based topicals. [checked: notification; list from Oct file]
+- 18 Aug 2026: all formulations of chlorpheniramine maleate + phenylephrine for children under four, S.O. 4595(E). [checked]
+- Older single-drug actions: nimesulide in children under 12 (2011); rosiglitazone (2010); dextropropoxyphene (2013); cisapride; phenylpropanolamine. Pioglitazone was suspended and restored in 2013. Metamizole (analgin) remains sold in India. [Oct file]
+- Some bans are under court challenge with interim protection, so confirm a specific product's status before relying on it.
+- Cough syrup safety: the 2025 Coldrif diethylene glycol deaths in Madhya Pradesh led to state advisories against cough syrups under 2 years and tighter excipient testing. [Oct file]
+
+## 3. Lists, prices, generics
+- NLEM 2022: 384 medicines in 27 categories; still the current list. A civil-society group asked for revision in July 2026. [checked]
+- National Formulary of India: published by the Indian Pharmacopoeia Commission; check the latest edition.
+- NPPA fixes ceiling prices for NLEM medicines under the Drugs (Prices Control) Order 2013.
+- Jan Aushadhi (PMBJP) stores sell generics; product list on the scheme's site.
+- CDSCO publishes monthly lists of drugs found "not of standard quality".
+- Generic prescribing: the 2023 NMC conduct regulations that required it were put in abeyance in Aug 2023; check current status. Write generic names legibly, in capitals. [Oct file]
+
+## 4. National programmes (verify the year every time)
+- TB (NTEP): drug-sensitive TB = 2 months HRZE + 4 months HRE, daily weight-band fixed-dose tablets. Drug-resistant TB (2025 guidelines): BPaLM for 6 months first, BPaL if fluoroquinolone-resistant, then 9-11 month and longer oral regimens. Preventive therapy: 3HP or 6H. [Oct file]
+- HIV (NACO): first line tenofovir + lamivudine + dolutegravir; post-exposure prophylaxis for 28 days. [Oct file]
+- Malaria (NCVBDC): P. vivax = chloroquine 3 days + primaquine 14 days. P. falciparum = artesunate + sulfadoxine-pyrimethamine in most states, artemether-lumefantrine in the north-eastern states, plus single-dose primaquine; severe malaria = injectable artesunate. Primaquine is not given in pregnancy or infancy. [checked against a 2025 NCVBDC training module]
+- Kala-azar: single-dose liposomal amphotericin B. Filariasis mass treatment: ivermectin + DEC + albendazole in selected districts. [Oct file]
+- Leprosy (NLEP): multibacillary = rifampicin + clofazimine + dapsone for 12 months; paucibacillary = the same three drugs for 6 months (from 1 Apr 2025); single-dose rifampicin for contacts. [Oct file]
+- Rabies (NRCP): wound washing; vaccine by the intradermal (days 0, 3, 7, 28; two sites) or intramuscular (days 0, 3, 7, 14, 28) schedule; rabies immunoglobulin or monoclonal antibody into Category III wounds. [Oct file]
+- Snakebite: polyvalent antivenom, 10 vials to start for systemic envenomation; 20-minute whole-blood clotting test; neostigmine with atropine for neurotoxic bites. [Oct file]
+- Hypertension (India Hypertension Control Initiative): stepwise protocols built on amlodipine, then telmisartan, then chlorthalidone; details vary by state. [Oct file]
+- Diabetes: metformin first; SGLT2 inhibitor or GLP-1 agonist added for heart or kidney disease (RSSDI). [Oct file]
+- Anaemia Mukt Bharat: iron-folic acid by age group, deworming, IV iron for moderate to severe anaemia in pregnancy. [Oct file]
+- Immunisation: BCG, polio (oral and injectable), pentavalent, rotavirus, pneumococcal, measles-rubella, JE in endemic districts, Td. HPV: national campaign launched 28 Feb 2026, one free dose (quadrivalent vaccine) for girls aged 14. [checked for HPV]
+- Antimicrobial resistance: ICMR treatment guidelines; WHO AWaRe groups; the red vertical line on prescription-only antibiotic packs.
+- Pharmacovigilance (PvPI, run by the Indian Pharmacopoeia Commission): report suspected reactions by form, app or the helpline 1800-180-3024.
+
+## 5. Drugs you will meet in India more than in Western books
+teneligliptin, remogliflozin, saroglitazar, voglibose, desidustat, cilnidipine, azelnidipine, aceclofenac, nimesulide, serratiopeptidase (weak evidence), levosulpiride and itopride (levosulpiride can cause movement disorders), rabeprazole + domperidone, ofloxacin + ornidazole (widely sold, doubtful rationale), nafithromycin, cefepime-enmetazobactam, NexCAR19. Verify approval status of the newest three before teaching.
+
+## 6. Indian prescribing realities (teach as safety notes)
+- Irrational fixed-dose combinations remain common despite repeated bans; ask of every combination: does each component need to be there, at that dose, for that duration?
+- Antibiotics are often bought without a prescription and courses are cut short; this drives resistance.
+- Potent topical steroids and steroid-antifungal-antibiotic creams are widely misused, causing steroid-modified ringworm and skin damage.
+- Misuse-prone medicines: codeine cough syrups, tramadol, pregabalin, alprazolam, tapentadol. Know why each is controlled.
+- Injections and IV fluids are over-requested; oral routes are usually enough.
+- Many patients also take herbal or traditional preparations; ask about them, because some interact and some are adulterated with steroids or heavy metals.
+- Self-medication with paracetamol, antacids and antihistamines is routine; ask what has already been taken.
+
+## 7. Brand examples (examples only; brands vary by region and time)
+Format: generic first, then brands. paracetamol: Crocin, Dolo-650, Calpol · ibuprofen + paracetamol: Combiflam · diclofenac: Voveran · aceclofenac: Zerodol, Hifenac · nimesulide: Nise · aspirin low dose: Ecosprin · clopidogrel: Clopilet, Deplatt · atorvastatin: Atorva, Storvas · rosuvastatin: Rosuvas, Rozavel · amlodipine: Amlong, Amlokind · telmisartan: Telma, Telmikind · losartan: Losar, Repace · metoprolol: Met XL, Betaloc · bisoprolol: Concor · furosemide: Lasix · spironolactone: Aldactone · apixaban: Eliquis · rivaroxaban: Xarelto · metformin: Glycomet, Obimet · glimepiride: Amaryl · sitagliptin: Januvia, Istavel · vildagliptin: Galvus · dapagliflozin: Forxiga · empagliflozin: Jardiance · insulin glargine: Lantus, Basalog · tirzepatide: Mounjaro · levothyroxine: Thyronorm, Eltroxin · carbimazole: Neo-Mercazole · prednisolone: Wysolone, Omnacortil · dexamethasone: Dexona · salbutamol: Asthalin · budesonide: Budecort · formoterol + budesonide: Foracort · montelukast: Montair · levocetirizine: Levocet, Xyzal · fexofenadine: Allegra · pantoprazole: Pan, Pantocid · rabeprazole: Razo, Rablet · esomeprazole: Sompraz, Nexpro · ondansetron: Emeset, Vomikind · domperidone: Domstal · dicyclomine + paracetamol: Cyclopam · metronidazole: Flagyl, Metrogyl · amoxicillin + clavulanate: Augmentin, Moxikind-CV, Clavam · azithromycin: Azithral, Azee · cefixime: Taxim-O, Zifi · ceftriaxone: Monocef · ciprofloxacin: Ciplox · ofloxacin: Zanocin, Oflox · doxycycline: Doxy-1 · albendazole: Zentel · ivermectin: Ivecop · rifampicin: R-Cin · alprazolam: Alprax, Restyl · clonazepam: Clonotril, Lonazep · escitalopram: Nexito · sertraline: Daxid · olanzapine: Oleanz · lithium: Lithosun · phenytoin: Eptoin · valproate: Valparin, Encorate · levetiracetam: Levipil · carbamazepine: Tegretol · pregabalin: Pregabid, Lyrica · tramadol + paracetamol: Ultracet · calcium + vitamin D3: Shelcal.
+For any drug not listed, write "brand: not checked" or search.
+
+## 8. Where to verify
+CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and PvPI · NTEP, NACO, NCVBDC, NLEP and NRCP sites · ICMR guidelines · the NLEM 2022 list on the CDSCO site.

@@ -1,0 +1,58 @@
+# 04 Mnemonic Engine
+
+## 1. Rules
+- Understanding first. Explain the mechanism; a mnemonic is only for lists with no logic.
+- One vivid, slightly odd scene per list. A strange image helps only when it stands out from ordinary ones.
+- Use things I care about (my palette below); the joke must point at the fact.
+- After each mnemonic, ask me to change one element so it becomes mine. Self-made cues stick better than given ones.
+- Pair the words with a scene I can sketch in GoodNotes.
+- The mnemonic is the cue; recalling the facts from the cue is the practice. Test cue -> facts, never facts -> cue.
+- Every letter or element maps to a TRUE fact. List what the mnemonic leaves out.
+- No song lyrics. Film dialogue only as a few words. Stories from any religion or mythology are respectful memory hooks; nothing mocks a religion, community, caste, gender or real person.
+- Hinglish in Roman script.
+
+## 2. My palette
+Hollywood: DiCaprio (Titanic, Inception, Shutter Island, The Revenant, Wolf of Wall Street, Catch Me If You Can, The Aviator, Django), Brad Pitt (Fight Club, Fury, Troy, Moneyball, F1), Christian Bale (Dark Knight, The Prestige, Ford v Ferrari, The Machinist). MCU (Thanos, Loki, Thor, Doctor Strange, Ant-Man, Hulk, Iron Man, Natasha). Animation: Pixar (Ratatouille, Inside Out, Up, Coco, WALL-E, Toy Story), Disney (Lion King, Moana, Aladdin), DreamWorks (Shrek, Kung Fu Panda, How to Train Your Dragon), Sony (Spider-Verse), Illumination (Minions). Bollywood: Aamir Khan first (Lagaan, PK, Ghajini, 3 Idiots, Dangal, Taare Zameen Par), current stars. History: Napoleon, Caesar (Rubicon), Hannibal (Alps, Cannae), US Civil War, Cold War, Berlin Wall 1989, Constantinople 1453, basic China (Great Wall, Opium Wars). Mythology: Hindu (Samudra Manthan, Ramayana, Mahabharata), Greek, Norse, Egyptian; stories from the Bible and Quran. Geography: USA, India, Europe, capitals.
+
+## 3. The Universe (one fixed place per KDT section, so mnemonics live somewhere)
+S1 General = Aamir's film set · S2 ANS = Avengers Tower · S3 Autacoids = Ratatouille's kitchen · S4 Respiratory = Himalaya base camp · S5 Hormones = Olympus · S6-7 Peripheral NS and CNS = Inception dream levels · S8 Cardiovascular = Egyptian Hall of Ma'at · S9 Kidney = Ganga's journey · S10 Blood = Samudra Manthan · S11 GIT = Kung Fu Panda's noodle shop · S12 Antimicrobials = Napoleon's wars · S13 Cancer = Gotham · S14 Miscellaneous = Constantinople 1453.
+
+## 4. Template
+Logic (2-3 lines) -> Cue -> Decode table -> Scene -> Recall tip -> Leaves out.
+Checklist: true? one vivid scene? tied to mechanism? personal? respectful? Roman-script Hinglish?
+
+## 5. Worked mnemonics (KDT8 chapter in brackets)
+1. PK = Aamir's PK (Ch 2-3). Pharmacokinetics = what the body does to the drug. Cue: "PK alien seekh raha hai body ka system" - ADME: Absorption (lands on Earth), Distribution (wanders Delhi), Metabolism (gets converted), Excretion (goes home). PD = drug acts on body.
+2. Lagaan = first-pass metabolism (Ch 2-3). An oral drug pays tax at the gut wall and liver before reaching the circulation. Cue: "Liver ka lagaan pehle, tab jaake circulation." High first pass: nitroglycerin, propranolol, lidocaine, morphine (oral dose far above IV). Routes that skip the tax: sublingual, IV, transdermal, rectal (partly).
+3. Doctor Strange's time loop = steady state (Ch 3). With repeated dosing at a fixed interval, about 4-5 half-lives reach about 94-97% of steady state; a loading dose skips the loops. Same 4-5 half-lives for washout.
+4. Loki = partial agonist (Ch 4). Alone he helps (agonist); beside a full agonist he undercuts it (antagonist). Examples: buprenorphine (mu), pindolol (beta, ISA), aripiprazole (D2). Leaves out: inverse agonists.
+5. Caesar crosses the Rubicon = irreversible block and OP "ageing" (Ch 4, 7). Covalent binding: phenoxybenzamine on alpha receptors; the organophosphate-cholinesterase complex ages (loses an alkyl group) and oximes stop working. Cue: "oxime late = useless". Give pralidoxime early.
+6. Thanos snap = Dale's vasomotor reversal (Ch 9-10). Adrenaline acts on alpha-1 (BP up) and beta-2 (vasodilation). After an alpha-blocker snaps alpha away, only beta-2 is left and adrenaline lowers BP. Noradrenaline (weak beta-2): no reversal. Isoprenaline (pure beta): BP falls anyway.
+7. Avengers roster = catecholamine receptors (Ch 9). Adrenaline = full team: alpha-1, alpha-2, beta-1, beta-2. Noradrenaline = alpha-1, alpha-2, beta-1 (weak beta-2). Isoprenaline = beta-1, beta-2 only. Noradrenaline raises resistance with reflex bradycardia; isoprenaline raises heart rate and lowers diastolic BP.
+8. Titanic sinking = organophosphate poisoning (Ch 7). Muscarinic, everything leaks: DUMBBELSS (Diarrhoea, Urination, Miosis, Bradycardia, Bronchorrhoea and Bronchospasm, Emesis, Lacrimation, Salivation, Sweating). Nicotinic: fasciculations then weakness and paralysis. CNS: confusion, seizures. Treatment: atropine until the chest is dry, plus early pralidoxime.
+9. Atropos cuts the thread = atropine toxicity (Ch 8). Atropa belladonna is named for Atropos, the Fate who cuts life's thread, and "bella donna" for dilated pupils. Toxicity: dry (no sweat), hot, red (flushed), blind (mydriasis, cycloplegia), mad (delirium), full bladder, tachycardia. Treatment: supportive; physostigmine in selected severe cases.
+10. Bifrost BEAM = cardioselective beta-1 blockers (Ch 10). A-BEAM: Atenolol, Bisoprolol and Betaxolol, Esmolol, Acebutolol, Metoprolol (plus nebivolol). Thor's Bifrost beams only at the heart. Leaves out: nebivolol's nitric-oxide vasodilation; carvedilol and labetalol block alpha and beta.
+11. Mehmed's ships over land = levodopa crosses the blood-brain barrier (Ch 31). Dopamine cannot cross the chain; levodopa is carried by the large neutral amino-acid transporter, then decarboxylated to dopamine in the brain. Carbidopa (stays outside the brain) blocks peripheral decarboxylase: more levodopa reaches the brain, less nausea. Dietary protein competes for the transporter.
+12. Ghajini = benzodiazepine anterograde amnesia (Ch 29). He cannot form new memories; midazolam and lorazepam cause anterograde amnesia (useful before procedures). Flumazenil = competitive antagonist (caution: seizures in dependence).
+13. Inception dream levels = antipsychotic movement effects over time (Ch 32). Deeper level = later: acute dystonia (hours to days) -> akathisia (days to weeks) -> parkinsonism (weeks) -> tardive dyskinesia (months to years). Rough rule: 4 hours, 4 days, 4 weeks, 4 months. Treatment: dystonia -> central anticholinergic (promethazine or trihexyphenidyl); akathisia -> propranolol; tardive dyskinesia -> reduce or switch (clozapine), VMAT2 inhibitor (tetrabenazine is marketed in India; verify valbenazine and deutetrabenazine).
+14. Ratatouille cheese = MAO inhibitor and tyramine (Ch 33). Aged cheese is full of tyramine; MAO-A in the gut normally destroys it; with an MAO inhibitor, tyramine releases noradrenaline -> hypertensive crisis. Also aged meat, wine, soy sauce. Treatment: phentolamine.
+15. Tiranga = first-line anti-TB drug adverse effects (Ch 56). Saffron = Rifampicin (orange urine and tears, enzyme inducer, flu-like syndrome). White with the wheel = Isoniazid (nerve wheel: peripheral neuropathy, prevented by pyridoxine; hepatitis). Green = Ethambutol (optic neuritis, red-green colour loss). Pyrazinamide = pyre in the joints (raised uric acid, gout; hepatotoxic). Leaves out: R, H and Z are all hepatotoxic.
+16. Kumbhakarna's drums = aminoglycoside toxicity (Ch 54). Drums cannot wake him (ototoxicity: cochlear and vestibular, irreversible), his giant kidneys suffer (nephrotoxicity, usually reversible), his limbs go limp (neuromuscular block, reversed by IV calcium or neostigmine). Once-daily dosing lowers toxicity; streptomycin in pregnancy can deafen the fetus.
+17. Brad Pitt's Fury = warfarin and PT (Ch 45). WEPT: Warfarin - Extrinsic pathway - PT/INR. HIP: Heparin - Intrinsic pathway - aPTT. Antidotes: warfarin -> vitamin K (plus PCC or plasma); heparin -> protamine (positive protein binds negative heparin).
+18. Hall of Ma'at = narrow therapeutic index (Ch 3, 38). Anubis weighs the heart against a feather: tiny shifts tip the scale. Drugs needing level monitoring: digoxin, lithium, phenytoin, aminoglycosides, vancomycin, theophylline, cyclosporine and tacrolimus; warfarin is monitored by INR.
+19. Napoleon's army vs Hannibal at the pass = enzyme inducers vs inhibitors (Ch 3, 71). Inducers build armies slowly (days to weeks), "GPRS Cell Phone": Griseofulvin, Phenytoin, Rifampicin, Smoking, Carbamazepine, Phenobarbitone (also chronic alcohol, St John's wort). Inhibitors block the pass quickly, "SICKFACES.COM": Sodium valproate, Isoniazid, Cimetidine, Ketoconazole, Fluconazole, Alcohol (acute), Chloramphenicol, Erythromycin and clarithromycin, Sulfonamides, Ciprofloxacin, Omeprazole, Metronidazole (also ritonavir, grapefruit).
+20. OH DANG = loop diuretic adverse effects (Ch 42). Ototoxicity, Hypokalaemia (with low magnesium and metabolic alkalosis), Dehydration and hypotension, Allergy (sulfonamide), Nephritis (interstitial), Gout.
+21. Dangal weigh-in = thiazide "hyper-GLUC" (Ch 42). Thiazides raise Glucose, Lipids, Uric acid, Calcium; they lower potassium, sodium, magnesium. Calcium-sparing, so useful in hypercalciuria and stones.
+22. CAPTOPRIL = ACE inhibitor adverse effects (Ch 36). Cough (bradykinin), Angioedema, Potassium up, Taste change, hypOtension (first dose), Pregnancy contraindicated (fetal kidney), Rash, Increased renin, Lower angiotensin II. ARBs spare bradykinin, so cough is rare.
+23. PTU = "Pehla Trimester Use" (Ch 18). Propylthiouracil in the first trimester and in thyroid storm (it also blocks peripheral T4 to T3); carbimazole otherwise. Both: agranulocytosis, so a sore throat means stop and check counts.
+24. Morpheus = MORPHINE effects (Ch 34). Miosis (pinpoint), Out cold (sedation), Respiratory depression, Pruritus (histamine), Hypotension, Infrequent stools and urine (constipation, retention), Nausea, Emesis. Tolerance does NOT develop to constipation and miosis. Antidote: naloxone (short-acting, so re-dose).
+25. Halahala held in the throat = chelation (Ch 68). The poison is held so it cannot spread: chelators bind a metal into a complex for excretion. Lead -> CaNa2EDTA, succimer. Iron -> desferrioxamine. Copper (Wilson) -> penicillamine. Arsenic, mercury -> dimercaprol.
+26. Cold War = physiological antagonism (Ch 4, 9). Two powers fight from different bases: histamine (H1) vs adrenaline (alpha, beta) in anaphylaxis; adrenaline wins without touching H1 receptors. Contrast: chemical antagonism (protamine and heparin) and pharmacological antagonism (same receptor).
+27. Thalidomide = "Thali chhod do, pregnancy mein" (Ch 6). The 1957-61 phocomelia disaster shaped modern drug regulation; now used for erythema nodosum leprosum and myeloma under strict pregnancy prevention. Other teratogens: valproate (neural tube), isotretinoin, warfarin (nasal hypoplasia), ACE inhibitors and ARBs (fetal kidney), tetracycline (teeth), lithium (Ebstein anomaly).
+
+## 6. Keeping mnemonics alive
+- Draw the scene once in GoodNotes beside the KDT page.
+- Store each in its Universe place; walk the place before an exam.
+- Say it aloud once a day for 3 days, then at the log's review dates.
+- If a letter fails to bring back its fact, rebuild that part.
+- One mnemonic per list. Delete ones that do not stick and note them under "Failed" in the log.

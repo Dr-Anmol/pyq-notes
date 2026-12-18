@@ -1,0 +1,29 @@
+# 09 History and Word Hooks (simplified from standard histories)
+- Atropine: Atropa belladonna, from Atropos (the Fate who cuts the thread) and "bella donna" (pupil-dilating cosmetic of Renaissance Italy).
+- Morphine: Morpheus, Greek god of dreams; isolated by Sertürner (about 1804-1817), the first alkaloid isolated from a plant.
+- Nicotine: Jean Nicot, French ambassador to Portugal, sent tobacco to France (1560).
+- Quinine: cinchona bark from Peru; the gin-and-tonic story of British India.
+- Opium Wars (1839-42, 1856-60): Britain against Qing China over opium grown in British India.
+- Digitalis: William Withering, "An Account of the Foxglove" (1785), for dropsy.
+- Reserpine: Rauwolfia serpentina (sarpagandha), long used in India; Sen and Bose reported its effects in hypertension and psychosis (1931).
+- Warfarin: WARF (Wisconsin Alumni Research Foundation) + "-arin" from coumarin; from sweet-clover disease of cattle; rat poison (1948), then medicine (1954).
+- Heparin: found by Jay McLean (1916); named from hepar, liver.
+- Thalidomide: marketed 1957, withdrawn 1961; phocomelia in about 10,000 babies; Frances Kelsey blocked US approval; led to the 1962 Kefauver-Harris amendments.
+- Elixir Sulfanilamide (1937): diethylene glycol solvent killed more than 100 people in the US and led to the 1938 Food, Drug and Cosmetic Act. Contaminated cough syrups (Gambia 2022, Chhindwara 2025) repeat the same chemistry.
+- Sulfonylureas: Marcel Janbon noticed hypoglycaemia in patients given a sulfonamide (1942).
+- Physostigmine: Calabar bean, used in ordeal trials in West Africa.
+- Ergot (Claviceps purpurea): "St Anthony's fire" in the Middle Ages; later ergometrine, ergotamine and LSD (Hofmann 1938, 1943).
+- Curare: South American arrow poison; tubocurarine brought muscle relaxation into anaesthesia (Griffith, 1942).
+- Penicillin: Fleming 1928; Florey and Chain made it usable (1940-41); Nobel Prize 1945.
+- Streptomycin: Schatz and Waksman (1943), the first effective drug for tuberculosis.
+- Aspirin: willow bark (salicin); Felix Hoffmann at Bayer (1897); "a" for acetyl, "spir" from Spiraea.
+- Insulin: Banting and Best, Toronto 1921-22; first patient Leonard Thompson (1922).
+- Lithium: John Cade, Australia (1949). Chlorpromazine: Laborit, then Delay and Deniker (1952).
+- Captopril: designed from a peptide in the venom of the Brazilian pit viper Bothrops jararaca.
+- Exenatide: from exendin-4 in Gila monster saliva.
+- Statins: Akira Endo found compactin in Penicillium citrinum (1970s).
+- Vincristine and vinblastine: from the Madagascar periwinkle (Catharanthus roseus, sadabahar).
+- Artemisinin: Tu Youyou (Project 523, China), guided by a 4th-century text of Ge Hong; Nobel Prize 2015.
+- Metformin: from guanidines in Galega officinalis (French lilac).
+- Urea stibamine for kala-azar: Upendranath Brahmachari, Calcutta (1920).
+- Methotrexate's ancestor aminopterin: developed by Yellapragada Subbarow's group.

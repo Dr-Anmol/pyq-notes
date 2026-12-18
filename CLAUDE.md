@@ -1,0 +1,1 @@
+Read START.md first: it explains this repo (PYQ banks and answer-PDF builder for pharmacology, pathology and microbiology), where each subject's instructions are, and the rules. The repo is public: never commit textbook PDFs, page scans or personal details.
