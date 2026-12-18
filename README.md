@@ -4,6 +4,7 @@ Landscape study PDFs for WBUHS pharmacology PYQs (explain why, mechanism, short 
 full explanation → exam answer → lock-it-in, with real Wikimedia photos and simple charts.
 
 ```
+banks/text/*_pyq.md          PYQ banks: pharmacology, pathology, microbiology (exact wording, counts, years) → banks/README-banks.md
 questions/unit1/GEN-B4.html   one file per question (front matter + <page> blocks)  → docs/FORMAT.md
 questions/_TEMPLATE-*.html    blank skeletons to copy
 template/style.css            the fixed design language

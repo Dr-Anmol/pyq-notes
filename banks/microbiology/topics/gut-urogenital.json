@@ -1,0 +1,1532 @@
+{
+ "block": "gut-urogenital",
+ "title": "Gastrointestinal, Hepatobiliary and Urogenital Infections",
+ "chapters": [
+  "GIT",
+  "HEP",
+  "UGT"
+ ],
+ "meta": "MICROBIOLOGY PYQ · GUT, LIVER, URINARY AND GENITAL",
+ "cover": {
+  "poster": "GUT<br>LIVER<br>URINARY · GENITAL",
+  "kicker": "MICROBIOLOGY · PREVIOUS-YEAR QUESTIONS · 2010–2025 AND SUPPLEMENTARY PAPERS"
+ },
+ "layout": "chapters",
+ "recent_from": 2022,
+ "overdue_before": 2020,
+ "hot_from": 2024,
+ "early": [
+  2010,
+  2017
+ ],
+ "late": [
+  2018,
+  2025
+ ],
+ "sections": [
+  {
+   "key": "dys",
+   "n": 1,
+   "title": "Dysentery: bacterial and amoebic",
+   "short": "Dysentery",
+   "colour": "sand",
+   "topics": [
+    {
+     "key": "dysbact",
+     "title": "Bacillary dysentery: the case and lab diagnosis",
+     "short": "Bacillary dysentery",
+     "ids": [
+      "GIT-A1",
+      "GIT-A2"
+     ]
+    },
+    {
+     "key": "amoeba",
+     "title": "Amoebiasis: lab diagnosis and disease outside the gut",
+     "short": "Amoebiasis",
+     "ids": [
+      "GIT-A6",
+      "GIT-C4",
+      "GIT-C1",
+      "HEP-C4"
+     ]
+    },
+    {
+     "key": "stoolmicro",
+     "title": "Stool microscopy: bacillary vs amoebic dysentery",
+     "short": "Stool microscopy",
+     "ids": [
+      "GIT-C9",
+      "GIT-C15"
+     ]
+    },
+    {
+     "key": "entamoeba",
+     "title": "E. histolytica vs E. coli cysts",
+     "short": "Entamoeba cysts",
+     "ids": [
+      "GIT-D3",
+      "GIT-D4"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "watery",
+   "n": 2,
+   "title": "Watery diarrhoea and food poisoning",
+   "short": "Watery diarrhoea",
+   "colour": "apricot",
+   "topics": [
+    {
+     "key": "cholera",
+     "title": "Cholera: the case, pathogenesis, lab diagnosis",
+     "short": "Cholera",
+     "ids": [
+      "GIT-A4",
+      "GIT-A5",
+      "GIT-A8",
+      "GIT-A9"
+     ]
+    },
+    {
+     "key": "eltor",
+     "title": "Classical vs El Tor vibrio",
+     "short": "Classical vs El Tor",
+     "ids": [
+      "GIT-D2"
+     ]
+    },
+    {
+     "key": "halo",
+     "title": "Halophilic vibrios",
+     "short": "Halophilic vibrios",
+     "ids": [
+      "GIT-B2",
+      "GIT-C6"
+     ]
+    },
+    {
+     "key": "ecoli",
+     "title": "Diarrhoeagenic E. coli",
+     "short": "E. coli diarrhoea",
+     "ids": [
+      "GIT-B1",
+      "GIT-C2",
+      "GIT-C7"
+     ]
+    },
+    {
+     "key": "viral",
+     "title": "Viral diarrhoea and rotavirus",
+     "short": "Rotavirus",
+     "ids": [
+      "GIT-A12",
+      "GIT-B3",
+      "GIT-C8"
+     ]
+    },
+    {
+     "key": "food",
+     "title": "Food poisoning: infection vs toxin",
+     "short": "Food poisoning",
+     "ids": [
+      "GIT-A3",
+      "GIT-C13",
+      "GIT-D1"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "worms",
+   "n": 3,
+   "title": "Intestinal roundworms",
+   "short": "Roundworms",
+   "colour": "mint",
+   "topics": [
+    {
+     "key": "ascaris",
+     "title": "Ascaris: stool eggs and surgical complications",
+     "short": "Ascaris",
+     "ids": [
+      "GIT-C3",
+      "GIT-C5",
+      "GIT-C11",
+      "GIT-D7"
+     ]
+    },
+    {
+     "key": "hookworm",
+     "title": "Hookworm and anaemia",
+     "short": "Hookworm",
+     "ids": [
+      "GIT-A7",
+      "GIT-A11",
+      "GIT-C12",
+      "GIT-C14",
+      "GIT-B5"
+     ]
+    },
+    {
+     "key": "nih",
+     "title": "NIH swab",
+     "short": "NIH swab",
+     "ids": [
+      "GIT-B4"
+     ]
+    },
+    {
+     "key": "migrans",
+     "title": "Larva migrans",
+     "short": "Larva migrans",
+     "ids": [
+      "HEP-B3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tape",
+   "n": 4,
+   "title": "Tapeworms and hydatid disease",
+   "short": "Tapeworms, hydatid",
+   "colour": "butter",
+   "topics": [
+    {
+     "key": "taenia",
+     "title": "Taenia: segments, species, cysticercus",
+     "short": "Taenia",
+     "ids": [
+      "GIT-A10",
+      "GIT-C10",
+      "GIT-D5",
+      "GIT-D6"
+     ]
+    },
+    {
+     "key": "hydatid",
+     "title": "Hydatid cyst: structure, rupture, diagnosis",
+     "short": "Hydatid cyst",
+     "ids": [
+      "HEP-A1",
+      "HEP-A8",
+      "HEP-B2",
+      "HEP-C2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hep",
+   "n": 5,
+   "title": "Viral hepatitis",
+   "short": "Viral hepatitis",
+   "colour": "sky",
+   "topics": [
+    {
+     "key": "transhep",
+     "title": "Jaundice after transfusion or injection: the case",
+     "short": "Post-transfusion hepatitis",
+     "ids": [
+      "HEP-A3",
+      "HEP-A4",
+      "HEP-A5",
+      "HEP-A7",
+      "HEP-A6"
+     ]
+    },
+    {
+     "key": "hbv",
+     "title": "Hepatitis B: serological markers and immunisation",
+     "short": "Hepatitis B",
+     "ids": [
+      "HEP-B1",
+      "HEP-C1"
+     ]
+    },
+    {
+     "key": "hcv",
+     "title": "Hepatitis C and hepatitis E",
+     "short": "Hepatitis C, E",
+     "ids": [
+      "HEP-B5",
+      "HEP-C3"
+     ]
+    },
+    {
+     "key": "ifn",
+     "title": "Interferons",
+     "short": "Interferons",
+     "ids": [
+      "HEP-B4"
+     ]
+    },
+    {
+     "key": "retro",
+     "title": "Transfusion-associated HIV: stages and complications",
+     "short": "HIV by transfusion",
+     "ids": [
+      "HEP-A2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uti",
+   "n": 6,
+   "title": "Urinary tract infection",
+   "short": "UTI",
+   "colour": "lilac",
+   "topics": [
+    {
+     "key": "uticase",
+     "title": "UTI: agents and lab diagnosis",
+     "short": "UTI case",
+     "ids": [
+      "UGT-A4",
+      "UGT-A5",
+      "UGT-A6"
+     ]
+    },
+    {
+     "key": "count",
+     "title": "Urine collection and colony count",
+     "short": "Colony count",
+     "ids": [
+      "UGT-C1",
+      "UGT-C4",
+      "UGT-C13",
+      "UGT-C10",
+      "UGT-C12"
+     ]
+    },
+    {
+     "key": "entero",
+     "title": "Enterobacteriaceae",
+     "short": "Enterobacteriaceae",
+     "ids": [
+      "UGT-B4"
+     ]
+    },
+    {
+     "key": "enterococ",
+     "title": "Drug-resistant enterococci",
+     "short": "Enterococci",
+     "ids": [
+      "UGT-C2",
+      "UGT-C5"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "syph",
+   "n": 7,
+   "title": "Syphilis",
+   "short": "Syphilis",
+   "colour": "rose",
+   "topics": [
+    {
+     "key": "chancre",
+     "title": "Painless genital ulcer: primary syphilis, and syphilis in pregnancy",
+     "short": "Syphilis case",
+     "ids": [
+      "UGT-A1",
+      "UGT-A7",
+      "UGT-A8",
+      "UGT-A9",
+      "UGT-A11",
+      "UGT-A12"
+     ]
+    },
+    {
+     "key": "serology",
+     "title": "Syphilis serology: VDRL, RPR, TPHA, FTA-ABS",
+     "short": "Syphilis serology",
+     "ids": [
+      "UGT-B2",
+      "UGT-C6",
+      "UGT-C7",
+      "UGT-C8",
+      "UGT-C11",
+      "UGT-D1",
+      "UGT-D2",
+      "UGT-C14"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sti",
+   "n": 8,
+   "title": "Gonorrhoea and other sexually transmitted infections",
+   "short": "Other STIs",
+   "colour": "grey",
+   "topics": [
+    {
+     "key": "gono",
+     "title": "Gonorrhoea: virulence and lab diagnosis",
+     "short": "Gonorrhoea",
+     "ids": [
+      "UGT-A3",
+      "UGT-B1"
+     ]
+    },
+    {
+     "key": "stilist",
+     "title": "Bacteria causing STIs and their lab diagnosis",
+     "short": "STI agents",
+     "ids": [
+      "UGT-A2"
+     ]
+    },
+    {
+     "key": "ngu",
+     "title": "Non-gonococcal urethritis",
+     "short": "Non-gonococcal urethritis",
+     "ids": [
+      "UGT-A10",
+      "UGT-B3"
+     ]
+    },
+    {
+     "key": "chancroid",
+     "title": "Haemophilus ducreyi (chancroid)",
+     "short": "Chancroid",
+     "ids": [
+      "UGT-C9"
+     ]
+    },
+    {
+     "key": "trich",
+     "title": "Trichomonas vaginalis",
+     "short": "Trichomonas",
+     "ids": [
+      "UGT-B5"
+     ]
+    },
+    {
+     "key": "fungmen",
+     "title": "Rapid diagnosis of fungal meningitis (listed here in your papers)",
+     "short": "Fungal meningitis",
+     "ids": [
+      "UGT-C3"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "title": "Every topic, and the way through them",
+  "aside": "Study the areas in number order: the gut is areas 1–4, the liver 5, urinary and genital 6–8. Blue arrows: where one area leads into another (key below).",
+  "rows": [
+   [
+    "dys",
+    "watery",
+    "uti"
+   ],
+   [
+    "tape",
+    "worms",
+    "sti"
+   ],
+   [
+    "hep:2",
+    "syph"
+   ]
+  ],
+  "node_cols": {
+   "dys": 2,
+   "watery": 2,
+   "uti": 2,
+   "tape": 1,
+   "worms": 2,
+   "sti": 2,
+   "hep": 3,
+   "syph": 1
+  },
+  "links": [
+   {
+    "from": "dys",
+    "to": "watery",
+    "a": "Blood in the stool?",
+    "b": "watery stool",
+    "why": "the first look at the stool splits diarrhoea into these two areas",
+    "bend": 0.0
+   },
+   {
+    "from": "watery",
+    "to": "uti",
+    "a": "E. coli",
+    "b": "commonest cause of UTI",
+    "why": "the same gut bacteria cause most urinary infections",
+    "bend": 0.0
+   },
+   {
+    "from": "dys",
+    "to": "tape",
+    "a": "Amoebic liver disease",
+    "b": "hydatid cyst",
+    "why": "both put a cystic lesion in the liver",
+    "bend": 0.0
+   },
+   {
+    "from": "tape",
+    "to": "worms",
+    "a": "Segments, eggs",
+    "b": "eggs in the stool",
+    "why": "worms of both kinds are found by examining stool",
+    "bend": 0.0
+   },
+   {
+    "from": "uti",
+    "to": "sti",
+    "a": "Burning urine",
+    "b": "urethritis",
+    "why": "urethral discharge points to an STI, not a UTI",
+    "bend": 0.0
+   },
+   {
+    "from": "sti",
+    "to": "syph",
+    "a": "Genital ulcer",
+    "b": "chancre vs chancroid",
+    "why": "a painless ulcer is syphilis, a painful one chancroid",
+    "bend": 0.0
+   },
+   {
+    "from": "hep",
+    "to": "syph",
+    "a": "Spread by sex and blood",
+    "b": "screening in pregnancy",
+    "why": "hepatitis B and syphilis are both screened for in pregnancy",
+    "bend": 0.0
+   }
+  ]
+ },
+ "families": [
+  {
+   "title": "Blood and mucus in the stool",
+   "colour": "sand",
+   "why": "Bacteria or amoebae: the case, then the stool microscopy that tells them apart.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GIT-A1"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "GIT-A2"
+      ],
+      "label": "In a child"
+     },
+     {
+      "ids": [
+       "GIT-C9",
+       "GIT-C15"
+      ],
+      "label": "Stool microscopy"
+     },
+     {
+      "ids": [
+       "GIT-A6"
+      ],
+      "label": "Protozoa"
+     },
+     {
+      "ids": [
+       "GIT-C4"
+      ],
+      "label": "Amoebiasis lab diagnosis"
+     },
+     {
+      "ids": [
+       "GIT-D3",
+       "GIT-D4"
+      ],
+      "label": "Entamoeba cysts"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GIT-C1"
+      ],
+      "label": "Lesions outside the gut"
+     },
+     {
+      "ids": [
+       "HEP-C4"
+      ],
+      "label": "Extra-intestinal disease"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Rice-water stool and other watery diarrhoea",
+   "colour": "apricot",
+   "why": "Cholera first, then the other vibrios, E. coli and viruses that give watery stool.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GIT-A4"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "GIT-D2"
+      ],
+      "label": "Classical vs El Tor"
+     },
+     {
+      "ids": [
+       "GIT-B2"
+      ],
+      "label": "Halophilic vibrios"
+     },
+     {
+      "ids": [
+       "GIT-C6"
+      ],
+      "label": "They need salt"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GIT-B1"
+      ],
+      "label": "Diarrhoeagenic E. coli"
+     },
+     {
+      "ids": [
+       "GIT-C2",
+       "GIT-C7"
+      ],
+      "label": "A commensal that causes diarrhoea"
+     },
+     {
+      "ids": [
+       "GIT-C8"
+      ],
+      "label": "Viruses in children"
+     },
+     {
+      "ids": [
+       "GIT-B3"
+      ],
+      "label": "Rotavirus"
+     },
+     {
+      "ids": [
+       "GIT-A12"
+      ],
+      "label": "Viral diarrhoea"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Food poisoning: toxin or infection",
+   "colour": "apricot",
+   "why": "How soon symptoms start tells you whether a toxin was eaten or bacteria have to grow first.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GIT-A3"
+      ],
+      "label": "The restaurant case"
+     },
+     {
+      "ids": [
+       "GIT-C13"
+      ],
+      "label": "Infection or intoxication"
+     },
+     {
+      "ids": [
+       "GIT-D1"
+      ],
+      "label": "Infection vs toxin type"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Roundworms: eggs in the stool, trouble in the gut",
+   "colour": "mint",
+   "why": "Ascaris blocks the gut; hookworm drains blood. Both are found by stool examination.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GIT-C3"
+      ],
+      "label": "Stool examination"
+     },
+     {
+      "ids": [
+       "GIT-D7"
+      ],
+      "label": "Fertilised vs unfertilised ova"
+     },
+     {
+      "ids": [
+       "GIT-C5",
+       "GIT-C11"
+      ],
+      "label": "Surgical complications"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GIT-A7"
+      ],
+      "label": "Hookworm anaemia case"
+     },
+     {
+      "ids": [
+       "GIT-C12"
+      ],
+      "label": "Anaemia first"
+     },
+     {
+      "ids": [
+       "GIT-B5"
+      ],
+      "label": "Ancylostoma vs Necator"
+     },
+     {
+      "ids": [
+       "GIT-C14"
+      ],
+      "label": "Ova alone can't tell"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Tapeworms: segment, cyst, complication",
+   "colour": "butter",
+   "why": "Taenia is found by its segment; Echinococcus by its cyst in the liver.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GIT-A10"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "GIT-C10"
+      ],
+      "label": "Gravid segment"
+     },
+     {
+      "ids": [
+       "GIT-D5"
+      ],
+      "label": "T. solium vs T. saginata"
+     },
+     {
+      "ids": [
+       "GIT-D6"
+      ],
+      "label": "Cysticercus bovis vs cellulosae"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "HEP-B2"
+      ],
+      "label": "Hydatid cyst"
+     },
+     {
+      "ids": [
+       "HEP-A1"
+      ],
+      "label": "Structure, diagnosis"
+     },
+     {
+      "ids": [
+       "HEP-A8"
+      ],
+      "label": "The cystic liver mass"
+     },
+     {
+      "ids": [
+       "HEP-C2"
+      ],
+      "label": "Rupture"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Hepatitis after transfusion",
+   "colour": "sky",
+   "why": "The thalassaemic child is asked again and again; the serological markers answer it.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "HEP-A3"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "HEP-B1"
+      ],
+      "label": "Hepatitis B markers"
+     },
+     {
+      "ids": [
+       "HEP-C1"
+      ],
+      "label": "Active and passive immunisation"
+     },
+     {
+      "ids": [
+       "HEP-B5"
+      ],
+      "label": "Hepatitis C and E"
+     },
+     {
+      "ids": [
+       "HEP-C3"
+      ],
+      "label": "Hepatitis C"
+     },
+     {
+      "ids": [
+       "HEP-B4"
+      ],
+      "label": "Interferons"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "UTI: collect it right, count it right",
+   "colour": "lilac",
+   "why": "The colony count only means something if the urine was collected properly.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "UGT-A5"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "UGT-A4"
+      ],
+      "label": "Agents, diagnosis"
+     },
+     {
+      "ids": [
+       "UGT-C1",
+       "UGT-C4",
+       "UGT-C13"
+      ],
+      "label": "Collection and count"
+     },
+     {
+      "ids": [
+       "UGT-C10",
+       "UGT-C12"
+      ],
+      "label": "Below 10⁵"
+     },
+     {
+      "ids": [
+       "UGT-B4"
+      ],
+      "label": "Enterobacteriaceae"
+     },
+     {
+      "ids": [
+       "UGT-C2",
+       "UGT-C5"
+      ],
+      "label": "Resistant enterococci"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Syphilis: ulcer, then serology",
+   "colour": "rose",
+   "why": "Screen with a non-treponemal test, confirm with a treponemal one.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "UGT-A1"
+      ],
+      "label": "Painless ulcer"
+     },
+     {
+      "ids": [
+       "UGT-A12"
+      ],
+      "label": "In pregnancy"
+     },
+     {
+      "ids": [
+       "UGT-C6"
+      ],
+      "label": "Secondary: serology"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "UGT-B2"
+      ],
+      "label": "VDRL"
+     },
+     {
+      "ids": [
+       "UGT-C7",
+       "UGT-C8",
+       "UGT-C11"
+      ],
+      "label": "VDRL is not specific"
+     },
+     {
+      "ids": [
+       "UGT-D1"
+      ],
+      "label": "VDRL vs RPR"
+     },
+     {
+      "ids": [
+       "UGT-D2"
+      ],
+      "label": "VDRL plus TPHA"
+     },
+     {
+      "ids": [
+       "UGT-C14"
+      ],
+      "label": "FTA-ABS"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Discharge without diplococci",
+   "colour": "grey",
+   "why": "Gram-negative diplococci mean gonorrhoea; without them, think of the non-gonococcal causes.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "UGT-A2"
+      ],
+      "label": "STI bacteria"
+     },
+     {
+      "ids": [
+       "UGT-A3"
+      ],
+      "label": "Gonococcus"
+     },
+     {
+      "ids": [
+       "UGT-B1"
+      ],
+      "label": "Gonococcal urethritis"
+     },
+     {
+      "ids": [
+       "UGT-A10"
+      ],
+      "label": "No diplococci"
+     },
+     {
+      "ids": [
+       "UGT-B3"
+      ],
+      "label": "Non-gonococcal urethritis"
+     },
+     {
+      "ids": [
+       "UGT-B5"
+      ],
+      "label": "Trichomonas"
+     }
+    ]
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "here": [
+    "GIT-A4"
+   ],
+   "there": [
+    "GM-B7",
+    "GM-D12"
+   ],
+   "note": "Transport and enrichment media, asked in General; cholera stool needs both"
+  },
+  {
+   "here": [
+    "GIT-C13",
+    "GIT-D1"
+   ],
+   "there": [
+    "RS-B6"
+   ],
+   "note": "Staphylococcal toxins, asked under Respiratory, are a common toxin food poisoning"
+  },
+  {
+   "here": [
+    "GIT-B3",
+    "GIT-C8"
+   ],
+   "there": [
+    "CNS-C1"
+   ],
+   "note": "Rotavirus vaccine is on the list of vaccine-preventable diseases"
+  },
+  {
+   "here": [
+    "GIT-C10",
+    "GIT-D5"
+   ],
+   "there": [
+    "BSI-C28",
+    "GM-D11"
+   ],
+   "note": "Taenia segments asked again under Bloodstream; cestodes in General"
+  },
+  {
+   "here": [
+    "GIT-D6"
+   ],
+   "there": [
+    "CNS-C12",
+    "GM-C24"
+   ],
+   "note": "Cysticercosis: why T. solium is the dangerous tapeworm"
+  },
+  {
+   "here": [
+    "HEP-A2"
+   ],
+   "there": [
+    "BSI-A9",
+    "BSI-B5"
+   ],
+   "note": "The HIV case and its opportunistic infections, under Bloodstream"
+  },
+  {
+   "here": [
+    "HEP-B4"
+   ],
+   "there": [
+    "GM-C23",
+    "IMM-C23"
+   ],
+   "note": "Interferons asked again in General and Immunology"
+  },
+  {
+   "here": [
+    "HEP-C1"
+   ],
+   "there": [
+    "IMM-C15",
+    "IMM-D1"
+   ],
+   "note": "Active vs passive immunity, from Immunology"
+  },
+  {
+   "here": [
+    "HEP-B1",
+    "HEP-A6"
+   ],
+   "there": [
+    "HIC-A1",
+    "HIC-C8"
+   ],
+   "note": "Needle-stick injury: the hepatitis B risk and post-exposure prophylaxis"
+  },
+  {
+   "here": [
+    "HEP-A3"
+   ],
+   "there": [
+    "ANX-C5",
+    "BSI-A10"
+   ],
+   "note": "Screening donated blood for transfusion-transmitted infections"
+  },
+  {
+   "here": [
+    "UGT-B4"
+   ],
+   "there": [
+    "GM-C8"
+   ],
+   "note": "MacConkey agar separates the lactose fermenters among them"
+  },
+  {
+   "here": [
+    "UGT-C2",
+    "UGT-C5"
+   ],
+   "there": [
+    "GM-C18",
+    "GM-C6"
+   ],
+   "note": "Causes of drug resistance, and antibiotic stewardship"
+  },
+  {
+   "here": [
+    "UGT-A3"
+   ],
+   "there": [
+    "GM-D3"
+   ],
+   "note": "Pili (fimbriae) are the gonococcus's main virulence factor"
+  },
+  {
+   "here": [
+    "UGT-A1",
+    "UGT-C6"
+   ],
+   "there": [
+    "GM-C4"
+   ],
+   "note": "Dark-ground motility diagnoses primary syphilis"
+  },
+  {
+   "here": [
+    "UGT-A12",
+    "UGT-C14"
+   ],
+   "there": [
+    "MISC-C1"
+   ],
+   "note": "Syphilis is part of TORCH screening in pregnancy"
+  },
+  {
+   "here": [
+    "UGT-C3"
+   ],
+   "there": [
+    "CNS-C4",
+    "GM-C11"
+   ],
+   "note": "Fungal meningitis asked again under CNS; India ink is the rapid test"
+  }
+ ],
+ "differences": [
+  {
+   "a": "Bacillary dysentery stool",
+   "b": "amoebic dysentery stool",
+   "ids": [
+    "GIT-C15"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "E. histolytica cyst",
+   "b": "E. coli cyst",
+   "ids": [
+    "GIT-D3",
+    "GIT-D4"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Classical vibrio",
+   "b": "El Tor vibrio",
+   "ids": [
+    "GIT-D2"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Infective food poisoning",
+   "b": "toxin type",
+   "ids": [
+    "GIT-D1",
+    "GIT-C13"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Ancylostoma duodenale",
+   "b": "Necator americanus",
+   "ids": [
+    "GIT-B5",
+    "GIT-C14"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Fertilised Ascaris ovum",
+   "b": "unfertilised",
+   "ids": [
+    "GIT-D7"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Taenia solium",
+   "b": "Taenia saginata",
+   "ids": [
+    "GIT-D5"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Cysticercus bovis",
+   "b": "Cysticercus cellulosae",
+   "ids": [
+    "GIT-D6"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "VDRL",
+   "b": "RPR",
+   "ids": [
+    "UGT-D1"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "VDRL (non-treponemal)",
+   "b": "TPHA (treponemal)",
+   "ids": [
+    "UGT-D2",
+    "UGT-C8"
+   ],
+   "parts": {}
+  }
+ ],
+ "missing": [
+  {
+   "q": "Giardia lamblia: life cycle, malabsorption, and stool diagnosis.",
+   "section": "dys",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Helicobacter pylori: virulence, disease, and how it is diagnosed.",
+   "section": "watery",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Clostridioides difficile and antibiotic-associated diarrhoea.",
+   "section": "watery",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Cryptosporidium and other parasites that cause diarrhoea in HIV.",
+   "section": "watery",
+   "why": "Not asked; opportunistic infections in HIV come only as a list (BSI-B5)."
+  },
+  {
+   "q": "Strongyloides stercoralis: autoinfection and hyperinfection.",
+   "section": "worms",
+   "why": "Never named; autoinfection is asked only in general (GM-C24)."
+  },
+  {
+   "q": "Hepatitis A: spread, course, and lab diagnosis.",
+   "section": "hep",
+   "why": "Hepatitis A is never asked; hepatitis E comes only beside hepatitis C (HEP-B5)."
+  },
+  {
+   "q": "Hepatitis D (delta agent): co-infection vs superinfection with hepatitis B.",
+   "section": "hep",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Catheter-associated urinary tract infection and how to prevent it.",
+   "section": "uti",
+   "why": "Never asked; UTI comes only as community cases and colony counts."
+  },
+  {
+   "q": "Genital herpes: herpes simplex virus and its lab diagnosis.",
+   "section": "sti",
+   "why": "Not asked in any chapter; genital ulcers come only as syphilis and chancroid."
+  },
+  {
+   "q": "Vaginal discharge: bacterial vaginosis, candidiasis and trichomoniasis.",
+   "section": "sti",
+   "why": "Only Trichomonas is asked (UGT-B5); bacterial vaginosis is never asked."
+  }
+ ],
+ "top": {
+  "rule": "The 15 most-asked topics, ties broken by the most recent year. Each is shown by its broadest question.",
+  "flagship": {
+   "serology": [
+    "UGT-D2",
+    [
+     "UGT-C7",
+     "UGT-C6"
+    ]
+   ],
+   "hydatid": [
+    "HEP-A1",
+    [
+     "HEP-B2",
+     "HEP-C2"
+    ]
+   ],
+   "ascaris": [
+    "GIT-C5",
+    [
+     "GIT-C3",
+     "GIT-D7"
+    ]
+   ],
+   "chancre": [
+    "UGT-A1",
+    [
+     "UGT-A12"
+    ]
+   ],
+   "transhep": [
+    "HEP-A3",
+    [
+     "HEP-A6"
+    ]
+   ],
+   "hookworm": [
+    "GIT-A7",
+    [
+     "GIT-C12",
+     "GIT-B5"
+    ]
+   ],
+   "count": [
+    "UGT-C1",
+    [
+     "UGT-C10"
+    ]
+   ],
+   "hbv": [
+    "HEP-B1",
+    [
+     "HEP-C1"
+    ]
+   ],
+   "ngu": [
+    "UGT-A10",
+    [
+     "UGT-B3"
+    ]
+   ],
+   "amoeba": [
+    "GIT-C4",
+    [
+     "GIT-C1",
+     "HEP-C4"
+    ]
+   ],
+   "entamoeba": [
+    "GIT-D3",
+    []
+   ],
+   "food": [
+    "GIT-A3",
+    [
+     "GIT-D1",
+     "GIT-C13"
+    ]
+   ],
+   "cholera": [
+    "GIT-A4",
+    []
+   ],
+   "taenia": [
+    "GIT-A10",
+    [
+     "GIT-D5",
+     "GIT-C10"
+    ]
+   ],
+   "ecoli": [
+    "GIT-B1",
+    [
+     "GIT-C2"
+    ]
+   ],
+   "migrans": [
+    "HEP-B3",
+    []
+   ],
+   "halo": [
+    "GIT-B2",
+    [
+     "GIT-C6"
+    ]
+   ],
+   "uticase": [
+    "UGT-A4",
+    [
+     "UGT-A5"
+    ]
+   ],
+   "eltor": [
+    "GIT-D2",
+    []
+   ],
+   "viral": [
+    "GIT-A12",
+    [
+     "GIT-B3",
+     "GIT-C8"
+    ]
+   ]
+  },
+  "n": 15,
+  "next": 5
+ },
+ "group_a": {
+  "archetypes": [
+   {
+    "who": "Blood and mucus in the stool",
+    "ids": [
+     "GIT-A1",
+     "GIT-A2",
+     "GIT-A6"
+    ],
+    "leads": "bacillary and amoebic dysentery"
+   },
+   {
+    "who": "Rice-water stool, or a bad meal",
+    "ids": [
+     "GIT-A4",
+     "GIT-A3",
+     "GIT-A12"
+    ],
+    "leads": "cholera, food poisoning, viral diarrhoea"
+   },
+   {
+    "who": "The anaemic child, the tapeworm, the liver cyst",
+    "ids": [
+     "GIT-A7",
+     "GIT-A10",
+     "HEP-A1"
+    ],
+    "leads": "hookworm, Taenia, hydatid cyst"
+   },
+   {
+    "who": "The multiply transfused child with jaundice",
+    "ids": [
+     "HEP-A3",
+     "HEP-A6",
+     "HEP-A2"
+    ],
+    "leads": "hepatitis B and C, transfusion-associated HIV"
+   },
+   {
+    "who": "Burning urine, or a genital ulcer or discharge",
+    "ids": [
+     "UGT-A5",
+     "UGT-A4",
+     "UGT-A1",
+     "UGT-A12",
+     "UGT-A10",
+     "UGT-A3"
+    ],
+    "leads": "UTI, syphilis, gonococcal and non-gonococcal urethritis"
+   }
+  ],
+  "pattern": [
+   "Name the disease from the case",
+   "Name the agents",
+   "Explain the pathogenesis",
+   "Diagnose it in the lab"
+  ],
+  "marks_labels": {
+   "GIT-A1": [
+    "condition",
+    "agents",
+    "samples, routine examination",
+    "pathogenesis, lab diagnosis"
+   ],
+   "UGT-A1": [
+    "diagnosis",
+    "agent",
+    "lab confirmation",
+    "drugs",
+    "response to treatment"
+   ],
+   "UGT-A5": [
+    "diagnosis",
+    "agents",
+    "lab diagnosis"
+   ]
+  },
+  "notes": [
+   "Almost every long question is a case, and lab diagnosis is the biggest part of nearly every one.",
+   "Only HEP-A1 (hydatid cyst), HEP-A2 (HIV by transfusion), UGT-A2 (STI bacteria), UGT-A3 (gonococcus) and UGT-A4 (UTI agents) have no patient."
+  ]
+ },
+ "insights": [
+  {
+   "h": "Split between the papers",
+   "t": "{p1_dated} of {n_dated} dated appearances were in Paper 1 and {p2_dated} in Paper 2, so this block can turn up in either."
+  },
+  {
+   "h": "Three areas carry the block",
+   "t": "Watery diarrhoea ({sec_watery}), roundworms ({sec_worms}) and syphilis ({sec_syph}) make up {top3} of the {n_asks} times this block was asked."
+  },
+  {
+   "h": "Watery diarrhoea has faded",
+   "t": "Cholera, E. coli, viruses and food poisoning came {early_watery} times in 2010–2017 but only {late_watery} in 2018–2025, {recent_watery} of them since 2022."
+  },
+  {
+   "h": "UTI and dysentery are rising",
+   "t": "UTI went from {early_uti} in 2010–2017 to {late_uti} in 2018–2025, and dysentery from {early_dys} to {late_dys}."
+  },
+  {
+   "h": "Syphilis has gone quiet",
+   "t": "Syphilis came {late_syph} times in 2018–2025 but only {recent_syph} since 2022, though its serology is the most-asked topic overall."
+  },
+  {
+   "h": "Supplementary papers repeat the classics",
+   "t": "{supple_topic_repeat} of the {n_supple} undated supplementary questions are on topics that also came in dated papers, and {supple_entry_repeat} are near-copies of a dated question."
+  }
+ ]
+}

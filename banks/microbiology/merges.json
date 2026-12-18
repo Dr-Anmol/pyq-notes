@@ -1,0 +1,952 @@
+{
+ "rule": "Merged only inside one chapter and one group. The lead (first ID) is the first version in the PDF; every other version keeps its own exact wording in questions.json. case clusters: add = sub-parts the lead does not ask [id, sub_index, other ids that ask it]; stems = versions whose case details differ. plain clusters: also = versions whose wording adds a part or uses another name. The PDF itself already folds exact repeats into one line with several years; these clusters fold the reworded repeats.",
+ "clusters": [
+  {
+   "ids": [
+    "GM-A1",
+    "GM-A3"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GM-C7",
+    "GM-C10"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GM-C12",
+    "GM-C13"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GM-C16",
+    "GM-C17"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GM-C20",
+    "GM-C21"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "IMM-B1",
+    "IMM-B14"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "IMM-C6",
+    "IMM-C7"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "IMM-C8",
+    "IMM-C17"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "HIC-B3",
+    "HIC-B4"
+   ],
+   "kind": "plain",
+   "also": [
+    "HIC-B4"
+   ]
+  },
+  {
+   "ids": [
+    "BSI-A1",
+    "BSI-A8",
+    "BSI-A19",
+    "BSI-A20",
+    "BSI-A21",
+    "BSI-A22",
+    "BSI-A30"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "BSI-A8",
+     4,
+     []
+    ]
+   ],
+   "stems": [
+    "BSI-A8",
+    "BSI-A19",
+    "BSI-A20",
+    "BSI-A21",
+    "BSI-A22",
+    "BSI-A30"
+   ]
+  },
+  {
+   "ids": [
+    "BSI-A3",
+    "BSI-A26"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "BSI-A26"
+   ]
+  },
+  {
+   "ids": [
+    "BSI-A5",
+    "BSI-A11",
+    "BSI-A12",
+    "BSI-A13",
+    "BSI-A27",
+    "BSI-A28",
+    "BSI-A29"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "BSI-A11",
+    "BSI-A12",
+    "BSI-A13",
+    "BSI-A27",
+    "BSI-A28",
+    "BSI-A29"
+   ]
+  },
+  {
+   "ids": [
+    "BSI-A6",
+    "BSI-A24",
+    "BSI-A25"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "BSI-A24",
+    "BSI-A25"
+   ]
+  },
+  {
+   "ids": [
+    "BSI-A9",
+    "BSI-A14",
+    "BSI-A15",
+    "BSI-A31"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "BSI-A14",
+    "BSI-A15",
+    "BSI-A31"
+   ]
+  },
+  {
+   "ids": [
+    "BSI-A16",
+    "BSI-A17",
+    "BSI-A18"
+   ],
+   "kind": "plain",
+   "also": [
+    "BSI-A17",
+    "BSI-A18"
+   ]
+  },
+  {
+   "ids": [
+    "BSI-B1",
+    "BSI-B7"
+   ],
+   "kind": "plain",
+   "also": [
+    "BSI-B7"
+   ]
+  },
+  {
+   "ids": [
+    "BSI-C8",
+    "BSI-C14",
+    "BSI-C15"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "BSI-C17",
+    "BSI-C31"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "BSI-C19",
+    "BSI-C20",
+    "BSI-C21"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "BSI-D2",
+    "BSI-D4"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GIT-A4",
+    "GIT-A5",
+    "GIT-A8",
+    "GIT-A9"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "GIT-A5",
+    "GIT-A8",
+    "GIT-A9"
+   ]
+  },
+  {
+   "ids": [
+    "GIT-A7",
+    "GIT-A11"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "GIT-A11"
+   ]
+  },
+  {
+   "ids": [
+    "GIT-C2",
+    "GIT-C7"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GIT-C5",
+    "GIT-C11"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GIT-C9",
+    "GIT-C15"
+   ],
+   "kind": "plain",
+   "also": [
+    "GIT-C15"
+   ]
+  },
+  {
+   "ids": [
+    "GIT-D3",
+    "GIT-D4"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "HEP-A1",
+    "HEP-A8"
+   ],
+   "kind": "plain",
+   "also": [
+    "HEP-A8"
+   ]
+  },
+  {
+   "ids": [
+    "HEP-A3",
+    "HEP-A4",
+    "HEP-A5",
+    "HEP-A7"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "HEP-A4",
+    "HEP-A5",
+    "HEP-A7"
+   ]
+  },
+  {
+   "ids": [
+    "SST-A1",
+    "SST-A8"
+   ],
+   "kind": "plain",
+   "also": [
+    "SST-A8"
+   ]
+  },
+  {
+   "ids": [
+    "SST-A3",
+    "SST-A4",
+    "SST-A7"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "SST-A4",
+    "SST-A7"
+   ]
+  },
+  {
+   "ids": [
+    "SST-A5",
+    "SST-A6"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "SST-A6"
+   ]
+  },
+  {
+   "ids": [
+    "SST-B1",
+    "SST-B8"
+   ],
+   "kind": "plain",
+   "also": [
+    "SST-B8"
+   ]
+  },
+  {
+   "ids": [
+    "SST-B6",
+    "SST-B7"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "SST-C4",
+    "SST-C11"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "SST-C5",
+    "SST-C7"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "RS-A6",
+    "RS-A7",
+    "RS-A8",
+    "RS-A11",
+    "RS-A12",
+    "RS-A15"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "RS-A7",
+     3,
+     []
+    ]
+   ],
+   "stems": [
+    "RS-A7",
+    "RS-A8",
+    "RS-A11",
+    "RS-A12",
+    "RS-A15"
+   ]
+  },
+  {
+   "ids": [
+    "RS-A10",
+    "RS-A13",
+    "RS-A14"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "RS-A13",
+    "RS-A14"
+   ]
+  },
+  {
+   "ids": [
+    "RS-B1",
+    "RS-B2"
+   ],
+   "kind": "plain",
+   "also": [
+    "RS-B2"
+   ]
+  },
+  {
+   "ids": [
+    "RS-C2",
+    "RS-C6"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "RS-C3",
+    "RS-C15"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "CNS-A1",
+    "CNS-A9",
+    "CNS-A16",
+    "CNS-A17"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "CNS-A9",
+    "CNS-A16",
+    "CNS-A17"
+   ]
+  },
+  {
+   "ids": [
+    "CNS-A3",
+    "CNS-A6",
+    "CNS-A15"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "CNS-A6",
+     1,
+     []
+    ],
+    [
+     "CNS-A6",
+     5,
+     []
+    ]
+   ],
+   "stems": [
+    "CNS-A6",
+    "CNS-A15"
+   ]
+  },
+  {
+   "ids": [
+    "CNS-A4",
+    "CNS-A12"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "CNS-A12"
+   ]
+  },
+  {
+   "ids": [
+    "CNS-A8",
+    "CNS-A10"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "CNS-A10"
+   ]
+  },
+  {
+   "ids": [
+    "CNS-A11",
+    "CNS-A20"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "CNS-A20"
+   ]
+  },
+  {
+   "ids": [
+    "CNS-A13",
+    "CNS-A14",
+    "CNS-A19"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "CNS-A14",
+    "CNS-A19"
+   ]
+  },
+  {
+   "ids": [
+    "CNS-A18",
+    "CNS-A21",
+    "CNS-A22",
+    "CNS-A23"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "CNS-A21",
+    "CNS-A22",
+    "CNS-A23"
+   ]
+  },
+  {
+   "ids": [
+    "CNS-B2",
+    "CNS-B3"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "CNS-D1",
+    "CNS-D2"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "UGT-A1",
+    "UGT-A7",
+    "UGT-A8",
+    "UGT-A9",
+    "UGT-A11"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "UGT-A7",
+    "UGT-A8",
+    "UGT-A9",
+    "UGT-A11"
+   ]
+  },
+  {
+   "ids": [
+    "UGT-A5",
+    "UGT-A6"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "UGT-A6"
+   ]
+  },
+  {
+   "ids": [
+    "UGT-C1",
+    "UGT-C4",
+    "UGT-C13"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "UGT-C2",
+    "UGT-C5"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "UGT-C7",
+    "UGT-C8",
+    "UGT-C11"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "UGT-C10",
+    "UGT-C12"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "MISC-C2",
+    "MISC-C3"
+   ],
+   "kind": "plain",
+   "also": []
+  }
+ ],
+ "close_calls": [
+  {
+   "ids": [
+    "GM-C14",
+    "GM-C16"
+   ],
+   "why": "Genetic alteration in general vs phage-mediated transfer"
+  },
+  {
+   "ids": [
+    "GM-C15",
+    "GM-C16"
+   ],
+   "why": "Lysogenic cycle itself vs phages causing genetic change"
+  },
+  {
+   "ids": [
+    "GM-C18",
+    "GM-C19"
+   ],
+   "why": "Causes of antimicrobial resistance vs plasmid transfer of resistance"
+  },
+  {
+   "ids": [
+    "IMM-B1",
+    "IMM-B11",
+    "IMM-B12"
+   ],
+   "why": "Type II, Type I and Type III hypersensitivity are separate topics"
+  },
+  {
+   "ids": [
+    "IMM-C2",
+    "IMM-C12"
+   ],
+   "why": "Anaphylaxis as an immune process vs why immediate hypersensitivity can kill"
+  },
+  {
+   "ids": [
+    "IMM-C9",
+    "IMM-C21"
+   ],
+   "why": "Central role of C3 vs the pathways of activation"
+  },
+  {
+   "ids": [
+    "IMM-C4",
+    "IMM-C5"
+   ],
+   "why": "Rising titre in diagnosis vs secondary response kinetics"
+  },
+  {
+   "ids": [
+    "IMM-D5",
+    "IMM-D6"
+   ],
+   "why": "CD4 vs CD8 cells vs T vs B cells"
+  },
+  {
+   "ids": [
+    "HIC-B3",
+    "HIC-B5"
+   ],
+   "why": "Virucidal vs sporicidal disinfectants"
+  },
+  {
+   "ids": [
+    "HIC-C6",
+    "HIC-C9"
+   ],
+   "why": "Moist vs dry heat efficiency vs moist-heat temperatures"
+  },
+  {
+   "ids": [
+    "BSI-A1",
+    "BSI-A7"
+   ],
+   "why": "Malaria case vs sample collection and parasite diagram for BT malaria"
+  },
+  {
+   "ids": [
+    "BSI-A1",
+    "BSI-A10"
+   ],
+   "why": "Malaria case vs transfusion-transmitted infections with BT malaria diagnosis"
+  },
+  {
+   "ids": [
+    "BSI-A2",
+    "BSI-A6"
+   ],
+   "why": "Kala-azar forms, pathogenesis and PKDL vs a kala-azar case"
+  },
+  {
+   "ids": [
+    "BSI-C6",
+    "BSI-C13"
+   ],
+   "why": "Immunological sequelae of streptococci vs repeated infection in rheumatic fever"
+  },
+  {
+   "ids": [
+    "BSI-C7",
+    "BSI-C13"
+   ],
+   "why": "Latent period of rheumatic fever vs repeated infection"
+  },
+  {
+   "ids": [
+    "BSI-C16",
+    "BSI-C17"
+   ],
+   "why": "New dengue serotypes vs immunological complications"
+  },
+  {
+   "ids": [
+    "BSI-C10",
+    "BSI-C22"
+   ],
+   "why": "Forms of P. falciparum missing in smear vs diagnosis of P. falciparum"
+  },
+  {
+   "ids": [
+    "BSI-C26",
+    "BSI-C27"
+   ],
+   "why": "Night blood smear vs microfilaria at any time of day"
+  },
+  {
+   "ids": [
+    "BSI-C1",
+    "BSI-C3",
+    "BSI-C30"
+   ],
+   "why": "CD4 and opportunistic infection vs window period vs AIDS testing strategy"
+  },
+  {
+   "ids": [
+    "BSI-D2",
+    "BSI-D3"
+   ],
+   "why": "Ring forms vs gametocytes of P. vivax and P. falciparum"
+  },
+  {
+   "ids": [
+    "GIT-A1",
+    "GIT-A2"
+   ],
+   "why": "Bacillary dysentery in an adult vs bloody diarrhoea with later complications in a child"
+  },
+  {
+   "ids": [
+    "GIT-A1",
+    "GIT-A6"
+   ],
+   "why": "Bacillary vs protozoal dysentery"
+  },
+  {
+   "ids": [
+    "GIT-C3",
+    "GIT-C5"
+   ],
+   "why": "Stool diagnosis of ascariasis vs its surgical complications"
+  },
+  {
+   "ids": [
+    "GIT-C4",
+    "GIT-C9"
+   ],
+   "why": "Lab diagnosis of intestinal amoebiasis vs stool microscopy in protozoal dysentery"
+  },
+  {
+   "ids": [
+    "GIT-D5",
+    "GIT-D6"
+   ],
+   "why": "T. solium vs T. saginata adults vs their cysticerci"
+  },
+  {
+   "ids": [
+    "HEP-A3",
+    "HEP-A6"
+   ],
+   "why": "Transfusion hepatitis vs hepatitis after an injury and injection"
+  },
+  {
+   "ids": [
+    "HEP-B1",
+    "HEP-B5"
+   ],
+   "why": "HBV markers vs HCV and HEV"
+  },
+  {
+   "ids": [
+    "SST-A2",
+    "SST-A5"
+   ],
+   "why": "Bacterial indices of leprosy vs a leprosy case"
+  },
+  {
+   "ids": [
+    "SST-C1",
+    "SST-C8"
+   ],
+   "why": "Anthrax as a bioweapon vs its clinical forms"
+  },
+  {
+   "ids": [
+    "SST-C12",
+    "SST-C13"
+   ],
+   "why": "Grains in mycetoma vs bacterial and fungal mycetoma"
+  },
+  {
+   "ids": [
+    "SST-C3",
+    "SST-C14"
+   ],
+   "why": "Role of KOH mount vs species diagnosis by KOH alone"
+  },
+  {
+   "ids": [
+    "RS-A4",
+    "RS-A6"
+   ],
+   "why": "MTB complex and molecular tests vs a TB case"
+  },
+  {
+   "ids": [
+    "RS-A9",
+    "RS-A10"
+   ],
+   "why": "Streptococcal pharyngitis vs diphtheria"
+  },
+  {
+   "ids": [
+    "RS-A1",
+    "RS-A5"
+   ],
+   "why": "Emergence of new influenza strains vs circulating types, diagnosis and vaccines"
+  },
+  {
+   "ids": [
+    "RS-C2",
+    "RS-C5"
+   ],
+   "why": "Isolation without disease vs non-toxigenic diphtheria bacilli"
+  },
+  {
+   "ids": [
+    "RS-C1",
+    "RS-C3"
+   ],
+   "why": "Treating strep sore throat vs rheumatic fever as its sequel"
+  },
+  {
+   "ids": [
+    "RS-C9",
+    "RS-C11"
+   ],
+   "why": "Antigenic variation in general vs shift and pandemics"
+  },
+  {
+   "ids": [
+    "CNS-A2",
+    "CNS-A8"
+   ],
+   "why": "Neonatal meningitis agents and diagnosis vs a neonatal meningitis case"
+  },
+  {
+   "ids": [
+    "CNS-A1",
+    "CNS-A7"
+   ],
+   "why": "Pyogenic meningitis case vs meningococcal meningitis diagnosis"
+  },
+  {
+   "ids": [
+    "CNS-C6",
+    "CNS-C7",
+    "CNS-C8"
+   ],
+   "why": "Rabies prophylaxis vs neural vaccines vs the 10-day observation"
+  },
+  {
+   "ids": [
+    "UGT-A1",
+    "UGT-A12"
+   ],
+   "why": "Primary syphilis vs secondary syphilis in pregnancy"
+  },
+  {
+   "ids": [
+    "UGT-A4",
+    "UGT-A5"
+   ],
+   "why": "UTI agents and diagnosis vs a UTI case"
+  },
+  {
+   "ids": [
+    "UGT-B1",
+    "UGT-B3"
+   ],
+   "why": "Gonococcal vs non-gonococcal urethritis"
+  },
+  {
+   "ids": [
+    "UGT-C1",
+    "UGT-C10"
+   ],
+   "why": "Need for colony count vs UTI below the usual count"
+  },
+  {
+   "ids": [
+    "MISC-C4",
+    "MISC-C5"
+   ],
+   "why": "Herpesviruses and cancer vs EBV alone"
+  },
+  {
+   "ids": [
+    "ANX-C1",
+    "ANX-C2"
+   ],
+   "why": "Smallpox as a bioweapon vs agents of bioterrorism in general"
+  }
+ ]
+}

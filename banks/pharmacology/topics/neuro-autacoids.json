@@ -1,0 +1,1397 @@
+{
+ "block": "neuro-autacoids",
+ "title": "Central and Peripheral Nervous System and Autacoids",
+ "chapters": [
+  "CNS",
+  "PNS",
+  "AUT"
+ ],
+ "meta": "PHARMACOLOGY PYQ · NERVOUS SYSTEM AND AUTACOIDS",
+ "cover": {
+  "poster": "BRAIN<br>NERVES<br>AUTACOIDS",
+  "kicker": "PHARMACOLOGY · PREVIOUS-YEAR QUESTIONS · 2010–2025 AND SUPPLEMENTARY PAPERS"
+ },
+ "layout": "chapters",
+ "recent_from": 2022,
+ "overdue_before": 2020,
+ "hot_from": 2024,
+ "early": [
+  2010,
+  2017
+ ],
+ "late": [
+  2018,
+  2025
+ ],
+ "sections": [
+  {
+   "key": "anaes",
+   "n": 1,
+   "title": "Anaesthesia: premedication, anaesthetics, muscle relaxants",
+   "short": "Anaesthesia",
+   "colour": "sand",
+   "topics": [
+    {
+     "key": "premed",
+     "title": "Preanaesthetic medication",
+     "short": "Premedication",
+     "ids": [
+      "CNS-A3",
+      "CNS-D4",
+      "CNS-C5",
+      "CNS-C11"
+     ]
+    },
+    {
+     "key": "ga",
+     "title": "Intravenous anaesthetics: thiopentone, propofol, ketamine",
+     "short": "IV anaesthetics",
+     "ids": [
+      "CNS-B15",
+      "CNS-D9",
+      "CNS-B20",
+      "CNS-C2",
+      "CNS-D2",
+      "PNS-B2"
+     ]
+    },
+    {
+     "key": "la",
+     "title": "Local anaesthetics: lignocaine, bupivacaine, adrenaline",
+     "short": "Local anaesthetics",
+     "ids": [
+      "CNS-B1",
+      "CNS-C7",
+      "CNS-D13",
+      "CNS-B4",
+      "PNS-B3",
+      "PNS-D1",
+      "CNS-C10"
+     ]
+    },
+    {
+     "key": "nmb",
+     "title": "Neuromuscular blockers: succinylcholine and the non-depolarising",
+     "short": "Muscle relaxants",
+     "ids": [
+      "PNS-A1",
+      "PNS-B1",
+      "PNS-B4",
+      "CNS-B19",
+      "CNS-C9",
+      "CNS-D6"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sedative",
+   "n": 2,
+   "title": "Sedatives and hypnotics",
+   "short": "Sedatives",
+   "colour": "apricot",
+   "topics": [
+    {
+     "key": "bzd",
+     "title": "Benzodiazepines; why barbiturates are worse",
+     "short": "Benzodiazepines",
+     "ids": [
+      "CNS-A7",
+      "CNS-A14",
+      "CNS-C4",
+      "CNS-D5",
+      "CNS-B8",
+      "CNS-B18"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "epilepsy",
+   "n": 3,
+   "title": "Antiepileptic drugs",
+   "short": "Epilepsy",
+   "colour": "mint",
+   "topics": [
+    {
+     "key": "aed",
+     "title": "Phenytoin and carbamazepine",
+     "short": "Phenytoin, carbamazepine",
+     "ids": [
+      "CNS-A8",
+      "CNS-A15",
+      "CNS-B16",
+      "CNS-D10",
+      "CNS-A10",
+      "CNS-A12"
+     ]
+    },
+    {
+     "key": "valproate",
+     "title": "Sodium valproate and absence seizures",
+     "short": "Valproate",
+     "ids": [
+      "CNS-A5",
+      "CNS-A11",
+      "CNS-B7",
+      "CNS-D12"
+     ]
+    },
+    {
+     "key": "status",
+     "title": "Generalised seizures and their management",
+     "short": "Seizure case",
+     "ids": [
+      "CNS-A1"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "opioid",
+   "n": 4,
+   "title": "Opioid analgesics",
+   "short": "Opioids",
+   "colour": "rose",
+   "topics": [
+    {
+     "key": "morphine",
+     "title": "Morphine: actions, uses, contraindications; pain",
+     "short": "Morphine",
+     "ids": [
+      "CNS-A4",
+      "CNS-A17",
+      "CNS-A18",
+      "CNS-B3",
+      "CNS-B11",
+      "CNS-C8",
+      "CNS-A13"
+     ]
+    },
+    {
+     "key": "opantag",
+     "title": "Naloxone and methadone",
+     "short": "Naloxone, methadone",
+     "ids": [
+      "CNS-C6",
+      "CNS-B10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "psych",
+   "n": 5,
+   "title": "Antipsychotics, antidepressants and lithium",
+   "short": "Psychiatric drugs",
+   "colour": "lilac",
+   "topics": [
+    {
+     "key": "antipsych",
+     "title": "Atypical antipsychotics",
+     "short": "Antipsychotics",
+     "ids": [
+      "CNS-A19",
+      "CNS-B17",
+      "CNS-D1"
+     ]
+    },
+    {
+     "key": "antidep",
+     "title": "SSRIs, tricyclics and MAO inhibitors",
+     "short": "Antidepressants",
+     "ids": [
+      "CNS-C3",
+      "CNS-D14",
+      "CNS-B6",
+      "CNS-B5",
+      "CNS-B2"
+     ]
+    },
+    {
+     "key": "lithium",
+     "title": "Lithium in bipolar disorder",
+     "short": "Lithium",
+     "ids": [
+      "CNS-C1",
+      "CNS-D7",
+      "CNS-D11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "parkinson",
+   "n": 6,
+   "title": "Antiparkinsonian drugs",
+   "short": "Parkinsonism",
+   "colour": "sky",
+   "topics": [
+    {
+     "key": "ldopa",
+     "title": "Levodopa with carbidopa",
+     "short": "Levodopa",
+     "ids": [
+      "CNS-A2",
+      "CNS-A6",
+      "CNS-B12",
+      "CNS-B14",
+      "CNS-D8",
+      "CNS-A16",
+      "CNS-A9",
+      "CNS-B13"
+     ]
+    },
+    {
+     "key": "dip",
+     "title": "Drug-induced parkinsonism: trihexyphenidyl",
+     "short": "Drug-induced",
+     "ids": [
+      "CNS-B9"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "nsaid",
+   "n": 7,
+   "title": "NSAIDs, paracetamol, gout and rheumatoid arthritis",
+   "short": "NSAIDs, gout, RA",
+   "colour": "butter",
+   "topics": [
+    {
+     "key": "aspirin",
+     "title": "Aspirin: antiplatelet, children, other uses",
+     "short": "Aspirin",
+     "ids": [
+      "AUT-B1",
+      "AUT-C3",
+      "AUT-C13",
+      "AUT-C11"
+     ]
+    },
+    {
+     "key": "pcm",
+     "title": "Paracetamol and its poisoning",
+     "short": "Paracetamol",
+     "ids": [
+      "AUT-B5",
+      "AUT-D7",
+      "AUT-C5"
+     ]
+    },
+    {
+     "key": "gout",
+     "title": "Drugs for gout",
+     "short": "Gout",
+     "ids": [
+      "AUT-A1",
+      "AUT-C6",
+      "AUT-C8",
+      "AUT-D3"
+     ]
+    },
+    {
+     "key": "ra",
+     "title": "Methotrexate and DMARDs in rheumatoid arthritis",
+     "short": "Rheumatoid arthritis",
+     "ids": [
+      "AUT-A2",
+      "AUT-A3",
+      "AUT-C9",
+      "AUT-C12",
+      "AUT-D1",
+      "AUT-B2",
+      "AUT-B3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hist",
+   "n": 8,
+   "title": "Antihistamines, migraine, prostaglandins",
+   "short": "Histamine, migraine",
+   "colour": "grey",
+   "topics": [
+    {
+     "key": "antihist",
+     "title": "Antihistamines and mast-cell stabilisers",
+     "short": "Antihistamines",
+     "ids": [
+      "AUT-C1",
+      "AUT-C4",
+      "AUT-D5",
+      "AUT-D4",
+      "AUT-C10"
+     ]
+    },
+    {
+     "key": "migraine",
+     "title": "Triptans in migraine",
+     "short": "Migraine",
+     "ids": [
+      "AUT-B4",
+      "AUT-C7"
+     ]
+    },
+    {
+     "key": "pg",
+     "title": "Prostaglandins and misoprostol",
+     "short": "Prostaglandins",
+     "ids": [
+      "AUT-C2",
+      "AUT-D2",
+      "AUT-D6"
+     ]
+    },
+    {
+     "key": "prazosin",
+     "title": "Prazosin (an alpha blocker, filed under CNS)",
+     "short": "Prazosin",
+     "ids": [
+      "CNS-D3"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "title": "Every topic, and the way through them",
+  "aside": "Study the areas in number order: the nervous system is areas 1–6, autacoids 7–8. Blue arrows: where one area leads into another (key below).",
+  "rows": [
+   [
+    "anaes",
+    "sedative",
+    "epilepsy"
+   ],
+   [
+    "opioid",
+    "psych",
+    "parkinson"
+   ],
+   [
+    "nsaid:2",
+    "hist"
+   ]
+  ],
+  "node_cols": {
+   "anaes": 2,
+   "sedative": 1,
+   "epilepsy": 1,
+   "opioid": 1,
+   "psych": 1,
+   "parkinson": 1,
+   "nsaid": 2,
+   "hist": 2
+  },
+  "links": [
+   {
+    "from": "anaes",
+    "to": "sedative",
+    "a": "Midazolam premedication",
+    "b": "benzodiazepines",
+    "why": "the same drugs calm the patient before surgery",
+    "bend": 0.0
+   },
+   {
+    "from": "sedative",
+    "to": "epilepsy",
+    "a": "Benzodiazepines",
+    "b": "status epilepticus",
+    "why": "an IV benzodiazepine stops a prolonged seizure first",
+    "bend": 0.0
+   },
+   {
+    "from": "anaes",
+    "to": "opioid",
+    "a": "Premedication",
+    "b": "morphine",
+    "why": "opioids are part of premedication and anaesthesia",
+    "bend": 0.0
+   },
+   {
+    "from": "opioid",
+    "to": "psych",
+    "a": "Pethidine",
+    "b": "MAO inhibitors",
+    "why": "the combination is dangerous (CNS-B2)",
+    "bend": 0.0
+   },
+   {
+    "from": "psych",
+    "to": "parkinson",
+    "a": "Antipsychotics",
+    "b": "drug-induced parkinsonism",
+    "why": "blocking dopamine causes parkinsonism, treated with trihexyphenidyl",
+    "bend": 0.0
+   },
+   {
+    "from": "opioid",
+    "to": "nsaid",
+    "a": "Severe pain",
+    "b": "mild pain",
+    "why": "NSAIDs and paracetamol come first; opioids for the severe pain",
+    "bend": 0.0
+   },
+   {
+    "from": "nsaid",
+    "to": "hist",
+    "a": "NSAIDs block prostaglandins",
+    "b": "misoprostol replaces them",
+    "why": "misoprostol protects the stomach from NSAIDs",
+    "bend": 0.0
+   }
+  ]
+ },
+ "families": [
+  {
+   "title": "General anaesthesia, before and during",
+   "colour": "sand",
+   "why": "Premedication prepares the patient; the IV agent puts them to sleep fast.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CNS-A3"
+      ],
+      "label": "The surgery case"
+     },
+     {
+      "ids": [
+       "CNS-D4"
+      ],
+      "label": "Premedication drugs"
+     },
+     {
+      "ids": [
+       "CNS-C5"
+      ],
+      "label": "Glycopyrrolate"
+     },
+     {
+      "ids": [
+       "CNS-C11"
+      ],
+      "label": "Midazolam"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "CNS-B20"
+      ],
+      "label": "Thiopentone acts fast"
+     },
+     {
+      "ids": [
+       "PNS-B2"
+      ],
+      "label": "Not for maintenance"
+     },
+     {
+      "ids": [
+       "CNS-B15"
+      ],
+      "label": "Propofol"
+     },
+     {
+      "ids": [
+       "CNS-D2"
+      ],
+      "label": "Dissociative anaesthesia"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Local anaesthetics and muscle relaxants",
+   "colour": "sand",
+   "why": "Adrenaline makes a local block last; succinylcholine can leave some patients without breath.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CNS-C7"
+      ],
+      "label": "Lidocaine"
+     },
+     {
+      "ids": [
+       "CNS-B1"
+      ],
+      "label": "With adrenaline"
+     },
+     {
+      "ids": [
+       "CNS-B4"
+      ],
+      "label": "Epidural bupivacaine"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "PNS-A1"
+      ],
+      "label": "Muscle relaxants"
+     },
+     {
+      "ids": [
+       "PNS-B1"
+      ],
+      "label": "Prolonged apnoea"
+     },
+     {
+      "ids": [
+       "CNS-D6"
+      ],
+      "label": "Non-depolarising"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Benzodiazepines",
+   "colour": "apricot",
+   "why": "Safer than barbiturates, but not for long-term use.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CNS-A7"
+      ],
+      "label": "The insomnia case"
+     },
+     {
+      "ids": [
+       "CNS-D5"
+      ],
+      "label": "Examples, uses"
+     },
+     {
+      "ids": [
+       "CNS-A14"
+      ],
+      "label": "GABA-A receptor"
+     },
+     {
+      "ids": [
+       "CNS-B8"
+      ],
+      "label": "Barbiturates are worse"
+     },
+     {
+      "ids": [
+       "CNS-B18"
+      ],
+      "label": "Not long term"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Epilepsy",
+   "colour": "mint",
+   "why": "The drug depends on the seizure type; status epilepticus is an emergency.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CNS-A8"
+      ],
+      "label": "Antiepileptics"
+     },
+     {
+      "ids": [
+       "CNS-B16"
+      ],
+      "label": "Carbamazepine over phenytoin"
+     },
+     {
+      "ids": [
+       "CNS-A15"
+      ],
+      "label": "Carbamazepine"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "CNS-A5"
+      ],
+      "label": "Absence seizures"
+     },
+     {
+      "ids": [
+       "CNS-A11"
+      ],
+      "label": "Valproate, status"
+     },
+     {
+      "ids": [
+       "CNS-A1"
+      ],
+      "label": "The convulsion case"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Opioids",
+   "colour": "rose",
+   "why": "What morphine does, when not to give it, and how to reverse or replace it.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CNS-A4"
+      ],
+      "label": "Cancer pain case"
+     },
+     {
+      "ids": [
+       "CNS-A17"
+      ],
+      "label": "Morphine"
+     },
+     {
+      "ids": [
+       "CNS-B3"
+      ],
+      "label": "Not in head injury"
+     },
+     {
+      "ids": [
+       "CNS-B11"
+      ],
+      "label": "Pulmonary oedema"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "CNS-C6"
+      ],
+      "label": "Naloxone"
+     },
+     {
+      "ids": [
+       "CNS-B10"
+      ],
+      "label": "Methadone"
+     },
+     {
+      "ids": [
+       "CNS-B2"
+      ],
+      "label": "Not pethidine with MAOI"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Mood and psychosis",
+   "colour": "lilac",
+   "why": "Newer drugs are preferred because the older ones are harder to live with.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CNS-A19"
+      ],
+      "label": "Antipsychotics"
+     },
+     {
+      "ids": [
+       "CNS-B17"
+      ],
+      "label": "Newer are preferred"
+     },
+     {
+      "ids": [
+       "CNS-D1"
+      ],
+      "label": "Atypical"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "CNS-D14"
+      ],
+      "label": "SSRI"
+     },
+     {
+      "ids": [
+       "CNS-B6"
+      ],
+      "label": "TCAs in elderly men"
+     },
+     {
+      "ids": [
+       "CNS-B5"
+      ],
+      "label": "MAOI and tyramine"
+     },
+     {
+      "ids": [
+       "CNS-C1"
+      ],
+      "label": "Lithium"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Parkinsonism",
+   "colour": "sky",
+   "why": "Carbidopa stops levodopa turning into dopamine outside the brain; pyridoxine speeds that change when levodopa is given alone.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CNS-A2"
+      ],
+      "label": "Levodopa with carbidopa"
+     },
+     {
+      "ids": [
+       "CNS-B12"
+      ],
+      "label": "Not carbidopa alone"
+     },
+     {
+      "ids": [
+       "CNS-B14"
+      ],
+      "label": "No multivitamins"
+     },
+     {
+      "ids": [
+       "CNS-A6"
+      ],
+      "label": "Levodopa"
+     },
+     {
+      "ids": [
+       "CNS-B9"
+      ],
+      "label": "Drug-induced"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Pain and fever without opioids",
+   "colour": "butter",
+   "why": "Aspirin at low dose protects the heart; paracetamol is safest for fever; NAC for its poisoning.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "AUT-C13"
+      ],
+      "label": "Uses of aspirin"
+     },
+     {
+      "ids": [
+       "AUT-B1"
+      ],
+      "label": "Low-dose antiplatelet"
+     },
+     {
+      "ids": [
+       "AUT-C3"
+      ],
+      "label": "Not in children"
+     },
+     {
+      "ids": [
+       "AUT-B5"
+      ],
+      "label": "Paracetamol preferred"
+     },
+     {
+      "ids": [
+       "AUT-C5"
+      ],
+      "label": "N-acetylcysteine"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Gout and rheumatoid arthritis",
+   "colour": "butter",
+   "why": "Colchicine for the attack, allopurinol to prevent; methotrexate with folinic acid rescue.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "AUT-A1"
+      ],
+      "label": "The gout case"
+     },
+     {
+      "ids": [
+       "AUT-C8"
+      ],
+      "label": "Colchicine"
+     },
+     {
+      "ids": [
+       "AUT-C6"
+      ],
+      "label": "Allopurinol"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "AUT-A2"
+      ],
+      "label": "The RA case"
+     },
+     {
+      "ids": [
+       "AUT-C12"
+      ],
+      "label": "DMARDs"
+     },
+     {
+      "ids": [
+       "AUT-C9"
+      ],
+      "label": "Methotrexate"
+     },
+     {
+      "ids": [
+       "AUT-B2"
+      ],
+      "label": "Folinic acid rescue"
+     }
+    ]
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "here": [
+    "CNS-B1",
+    "PNS-B3"
+   ],
+   "there": [
+    "ANS-B2",
+    "ANS-C4"
+   ],
+   "note": "Adrenaline and its vasoconstriction, under ANS"
+  },
+  {
+   "here": [
+    "CNS-C5",
+    "CNS-D4"
+   ],
+   "there": [
+    "ANS-D1",
+    "ANS-D3"
+   ],
+   "note": "Atropine substitutes and their uses, under ANS"
+  },
+  {
+   "here": [
+    "PNS-A1",
+    "PNS-B1"
+   ],
+   "there": [
+    "ANS-D2"
+   ],
+   "note": "Neostigmine reverses non-depolarising block, under ANS"
+  },
+  {
+   "here": [
+    "CNS-B11"
+   ],
+   "there": [
+    "KID-B2",
+    "CVS-C3"
+   ],
+   "note": "Furosemide in acute pulmonary oedema"
+  },
+  {
+   "here": [
+    "AUT-B1",
+    "AUT-C13"
+   ],
+   "there": [
+    "CVS-B9",
+    "BLD-B13"
+   ],
+   "note": "Aspirin as an antiplatelet, under CVS and Blood"
+  },
+  {
+   "here": [
+    "AUT-C13"
+   ],
+   "there": [
+    "RS-B1"
+   ],
+   "note": "Aspirin can trigger asthma, under RS"
+  },
+  {
+   "here": [
+    "AUT-C2"
+   ],
+   "there": [
+    "ANS-A8",
+    "ANS-B15"
+   ],
+   "note": "Other drugs for glaucoma, under ANS"
+  },
+  {
+   "here": [
+    "AUT-D4"
+   ],
+   "there": [
+    "RS-B5"
+   ],
+   "note": "Cromoglycate in asthma, under RS"
+  },
+  {
+   "here": [
+    "AUT-C1",
+    "AUT-C4"
+   ],
+   "there": [
+    "GIT-A1",
+    "ANS-B5"
+   ],
+   "note": "Antiemetics and hyoscine for motion sickness"
+  },
+  {
+   "here": [
+    "AUT-C9",
+    "AUT-D1",
+    "AUT-B2"
+   ],
+   "there": [
+    "AMA-C4"
+   ],
+   "note": "Methotrexate as an anticancer drug, under AMA"
+  },
+  {
+   "here": [
+    "AUT-D6"
+   ],
+   "there": [
+    "GIT-A2"
+   ],
+   "note": "Drugs for peptic ulcer, under GIT"
+  },
+  {
+   "here": [
+    "CNS-D3"
+   ],
+   "there": [
+    "ANS-C7",
+    "ANS-B16"
+   ],
+   "note": "Prazosin's relatives: tamsulosin and alpha blockers, under ANS"
+  },
+  {
+   "here": [
+    "CNS-B9"
+   ],
+   "there": [
+    "ANS-D3"
+   ],
+   "note": "Other uses of anticholinergic drugs, under ANS"
+  },
+  {
+   "here": [
+    "CNS-C1",
+    "CNS-D7"
+   ],
+   "there": [
+    "GEN-D9"
+   ],
+   "note": "Therapeutic drug monitoring, from General"
+  }
+ ],
+ "differences": [
+  {
+   "a": "Benzodiazepines",
+   "b": "barbiturates",
+   "ids": [
+    "CNS-B8",
+    "CNS-A7"
+   ],
+   "parts": {
+    "CNS-A7": "c"
+   }
+  },
+  {
+   "a": "Carbamazepine",
+   "b": "phenytoin",
+   "ids": [
+    "CNS-B16"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Newer antipsychotics",
+   "b": "older antipsychotics",
+   "ids": [
+    "CNS-B17",
+    "CNS-A19"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Folinic acid",
+   "b": "folic acid",
+   "ids": [
+    "AUT-B2"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Paracetamol",
+   "b": "other NSAIDs",
+   "ids": [
+    "AUT-B5"
+   ],
+   "parts": {}
+  }
+ ],
+ "missing": [
+  {
+   "q": "Inhalational anaesthetics: nitrous oxide, halothane, sevoflurane, and MAC.",
+   "section": "anaes",
+   "why": "Not asked in any chapter; only intravenous anaesthetics are asked."
+  },
+  {
+   "q": "Z-drugs (zolpidem) and buspirone.",
+   "section": "sedative",
+   "why": "Not asked; benzodiazepines are the only sedatives asked by name."
+  },
+  {
+   "q": "Epilepsy in pregnancy: which antiepileptics to avoid.",
+   "section": "epilepsy",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Opioid agonist–antagonists and others: pentazocine, buprenorphine, tramadol, fentanyl.",
+   "section": "opioid",
+   "why": "Not asked in any chapter; only morphine, methadone, pethidine and naloxone are."
+  },
+  {
+   "q": "Typical antipsychotics by name: chlorpromazine, haloperidol, and their side effects.",
+   "section": "psych",
+   "why": "Antipsychotics come only as atypical vs older (CNS-A19, CNS-B17, CNS-D1); no drug is named."
+  },
+  {
+   "q": "Other antiparkinsonian drugs: MAO-B and COMT inhibitors, amantadine.",
+   "section": "parkinson",
+   "why": "Levodopa is asked again and again; dopamine agonists only inside CNS-A9; these never."
+  },
+  {
+   "q": "Selective COX-2 inhibitors, and the adverse effects of NSAIDs.",
+   "section": "nsaid",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Other drugs for rheumatoid arthritis: hydroxychloroquine, sulfasalazine, anti-TNF biologics.",
+   "section": "nsaid",
+   "why": "Only methotrexate and DMARDs as a group (AUT-C12) are asked."
+  },
+  {
+   "q": "Febuxostat, and uricosurics in gout.",
+   "section": "nsaid",
+   "why": "Febuxostat is never asked; probenecid comes only with penicillin (AMA-B21)."
+  },
+  {
+   "q": "Preventing migraine: propranolol, flunarizine, topiramate.",
+   "section": "hist",
+   "why": "Only the acute attack is asked (AUT-B4, AUT-C7)."
+  }
+ ],
+ "top": {
+  "rule": "The 15 most-asked topics, ties broken by the most recent year. Each is shown by its broadest question.",
+  "flagship": {
+   "ldopa": [
+    "CNS-A2",
+    [
+     "CNS-B12",
+     "CNS-B14"
+    ]
+   ],
+   "ra": [
+    "AUT-A2",
+    [
+     "AUT-C9",
+     "AUT-B2"
+    ]
+   ],
+   "ga": [
+    "CNS-B20",
+    [
+     "CNS-D2",
+     "CNS-B15"
+    ]
+   ],
+   "la": [
+    "CNS-B1",
+    [
+     "CNS-C7",
+     "CNS-B4"
+    ]
+   ],
+   "morphine": [
+    "CNS-A4",
+    [
+     "CNS-A17",
+     "CNS-B3"
+    ]
+   ],
+   "bzd": [
+    "CNS-A7",
+    [
+     "CNS-A14",
+     "CNS-B8"
+    ]
+   ],
+   "antihist": [
+    "AUT-C4",
+    [
+     "AUT-D5",
+     "AUT-D4"
+    ]
+   ],
+   "gout": [
+    "AUT-A1",
+    [
+     "AUT-C8",
+     "AUT-C6"
+    ]
+   ],
+   "nmb": [
+    "PNS-A1",
+    [
+     "PNS-B1",
+     "CNS-D6"
+    ]
+   ],
+   "antidep": [
+    "CNS-B5",
+    [
+     "CNS-D14",
+     "CNS-B6"
+    ]
+   ],
+   "valproate": [
+    "CNS-A5",
+    [
+     "CNS-A11",
+     "CNS-B7"
+    ]
+   ],
+   "aed": [
+    "CNS-A8",
+    [
+     "CNS-B16",
+     "CNS-A15"
+    ]
+   ],
+   "premed": [
+    "CNS-A3",
+    [
+     "CNS-D4",
+     "CNS-C5"
+    ]
+   ],
+   "pcm": [
+    "AUT-B5",
+    [
+     "AUT-C5"
+    ]
+   ],
+   "aspirin": [
+    "AUT-C13",
+    [
+     "AUT-B1",
+     "AUT-C3"
+    ]
+   ],
+   "lithium": [
+    "CNS-C1",
+    [
+     "CNS-D7"
+    ]
+   ],
+   "migraine": [
+    "AUT-B4",
+    [
+     "AUT-C7"
+    ]
+   ],
+   "opantag": [
+    "CNS-C6",
+    [
+     "CNS-B10"
+    ]
+   ],
+   "antipsych": [
+    "CNS-A19",
+    [
+     "CNS-D1"
+    ]
+   ],
+   "pg": [
+    "AUT-D2",
+    [
+     "AUT-D6",
+     "AUT-C2"
+    ]
+   ]
+  },
+  "n": 15,
+  "next": 5
+ },
+ "group_a": {
+  "archetypes": [
+   {
+    "who": "Convulsions or staring spells",
+    "ids": [
+     "CNS-A1",
+     "CNS-A5",
+     "CNS-A8",
+     "CNS-A11",
+     "CNS-A15"
+    ],
+    "leads": "antiepileptics, valproate, status epilepticus"
+   },
+   {
+    "who": "Shaking hands, or a mind unwell",
+    "ids": [
+     "CNS-A2",
+     "CNS-A6",
+     "CNS-A19"
+    ],
+    "leads": "levodopa–carbidopa, antipsychotics"
+   },
+   {
+    "who": "In pain, or sleepless",
+    "ids": [
+     "CNS-A4",
+     "CNS-A17",
+     "CNS-A18",
+     "CNS-A13",
+     "CNS-A7",
+     "CNS-A14"
+    ],
+    "leads": "morphine, pain relief, benzodiazepines"
+   },
+   {
+    "who": "Going into surgery",
+    "ids": [
+     "CNS-A3",
+     "PNS-A1"
+    ],
+    "leads": "premedication, muscle relaxants"
+   },
+   {
+    "who": "Swollen joints",
+    "ids": [
+     "AUT-A1",
+     "AUT-A2",
+     "AUT-A3"
+    ],
+    "leads": "gout, rheumatoid arthritis, methotrexate"
+   }
+  ],
+  "pattern": [
+   "Name the condition",
+   "List the drugs",
+   "Explain how the key drug works",
+   "Give its adverse effects or interactions",
+   "Manage the case or an overdose"
+  ],
+  "marks_labels": {
+   "CNS-A1": [
+    "diagnosis",
+    "management",
+    "drugs",
+    "newer drugs"
+   ],
+   "CNS-A5": [
+    "drug of choice, mechanism",
+    "adverse effects, uses, interactions",
+    "fosphenytoin",
+    "febrile convulsion"
+   ],
+   "AUT-A1": [
+    "acute gout drugs",
+    "allopurinol",
+    "not with 6-mercaptopurine"
+   ],
+   "AUT-A2": [
+    "essential medicines",
+    "treatment",
+    "how DMARDs work",
+    "adverse effects"
+   ]
+  },
+  "notes": [
+   "This is a Paper 2 block. Epilepsy and Parkinsonism long questions return year after year.",
+   "Several new case questions came in 2024–2025, among them morphine for cancer pain, absence seizures, a convulsion, premedication and gout."
+  ]
+ },
+ "insights": [
+  {
+   "h": "A Paper 2 block",
+   "t": "{p2_dated} appearances were in Paper 2 and {p1_dated} in Paper 1; the rest are supplementary papers that print no paper number."
+  },
+  {
+   "h": "Anaesthesia leads",
+   "t": "Premedication, anaesthetics and muscle relaxants came {sec_anaes} times, more than any other area, {recent_anaes} of them since 2022."
+  },
+  {
+   "h": "Joints and pain come next",
+   "t": "NSAIDs, gout and rheumatoid arthritis came {sec_nsaid} times, {recent_nsaid} of them since 2022."
+  },
+  {
+   "h": "Opioids have faded",
+   "t": "Morphine and its antagonists came {early_opioid} times up to 2017 but only {late_opioid} in 2018–2025."
+  },
+  {
+   "h": "Antihistamines and migraine have faded",
+   "t": "They came {early_hist} times up to 2017 but only {late_hist} in 2018–2025."
+  },
+  {
+   "h": "Psychiatric drugs are steady",
+   "t": "Antipsychotics, antidepressants and lithium came {late_psych} times in 2018–2025, {recent_psych} of them since 2022."
+  }
+ ]
+}

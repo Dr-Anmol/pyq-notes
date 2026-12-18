@@ -1,0 +1,1464 @@
+{
+ "block": "haematology",
+ "title": "Haematology",
+ "chapters": [
+  "HAEM"
+ ],
+ "meta": "PATHOLOGY PYQ · HAEMATOLOGY",
+ "cover": {
+  "poster": "HAEMATOLOGY",
+  "kicker": "PATHOLOGY · PREVIOUS-YEAR QUESTIONS · 2010–2025 AND SUPPLEMENTARY PAPERS"
+ },
+ "howto_sample": "HAEM-B1",
+ "recent_from": 2022,
+ "overdue_before": 2020,
+ "hot_from": 2024,
+ "early": [
+  2010,
+  2017
+ ],
+ "late": [
+  2018,
+  2025
+ ],
+ "sections": [
+  {
+   "key": "tests",
+   "n": 1,
+   "title": "Blood tests: the basics",
+   "short": "Blood tests",
+   "colour": "sand",
+   "topics": [
+    {
+     "key": "retic",
+     "title": "Reticulocyte count",
+     "short": "Reticulocyte count",
+     "ids": [
+      "HAEM-B6",
+      "HAEM-C6",
+      "HAEM-C9",
+      "HAEM-D21"
+     ]
+    },
+    {
+     "key": "pbs",
+     "title": "Peripheral blood smear: its significance",
+     "short": "Blood smear",
+     "ids": [
+      "HAEM-B10",
+      "HAEM-B12"
+     ]
+    },
+    {
+     "key": "pcv",
+     "title": "Packed cell volume (PCV)",
+     "short": "PCV",
+     "ids": [
+      "HAEM-D6"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "anaemia",
+   "n": 2,
+   "title": "Red cells and anaemias",
+   "short": "Anaemias",
+   "colour": "rose",
+   "topics": [
+    {
+     "key": "ida",
+     "title": "Iron deficiency anaemia",
+     "short": "Iron deficiency",
+     "ids": [
+      "HAEM-A5",
+      "HAEM-A18",
+      "HAEM-A23",
+      "HAEM-C17"
+     ]
+    },
+    {
+     "key": "megalo",
+     "title": "Megaloblastic anaemia (vitamin B12)",
+     "short": "Megaloblastic",
+     "ids": [
+      "HAEM-A3",
+      "HAEM-A11",
+      "HAEM-B2",
+      "HAEM-C23"
+     ]
+    },
+    {
+     "key": "aplastic",
+     "title": "Aplastic anaemia",
+     "short": "Aplastic anaemia",
+     "ids": [
+      "HAEM-A19"
+     ]
+    },
+    {
+     "key": "haemolytic",
+     "title": "Haemolytic anaemia: work-up and blood picture",
+     "short": "Haemolytic anaemia",
+     "ids": [
+      "HAEM-A16",
+      "HAEM-C22"
+     ]
+    },
+    {
+     "key": "hs",
+     "title": "Hereditary spherocytosis",
+     "short": "Spherocytosis",
+     "ids": [
+      "HAEM-B8",
+      "HAEM-B13"
+     ]
+    },
+    {
+     "key": "thal",
+     "title": "Thalassaemia",
+     "short": "Thalassaemia",
+     "ids": [
+      "HAEM-A4",
+      "HAEM-A6",
+      "HAEM-A13",
+      "HAEM-B1",
+      "HAEM-B3",
+      "HAEM-C4",
+      "HAEM-C20",
+      "HAEM-C16"
+     ]
+    },
+    {
+     "key": "sickle",
+     "title": "Sickle cell anaemia and trait",
+     "short": "Sickle cell",
+     "ids": [
+      "HAEM-C11",
+      "HAEM-D2"
+     ]
+    },
+    {
+     "key": "coombs",
+     "title": "Coombs (antiglobulin) test",
+     "short": "Coombs test",
+     "ids": [
+      "HAEM-C18",
+      "HAEM-D14",
+      "HAEM-D25"
+     ]
+    },
+    {
+     "key": "rh",
+     "title": "Rh incompatibility",
+     "short": "Rh incompatibility",
+     "ids": [
+      "HAEM-D18"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "haemostasis",
+   "n": 3,
+   "title": "Bleeding and clotting",
+   "short": "Haemostasis",
+   "colour": "sky",
+   "topics": [
+    {
+     "key": "lowplt",
+     "title": "Causes of thrombocytopenia",
+     "short": "Thrombocytopenia",
+     "ids": [
+      "HAEM-C13"
+     ]
+    },
+    {
+     "key": "itp",
+     "title": "Immune thrombocytopenic purpura (ITP)",
+     "short": "ITP",
+     "ids": [
+      "HAEM-A8",
+      "HAEM-A21",
+      "HAEM-A14",
+      "HAEM-A22",
+      "HAEM-D3",
+      "HAEM-D8"
+     ]
+    },
+    {
+     "key": "haemophilia",
+     "title": "Haemophilia",
+     "short": "Haemophilia",
+     "ids": [
+      "HAEM-A7",
+      "HAEM-A20",
+      "HAEM-D17"
+     ]
+    },
+    {
+     "key": "ptinr",
+     "title": "Prothrombin time and INR",
+     "short": "PT and INR",
+     "ids": [
+      "HAEM-C1"
+     ]
+    },
+    {
+     "key": "inhib",
+     "title": "Natural inhibitors of coagulation",
+     "short": "Clotting inhibitors",
+     "ids": [
+      "HAEM-D24"
+     ]
+    },
+    {
+     "key": "dic",
+     "title": "Disseminated intravascular coagulation (DIC)",
+     "short": "DIC",
+     "ids": [
+      "HAEM-C24",
+      "HAEM-C2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "transfusion",
+   "n": 4,
+   "title": "Blood bank and transfusion",
+   "short": "Transfusion",
+   "colour": "apricot",
+   "topics": [
+    {
+     "key": "grouping",
+     "title": "ABO grouping: reverse grouping, Bombay group",
+     "short": "Blood grouping",
+     "ids": [
+      "HAEM-C15",
+      "HAEM-D10",
+      "HAEM-D20",
+      "HAEM-D26"
+     ]
+    },
+    {
+     "key": "crossmatch",
+     "title": "Cross-matching",
+     "short": "Cross-matching",
+     "ids": [
+      "HAEM-B4"
+     ]
+    },
+    {
+     "key": "components",
+     "title": "Blood components and their rational use",
+     "short": "Components",
+     "ids": [
+      "HAEM-B5",
+      "HAEM-B7",
+      "HAEM-C7",
+      "HAEM-D19"
+     ]
+    },
+    {
+     "key": "tti",
+     "title": "Transfusion-related disease: screening and prevention",
+     "short": "Transfusion disease",
+     "ids": [
+      "HAEM-B11",
+      "HAEM-C3",
+      "HAEM-C10",
+      "HAEM-C5",
+      "HAEM-D27"
+     ]
+    },
+    {
+     "key": "reaction",
+     "title": "Transfusion reactions",
+     "short": "Transfusion reaction",
+     "ids": [
+      "HAEM-D12",
+      "HAEM-D23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "leukaemia",
+   "n": 5,
+   "title": "White cells and leukaemia",
+   "short": "Leukaemia",
+   "colour": "lilac",
+   "topics": [
+    {
+     "key": "leukemoid",
+     "title": "Leukemoid reaction vs leukaemia",
+     "short": "Leukemoid reaction",
+     "ids": [
+      "HAEM-B9",
+      "HAEM-C8",
+      "HAEM-D15"
+     ]
+    },
+    {
+     "key": "acute",
+     "title": "Acute leukaemia: the child, FAB classification",
+     "short": "Acute leukaemia",
+     "ids": [
+      "HAEM-A1",
+      "HAEM-A9",
+      "HAEM-A12",
+      "HAEM-A17",
+      "HAEM-B14"
+     ]
+    },
+    {
+     "key": "cml",
+     "title": "Chronic myeloid leukaemia (CML)",
+     "short": "CML",
+     "ids": [
+      "HAEM-D5",
+      "HAEM-D9",
+      "HAEM-C21"
+     ]
+    },
+    {
+     "key": "cll",
+     "title": "Chronic lymphocytic leukaemia (CLL)",
+     "short": "CLL",
+     "ids": [
+      "HAEM-D4"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lymph",
+   "n": 6,
+   "title": "Lymph nodes and Hodgkin lymphoma",
+   "short": "Lymph nodes",
+   "colour": "mint",
+   "topics": [
+    {
+     "key": "reactive",
+     "title": "Reactive hyperplasia of lymph node",
+     "short": "Reactive node",
+     "ids": [
+      "HAEM-D29"
+     ]
+    },
+    {
+     "key": "tbnode",
+     "title": "Tubercular lymphadenitis",
+     "short": "TB lymphadenitis",
+     "ids": [
+      "HAEM-D13"
+     ]
+    },
+    {
+     "key": "fnac",
+     "title": "FNAC in lymphadenopathy",
+     "short": "FNAC of a node",
+     "ids": [
+      "HAEM-D30"
+     ]
+    },
+    {
+     "key": "hodgkin",
+     "title": "Hodgkin lymphoma and the Reed-Sternberg cell",
+     "short": "Hodgkin lymphoma",
+     "ids": [
+      "HAEM-A2",
+      "HAEM-B15",
+      "HAEM-D7",
+      "HAEM-D11",
+      "HAEM-D16",
+      "HAEM-D31"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "plasma",
+   "n": 7,
+   "title": "Plasma cell disorders",
+   "short": "Plasma cells",
+   "colour": "butter",
+   "topics": [
+    {
+     "key": "dyscrasia",
+     "title": "Plasma cell dyscrasias",
+     "short": "Plasma cell dyscrasias",
+     "ids": [
+      "HAEM-D1"
+     ]
+    },
+    {
+     "key": "myeloma",
+     "title": "Multiple myeloma: the case and its lab diagnosis",
+     "short": "Multiple myeloma",
+     "ids": [
+      "HAEM-A10",
+      "HAEM-A15",
+      "HAEM-C12",
+      "HAEM-C19",
+      "HAEM-D28"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gp",
+   "n": 0,
+   "title": "Asked here, belongs to General Pathology",
+   "short": "General Pathology",
+   "colour": "grey",
+   "topics": [
+    {
+     "key": "phlebo",
+     "title": "Phlebothrombosis vs thrombophlebitis",
+     "short": "Phlebothrombosis",
+     "ids": [
+      "HAEM-C14"
+     ]
+    },
+    {
+     "key": "caisson",
+     "title": "Caisson's (decompression) disease",
+     "short": "Caisson disease",
+     "ids": [
+      "HAEM-D22"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "title": "Every topic, and the way through them",
+  "aside": "Study the areas in number order. Blue arrows: where one area leads into another (key below).",
+  "rows": [
+   [
+    "tests",
+    "anaemia:2"
+   ],
+   [
+    "haemostasis",
+    "transfusion",
+    "gp"
+   ],
+   [
+    "leukaemia",
+    "lymph",
+    "plasma"
+   ]
+  ],
+  "node_cols": {
+   "tests": 1,
+   "anaemia": 3,
+   "haemostasis": 2,
+   "transfusion": 2,
+   "gp": 1,
+   "leukaemia": 2,
+   "lymph": 2,
+   "plasma": 1
+  },
+  "links": [
+   {
+    "from": "tests",
+    "to": "anaemia",
+    "a": "Reticulocyte count",
+    "b": "anaemias",
+    "why": "the count helps sort anaemias by cause",
+    "bend": 0.0
+   },
+   {
+    "from": "anaemia",
+    "to": "transfusion",
+    "a": "Thalassaemia major",
+    "b": "transfusion",
+    "why": "HAEM-A13's child has had many transfusions",
+    "bend": 0.0,
+    "lane": "L"
+   },
+   {
+    "from": "haemostasis",
+    "to": "transfusion",
+    "a": "Haemophilia, DIC",
+    "b": "blood components",
+    "why": "plasma and platelets are given for bleeding",
+    "bend": 0.0
+   },
+   {
+    "from": "leukaemia",
+    "to": "haemostasis",
+    "a": "Acute leukaemia",
+    "b": "bleeding",
+    "why": "blasts crowd out the platelet-making cells",
+    "bend": 0.0
+   },
+   {
+    "from": "leukaemia",
+    "to": "lymph",
+    "a": "ALL, CLL",
+    "b": "swollen lymph nodes",
+    "why": "lymphoid leukaemias also enlarge the nodes",
+    "bend": 0.0
+   },
+   {
+    "from": "lymph",
+    "to": "plasma",
+    "a": "B cells",
+    "b": "plasma cells",
+    "why": "a plasma cell is a fully mature B cell; myeloma is its cancer",
+    "bend": 0.0
+   }
+  ],
+  "outside": {
+   "gp": "Study with General Pathology (thrombosis, embolism)."
+  }
+ },
+ "families": [
+  {
+   "title": "From the count to the cause",
+   "colour": "sand",
+   "why": "The first tests on an anaemic patient, then the two deficiency anaemias your papers ask: iron and vitamin B12.",
+   "joins": [
+    "new",
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "HAEM-D6"
+      ],
+      "label": "PCV"
+     },
+     {
+      "ids": [
+       "HAEM-B10"
+      ],
+      "label": "Why a blood smear"
+     },
+     {
+      "ids": [
+       "HAEM-B6",
+       "HAEM-C6",
+       "HAEM-D21"
+      ],
+      "label": "Reticulocyte count"
+     },
+     {
+      "ids": [
+       "HAEM-A19"
+      ],
+      "label": "Reticulocytes in aplastic anaemia"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "HAEM-A5",
+       "HAEM-A23"
+      ],
+      "label": "Iron deficiency: the anaemic woman"
+     },
+     {
+      "ids": [
+       "HAEM-C17"
+      ],
+      "label": "Blood picture, iron tests"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "HAEM-A3",
+       "HAEM-A11"
+      ],
+      "label": "Vitamin B12: the vegan, the gastrectomy"
+     },
+     {
+      "ids": [
+       "HAEM-B2",
+       "HAEM-C23"
+      ],
+      "label": "Blood and marrow picture"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Thalassaemia: one answer core",
+   "colour": "rose",
+   "why": "Eight questions, one core: the faulty globin chains. Learn it once and use it for the anaemia, the face, the spleen and the lab picture.",
+   "rows": [
+    [
+     {
+      "ids": [
+       "HAEM-C20"
+      ],
+      "label": "Pathogenesis"
+     },
+     {
+      "ids": [
+       "HAEM-C4"
+      ],
+      "label": "Why the anaemia"
+     },
+     {
+      "ids": [
+       "HAEM-A13"
+      ],
+      "label": "The genetic defect"
+     },
+     {
+      "ids": [
+       "HAEM-A4",
+       "HAEM-A6"
+      ],
+      "label": "The child's case"
+     },
+     {
+      "ids": [
+       "HAEM-B1",
+       "HAEM-B3",
+       "HAEM-C16"
+      ],
+      "label": "Blood, marrow, lab tests"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Red cells destroyed early",
+   "colour": "rose",
+   "why": "One thread: why red cells die early, which test proves it, and what the broken cells leave behind.",
+   "rows": [
+    [
+     {
+      "ids": [
+       "HAEM-A16"
+      ],
+      "label": "Pallor and a big spleen"
+     },
+     {
+      "ids": [
+       "HAEM-C22"
+      ],
+      "label": "Haemolytic blood picture"
+     },
+     {
+      "ids": [
+       "HAEM-B8",
+       "HAEM-B13"
+      ],
+      "label": "Spherocytes are not proof"
+     },
+     {
+      "ids": [
+       "HAEM-C18",
+       "HAEM-D14"
+      ],
+      "label": "Coombs test"
+     },
+     {
+      "ids": [
+       "HAEM-D18"
+      ],
+      "label": "Rh incompatibility"
+     },
+     {
+      "ids": [
+       "LIV-C2"
+      ],
+      "label": "Pigment gallstones"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Bleeding: platelets or factors",
+   "colour": "sky",
+   "why": "Skin and gum bleeding points to platelets; bleeding into a joint points to clotting factors.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "HAEM-C13"
+      ],
+      "label": "Causes of low platelets"
+     },
+     {
+      "ids": [
+       "HAEM-A14",
+       "HAEM-A22"
+      ],
+      "label": "Acute ITP: the child"
+     },
+     {
+      "ids": [
+       "HAEM-A8",
+       "HAEM-A21"
+      ],
+      "label": "Chronic ITP: the adult"
+     },
+     {
+      "ids": [
+       "HAEM-D3",
+       "HAEM-D8"
+      ],
+      "label": "ITP"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "HAEM-A7",
+       "HAEM-A20"
+      ],
+      "label": "Haemophilia: bleeding into a joint"
+     },
+     {
+      "ids": [
+       "HAEM-D17"
+      ],
+      "label": "Haemophilia"
+     },
+     {
+      "ids": [
+       "HAEM-C1"
+      ],
+      "label": "PT and INR"
+     },
+     {
+      "ids": [
+       "HAEM-D24"
+      ],
+      "label": "Natural inhibitors"
+     },
+     {
+      "ids": [
+       "HAEM-C24",
+       "HAEM-C2"
+      ],
+      "label": "DIC"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Reaction or leukaemia?",
+   "colour": "lilac",
+   "why": "First decide whether a high white count is a reaction or a cancer; then acute or chronic, myeloid or lymphoid.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "HAEM-B9",
+       "HAEM-C8",
+       "HAEM-D15"
+      ],
+      "label": "Leukemoid reaction vs leukaemia"
+     },
+     {
+      "ids": [
+       "HAEM-A1",
+       "HAEM-A9"
+      ],
+      "label": "Acute leukaemia: the child"
+     },
+     {
+      "ids": [
+       "HAEM-B14"
+      ],
+      "label": "FAB classification"
+     },
+     {
+      "ids": [
+       "HAEM-D4"
+      ],
+      "label": "CLL blood picture"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GP-C15",
+       "GP-D11"
+      ],
+      "label": "Philadelphia chromosome"
+     },
+     {
+      "ids": [
+       "HAEM-D5",
+       "HAEM-D9"
+      ],
+      "label": "CML blood picture"
+     },
+     {
+      "ids": [
+       "HAEM-C21"
+      ],
+      "label": "Blast phase"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "A swollen lymph node",
+   "colour": "mint",
+   "why": "A big node may be reactive, infected or cancerous; these questions follow that order, ending with Hodgkin lymphoma and its diagnostic cell.",
+   "rows": [
+    [
+     {
+      "ids": [
+       "HAEM-D29"
+      ],
+      "label": "Reactive hyperplasia"
+     },
+     {
+      "ids": [
+       "GP-B3"
+      ],
+      "label": "Granuloma"
+     },
+     {
+      "ids": [
+       "HAEM-D13"
+      ],
+      "label": "Tubercular lymphadenitis"
+     },
+     {
+      "ids": [
+       "HAEM-D30"
+      ],
+      "label": "FNAC of a node"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "HAEM-A2",
+       "HAEM-B15",
+       "HAEM-D7"
+      ],
+      "label": "Hodgkin lymphoma"
+     },
+     {
+      "ids": [
+       "HAEM-D11",
+       "HAEM-D16",
+       "HAEM-D31"
+      ],
+      "label": "Reed-Sternberg cell"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Myeloma: bone, blood, urine",
+   "colour": "butter",
+   "why": "One disease seen from every side: the bones, the serum, the urine, and the amyloid it can leave.",
+   "rows": [
+    [
+     {
+      "ids": [
+       "HAEM-A10",
+       "HAEM-A15"
+      ],
+      "label": "Back pain, lytic lesions"
+     },
+     {
+      "ids": [
+       "HAEM-C12",
+       "HAEM-C19"
+      ],
+      "label": "Electrophoresis, lab diagnosis"
+     },
+     {
+      "ids": [
+       "HAEM-D28"
+      ],
+      "label": "Urine in myeloma"
+     },
+     {
+      "ids": [
+       "HAEM-D1"
+      ],
+      "label": "Plasma cell dyscrasias"
+     },
+     {
+      "ids": [
+       "GP-B5",
+       "GP-D42"
+      ],
+      "label": "AL amyloid"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Safe blood, step by step",
+   "colour": "apricot",
+   "why": "The path of a unit of blood: grouping, matching and screening, then choosing the component, then watching the patient.",
+   "rows": [
+    [
+     {
+      "ids": [
+       "HAEM-C15",
+       "HAEM-D10"
+      ],
+      "label": "Reverse grouping"
+     },
+     {
+      "ids": [
+       "HAEM-D26"
+      ],
+      "label": "Bombay group"
+     },
+     {
+      "ids": [
+       "HAEM-B4"
+      ],
+      "label": "Cross-matching"
+     },
+     {
+      "ids": [
+       "HAEM-C3",
+       "HAEM-C10"
+      ],
+      "label": "Screening for infection"
+     },
+     {
+      "ids": [
+       "HAEM-B11",
+       "HAEM-C5",
+       "HAEM-D27"
+      ],
+      "label": "Avoiding transfusion disease"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "HAEM-B5"
+      ],
+      "label": "Rational use of blood"
+     },
+     {
+      "ids": [
+       "HAEM-B7",
+       "HAEM-C7"
+      ],
+      "label": "Components, not whole blood"
+     },
+     {
+      "ids": [
+       "HAEM-D19"
+      ],
+      "label": "Fresh frozen plasma"
+     },
+     {
+      "ids": [
+       "HAEM-D12",
+       "HAEM-D23"
+      ],
+      "label": "Transfusion reaction"
+     }
+    ]
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "here": [
+    "HAEM-C14"
+   ],
+   "there": [
+    "GP-B25"
+   ],
+   "note": "The same difference, asked first under General Pathology (thrombosis)"
+  },
+  {
+   "here": [
+    "HAEM-D22"
+   ],
+   "there": [
+    "GP-D27",
+    "GP-C36"
+   ],
+   "note": "Caisson's disease is decompression sickness: asked under General Pathology (embolism)"
+  },
+  {
+   "here": [
+    "HAEM-D5",
+    "HAEM-C21"
+   ],
+   "there": [
+    "GP-C15",
+    "GP-D11"
+   ],
+   "note": "Philadelphia chromosome and BCR-ABL, then CML: blood picture and blast phase"
+  },
+  {
+   "here": [
+    "HAEM-A1"
+   ],
+   "there": [
+    "GP-C9",
+    "GP-D35"
+   ],
+   "note": "Children with Down syndrome carry a much higher risk of acute leukaemia"
+  },
+  {
+   "here": [
+    "HAEM-A7"
+   ],
+   "there": [
+    "GP-D40"
+   ],
+   "note": "Part c of the haemophilia case (could his sister be affected?) is an inheritance question: study it with X-linked disease"
+  },
+  {
+   "here": [
+    "HAEM-A13",
+    "HAEM-C22"
+   ],
+   "there": [
+    "GP-C27",
+    "LIV-B8"
+   ],
+   "note": "Haemolysis, then jaundice: unconjugated hyperbilirubinaemia"
+  },
+  {
+   "here": [
+    "HAEM-B8",
+    "HAEM-C22"
+   ],
+   "there": [
+    "LIV-C2"
+   ],
+   "note": "Chronic haemolysis, then pigment gallstones"
+  },
+  {
+   "here": [
+    "HAEM-C24",
+    "HAEM-C2"
+   ],
+   "there": [
+    "GP-B9",
+    "GP-D20"
+   ],
+   "note": "Septic shock, then DIC: study the two together"
+  },
+  {
+   "here": [
+    "HAEM-D24"
+   ],
+   "there": [
+    "GP-A2",
+    "GP-B52"
+   ],
+   "note": "Inhibitors of coagulation, seen from the vessel wall: the endothelium in haemostasis"
+  },
+  {
+   "here": [
+    "HAEM-D1",
+    "HAEM-A10"
+   ],
+   "there": [
+    "GP-B5",
+    "GP-D42"
+   ],
+   "note": "Primary (AL) amyloid, then plasma cell disorders and myeloma"
+  },
+  {
+   "here": [
+    "HAEM-A10"
+   ],
+   "there": [
+    "BONE-A1"
+   ],
+   "note": "Lytic bone lesions in two chapters: the older man here, the 14-year-old girl in Bone"
+  },
+  {
+   "here": [
+    "HAEM-D13"
+   ],
+   "there": [
+    "GP-B3",
+    "RS-B1"
+   ],
+   "note": "Tubercular lymphadenitis, then granuloma and primary tuberculosis"
+  },
+  {
+   "here": [
+    "HAEM-D30"
+   ],
+   "there": [
+    "GP-C4",
+    "CYTO-B2"
+   ],
+   "note": "FNAC of a node, then what FNAC can and cannot replace"
+  },
+  {
+   "here": [
+    "HAEM-D6"
+   ],
+   "there": [
+    "KID-C5"
+   ],
+   "note": "PCV, then the kidney cancer that can raise it"
+  }
+ ],
+ "differences": [
+  {
+   "a": "Leukemoid reaction",
+   "b": "leukaemia",
+   "ids": [
+    "HAEM-B9",
+    "HAEM-C8"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Blood component therapy",
+   "b": "whole blood transfusion",
+   "ids": [
+    "HAEM-B7",
+    "HAEM-C7"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Spherocytes on the smear",
+   "b": "hereditary spherocytosis",
+   "ids": [
+    "HAEM-B8",
+    "HAEM-B13"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Phlebothrombosis",
+   "b": "thrombophlebitis",
+   "ids": [
+    "HAEM-C14",
+    "GP-B25"
+   ],
+   "parts": {}
+  }
+ ],
+ "missing": [
+  {
+   "q": "Red cell indices (MCV, MCH, MCHC): how they sort anaemias.",
+   "section": "tests",
+   "why": "Only PCV (HAEM-D6) and a low MCV inside a case (HAEM-A5) have come."
+  },
+  {
+   "q": "Erythrocyte sedimentation rate (ESR) and what changes it.",
+   "section": "tests",
+   "why": "Never asked on its own; a high ESR appears only in a bone case (BONE-A1)."
+  },
+  {
+   "q": "Microcytic anaemia: iron deficiency vs thalassaemia trait vs anaemia of chronic disease.",
+   "section": "anaemia",
+   "why": "Iron deficiency came 4 times, thalassaemia 8, never side by side."
+  },
+  {
+   "q": "G6PD deficiency: how oxidant stress breaks red cells.",
+   "section": "anaemia",
+   "why": "Of the inherited haemolytic anaemias, only thalassaemia, sickle cell and spherocytosis are asked."
+  },
+  {
+   "q": "Autoimmune haemolytic anaemia: warm and cold types.",
+   "section": "anaemia",
+   "why": "The Coombs test came 3 times; the disease it detects, never by name."
+  },
+  {
+   "q": "Von Willebrand disease, and how it differs from haemophilia.",
+   "section": "haemostasis",
+   "why": "Haemophilia came 3 times (HAEM-A7, HAEM-D17); von Willebrand disease, never."
+  },
+  {
+   "q": "Bleeding screen: platelet count, bleeding time, PT and aPTT.",
+   "section": "haemostasis",
+   "why": "PT appears twice (HAEM-C1, HAEM-C2); aPTT and bleeding time, never."
+  },
+  {
+   "q": "Acute myeloid leukaemia: classification and the Auer rod.",
+   "section": "leukaemia",
+   "why": "Acute leukaemia came 5 times: the child's case (HAEM-A1) or FAB (HAEM-B14)."
+  },
+  {
+   "q": "Polycythaemia vera and the JAK2 mutation.",
+   "section": "leukaemia",
+   "why": "CML is the only myeloproliferative neoplasm asked (HAEM-D5, HAEM-C21)."
+  },
+  {
+   "q": "Non-Hodgkin lymphoma: how it is classified, with examples.",
+   "section": "lymph",
+   "why": "Hodgkin lymphoma came 6 times (HAEM-A2, HAEM-D11); non-Hodgkin, never."
+  }
+ ],
+ "top": {
+  "rule": "The 15 most-asked topics, ties broken by the most recent year. Each is shown by its broadest question.",
+  "flagship": {
+   "thal": [
+    "HAEM-A4",
+    [
+     "HAEM-C4",
+     "HAEM-B1"
+    ]
+   ],
+   "hodgkin": [
+    "HAEM-A2",
+    [
+     "HAEM-D11",
+     "HAEM-D7"
+    ]
+   ],
+   "itp": [
+    "HAEM-A8",
+    [
+     "HAEM-A14",
+     "HAEM-D3"
+    ]
+   ],
+   "acute": [
+    "HAEM-A1",
+    [
+     "HAEM-B14"
+    ]
+   ],
+   "tti": [
+    "HAEM-C5",
+    [
+     "HAEM-C3",
+     "HAEM-B11"
+    ]
+   ],
+   "myeloma": [
+    "HAEM-A10",
+    [
+     "HAEM-C12",
+     "HAEM-D28"
+    ]
+   ],
+   "megalo": [
+    "HAEM-A3",
+    [
+     "HAEM-B2",
+     "HAEM-C23"
+    ]
+   ],
+   "retic": [
+    "HAEM-C6",
+    [
+     "HAEM-B6",
+     "HAEM-D21"
+    ]
+   ],
+   "components": [
+    "HAEM-C7",
+    [
+     "HAEM-B5",
+     "HAEM-D19"
+    ]
+   ],
+   "ida": [
+    "HAEM-A5",
+    [
+     "HAEM-C17"
+    ]
+   ],
+   "grouping": [
+    "HAEM-D10",
+    [
+     "HAEM-C15",
+     "HAEM-D26"
+    ]
+   ],
+   "leukemoid": [
+    "HAEM-C8",
+    [
+     "HAEM-B9",
+     "HAEM-D15"
+    ]
+   ],
+   "cml": [
+    "HAEM-D5",
+    [
+     "HAEM-C21"
+    ]
+   ],
+   "haemophilia": [
+    "HAEM-A7",
+    [
+     "HAEM-D17"
+    ]
+   ],
+   "coombs": [
+    "HAEM-C18",
+    [
+     "HAEM-D14"
+    ]
+   ],
+   "dic": [
+    "HAEM-C24",
+    [
+     "HAEM-C2"
+    ]
+   ],
+   "sickle": [
+    "HAEM-D2",
+    [
+     "HAEM-C11"
+    ]
+   ],
+   "hs": [
+    "HAEM-B8",
+    []
+   ],
+   "pbs": [
+    "HAEM-B10",
+    []
+   ],
+   "reaction": [
+    "HAEM-D12",
+    []
+   ],
+   "haemolytic": [
+    "HAEM-A16",
+    [
+     "HAEM-C22"
+    ]
+   ]
+  },
+  "n": 15,
+  "next": 5
+ },
+ "group_a": {
+  "archetypes": [
+   {
+    "who": "The child whose marrow fails",
+    "ids": [
+     "HAEM-A1",
+     "HAEM-A9",
+     "HAEM-A12",
+     "HAEM-A17",
+     "HAEM-A19"
+    ],
+    "leads": "acute leukaemia; aplastic anaemia after chloramphenicol"
+   },
+   {
+    "who": "The pale child with a big spleen",
+    "ids": [
+     "HAEM-A4",
+     "HAEM-A6",
+     "HAEM-A13",
+     "HAEM-A16"
+    ],
+    "leads": "thalassaemia; work-up of a haemolytic anaemia"
+   },
+   {
+    "who": "The pale, weak adult",
+    "ids": [
+     "HAEM-A5",
+     "HAEM-A18",
+     "HAEM-A23",
+     "HAEM-A3",
+     "HAEM-A11"
+    ],
+    "leads": "iron deficiency; vitamin B12 deficiency"
+   },
+   {
+    "who": "The patient who bleeds",
+    "ids": [
+     "HAEM-A14",
+     "HAEM-A22",
+     "HAEM-A8",
+     "HAEM-A21",
+     "HAEM-A7",
+     "HAEM-A20"
+    ],
+    "leads": "ITP, acute in a child and chronic in an adult; haemophilia"
+   },
+   {
+    "who": "The older man with back pain",
+    "ids": [
+     "HAEM-A10",
+     "HAEM-A15"
+    ],
+    "leads": "multiple myeloma"
+   }
+  ],
+  "pattern": [
+   "What is it? (provisional diagnosis)",
+   "Prove it (blood picture, marrow, special tests)",
+   "Why does it happen? (pathogenesis, basic defect)",
+   "What next? (classify, prognosis, complications)"
+  ],
+  "marks_labels": {
+   "HAEM-A1": [
+    "diagnosis",
+    "classify",
+    "investigate",
+    "prognosis"
+   ],
+   "HAEM-A4": [
+    "",
+    "classify",
+    "confirm",
+    "explain the features"
+   ],
+   "HAEM-A3": [
+    "diagnosis",
+    "pathogenesis",
+    "confirm"
+   ],
+   "HAEM-A10": [
+    "diagnosis",
+    "confirm"
+   ]
+  },
+  "notes": [
+   "Where parts carry marks, naming the disease is worth 1 or 2 (5 in HAEM-A5), and the laboratory part is worth the most, except in HAEM-A4 and HAEM-A5.",
+   "HAEM-A2 is the only long question without a patient: an essay on Hodgkin lymphoma (2024 Paper 2).",
+   "Most cases come back in another paper, sometimes almost word for word (HAEM-A10 and HAEM-A15)."
+  ]
+ },
+ "insights": [
+  {
+   "h": "Haematology lives in Paper 1",
+   "t": "{p1_dated} of {n_dated} dated questions are Paper 1; only {p2_dated} came in Paper 2."
+  },
+  {
+   "h": "Three areas carry the block",
+   "t": "Anaemias ({sec_anaemia}), blood bank ({sec_transfusion}) and haemostasis ({sec_haemostasis}) make up {top3} of {n_total} questions."
+  },
+  {
+   "h": "A long case nearly every year",
+   "t": "Every year from 2010 to 2025 except 2012 brought a haematology long question. Only HAEM-A2, HAEM-A16 and HAEM-A19 have come once; every other long question came back in another paper."
+  },
+  {
+   "h": "Thalassaemia, year after year",
+   "t": "The most-asked topic came in every year from 2021 to 2025 (in 2024, through the supplementary paper)."
+  },
+  {
+   "h": "Blood bank, year after year",
+   "t": "A blood-bank question came in every year from 2018 to 2024."
+  },
+  {
+   "h": "Supplementary papers repeat the classics",
+   "t": "{supple_topic_repeat} of the {n_supple} undated supplementary questions are on topics that also came in dated papers, and {supple_entry_repeat} are near-copies of a dated question."
+  }
+ ]
+}

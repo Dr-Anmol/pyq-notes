@@ -1,0 +1,171 @@
+{
+ "subject": "pharmacology",
+ "blocks": [
+  {
+   "key": "general-ans",
+   "title": "General Pharmacology, Autonomic Nervous System and Respiratory System",
+   "chapters": [
+    "GEN",
+    "ANS",
+    "RS"
+   ],
+   "aliases": [
+    "block 1",
+    "part 1",
+    "general ans",
+    "general ans respiratory",
+    "gen ans rs"
+   ]
+  },
+  {
+   "key": "cvs-blood",
+   "title": "Cardiovascular System, Kidney and Blood",
+   "chapters": [
+    "CVS",
+    "KID",
+    "BLD"
+   ],
+   "aliases": [
+    "block 2",
+    "part 2",
+    "cvs blood",
+    "cvs kidney blood",
+    "cardio renal blood"
+   ]
+  },
+  {
+   "key": "neuro-autacoids",
+   "title": "Central and Peripheral Nervous System and Autacoids",
+   "chapters": [
+    "CNS",
+    "PNS",
+    "AUT"
+   ],
+   "aliases": [
+    "block 3",
+    "part 3",
+    "neuro",
+    "cns pns autacoids",
+    "cns block",
+    "neuro autacoids"
+   ]
+  },
+  {
+   "key": "hormones-git",
+   "title": "Hormones, Gastrointestinal System and Miscellaneous Drugs",
+   "chapters": [
+    "HOR",
+    "GIT",
+    "MISC"
+   ],
+   "aliases": [
+    "block 4",
+    "part 4",
+    "hormones git",
+    "hormones block",
+    "endocrine block"
+   ]
+  },
+  {
+   "key": "antimicrobials",
+   "title": "Antimicrobial and Anticancer Agents",
+   "chapters": [
+    "AMA"
+   ],
+   "aliases": [
+    "block 5",
+    "part 5",
+    "antimicrobial",
+    "chemotherapy",
+    "antibiotics",
+    "anticancer"
+   ]
+  }
+ ],
+ "chapters": {
+  "GEN": [
+   "general",
+   "general pharmacology",
+   "gen",
+   "pharmacokinetics",
+   "pharmacodynamics",
+   "general pharma"
+  ],
+  "ANS": [
+   "ans",
+   "autonomic",
+   "autonomic nervous system",
+   "cholinergic",
+   "adrenergic"
+  ],
+  "AUT": [
+   "autacoids",
+   "aut",
+   "nsaids",
+   "antihistamines"
+  ],
+  "RS": [
+   "rs",
+   "respiratory",
+   "respiratory system",
+   "asthma"
+  ],
+  "HOR": [
+   "hormones",
+   "hor",
+   "endocrine",
+   "diabetes",
+   "thyroid",
+   "corticosteroids"
+  ],
+  "PNS": [
+   "pns",
+   "peripheral nervous system",
+   "muscle relaxants",
+   "local anaesthetics"
+  ],
+  "CNS": [
+   "cns",
+   "central nervous system"
+  ],
+  "CVS": [
+   "cvs",
+   "cardiovascular",
+   "cardiovascular system",
+   "heart"
+  ],
+  "KID": [
+   "kidney",
+   "kid",
+   "diuretics",
+   "renal"
+  ],
+  "GIT": [
+   "git",
+   "gastrointestinal",
+   "gi",
+   "gut",
+   "peptic ulcer"
+  ],
+  "BLD": [
+   "blood",
+   "bld",
+   "haematology",
+   "hematology",
+   "anticoagulants",
+   "haematinics"
+  ],
+  "AMA": [
+   "antimicrobial",
+   "antimicrobials",
+   "ama",
+   "chemotherapy",
+   "anticancer"
+  ],
+  "MISC": [
+   "misc",
+   "miscellaneous",
+   "miscellaneous drugs"
+  ]
+ }
+}

@@ -1,0 +1,1340 @@
+{
+ "block": "hormones-git",
+ "title": "Hormones, Gastrointestinal System and Miscellaneous Drugs",
+ "chapters": [
+  "HOR",
+  "GIT",
+  "MISC"
+ ],
+ "meta": "PHARMACOLOGY PYQ · HORMONES, GUT AND MISCELLANEOUS",
+ "cover": {
+  "poster": "HORMONES<br>GUT<br>MISCELLANEOUS",
+  "kicker": "PHARMACOLOGY · PREVIOUS-YEAR QUESTIONS · 2010–2025 AND SUPPLEMENTARY PAPERS"
+ },
+ "layout": "chapters",
+ "recent_from": 2022,
+ "overdue_before": 2020,
+ "hot_from": 2024,
+ "early": [
+  2010,
+  2017
+ ],
+ "late": [
+  2018,
+  2025
+ ],
+ "sections": [
+  {
+   "key": "diabetes",
+   "n": 1,
+   "title": "Diabetes: insulin, oral drugs, diabetic emergencies",
+   "short": "Diabetes",
+   "colour": "sand",
+   "topics": [
+    {
+     "key": "oral",
+     "title": "Oral antidiabetic drugs: metformin, sulfonylureas, DPP-4, SGLT2",
+     "short": "Oral drugs",
+     "ids": [
+      "HOR-A1",
+      "HOR-A8",
+      "HOR-C9",
+      "HOR-C6",
+      "HOR-D9",
+      "HOR-B2",
+      "HOR-D2",
+      "HOR-A15"
+     ]
+    },
+    {
+     "key": "insulin",
+     "title": "Insulin preparations, action, resistance, hypoglycaemic coma",
+     "short": "Insulin",
+     "ids": [
+      "HOR-A6",
+      "HOR-A12",
+      "HOR-A14",
+      "HOR-D5"
+     ]
+    },
+    {
+     "key": "dka",
+     "title": "Diabetic ketoacidosis",
+     "short": "Ketoacidosis",
+     "ids": [
+      "HOR-A4",
+      "HOR-A11",
+      "HOR-B19",
+      "HOR-D3",
+      "HOR-A17"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "thyroid",
+   "n": 2,
+   "title": "Thyroid drugs",
+   "short": "Thyroid",
+   "colour": "apricot",
+   "topics": [
+    {
+     "key": "antithyroid",
+     "title": "Antithyroid drugs, iodine, thyroid storm and surgery",
+     "short": "Hyperthyroidism",
+     "ids": [
+      "HOR-A5",
+      "HOR-A16",
+      "HOR-C1",
+      "HOR-C4",
+      "HOR-C10",
+      "HOR-B8",
+      "HOR-D11",
+      "HOR-B13"
+     ]
+    },
+    {
+     "key": "hypo",
+     "title": "Thyroxine in myxoedema",
+     "short": "Hypothyroidism",
+     "ids": [
+      "HOR-A9",
+      "HOR-B21"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "steroids",
+   "n": 3,
+   "title": "Glucocorticoids and immunosuppression",
+   "short": "Corticosteroids",
+   "colour": "mint",
+   "topics": [
+    {
+     "key": "gluco",
+     "title": "Glucocorticoids: types, uses, anti-inflammatory and topical",
+     "short": "Glucocorticoids",
+     "ids": [
+      "HOR-A2",
+      "HOR-A13",
+      "HOR-B11",
+      "HOR-C5",
+      "HOR-D13",
+      "HOR-B23",
+      "HOR-A10"
+     ]
+    },
+    {
+     "key": "longterm",
+     "title": "Long-term steroids: harm and tapering",
+     "short": "Long-term steroids",
+     "ids": [
+      "HOR-B4",
+      "HOR-B6",
+      "HOR-B18",
+      "HOR-B14"
+     ]
+    },
+    {
+     "key": "immuno",
+     "title": "Immunosuppressants in organ transplant",
+     "short": "Transplant drugs",
+     "ids": [
+      "HOR-B22"
+     ]
+    },
+    {
+     "key": "anabolic",
+     "title": "Anabolic steroids",
+     "short": "Anabolic steroids",
+     "ids": [
+      "HOR-D8"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sex",
+   "n": 4,
+   "title": "Sex hormones, contraception and the uterus",
+   "short": "Sex hormones",
+   "colour": "sky",
+   "topics": [
+    {
+     "key": "ocp",
+     "title": "Oral and emergency contraceptives",
+     "short": "Contraceptives",
+     "ids": [
+      "HOR-A7",
+      "HOR-A3",
+      "HOR-B20",
+      "HOR-C8",
+      "HOR-D7",
+      "HOR-D12",
+      "HOR-D14"
+     ]
+    },
+    {
+     "key": "serm",
+     "title": "SERMs, tamoxifen, letrozole, clomiphene",
+     "short": "SERMs",
+     "ids": [
+      "HOR-D1",
+      "HOR-C7",
+      "HOR-D6",
+      "HOR-B1",
+      "HOR-B12"
+     ]
+    },
+    {
+     "key": "uterus",
+     "title": "Oxytocin, ergometrine, mifepristone, magnesium sulphate",
+     "short": "Oxytocics",
+     "ids": [
+      "HOR-B3",
+      "HOR-B16",
+      "HOR-C3",
+      "HOR-C11",
+      "HOR-B10",
+      "HOR-D10",
+      "HOR-B5",
+      "HOR-B9"
+     ]
+    },
+    {
+     "key": "pde5",
+     "title": "Sildenafil and nitrates",
+     "short": "Sildenafil",
+     "ids": [
+      "HOR-B17"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bone",
+   "n": 5,
+   "title": "Bone and calcium",
+   "short": "Bone",
+   "colour": "lilac",
+   "topics": [
+    {
+     "key": "bone",
+     "title": "Vitamin D, bisphosphonates, PTH, raloxifene",
+     "short": "Osteoporosis",
+     "ids": [
+      "HOR-B24",
+      "HOR-B15",
+      "HOR-D4",
+      "HOR-B7",
+      "HOR-C2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "emesis",
+   "n": 6,
+   "title": "Vomiting, motility and the bowel",
+   "short": "Vomiting, bowel",
+   "colour": "butter",
+   "topics": [
+    {
+     "key": "antiemetic",
+     "title": "Antiemetics: ondansetron and motion sickness",
+     "short": "Antiemetics",
+     "ids": [
+      "GIT-A1",
+      "GIT-B1",
+      "GIT-C1",
+      "GIT-D2",
+      "GIT-C13"
+     ]
+    },
+    {
+     "key": "prokinetic",
+     "title": "Prokinetics: domperidone, metoclopramide and others",
+     "short": "Prokinetics",
+     "ids": [
+      "GIT-C8",
+      "GIT-C11",
+      "GIT-D4",
+      "GIT-C5",
+      "GIT-C6",
+      "GIT-B2"
+     ]
+    },
+    {
+     "key": "bowel",
+     "title": "Lactulose, purgatives and ORS",
+     "short": "Bowel, ORS",
+     "ids": [
+      "GIT-C2",
+      "GIT-D3",
+      "GIT-C7",
+      "GIT-C9",
+      "GIT-C10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "acid",
+   "n": 7,
+   "title": "Peptic ulcer and acid",
+   "short": "Peptic ulcer",
+   "colour": "rose",
+   "topics": [
+    {
+     "key": "ppi",
+     "title": "Proton pump inhibitors, sucralfate and H. pylori",
+     "short": "Peptic ulcer",
+     "ids": [
+      "GIT-A2",
+      "GIT-C3",
+      "GIT-C4",
+      "GIT-C12",
+      "GIT-C14",
+      "GIT-D1",
+      "GIT-A3",
+      "GIT-A4"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "misc",
+   "n": 8,
+   "title": "Antidotes, antivenom, chelators, interferons",
+   "short": "Miscellaneous",
+   "colour": "grey",
+   "topics": [
+    {
+     "key": "antidote",
+     "title": "Antidotes and chelating agents; anti-snake venom",
+     "short": "Antidotes",
+     "ids": [
+      "MISC-B1",
+      "MISC-D2",
+      "MISC-D3",
+      "MISC-D4"
+     ]
+    },
+    {
+     "key": "immune",
+     "title": "Interferons and tetanus toxoid",
+     "short": "Interferons, toxoid",
+     "ids": [
+      "MISC-D1",
+      "MISC-D5"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "title": "Every topic, and the way through them",
+  "aside": "Study the areas in number order: hormones are areas 1–5, the gut 6–7, then the miscellaneous drugs. Blue arrows: where one area leads into another (key below).",
+  "rows": [
+   [
+    "diabetes",
+    "thyroid:2"
+   ],
+   [
+    "steroids",
+    "sex",
+    "bone"
+   ],
+   [
+    "emesis",
+    "acid",
+    "misc"
+   ]
+  ],
+  "node_cols": {
+   "diabetes": 2,
+   "thyroid": 2,
+   "misc": 1,
+   "steroids": 2,
+   "sex": 2,
+   "bone": 1,
+   "emesis": 2,
+   "acid": 1
+  },
+  "links": [
+   {
+    "from": "diabetes",
+    "to": "thyroid",
+    "a": "Insulin",
+    "b": "thyroxine",
+    "why": "both replace a hormone the body no longer makes",
+    "bend": 0.0
+   },
+   {
+    "from": "diabetes",
+    "to": "steroids",
+    "a": "Blood sugar",
+    "b": "long-term steroids",
+    "why": "steroids raise blood sugar and can unmask diabetes",
+    "bend": 0.0
+   },
+   {
+    "from": "steroids",
+    "to": "sex",
+    "a": "Steroid receptors",
+    "b": "mifepristone",
+    "why": "mifepristone blocks both glucocorticoid and progesterone receptors",
+    "bend": 0.0
+   },
+   {
+    "from": "sex",
+    "to": "bone",
+    "a": "Oestrogen",
+    "b": "osteoporosis",
+    "why": "raloxifene acts like oestrogen on bone",
+    "bend": 0.0
+   },
+   {
+    "from": "steroids",
+    "to": "emesis",
+    "a": "Dexamethasone",
+    "b": "chemotherapy vomiting",
+    "why": "dexamethasone is added to ondansetron for chemotherapy vomiting",
+    "bend": 0.0
+   },
+   {
+    "from": "emesis",
+    "to": "acid",
+    "a": "Prokinetics",
+    "b": "reflux and ulcer",
+    "why": "domperidone is used in reflux disease (GIT-C11)",
+    "bend": 0.0
+   }
+  ]
+ },
+ "families": [
+  {
+   "title": "Diabetes drugs, by mouth and by injection",
+   "colour": "sand",
+   "why": "Metformin first; newer drugs add benefits beyond sugar; insulin when tablets are not enough.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "HOR-A8"
+      ],
+      "label": "Oral drugs"
+     },
+     {
+      "ids": [
+       "HOR-C9"
+      ],
+      "label": "Metformin"
+     },
+     {
+      "ids": [
+       "HOR-D9"
+      ],
+      "label": "Glimepiride"
+     },
+     {
+      "ids": [
+       "HOR-C6"
+      ],
+      "label": "DPP-4 inhibitors"
+     },
+     {
+      "ids": [
+       "HOR-D2"
+      ],
+      "label": "SGLT2 inhibitors"
+     },
+     {
+      "ids": [
+       "HOR-B2"
+      ],
+      "label": "Beyond diabetes"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "HOR-A6"
+      ],
+      "label": "Insulin preparations"
+     },
+     {
+      "ids": [
+       "HOR-A14"
+      ],
+      "label": "How insulin acts"
+     },
+     {
+      "ids": [
+       "HOR-D5"
+      ],
+      "label": "Insulin resistance"
+     },
+     {
+      "ids": [
+       "HOR-A12"
+      ],
+      "label": "Hypoglycaemic coma"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Diabetic ketoacidosis",
+   "colour": "sand",
+   "why": "Fluids, an insulin infusion and potassium.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "HOR-A4"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "HOR-A11"
+      ],
+      "label": "Managing it"
+     },
+     {
+      "ids": [
+       "HOR-B19"
+      ],
+      "label": "Insulin infusion"
+     },
+     {
+      "ids": [
+       "HOR-D3"
+      ],
+      "label": "Pharmacotherapy"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "The overactive and underactive thyroid",
+   "colour": "apricot",
+   "why": "Block hormone synthesis, calm the heart, shrink the gland before surgery; replace with T4.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "HOR-A5"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "HOR-C1"
+      ],
+      "label": "Carbimazole"
+     },
+     {
+      "ids": [
+       "HOR-C4"
+      ],
+      "label": "Propylthiouracil"
+     },
+     {
+      "ids": [
+       "HOR-C10"
+      ],
+      "label": "Propranolol"
+     },
+     {
+      "ids": [
+       "HOR-D11"
+      ],
+      "label": "Radioactive iodine"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "HOR-A16"
+      ],
+      "label": "Before surgery"
+     },
+     {
+      "ids": [
+       "HOR-B8"
+      ],
+      "label": "Iodide first"
+     },
+     {
+      "ids": [
+       "HOR-A9"
+      ],
+      "label": "Myxoedema"
+     },
+     {
+      "ids": [
+       "HOR-B21"
+      ],
+      "label": "T4 over T3"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Glucocorticoids",
+   "colour": "mint",
+   "why": "Powerful anti-inflammatory drugs that must be stopped slowly.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "HOR-A2"
+      ],
+      "label": "Classify, uses"
+     },
+     {
+      "ids": [
+       "HOR-B11"
+      ],
+      "label": "Anti-inflammatory"
+     },
+     {
+      "ids": [
+       "HOR-A13"
+      ],
+      "label": "In asthma"
+     },
+     {
+      "ids": [
+       "HOR-D13"
+      ],
+      "label": "Topical"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "HOR-B4"
+      ],
+      "label": "Long-term harm"
+     },
+     {
+      "ids": [
+       "HOR-B6"
+      ],
+      "label": "Taper slowly"
+     },
+     {
+      "ids": [
+       "HOR-B22"
+      ],
+      "label": "Transplant immunosuppression"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Contraception and hormone modulators",
+   "colour": "sky",
+   "why": "How the pill works and fails, then drugs that block or mimic oestrogen.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "HOR-A7"
+      ],
+      "label": "Contraceptives"
+     },
+     {
+      "ids": [
+       "HOR-B20"
+      ],
+      "label": "Combined pill"
+     },
+     {
+      "ids": [
+       "HOR-A3"
+      ],
+      "label": "Failure with rifampicin"
+     },
+     {
+      "ids": [
+       "HOR-D7"
+      ],
+      "label": "Emergency pill"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "HOR-D1"
+      ],
+      "label": "SERMs"
+     },
+     {
+      "ids": [
+       "HOR-C7"
+      ],
+      "label": "Tamoxifen"
+     },
+     {
+      "ids": [
+       "HOR-B1"
+      ],
+      "label": "Letrozole"
+     },
+     {
+      "ids": [
+       "HOR-B12"
+      ],
+      "label": "Clomiphene"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Labour and delivery",
+   "colour": "sky",
+   "why": "Oxytocin starts labour; ergometrine stops bleeding after it.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "HOR-B3"
+      ],
+      "label": "Oxytocin, not ergometrine"
+     },
+     {
+      "ids": [
+       "HOR-C3"
+      ],
+      "label": "Induction"
+     },
+     {
+      "ids": [
+       "HOR-B16"
+      ],
+      "label": "Both on the labour ward"
+     },
+     {
+      "ids": [
+       "HOR-C11"
+      ],
+      "label": "Postpartum haemorrhage"
+     },
+     {
+      "ids": [
+       "HOR-B10"
+      ],
+      "label": "Mifepristone"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Bone",
+   "colour": "lilac",
+   "why": "Vitamin D builds it, bisphosphonates stop its loss, PTH builds new bone.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "HOR-B24"
+      ],
+      "label": "Vitamin D"
+     },
+     {
+      "ids": [
+       "HOR-B15"
+      ],
+      "label": "Alfacalcidol"
+     },
+     {
+      "ids": [
+       "HOR-D4"
+      ],
+      "label": "Bisphosphonates"
+     },
+     {
+      "ids": [
+       "HOR-B7"
+      ],
+      "label": "PTH"
+     },
+     {
+      "ids": [
+       "HOR-C2"
+      ],
+      "label": "Raloxifene"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Vomiting and the bowel",
+   "colour": "butter",
+   "why": "Block the vomiting signal, speed the stomach, or treat the bowel.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GIT-A1"
+      ],
+      "label": "Antiemetics"
+     },
+     {
+      "ids": [
+       "GIT-B1"
+      ],
+      "label": "Ondansetron in chemotherapy"
+     },
+     {
+      "ids": [
+       "GIT-C8"
+      ],
+      "label": "Domperidone"
+     },
+     {
+      "ids": [
+       "GIT-D4"
+      ],
+      "label": "Metoclopramide"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GIT-C2"
+      ],
+      "label": "Lactulose"
+     },
+     {
+      "ids": [
+       "GIT-C7"
+      ],
+      "label": "Bisacodyl"
+     },
+     {
+      "ids": [
+       "GIT-C10"
+      ],
+      "label": "ORS"
+     },
+     {
+      "ids": [
+       "GIT-C9"
+      ],
+      "label": "Glucose in ORS"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Peptic ulcer",
+   "colour": "rose",
+   "why": "Stop the acid, coat the ulcer, kill H. pylori.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GIT-A2"
+      ],
+      "label": "Drugs, H. pylori"
+     },
+     {
+      "ids": [
+       "GIT-D1"
+      ],
+      "label": "Omeprazole"
+     },
+     {
+      "ids": [
+       "GIT-C14"
+      ],
+      "label": "ZE syndrome"
+     },
+     {
+      "ids": [
+       "GIT-C3"
+      ],
+      "label": "Sucralfate"
+     },
+     {
+      "ids": [
+       "GIT-C12"
+      ],
+      "label": "Not with omeprazole"
+     }
+    ]
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "here": [
+    "HOR-A13"
+   ],
+   "there": [
+    "RS-A2",
+    "RS-A4"
+   ],
+   "note": "Inhaled steroids and asthma treatment, under RS"
+  },
+  {
+   "here": [
+    "HOR-D13"
+   ],
+   "there": [
+    "GEN-B4"
+   ],
+   "note": "Why topical steroids are preferred, from General"
+  },
+  {
+   "here": [
+    "HOR-A3"
+   ],
+   "there": [
+    "AMA-B18",
+    "GEN-D24"
+   ],
+   "note": "Rifampicin with the pill, and enzyme induction"
+  },
+  {
+   "here": [
+    "HOR-C10"
+   ],
+   "there": [
+    "ANS-A15",
+    "CVS-B4"
+   ],
+   "note": "Beta blockers, under ANS and CVS"
+  },
+  {
+   "here": [
+    "HOR-B17"
+   ],
+   "there": [
+    "CVS-A7",
+    "CVS-C4"
+   ],
+   "note": "Nitrates in angina, under CVS"
+  },
+  {
+   "here": [
+    "HOR-B2",
+    "HOR-D2"
+   ],
+   "there": [
+    "CVS-A4",
+    "CVS-A6"
+   ],
+   "note": "Drugs for heart failure, under CVS"
+  },
+  {
+   "here": [
+    "HOR-C7",
+    "HOR-D6",
+    "HOR-B1"
+   ],
+   "there": [
+    "AMA-C1",
+    "AMA-C13"
+   ],
+   "note": "Other anticancer drugs, under AMA"
+  },
+  {
+   "here": [
+    "GIT-C12",
+    "GIT-D1"
+   ],
+   "there": [
+    "BLD-B2"
+   ],
+   "note": "Omeprazole with clopidogrel, under Blood"
+  },
+  {
+   "here": [
+    "GIT-B1",
+    "GIT-A1"
+   ],
+   "there": [
+    "AMA-D28"
+   ],
+   "note": "Granisetron, filed under AMA"
+  },
+  {
+   "here": [
+    "GIT-C13"
+   ],
+   "there": [
+    "AUT-C4",
+    "ANS-B5"
+   ],
+   "note": "Promethazine and hyoscine for motion sickness"
+  },
+  {
+   "here": [
+    "GIT-A2"
+   ],
+   "there": [
+    "AUT-D6"
+   ],
+   "note": "Misoprostol, under Autacoids"
+  },
+  {
+   "here": [
+    "MISC-D3",
+    "MISC-D4"
+   ],
+   "there": [
+    "BLD-A4",
+    "BLD-B4"
+   ],
+   "note": "Iron chelators in thalassaemia, under Blood"
+  },
+  {
+   "here": [
+    "MISC-D1"
+   ],
+   "there": [
+    "AMA-D1"
+   ],
+   "note": "Antivirals, under AMA"
+  }
+ ],
+ "differences": [
+  {
+   "a": "Oxytocin",
+   "b": "ergometrine",
+   "ids": [
+    "HOR-B3",
+    "HOR-B16"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Thyroxine (T4)",
+   "b": "liothyronine (T3)",
+   "ids": [
+    "HOR-B21"
+   ],
+   "parts": {}
+  }
+ ],
+ "missing": [
+  {
+   "q": "GLP-1 agonists: liraglutide and semaglutide.",
+   "section": "diabetes",
+   "why": "Not asked in any chapter; PPAR activators appear only inside HOR-A1."
+  },
+  {
+   "q": "Thyroxine: dose, adverse effects and monitoring in hypothyroidism.",
+   "section": "thyroid",
+   "why": "Only myxoedema coma and T4 vs T3 are asked (HOR-A9, HOR-B21)."
+  },
+  {
+   "q": "Pituitary drugs: growth hormone, octreotide, bromocriptine, cabergoline.",
+   "section": "thyroid",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Vasopressin and desmopressin.",
+   "section": "thyroid",
+   "why": "Not asked; diabetes insipidus comes only with thiazides (CVS-B7)."
+  },
+  {
+   "q": "Androgens and antiandrogens: testosterone, finasteride.",
+   "section": "sex",
+   "why": "Not asked; only anabolic steroids are (HOR-D8)."
+  },
+  {
+   "q": "Hormone replacement therapy at menopause.",
+   "section": "sex",
+   "why": "Never asked itself; menopause comes only with raloxifene and letrozole (HOR-C2, HOR-B1)."
+  },
+  {
+   "q": "Tocolytics: drugs that delay preterm labour.",
+   "section": "sex",
+   "why": "Not asked as a group; magnesium sulphate (HOR-D10) is the closest."
+  },
+  {
+   "q": "Calcitonin and denosumab.",
+   "section": "bone",
+   "why": "Not asked; bisphosphonates, PTH and raloxifene are."
+  },
+  {
+   "q": "Antidiarrhoeals (loperamide) and drugs for inflammatory bowel disease.",
+   "section": "emesis",
+   "why": "Not asked in any chapter; only ORS is asked for diarrhoea."
+  },
+  {
+   "q": "H2 blockers and antacids.",
+   "section": "acid",
+   "why": "Not asked; proton pump inhibitors and sucralfate are."
+  }
+ ],
+ "top": {
+  "rule": "The 15 most-asked topics, ties broken by the most recent year. Each is shown by its broadest question.",
+  "flagship": {
+   "antithyroid": [
+    "HOR-A5",
+    [
+     "HOR-C1",
+     "HOR-B8"
+    ]
+   ],
+   "uterus": [
+    "HOR-B3",
+    [
+     "HOR-B16",
+     "HOR-C11"
+    ]
+   ],
+   "bowel": [
+    "GIT-C2",
+    [
+     "GIT-C10",
+     "GIT-C7"
+    ]
+   ],
+   "ocp": [
+    "HOR-A7",
+    [
+     "HOR-A3",
+     "HOR-D7"
+    ]
+   ],
+   "oral": [
+    "HOR-A8",
+    [
+     "HOR-A1",
+     "HOR-B2"
+    ]
+   ],
+   "bone": [
+    "HOR-B7",
+    [
+     "HOR-D4",
+     "HOR-B24"
+    ]
+   ],
+   "ppi": [
+    "GIT-A2",
+    [
+     "GIT-D1",
+     "GIT-C3"
+    ]
+   ],
+   "antiemetic": [
+    "GIT-A1",
+    [
+     "GIT-B1",
+     "GIT-C13"
+    ]
+   ],
+   "gluco": [
+    "HOR-A2",
+    [
+     "HOR-A13",
+     "HOR-B11"
+    ]
+   ],
+   "serm": [
+    "HOR-D1",
+    [
+     "HOR-C7",
+     "HOR-B1"
+    ]
+   ],
+   "longterm": [
+    "HOR-B4",
+    [
+     "HOR-B6"
+    ]
+   ],
+   "prokinetic": [
+    "GIT-C8",
+    [
+     "GIT-D4",
+     "GIT-B2"
+    ]
+   ],
+   "dka": [
+    "HOR-A4",
+    [
+     "HOR-A11",
+     "HOR-D3"
+    ]
+   ],
+   "insulin": [
+    "HOR-A6",
+    [
+     "HOR-A12",
+     "HOR-D5"
+    ]
+   ],
+   "antidote": [
+    "MISC-B1",
+    [
+     "MISC-D2",
+     "MISC-D3"
+    ]
+   ],
+   "immune": [
+    "MISC-D1",
+    [
+     "MISC-D5"
+    ]
+   ],
+   "hypo": [
+    "HOR-A9",
+    [
+     "HOR-B21"
+    ]
+   ],
+   "anabolic": [
+    "HOR-D8",
+    []
+   ],
+   "immuno": [
+    "HOR-B22",
+    []
+   ],
+   "pde5": [
+    "HOR-B17",
+    []
+   ]
+  },
+  "n": 15,
+  "next": 5
+ },
+ "group_a": {
+  "archetypes": [
+   {
+    "who": "Thirsty, or in a diabetic coma",
+    "ids": [
+     "HOR-A1",
+     "HOR-A4",
+     "HOR-A11",
+     "HOR-A12"
+    ],
+    "leads": "antidiabetic drugs, insulin, ketoacidosis"
+   },
+   {
+    "who": "Diabetes drugs to describe",
+    "ids": [
+     "HOR-A6",
+     "HOR-A8",
+     "HOR-A14"
+    ],
+    "leads": "insulins, metformin, oral drugs"
+   },
+   {
+    "who": "Racing heart and bulging eyes",
+    "ids": [
+     "HOR-A5",
+     "HOR-A9",
+     "HOR-A16"
+    ],
+    "leads": "antithyroid drugs, thyroid storm, surgery"
+   },
+   {
+    "who": "On the pill, or on steroids",
+    "ids": [
+     "HOR-A3",
+     "HOR-A7",
+     "HOR-A2",
+     "HOR-A13"
+    ],
+    "leads": "contraceptive failure, glucocorticoids"
+   },
+   {
+    "who": "Ulcer pain or vomiting",
+    "ids": [
+     "GIT-A2",
+     "GIT-A1"
+    ],
+    "leads": "proton pump inhibitors, H. pylori, antiemetics"
+   }
+  ],
+  "pattern": [
+   "Name the condition or the drug group",
+   "Classify or list the drugs",
+   "Give the mechanism of the key drug",
+   "Give its adverse effects",
+   "Manage the emergency"
+  ],
+  "marks_labels": {
+   "HOR-A3": [
+    "why it failed",
+    "how the pill works",
+    "complications",
+    "other benefits"
+   ],
+   "HOR-A4": [
+    "diagnosis",
+    "management",
+    "how insulin acts",
+    "acute insulin resistance",
+    "new insulin devices"
+   ],
+   "HOR-A5": [
+    "drugs",
+    "side effects",
+    "thyroid storm"
+   ]
+  },
+  "notes": [
+   "Diabetes is in the long questions in most years, as a case or as 'list the drugs'.",
+   "GIT has only two long questions to prepare, both from 2024–2025."
+  ]
+ },
+ "insights": [
+  {
+   "h": "A Paper 2 block",
+   "t": "{p2_dated} appearances were in Paper 2 and {p1_dated} in Paper 1; the rest are supplementary papers that print no paper number."
+  },
+  {
+   "h": "Sex hormones lead",
+   "t": "Contraceptives, SERMs and drugs for labour came {sec_sex} times, more than any other area."
+  },
+  {
+   "h": "Diabetes holds on",
+   "t": "Diabetes came {recent_diabetes} times since 2022, as often as sex hormones and more than any other area."
+  },
+  {
+   "h": "Vomiting and the bowel have faded",
+   "t": "They came {early_emesis} times up to 2017 but only {late_emesis} in 2018–2025."
+  },
+  {
+   "h": "Thyroid has faded",
+   "t": "Thyroid drugs came {early_thyroid} times up to 2017 and {late_thyroid} in 2018–2025, only {recent_thyroid} since 2022, though antithyroid drugs are still the most-asked topic overall."
+  },
+  {
+   "h": "Steroids are asked less",
+   "t": "Glucocorticoids came {early_steroids} times up to 2017 and {late_steroids} in 2018–2025."
+  }
+ ]
+}

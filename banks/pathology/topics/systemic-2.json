@@ -1,0 +1,1282 @@
+{
+ "block": "systemic-2",
+ "title": "Systemic Pathology II",
+ "chapters": [
+  "ENDO",
+  "BR",
+  "CNS",
+  "SKIN",
+  "CYTO",
+  "BONE",
+  "FGT",
+  "MGT"
+ ],
+ "meta": "PATHOLOGY PYQ · SYSTEMIC PATHOLOGY II",
+ "cover": {
+  "poster": "SYSTEMIC<br>PATHOLOGY II",
+  "kicker": "PATHOLOGY · ENDOCRINE · BREAST · CNS · SKIN · CYTOLOGY · BONE · GENITAL TRACTS · 2010–2025 AND SUPPLEMENTARY PAPERS"
+ },
+ "layout": "chapters",
+ "recent_from": 2022,
+ "overdue_before": 2020,
+ "hot_from": 2024,
+ "early": [
+  2010,
+  2017
+ ],
+ "late": [
+  2018,
+  2025
+ ],
+ "sections": [
+  {
+   "key": "endo",
+   "n": 1,
+   "title": "Endocrine: diabetes, thyroid, parathyroid",
+   "short": "Endocrine",
+   "colour": "sand",
+   "topics": [
+    {
+     "key": "diabetes",
+     "title": "Diabetes mellitus: classification, laboratory diagnosis, HbA1c, ketoacidosis, complications",
+     "short": "Diabetes",
+     "ids": [
+      "ENDO-A1",
+      "ENDO-B1",
+      "ENDO-C2",
+      "ENDO-C4",
+      "ENDO-C7",
+      "ENDO-D5",
+      "ENDO-C3",
+      "ENDO-C5",
+      "ENDO-C6",
+      "ENDO-C8",
+      "ENDO-D8"
+     ]
+    },
+    {
+     "key": "thyroid",
+     "title": "Thyroid swellings: colloid goitre, Hashimoto's, Graves', autoimmunity",
+     "short": "Thyroid",
+     "ids": [
+      "ENDO-B2",
+      "ENDO-C1",
+      "ENDO-D1",
+      "ENDO-D2",
+      "ENDO-D9",
+      "ENDO-D3",
+      "ENDO-D6",
+      "ENDO-D7"
+     ]
+    },
+    {
+     "key": "parathyroid",
+     "title": "Hyperparathyroidism",
+     "short": "Parathyroid",
+     "ids": [
+      "ENDO-D4"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "breast",
+   "n": 2,
+   "title": "Breast",
+   "short": "Breast",
+   "colour": "apricot",
+   "topics": [
+    {
+     "key": "brca",
+     "title": "Carcinoma of the breast: the case, FNAC, prognostic factors",
+     "short": "Breast cancer",
+     "ids": [
+      "BR-A1",
+      "BR-C1",
+      "BR-C2",
+      "BR-A2",
+      "BR-A3",
+      "BR-C4"
+     ]
+    },
+    {
+     "key": "brbenign",
+     "title": "Fibroadenoma and phyllodes tumour",
+     "short": "Fibroadenoma, phyllodes",
+     "ids": [
+      "BR-C3",
+      "BR-D1",
+      "BR-D2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cns",
+   "n": 3,
+   "title": "Central nervous system",
+   "short": "CNS",
+   "colour": "mint",
+   "topics": [
+    {
+     "key": "mening",
+     "title": "Meningitis: CSF findings, pyogenic vs tuberculous vs viral",
+     "short": "Meningitis",
+     "ids": [
+      "CNS-D1",
+      "CNS-B1",
+      "CNS-C1",
+      "CNS-C2",
+      "CNS-C3",
+      "CNS-D2",
+      "CNS-D3",
+      "CNS-D4"
+     ]
+    },
+    {
+     "key": "meningioma",
+     "title": "Meningioma",
+     "short": "Meningioma",
+     "ids": [
+      "CNS-D5"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "skin",
+   "n": 4,
+   "title": "Skin",
+   "short": "Skin",
+   "colour": "sky",
+   "topics": [
+    {
+     "key": "bcc",
+     "title": "Basal cell carcinoma",
+     "short": "Basal cell carcinoma",
+     "ids": [
+      "SKIN-D1",
+      "SKIN-D2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyto",
+   "n": 5,
+   "title": "Diagnostic cytology",
+   "short": "Cytology",
+   "colour": "lilac",
+   "topics": [
+    {
+     "key": "fnac",
+     "title": "FNAC of thyroid, FNAC vs histology, exfoliative cytology",
+     "short": "FNAC, cytology",
+     "ids": [
+      "CYTO-B1",
+      "CYTO-B2",
+      "CYTO-B4",
+      "CYTO-B6",
+      "CYTO-B3",
+      "CYTO-B5"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bone",
+   "n": 6,
+   "title": "Bone",
+   "short": "Bone",
+   "colour": "butter",
+   "topics": [
+    {
+     "key": "osteomyelitis",
+     "title": "Osteomyelitis: sequestrum and involucrum",
+     "short": "Osteomyelitis",
+     "ids": [
+      "BONE-A2",
+      "BONE-B1",
+      "BONE-C3",
+      "BONE-D5",
+      "BONE-B2",
+      "BONE-B5",
+      "BONE-B7",
+      "BONE-C5",
+      "BONE-C7",
+      "BONE-C8"
+     ]
+    },
+    {
+     "key": "bonetum",
+     "title": "Bone tumours: classification, radiology, osteosarcoma, Ewing sarcoma",
+     "short": "Bone tumours",
+     "ids": [
+      "BONE-C4",
+      "BONE-C1",
+      "BONE-B4",
+      "BONE-A3",
+      "BONE-C2",
+      "BONE-D1",
+      "BONE-A1",
+      "BONE-B3",
+      "BONE-D4",
+      "BONE-C6"
+     ]
+    },
+    {
+     "key": "giantcell",
+     "title": "Giant cell tumour and other giant cell lesions",
+     "short": "Giant cell lesions",
+     "ids": [
+      "BONE-D2",
+      "BONE-B6",
+      "BONE-B8",
+      "BONE-D3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fgt",
+   "n": 7,
+   "title": "Female genital tract",
+   "short": "Female genital",
+   "colour": "rose",
+   "topics": [
+    {
+     "key": "cervix",
+     "title": "Carcinoma cervix: HPV, CIN, Pap smear screening",
+     "short": "Cervix",
+     "ids": [
+      "FGT-A1",
+      "FGT-B1",
+      "FGT-B3",
+      "FGT-B5",
+      "FGT-C1",
+      "FGT-C7",
+      "FGT-D3",
+      "FGT-B2",
+      "FGT-B4",
+      "FGT-C3",
+      "FGT-C9",
+      "FGT-C10"
+     ]
+    },
+    {
+     "key": "ovary",
+     "title": "Ovarian tumours: teratoma, dermoid, germ cell, serous, mucinous",
+     "short": "Ovary",
+     "ids": [
+      "FGT-C2",
+      "FGT-C5",
+      "FGT-C6",
+      "FGT-C8",
+      "FGT-C11",
+      "FGT-D1",
+      "FGT-D2"
+     ]
+    },
+    {
+     "key": "uterus",
+     "title": "Leiomyoma and endometrial hyperplasia",
+     "short": "Uterus",
+     "ids": [
+      "FGT-C4",
+      "FGT-B6"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mgt",
+   "n": 8,
+   "title": "Male genital tract",
+   "short": "Male genital",
+   "colour": "grey",
+   "topics": [
+    {
+     "key": "prostate",
+     "title": "Benign prostatic hyperplasia and PSA",
+     "short": "Prostate",
+     "ids": [
+      "MGT-D1",
+      "MGT-B1",
+      "MGT-B2",
+      "MGT-D9",
+      "MGT-D2",
+      "MGT-D3",
+      "MGT-D6",
+      "MGT-D7"
+     ]
+    },
+    {
+     "key": "testis",
+     "title": "Seminoma of the testis",
+     "short": "Testis",
+     "ids": [
+      "MGT-D4",
+      "MGT-B3",
+      "MGT-D5",
+      "MGT-D8"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "title": "Every topic, and the way through them",
+  "aside": "Each block is a chapter, numbered in the order of the questions. Blue arrows: where one chapter leads into another (key below).",
+  "rows": [
+   [
+    "endo",
+    "breast",
+    "cns+skin"
+   ],
+   [
+    "bone",
+    "cyto",
+    "fgt+mgt"
+   ]
+  ],
+  "node_cols": {
+   "endo": 1,
+   "breast": 1,
+   "cns": 1,
+   "skin": 1,
+   "bone": 1,
+   "cyto": 1,
+   "fgt": 1,
+   "mgt": 1
+  },
+  "links": [
+   {
+    "from": "endo",
+    "to": "bone",
+    "a": "Hyperparathyroidism",
+    "b": "giant cell lesions",
+    "why": "the brown tumour of hyperparathyroidism is a giant cell lesion of bone",
+    "bend": 0.0
+   },
+   {
+    "from": "cyto",
+    "to": "breast",
+    "a": "FNAC",
+    "b": "breast lump",
+    "why": "FNAC is the first test on a breast lump (BR-C1)",
+    "bend": 0.0
+   },
+   {
+    "from": "cyto",
+    "to": "fgt",
+    "a": "Exfoliative cytology",
+    "b": "Pap smear",
+    "why": "cervical screening is exfoliative cytology",
+    "bend": 0.0
+   },
+   {
+    "from": "skin",
+    "to": "fgt",
+    "a": "Skin",
+    "b": "dermoid cyst",
+    "why": "a dermoid cyst of the ovary is lined by skin with hair",
+    "bend": 0.0
+   },
+   {
+    "from": "fgt",
+    "to": "mgt",
+    "a": "Dysgerminoma",
+    "b": "seminoma",
+    "why": "the same germ cell tumour in the ovary and the testis",
+    "bend": 0.0
+   }
+  ]
+ },
+ "families": [
+  {
+   "title": "Diabetes mellitus",
+   "colour": "sand",
+   "why": "Classify it, prove it in the laboratory, then the emergency and the long-term damage.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "ENDO-C7"
+      ],
+      "label": "Classification"
+     },
+     {
+      "ids": [
+       "ENDO-C4"
+      ],
+      "label": "Lab diagnosis"
+     },
+     {
+      "ids": [
+       "ENDO-D5"
+      ],
+      "label": "HbA1c"
+     },
+     {
+      "ids": [
+       "ENDO-A1"
+      ],
+      "label": "Ketoacidosis case"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "ENDO-B1"
+      ],
+      "label": "Long-term complications"
+     },
+     {
+      "ids": [
+       "ENDO-C2"
+      ],
+      "label": "Asked again"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "The thyroid swelling",
+   "colour": "sand",
+   "why": "Not every swelling is a goitre; two are autoimmune.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "ENDO-B2"
+      ],
+      "label": "Not always goitre"
+     },
+     {
+      "ids": [
+       "ENDO-D9"
+      ],
+      "label": "Colloid goitre"
+     },
+     {
+      "ids": [
+       "ENDO-C1"
+      ],
+      "label": "Immune thyroid disease"
+     },
+     {
+      "ids": [
+       "ENDO-D1"
+      ],
+      "label": "Hashimoto's"
+     },
+     {
+      "ids": [
+       "ENDO-D2"
+      ],
+      "label": "Graves'"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "The breast lump",
+   "colour": "apricot",
+   "why": "The hard lump in an older woman, then the benign lumps that can mislead.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BR-A1"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "BR-C1"
+      ],
+      "label": "FNAC"
+     },
+     {
+      "ids": [
+       "BR-C2"
+      ],
+      "label": "Prognostic factors"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "BR-D2"
+      ],
+      "label": "Fibroadenoma"
+     },
+     {
+      "ids": [
+       "BR-D1"
+      ],
+      "label": "Phyllodes tumour"
+     },
+     {
+      "ids": [
+       "BR-C3"
+      ],
+      "label": "Not always benign"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Meningitis and the CSF",
+   "colour": "mint",
+   "why": "Read the CSF to tell pyogenic, tuberculous and viral apart.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CNS-D1"
+      ],
+      "label": "CSF in pyogenic"
+     },
+     {
+      "ids": [
+       "CNS-B1"
+      ],
+      "label": "vs tuberculous"
+     },
+     {
+      "ids": [
+       "CNS-C1"
+      ],
+      "label": "vs viral"
+     },
+     {
+      "ids": [
+       "CNS-C2"
+      ],
+      "label": "Diagnosis, complications"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Osteomyelitis",
+   "colour": "butter",
+   "why": "Infection kills bone (sequestrum); new bone walls it in (involucrum).",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BONE-A2"
+      ],
+      "label": "Site in children"
+     },
+     {
+      "ids": [
+       "BONE-B1"
+      ],
+      "label": "Pathogenesis"
+     },
+     {
+      "ids": [
+       "BONE-C3"
+      ],
+      "label": "Sequestrum"
+     },
+     {
+      "ids": [
+       "BONE-D5"
+      ],
+      "label": "Involucrum"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Bone tumours",
+   "colour": "butter",
+   "why": "Classify by site and X-ray, then the classic tumours of the teenager and the giant cell lesions.",
+   "joins": [
+    "then",
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BONE-C4"
+      ],
+      "label": "Classification"
+     },
+     {
+      "ids": [
+       "BONE-C1"
+      ],
+      "label": "Radiology"
+     },
+     {
+      "ids": [
+       "BONE-B4"
+      ],
+      "label": "End of long bone"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "BONE-A3"
+      ],
+      "label": "Sunburst case"
+     },
+     {
+      "ids": [
+       "BONE-C2"
+      ],
+      "label": "Malignant osteoid"
+     },
+     {
+      "ids": [
+       "BONE-D1"
+      ],
+      "label": "Osteosarcoma"
+     },
+     {
+      "ids": [
+       "BONE-A1"
+      ],
+      "label": "Onion-skin case"
+     },
+     {
+      "ids": [
+       "BONE-B3"
+      ],
+      "label": "Ewing and PNET"
+     },
+     {
+      "ids": [
+       "BONE-D4"
+      ],
+      "label": "Ewing sarcoma"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "BONE-D2"
+      ],
+      "label": "Giant cell tumour"
+     },
+     {
+      "ids": [
+       "BONE-B6"
+      ],
+      "label": "Its microscopy"
+     },
+     {
+      "ids": [
+       "BONE-B8"
+      ],
+      "label": "Other giant cell lesions"
+     },
+     {
+      "ids": [
+       "BONE-D3"
+      ],
+      "label": "Osteoclastic lesions"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Carcinoma cervix",
+   "colour": "rose",
+   "why": "HPV, then dysplasia (CIN), then cancer; screening catches it early.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "FGT-C1"
+      ],
+      "label": "HPV"
+     },
+     {
+      "ids": [
+       "FGT-C7"
+      ],
+      "label": "CIN"
+     },
+     {
+      "ids": [
+       "FGT-B5"
+      ],
+      "label": "Pathogenesis, spread"
+     },
+     {
+      "ids": [
+       "FGT-A1"
+      ],
+      "label": "Risk factors, screening"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "FGT-B1"
+      ],
+      "label": "Screening prevents it"
+     },
+     {
+      "ids": [
+       "CYTO-B4"
+      ],
+      "label": "Exfoliative cytology"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Germ cell tumours",
+   "colour": "rose",
+   "why": "The same tumours in the ovary and the testis.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "FGT-C8"
+      ],
+      "label": "Ovarian germ cell"
+     },
+     {
+      "ids": [
+       "FGT-D1"
+      ],
+      "label": "Dermoid cyst"
+     },
+     {
+      "ids": [
+       "FGT-C5"
+      ],
+      "label": "Teratoma"
+     },
+     {
+      "ids": [
+       "FGT-C2"
+      ],
+      "label": "Dysgerminoma"
+     },
+     {
+      "ids": [
+       "MGT-B3"
+      ],
+      "label": "Seminoma, dysgerminoma"
+     },
+     {
+      "ids": [
+       "MGT-D4"
+      ],
+      "label": "Seminoma"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "The prostate",
+   "colour": "grey",
+   "why": "Hormone-driven growth that blocks the urine; PSA to follow it.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "MGT-B2"
+      ],
+      "label": "DHT"
+     },
+     {
+      "ids": [
+       "MGT-D1"
+      ],
+      "label": "Nodular hyperplasia"
+     },
+     {
+      "ids": [
+       "MGT-B1"
+      ],
+      "label": "Urinary obstruction"
+     },
+     {
+      "ids": [
+       "MGT-D9"
+      ],
+      "label": "PSA"
+     }
+    ]
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "here": [
+    "ENDO-C1",
+    "ENDO-D1"
+   ],
+   "there": [
+    "GP-A5",
+    "GP-B42"
+   ],
+   "note": "Hypersensitivity, under General Pathology"
+  },
+  {
+   "here": [
+    "ENDO-C4"
+   ],
+   "there": [
+    "LIV-B11"
+   ],
+   "note": "Glucose tolerance test, filed under Liver"
+  },
+  {
+   "here": [
+    "ENDO-B1",
+    "ENDO-C2"
+   ],
+   "there": [
+    "KID-C8"
+   ],
+   "note": "Diabetic nephropathy, under Kidney"
+  },
+  {
+   "here": [
+    "ENDO-D4"
+   ],
+   "there": [
+    "GP-B12"
+   ],
+   "note": "Metastatic calcification, under General Pathology"
+  },
+  {
+   "here": [
+    "BR-C2"
+   ],
+   "there": [
+    "GP-B6",
+    "GP-B29"
+   ],
+   "note": "How cancers spread, under General Pathology"
+  },
+  {
+   "here": [
+    "CYTO-B2",
+    "CYTO-B4"
+   ],
+   "there": [
+    "GP-C4",
+    "GP-D24",
+    "GP-C6"
+   ],
+   "note": "FNAC and malignant cells, under General Pathology"
+  },
+  {
+   "here": [
+    "CYTO-B1"
+   ],
+   "there": [
+    "HAEM-D30"
+   ],
+   "note": "FNAC of lymph nodes, under Haematology"
+  },
+  {
+   "here": [
+    "CNS-B1"
+   ],
+   "there": [
+    "RS-B1",
+    "GP-B3"
+   ],
+   "note": "Tuberculosis, under Lung and General Pathology"
+  },
+  {
+   "here": [
+    "FGT-C1"
+   ],
+   "there": [
+    "GP-C13"
+   ],
+   "note": "HPV as an oncogenic virus, under General Pathology"
+  },
+  {
+   "here": [
+    "FGT-B3",
+    "FGT-C7"
+   ],
+   "there": [
+    "GP-C35"
+   ],
+   "note": "Metaplasia vs dysplasia, under General Pathology"
+  },
+  {
+   "here": [
+    "FGT-D1",
+    "FGT-C5"
+   ],
+   "there": [
+    "GP-B23",
+    "GP-D61"
+   ],
+   "note": "Teratoma, under General Pathology"
+  },
+  {
+   "here": [
+    "MGT-D1",
+    "MGT-B2"
+   ],
+   "there": [
+    "GP-B17",
+    "GP-D32"
+   ],
+   "note": "Hyperplasia vs hypertrophy, under General Pathology"
+  },
+  {
+   "here": [
+    "MGT-D9"
+   ],
+   "there": [
+    "GIT-D13"
+   ],
+   "note": "PSA, asked again under GIT"
+  },
+  {
+   "here": [
+    "BONE-C2",
+    "BONE-C4"
+   ],
+   "there": [
+    "GP-C24"
+   ],
+   "note": "Carcinoma vs sarcoma, under General Pathology"
+  }
+ ],
+ "differences": [
+  {
+   "a": "Pyogenic meningitis",
+   "b": "tuberculous meningitis",
+   "ids": [
+    "CNS-B1",
+    "CNS-D3"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Pyogenic meningitis",
+   "b": "viral meningitis",
+   "ids": [
+    "CNS-C1"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Seminoma",
+   "b": "dysgerminoma",
+   "ids": [
+    "MGT-B3",
+    "FGT-C2"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Giant cell tumour",
+   "b": "other giant cell lesions",
+   "ids": [
+    "BONE-B8"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "FNAC",
+   "b": "histology",
+   "ids": [
+    "CYTO-B2",
+    "CYTO-B3",
+    "CYTO-B5"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Colloid goitre",
+   "b": "other thyroid swellings",
+   "ids": [
+    "ENDO-B2"
+   ],
+   "parts": {}
+  }
+ ],
+ "missing": [
+  {
+   "q": "Carcinoma of the thyroid: papillary, follicular, medullary.",
+   "section": "endo",
+   "why": "No thyroid tumour is asked; only goitre and thyroiditis are."
+  },
+  {
+   "q": "Adrenal disease: Cushing syndrome and phaeochromocytoma.",
+   "section": "endo",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Fibrocystic change and other benign breast disease.",
+   "section": "breast",
+   "why": "Not asked; only fibroadenoma and phyllodes tumour are (BR-D2, BR-C3)."
+  },
+  {
+   "q": "Brain tumours: astrocytoma and glioblastoma.",
+   "section": "cns",
+   "why": "Not asked; meningioma is the only brain tumour asked (CNS-D5)."
+  },
+  {
+   "q": "Stroke: cerebral infarction and haemorrhage.",
+   "section": "cns",
+   "why": "Not asked; infarcts come only as infarction in general (GP-B8) and myocardial infarction (CVS-C2)."
+  },
+  {
+   "q": "Malignant melanoma and squamous cell carcinoma of the skin.",
+   "section": "skin",
+   "why": "Not asked; basal cell carcinoma is the only skin question (SKIN-D1)."
+  },
+  {
+   "q": "Arthritis: rheumatoid, gout and osteoarthritis.",
+   "section": "bone",
+   "why": "No joint disease is asked, apart from bleeding into the joint in haemophilia (HAEM-A7, HAEM-A20)."
+  },
+  {
+   "q": "Hydatidiform mole and choriocarcinoma.",
+   "section": "fgt",
+   "why": "Only named beside hydatid cyst, in a question filed under Liver (LIV-B14)."
+  },
+  {
+   "q": "Endometriosis and endometrial carcinoma.",
+   "section": "fgt",
+   "why": "Not asked; endometrial hyperplasia is the only endometrium question (FGT-B6)."
+  },
+  {
+   "q": "Carcinoma of the prostate.",
+   "section": "mgt",
+   "why": "Not asked; benign hyperplasia and PSA are."
+  }
+ ],
+ "top": {
+  "rule": "The 12 most-asked topics, ties broken by the most recent year. Each is shown by its broadest question.",
+  "flagship": {
+   "bonetum": [
+    "BONE-C4",
+    [
+     "BONE-A3",
+     "BONE-A1"
+    ]
+   ],
+   "cervix": [
+    "FGT-A1",
+    [
+     "FGT-C1",
+     "FGT-C7"
+    ]
+   ],
+   "diabetes": [
+    "ENDO-B1",
+    [
+     "ENDO-C4",
+     "ENDO-A1"
+    ]
+   ],
+   "osteomyelitis": [
+    "BONE-B1",
+    [
+     "BONE-A2",
+     "BONE-C3"
+    ]
+   ],
+   "prostate": [
+    "MGT-D1",
+    [
+     "MGT-B2",
+     "MGT-B1"
+    ]
+   ],
+   "mening": [
+    "CNS-B1",
+    [
+     "CNS-D1",
+     "CNS-C1"
+    ]
+   ],
+   "thyroid": [
+    "ENDO-B2",
+    [
+     "ENDO-C1",
+     "ENDO-D1"
+    ]
+   ],
+   "ovary": [
+    "FGT-C8",
+    [
+     "FGT-D1",
+     "FGT-C2"
+    ]
+   ],
+   "fnac": [
+    "CYTO-B2",
+    [
+     "CYTO-B1",
+     "CYTO-B4"
+    ]
+   ],
+   "brca": [
+    "BR-A1",
+    [
+     "BR-C2",
+     "BR-C1"
+    ]
+   ],
+   "testis": [
+    "MGT-D4",
+    [
+     "MGT-B3"
+    ]
+   ],
+   "brbenign": [
+    "BR-C3",
+    [
+     "BR-D2",
+     "BR-D1"
+    ]
+   ],
+   "giantcell": [
+    "BONE-B8",
+    [
+     "BONE-D2",
+     "BONE-D3"
+    ]
+   ],
+   "bcc": [
+    "SKIN-D1",
+    []
+   ],
+   "uterus": [
+    "FGT-C4",
+    [
+     "FGT-B6"
+    ]
+   ],
+   "parathyroid": [
+    "ENDO-D4",
+    []
+   ],
+   "meningioma": [
+    "CNS-D5",
+    []
+   ]
+  },
+  "n": 12,
+  "next": 5
+ },
+ "group_a": {
+  "archetypes": [
+   {
+    "who": "The thirsty diabetic with fruity breath",
+    "ids": [
+     "ENDO-A1"
+    ],
+    "leads": "diabetic ketoacidosis, laboratory diagnosis"
+   },
+   {
+    "who": "The hard breast lump",
+    "ids": [
+     "BR-A1"
+    ],
+    "leads": "breast carcinoma, prognostic factors"
+   },
+   {
+    "who": "The teenager with a bone swelling",
+    "ids": [
+     "BONE-A1",
+     "BONE-A3"
+    ],
+    "leads": "Ewing sarcoma, osteosarcoma"
+   },
+   {
+    "who": "The child with bone infection",
+    "ids": [
+     "BONE-A2"
+    ],
+    "leads": "osteomyelitis, sequestrum, involucrum"
+   },
+   {
+    "who": "No patient: carcinoma cervix",
+    "ids": [
+     "FGT-A1"
+    ],
+    "leads": "risk factors, HPV, screening"
+   }
+  ],
+  "pattern": [
+   "What is your provisional diagnosis?",
+   "How will you investigate it?",
+   "Describe the gross and microscopic features",
+   "Give the pathogenesis or the molecular changes",
+   "List the prognostic factors or complications"
+  ],
+  "marks_labels": {
+   "BR-A2": [
+    "diagnosis",
+    "investigation",
+    "prognostic factors"
+   ],
+   "ENDO-A1": [
+    "diagnosis",
+    "lab tests",
+    "pathophysiology"
+   ]
+  },
+  "notes": [
+   "Bone and breast cases hinge on one clue, an X-ray sign or a hard lump: name the tumour first.",
+   "Most of these long questions are from the 2024 supplementary paper or carry no year; only ENDO-A1 (2012) and BR-A2 (2017) came in regular dated papers."
+  ]
+ },
+ "insights": [
+  {
+   "h": "A Paper 2 block",
+   "t": "{p2_dated} of {n_dated} dated questions are Paper 2; only {p1_dated} came in Paper 1."
+  },
+  {
+   "h": "Three chapters carry the block",
+   "t": "Bone ({sec_bone}), the female genital tract ({sec_fgt}) and endocrine ({sec_endo}) account for {top3} of the {n_asks} appearances."
+  },
+  {
+   "h": "Bone is hot now",
+   "t": "Bone came {early_bone} times up to 2017 and {late_bone} in 2018–2025; its {recent_bone} questions since 2022 are the most of any chapter."
+  },
+  {
+   "h": "The genital tracts are rising",
+   "t": "The female genital tract went from {early_fgt} questions in 2010–2017 to {late_fgt} in 2018–2025, and the male from {early_mgt} to {late_mgt}."
+  },
+  {
+   "h": "Endocrine holds steady",
+   "t": "Endocrine came {early_endo} times up to 2017 and {late_endo} in 2018–2025."
+  },
+  {
+   "h": "Supplementary papers repeat the classics",
+   "t": "{supple_topic_repeat} of the {n_supple} undated supplementary questions are on topics that also came in dated papers, and {supple_entry_repeat} are near-copies of a dated question."
+  }
+ ]
+}

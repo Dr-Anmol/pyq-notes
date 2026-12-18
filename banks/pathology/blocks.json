@@ -1,0 +1,161 @@
+{
+ "subject": "pathology",
+ "blocks": [
+  {
+   "key": "general",
+   "title": "General Pathology",
+   "chapters": [
+    "GP"
+   ],
+   "aliases": [
+    "general",
+    "general pathology",
+    "gen path",
+    "gp",
+    "general patho"
+   ]
+  },
+  {
+   "key": "haematology",
+   "title": "Haematology",
+   "chapters": [
+    "HAEM"
+   ],
+   "aliases": [
+    "haematology",
+    "hematology",
+    "haem",
+    "heme",
+    "blood",
+    "haemato",
+    "hemato"
+   ]
+  },
+  {
+   "key": "systemic-1",
+   "title": "Systemic Pathology I",
+   "chapters": [
+    "CVS",
+    "KID",
+    "GIT",
+    "LIV",
+    "RS"
+   ],
+   "aliases": [
+    "systemic 1",
+    "systemic i",
+    "systemic part 1",
+    "systemic one"
+   ]
+  },
+  {
+   "key": "systemic-2",
+   "title": "Systemic Pathology II",
+   "chapters": [
+    "ENDO",
+    "BR",
+    "CNS",
+    "SKIN",
+    "CYTO",
+    "BONE",
+    "FGT",
+    "MGT"
+   ],
+   "aliases": [
+    "systemic 2",
+    "systemic ii",
+    "systemic part 2",
+    "systemic two"
+   ]
+  }
+ ],
+ "chapters": {
+  "GP": [
+   "general pathology"
+  ],
+  "HAEM": [
+   "haematology",
+   "hematology"
+  ],
+  "CVS": [
+   "cvs",
+   "cardiovascular",
+   "heart",
+   "cardio",
+   "blood vessels"
+  ],
+  "KID": [
+   "kidney",
+   "renal",
+   "kid"
+  ],
+  "GIT": [
+   "git",
+   "gastrointestinal",
+   "gi tract",
+   "gut",
+   "stomach",
+   "intestine"
+  ],
+  "LIV": [
+   "liver",
+   "hepatobiliary",
+   "hepatology",
+   "liv"
+  ],
+  "RS": [
+   "rs",
+   "respiratory",
+   "lung",
+   "lungs"
+  ],
+  "ENDO": [
+   "endocrine",
+   "endo",
+   "thyroid",
+   "diabetes"
+  ],
+  "BR": [
+   "breast",
+   "br"
+  ],
+  "CNS": [
+   "cns",
+   "nervous system",
+   "brain",
+   "neuro"
+  ],
+  "SKIN": [
+   "skin",
+   "dermatopathology"
+  ],
+  "CYTO": [
+   "cytology",
+   "diagnostic cytology",
+   "cyto"
+  ],
+  "BONE": [
+   "bone",
+   "bones",
+   "musculoskeletal",
+   "bone tumours"
+  ],
+  "FGT": [
+   "fgt",
+   "female genitalia",
+   "female genital tract",
+   "gynae",
+   "ovary",
+   "cervix",
+   "uterus"
+  ],
+  "MGT": [
+   "mgt",
+   "male genitalia",
+   "male genital tract",
+   "prostate",
+   "testis"
+  ]
+ },
+ "note": "A request names a block (general, haematology, systemic-1, systemic-2) or one chapter (e.g. \"kidney\"); a chapter request builds that chapter alone. Curated content for a block lives in topics/<block key>.json; for a single chapter, topics/<chapter code lowercase>.json."
+}

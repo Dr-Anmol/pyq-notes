@@ -1,0 +1,1504 @@
+{
+ "block": "bloodstream",
+ "title": "Bloodstream and Cardiovascular Infections, Miscellaneous and Annexures",
+ "chapters": [
+  "BSI",
+  "MISC",
+  "ANX"
+ ],
+ "meta": "MICROBIOLOGY PYQ · BLOODSTREAM, MISCELLANEOUS, ANNEXURES",
+ "cover": {
+  "poster": "BLOODSTREAM<br>AND HEART<br>MISC · ANNEXURES",
+  "kicker": "MICROBIOLOGY · PREVIOUS-YEAR QUESTIONS · 2010–2025 AND SUPPLEMENTARY PAPERS"
+ },
+ "layout": "chapters",
+ "recent_from": 2022,
+ "overdue_before": 2020,
+ "hot_from": 2024,
+ "early": [
+  2010,
+  2017
+ ],
+ "late": [
+  2018,
+  2025
+ ],
+ "sections": [
+  {
+   "key": "bact",
+   "n": 1,
+   "title": "Bacterial fevers: typhoid, rheumatic fever, endocarditis",
+   "short": "Bacterial fevers",
+   "colour": "sand",
+   "topics": [
+    {
+     "key": "typhoid",
+     "title": "Enteric fever: the case, blood culture, treatment",
+     "short": "Enteric fever",
+     "ids": [
+      "BSI-A5",
+      "BSI-A11",
+      "BSI-A12",
+      "BSI-A13",
+      "BSI-A27",
+      "BSI-A28",
+      "BSI-A29",
+      "BSI-C11",
+      "BSI-D9",
+      "BSI-D1"
+     ]
+    },
+    {
+     "key": "widal",
+     "title": "Widal test and how to read it",
+     "short": "Widal test",
+     "ids": [
+      "BSI-C8",
+      "BSI-C14",
+      "BSI-C15"
+     ]
+    },
+    {
+     "key": "rheum",
+     "title": "Rheumatic fever after streptococcal sore throat",
+     "short": "Rheumatic fever",
+     "ids": [
+      "BSI-A4",
+      "BSI-C6",
+      "BSI-C7",
+      "BSI-C13"
+     ]
+    },
+    {
+     "key": "endocard",
+     "title": "Endocarditis, blood culture, coagulase-negative staphylococci",
+     "short": "Endocarditis",
+     "ids": [
+      "BSI-C2",
+      "BSI-C12"
+     ]
+    },
+    {
+     "key": "scrub",
+     "title": "Scrub typhus",
+     "short": "Scrub typhus",
+     "ids": [
+      "BSI-B3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "arbo",
+   "n": 2,
+   "title": "Dengue and other arboviruses",
+   "short": "Dengue, arboviruses",
+   "colour": "mint",
+   "topics": [
+    {
+     "key": "arbo",
+     "title": "Arboviruses in India and viral haemorrhagic fevers",
+     "short": "Arboviruses",
+     "ids": [
+      "BSI-A16",
+      "BSI-A17",
+      "BSI-A18"
+     ]
+    },
+    {
+     "key": "dengue",
+     "title": "Dengue haemorrhagic fever and shock: why it is immune-mediated",
+     "short": "Dengue, DHF",
+     "ids": [
+      "BSI-B4",
+      "BSI-C16",
+      "BSI-C17",
+      "BSI-C31"
+     ]
+    },
+    {
+     "key": "denguelab",
+     "title": "Dengue lab diagnosis by day of fever",
+     "short": "Dengue tests",
+     "ids": [
+      "BSI-C9"
+     ]
+    },
+    {
+     "key": "zika",
+     "title": "Zika virus",
+     "short": "Zika",
+     "ids": [
+      "MISC-B3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hiv",
+   "n": 3,
+   "title": "HIV and AIDS",
+   "short": "HIV, AIDS",
+   "colour": "sky",
+   "topics": [
+    {
+     "key": "hivcase",
+     "title": "HIV/AIDS: the case and lab diagnosis",
+     "short": "AIDS case",
+     "ids": [
+      "BSI-A9",
+      "BSI-A14",
+      "BSI-A15",
+      "BSI-A31"
+     ]
+    },
+    {
+     "key": "hivtest",
+     "title": "HIV testing: NACO strategies, window period",
+     "short": "HIV testing",
+     "ids": [
+      "BSI-B2",
+      "BSI-C3",
+      "BSI-C30"
+     ]
+    },
+    {
+     "key": "oi",
+     "title": "Opportunistic infections and the CD4 count",
+     "short": "Opportunistic infections",
+     "ids": [
+      "BSI-B5",
+      "BSI-C1"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "malaria",
+   "n": 4,
+   "title": "Malaria",
+   "short": "Malaria",
+   "colour": "rose",
+   "topics": [
+    {
+     "key": "malcase",
+     "title": "Malaria: the case, pathogenesis, complications",
+     "short": "Malaria case",
+     "ids": [
+      "BSI-A1",
+      "BSI-A8",
+      "BSI-A19",
+      "BSI-A20",
+      "BSI-A21",
+      "BSI-A22",
+      "BSI-A30",
+      "BSI-C18"
+     ]
+    },
+    {
+     "key": "mallab",
+     "title": "Malaria lab diagnosis: smears, falciparum, rapid tests",
+     "short": "Malaria lab diagnosis",
+     "ids": [
+      "BSI-A7",
+      "BSI-C10",
+      "BSI-C22",
+      "BSI-C5"
+     ]
+    },
+    {
+     "key": "relapse",
+     "title": "Relapse and hypnozoites",
+     "short": "Relapse",
+     "ids": [
+      "BSI-C19",
+      "BSI-C20",
+      "BSI-C21"
+     ]
+    },
+    {
+     "key": "malforms",
+     "title": "P. vivax vs P. falciparum forms in the smear",
+     "short": "Vivax vs falciparum",
+     "ids": [
+      "BSI-D2",
+      "BSI-D4",
+      "BSI-D3"
+     ]
+    },
+    {
+     "key": "vector",
+     "title": "Mosquitoes and arthropod-borne parasites",
+     "short": "Vectors",
+     "ids": [
+      "BSI-C4",
+      "BSI-A23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "leish",
+   "n": 5,
+   "title": "Kala-azar (visceral leishmaniasis)",
+   "short": "Kala-azar",
+   "colour": "lilac",
+   "topics": [
+    {
+     "key": "kala",
+     "title": "Kala-azar: the case, pathogenesis, diagnosis",
+     "short": "Kala-azar case",
+     "ids": [
+      "BSI-A2",
+      "BSI-A6",
+      "BSI-A24",
+      "BSI-A25"
+     ]
+    },
+    {
+     "key": "pkdl",
+     "title": "Post-kala-azar dermal leishmaniasis (PKDL)",
+     "short": "PKDL",
+     "ids": [
+      "BSI-B6",
+      "BSI-C23",
+      "BSI-D11"
+     ]
+    },
+    {
+     "key": "ldbody",
+     "title": "LD bodies: amastigote and promastigote",
+     "short": "LD body",
+     "ids": [
+      "BSI-C24",
+      "BSI-D5"
+     ]
+    },
+    {
+     "key": "sandfly",
+     "title": "Sand fly",
+     "short": "Sand fly",
+     "ids": [
+      "ANX-C4"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "filaria",
+   "n": 6,
+   "title": "Filariasis and tapeworm segments",
+   "short": "Filariasis",
+   "colour": "butter",
+   "topics": [
+    {
+     "key": "filcase",
+     "title": "Lymphatic filariasis: the case and pathogenesis",
+     "short": "Filariasis case",
+     "ids": [
+      "BSI-A3",
+      "BSI-A26",
+      "BSI-C25"
+     ]
+    },
+    {
+     "key": "nocturnal",
+     "title": "Night blood smear and microfilarial periodicity",
+     "short": "Night blood smear",
+     "ids": [
+      "BSI-C26",
+      "BSI-C27"
+     ]
+    },
+    {
+     "key": "wbbm",
+     "title": "Wuchereria vs Brugia",
+     "short": "Wuchereria vs Brugia",
+     "ids": [
+      "BSI-D6"
+     ]
+    },
+    {
+     "key": "taenia",
+     "title": "Taenia gravid segment",
+     "short": "Taenia segment",
+     "ids": [
+      "BSI-C28"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fungi",
+   "n": 7,
+   "title": "Fungi: Candida, Cryptococcus, dimorphic fungi",
+   "short": "Fungi",
+   "colour": "grey",
+   "topics": [
+    {
+     "key": "candida",
+     "title": "Candida albicans",
+     "short": "Candida",
+     "ids": [
+      "BSI-B1",
+      "BSI-B7"
+     ]
+    },
+    {
+     "key": "dimorph",
+     "title": "Dimorphic fungi and histoplasmosis",
+     "short": "Dimorphic fungi",
+     "ids": [
+      "BSI-B8",
+      "BSI-C29",
+      "BSI-D10"
+     ]
+    },
+    {
+     "key": "yeast",
+     "title": "Cryptococcus vs Candida; hyphae vs pseudohyphae",
+     "short": "Yeasts, hyphae",
+     "ids": [
+      "BSI-D7",
+      "BSI-D8"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "misc",
+   "n": 8,
+   "title": "Cancer viruses, pregnancy, transplants and biosafety",
+   "short": "Misc, annexures",
+   "colour": "apricot",
+   "topics": [
+    {
+     "key": "onco",
+     "title": "Oncogenic viruses: EBV and herpesviruses",
+     "short": "Oncogenic viruses",
+     "ids": [
+      "MISC-B2",
+      "MISC-C2",
+      "MISC-C3",
+      "MISC-C4",
+      "MISC-C5"
+     ]
+    },
+    {
+     "key": "torch",
+     "title": "TORCH screening and congenital toxoplasmosis",
+     "short": "TORCH",
+     "ids": [
+      "MISC-C1",
+      "MISC-B1"
+     ]
+    },
+    {
+     "key": "vzv",
+     "title": "Herpes zoster and chickenpox",
+     "short": "Zoster",
+     "ids": [
+      "MISC-C6"
+     ]
+    },
+    {
+     "key": "transplant",
+     "title": "Infections in transplant recipients",
+     "short": "Transplant",
+     "ids": [
+      "ANX-C3"
+     ]
+    },
+    {
+     "key": "bioterror",
+     "title": "Agents of bioterrorism, smallpox",
+     "short": "Bioterrorism",
+     "ids": [
+      "ANX-C1",
+      "ANX-C2"
+     ]
+    },
+    {
+     "key": "blood",
+     "title": "Blood bank screening and transfusion-transmitted infections",
+     "short": "Blood safety",
+     "ids": [
+      "ANX-C5",
+      "BSI-A10"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "title": "Every topic, and the way through them",
+  "aside": "Study the areas in number order: bacteria 1, viruses 2–3, parasites 4–6, fungi 7, then the miscellaneous and annexure topics 8. Blue arrows: where one area leads into another (key below).",
+  "rows": [
+   [
+    "bact",
+    "arbo",
+    "hiv"
+   ],
+   [
+    "filaria",
+    "malaria",
+    "fungi"
+   ],
+   [
+    "leish:2",
+    "misc"
+   ]
+  ],
+  "node_cols": {
+   "bact": 2,
+   "arbo": 2,
+   "hiv": 1,
+   "filaria": 2,
+   "malaria": 2,
+   "fungi": 1,
+   "leish": 2,
+   "misc": 2
+  },
+  "links": [
+   {
+    "from": "bact",
+    "to": "arbo",
+    "a": "Typhoid",
+    "b": "dengue",
+    "why": "both are first-week fevers; the day of fever decides which test to send",
+    "bend": 0.0
+   },
+   {
+    "from": "arbo",
+    "to": "malaria",
+    "a": "Fever with low platelets",
+    "b": "malaria smear, rapid tests",
+    "why": "dengue and malaria are tested side by side in any fever season",
+    "bend": 0.0
+   },
+   {
+    "from": "malaria",
+    "to": "filaria",
+    "a": "Mosquito vector",
+    "b": "microfilariae",
+    "why": "mosquitoes carry both, and both are found in a blood smear",
+    "bend": 0.0
+   },
+   {
+    "from": "malaria",
+    "to": "leish",
+    "a": "Blood protozoa",
+    "b": "LD bodies",
+    "why": "both are protozoa that live in blood cells and show on a stained smear",
+    "bend": 0.0
+   },
+   {
+    "from": "hiv",
+    "to": "fungi",
+    "a": "Low CD4 count",
+    "b": "Candida, Cryptococcus, Histoplasma",
+    "why": "these fungi cause disease when T cells fall",
+    "bend": 0.0
+   },
+   {
+    "from": "fungi",
+    "to": "misc",
+    "a": "Opportunistic fungi",
+    "b": "transplant recipients",
+    "why": "drugs that stop rejection weaken immunity the same way",
+    "bend": 0.0
+   }
+  ]
+ },
+ "families": [
+  {
+   "title": "Enteric fever, week by week",
+   "colour": "sand",
+   "why": "One case, then the tests in the order the illness allows them.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BSI-A5"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "BSI-C11"
+      ],
+      "label": "Blood culture first"
+     },
+     {
+      "ids": [
+       "BSI-C8",
+       "BSI-C14",
+       "BSI-C15"
+      ],
+      "label": "Widal needs care"
+     },
+     {
+      "ids": [
+       "BSI-D9"
+      ],
+      "label": "Typhi vs Paratyphi"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "BSI-D1"
+      ],
+      "label": "Chloramphenicol"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "From sore throat to the heart",
+   "colour": "sand",
+   "why": "Rheumatic fever comes weeks after the throat infection; endocarditis is the other heart infection asked.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BSI-C7"
+      ],
+      "label": "Three weeks later"
+     },
+     {
+      "ids": [
+       "BSI-C13"
+      ],
+      "label": "Repeated infections"
+     },
+     {
+      "ids": [
+       "BSI-C6"
+      ],
+      "label": "Immune consequences"
+     },
+     {
+      "ids": [
+       "BSI-A4"
+      ],
+      "label": "The case"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "BSI-C2"
+      ],
+      "label": "One blood culture is not enough"
+     },
+     {
+      "ids": [
+       "BSI-C12"
+      ],
+      "label": "Coagulase-negative staph"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Dengue: why the second infection is worse",
+   "colour": "mint",
+   "why": "A new serotype meets old antibodies; that explains the shock and the timing of tests.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BSI-A16"
+      ],
+      "label": "Arboviruses in India"
+     },
+     {
+      "ids": [
+       "BSI-B4"
+      ],
+      "label": "Haemorrhagic fever"
+     },
+     {
+      "ids": [
+       "BSI-C16"
+      ],
+      "label": "New serotype"
+     },
+     {
+      "ids": [
+       "BSI-C17",
+       "BSI-C31"
+      ],
+      "label": "Immune-mediated"
+     },
+     {
+      "ids": [
+       "BSI-C9"
+      ],
+      "label": "Test by day of fever"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "HIV, from exposure to opportunistic infection",
+   "colour": "sky",
+   "why": "Test strategy and the window period first, then what a falling CD4 count lets in.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BSI-A9"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "BSI-C3"
+      ],
+      "label": "Window period"
+     },
+     {
+      "ids": [
+       "BSI-B2"
+      ],
+      "label": "NACO strategies"
+     },
+     {
+      "ids": [
+       "BSI-C30"
+      ],
+      "label": "Diagnosing AIDS"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "BSI-C1"
+      ],
+      "label": "CD4 count decides"
+     },
+     {
+      "ids": [
+       "BSI-B5"
+      ],
+      "label": "Opportunistic infections"
+     },
+     {
+      "ids": [
+       "ANX-C3"
+      ],
+      "label": "Transplant patients too"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Malaria: smear, species, relapse",
+   "colour": "rose",
+   "why": "Make and read the smear; then why vivax comes back and falciparum does not.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BSI-A1"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "BSI-A7"
+      ],
+      "label": "Collecting blood"
+     },
+     {
+      "ids": [
+       "BSI-D2",
+       "BSI-D4"
+      ],
+      "label": "Ring forms"
+     },
+     {
+      "ids": [
+       "BSI-D3"
+      ],
+      "label": "Gametocytes"
+     },
+     {
+      "ids": [
+       "BSI-C10"
+      ],
+      "label": "Falciparum in the smear"
+     },
+     {
+      "ids": [
+       "BSI-C22"
+      ],
+      "label": "Diagnosing falciparum"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "BSI-C19",
+       "BSI-C20",
+       "BSI-C21"
+      ],
+      "label": "Relapse, hypnozoites"
+     },
+     {
+      "ids": [
+       "BSI-C18"
+      ],
+      "label": "Cytokines"
+     },
+     {
+      "ids": [
+       "BSI-C4"
+      ],
+      "label": "Mosquito transmission"
+     },
+     {
+      "ids": [
+       "BSI-C5"
+      ],
+      "label": "Rapid tests"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Kala-azar: one parasite, two forms",
+   "colour": "lilac",
+   "why": "The sand fly carries the promastigote; the patient's spleen holds the amastigote; PKDL follows treatment.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BSI-D5"
+      ],
+      "label": "Amastigote vs promastigote"
+     },
+     {
+      "ids": [
+       "BSI-C24"
+      ],
+      "label": "LD body"
+     },
+     {
+      "ids": [
+       "ANX-C4"
+      ],
+      "label": "Sand fly"
+     },
+     {
+      "ids": [
+       "BSI-A6"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "BSI-A2"
+      ],
+      "label": "Pathogenesis"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "BSI-B6"
+      ],
+      "label": "PKDL"
+     },
+     {
+      "ids": [
+       "BSI-D11"
+      ],
+      "label": "Cutaneous vs PKDL"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Filariasis: night blood and swollen limbs",
+   "colour": "butter",
+   "why": "The worm blocks lymphatics; its larvae circulate at night, so the timing of the smear matters.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BSI-A3"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "BSI-C25"
+      ],
+      "label": "Many causes of damage"
+     },
+     {
+      "ids": [
+       "BSI-C26"
+      ],
+      "label": "Midnight blood"
+     },
+     {
+      "ids": [
+       "BSI-C27"
+      ],
+      "label": "Any time of day?"
+     },
+     {
+      "ids": [
+       "BSI-D6"
+      ],
+      "label": "Wuchereria vs Brugia"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Fungi: yeast, mould, or both",
+   "colour": "grey",
+   "why": "Yeasts and moulds first; dimorphic fungi switch between them with temperature.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BSI-D8"
+      ],
+      "label": "Hyphae vs pseudohyphae"
+     },
+     {
+      "ids": [
+       "BSI-B1",
+       "BSI-B7"
+      ],
+      "label": "Candida"
+     },
+     {
+      "ids": [
+       "BSI-D7"
+      ],
+      "label": "Cryptococcus vs Candida"
+     },
+     {
+      "ids": [
+       "BSI-B8"
+      ],
+      "label": "Dimorphic fungi"
+     },
+     {
+      "ids": [
+       "BSI-C29"
+      ],
+      "label": "Some are dimorphic"
+     },
+     {
+      "ids": [
+       "BSI-D10"
+      ],
+      "label": "Histoplasmosis"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Viruses that cause cancer",
+   "colour": "apricot",
+   "why": "Four questions, one list: name the viruses and the cancers each causes, with EBV in depth.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "MISC-B2"
+      ],
+      "label": "Oncogenic viruses"
+     },
+     {
+      "ids": [
+       "MISC-C2",
+       "MISC-C3"
+      ],
+      "label": "Viruses cause cancer"
+     },
+     {
+      "ids": [
+       "MISC-C4"
+      ],
+      "label": "Herpesviruses"
+     },
+     {
+      "ids": [
+       "MISC-C5"
+      ],
+      "label": "Epstein–Barr virus"
+     }
+    ]
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "here": [
+    "BSI-C8",
+    "BSI-C14",
+    "BSI-C15"
+   ],
+   "there": [
+    "IMM-C4"
+   ],
+   "note": "A rising titre in paired samples is the rule behind reading a Widal test"
+  },
+  {
+   "here": [
+    "BSI-C6",
+    "BSI-C7",
+    "BSI-C13"
+   ],
+   "there": [
+    "RS-C3",
+    "RS-C15"
+   ],
+   "note": "Rheumatic fever, asked again as a sequel of streptococcal throat infection"
+  },
+  {
+   "here": [
+    "BSI-A4"
+   ],
+   "there": [
+    "RS-C1"
+   ],
+   "note": "Treating streptococcal sore throat properly prevents rheumatic fever"
+  },
+  {
+   "here": [
+    "BSI-B3"
+   ],
+   "there": [
+    "IMM-C7"
+   ],
+   "note": "Weil–Felix, the heterophile test used for scrub typhus"
+  },
+  {
+   "here": [
+    "BSI-A16"
+   ],
+   "there": [
+    "CNS-A18",
+    "CNS-A21",
+    "CNS-A22"
+   ],
+   "note": "Japanese encephalitis, the arbovirus asked as an encephalitis epidemic"
+  },
+  {
+   "here": [
+    "BSI-A9"
+   ],
+   "there": [
+    "HEP-A2"
+   ],
+   "note": "Stages of HIV, its opportunistic infections and cancers, asked under Hepatobiliary"
+  },
+  {
+   "here": [
+    "BSI-B5",
+    "BSI-C1"
+   ],
+   "there": [
+    "CNS-A13",
+    "CNS-A14"
+   ],
+   "note": "Cryptococcal meningitis in an HIV-positive patient"
+  },
+  {
+   "here": [
+    "BSI-B2",
+    "BSI-C3"
+   ],
+   "there": [
+    "HIC-A1",
+    "HIC-C8"
+   ],
+   "note": "After a needle-stick injury: HIV testing and post-exposure prophylaxis"
+  },
+  {
+   "here": [
+    "BSI-D7"
+   ],
+   "there": [
+    "CNS-D5",
+    "GM-C11"
+   ],
+   "note": "Cryptococcus vs Candida asked again under CNS; India ink shows the capsule"
+  },
+  {
+   "here": [
+    "BSI-B1",
+    "BSI-B7"
+   ],
+   "there": [
+    "GM-B19"
+   ],
+   "note": "The germ tube test identifies Candida albicans"
+  },
+  {
+   "here": [
+    "BSI-B8",
+    "BSI-C29"
+   ],
+   "there": [
+    "GM-B13"
+   ],
+   "note": "Dimorphic fungi such as Histoplasma act as opportunists in AIDS"
+  },
+  {
+   "here": [
+    "BSI-A3"
+   ],
+   "there": [
+    "RS-B3"
+   ],
+   "note": "Occult filariasis: the same worm, showing up in the lungs"
+  },
+  {
+   "here": [
+    "BSI-C28"
+   ],
+   "there": [
+    "GIT-C10",
+    "CNS-C12"
+   ],
+   "note": "Taenia segments asked again under Gut; T. solium causes neurocysticercosis"
+  },
+  {
+   "here": [
+    "MISC-C6"
+   ],
+   "there": [
+    "SST-C10"
+   ],
+   "note": "Herpes zoster vs chickenpox, asked again under Skin"
+  },
+  {
+   "here": [
+    "MISC-C1"
+   ],
+   "there": [
+    "UGT-C14"
+   ],
+   "note": "Syphilis is one of the TORCH infections; FTA-ABS for congenital syphilis"
+  },
+  {
+   "here": [
+    "ANX-C1",
+    "ANX-C2"
+   ],
+   "there": [
+    "SST-C1",
+    "SST-C8"
+   ],
+   "note": "Anthrax, the other bioterrorism agent your papers ask"
+  },
+  {
+   "here": [
+    "ANX-C5",
+    "BSI-A10"
+   ],
+   "there": [
+    "HEP-A3"
+   ],
+   "note": "Transfusion spreads hepatitis B and C: the multiply transfused thalassaemic child"
+  }
+ ],
+ "differences": [
+  {
+   "a": "Salmonella Typhi",
+   "b": "Paratyphi",
+   "ids": [
+    "BSI-D9"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "P. vivax ring form",
+   "b": "P. falciparum ring form",
+   "ids": [
+    "BSI-D2",
+    "BSI-D4"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "P. vivax gametocyte",
+   "b": "P. falciparum gametocyte",
+   "ids": [
+    "BSI-D3"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Relapse",
+   "b": "recrudescence",
+   "ids": [
+    "BSI-A1"
+   ],
+   "parts": {
+    "BSI-A1": "e"
+   }
+  },
+  {
+   "a": "Amastigote",
+   "b": "promastigote",
+   "ids": [
+    "BSI-D5"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Cutaneous leishmaniasis",
+   "b": "PKDL",
+   "ids": [
+    "BSI-D11"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Wuchereria bancrofti",
+   "b": "Brugia malayi",
+   "ids": [
+    "BSI-D6"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Cryptococcus",
+   "b": "Candida albicans",
+   "ids": [
+    "BSI-D7"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Hyphae",
+   "b": "pseudohyphae",
+   "ids": [
+    "BSI-D8"
+   ],
+   "parts": {}
+  }
+ ],
+ "missing": [
+  {
+   "q": "Infective endocarditis: the organisms, and how blood cultures are collected.",
+   "section": "bact",
+   "why": "BSI-C2 asks only why one blood culture is not enough; the causes and the method are never asked."
+  },
+  {
+   "q": "Brucellosis: how it spreads, and how it is diagnosed.",
+   "section": "bact",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Leptospirosis: spread, clinical forms, and lab diagnosis.",
+   "section": "bact",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Rickettsial fevers in India, and the Weil–Felix test.",
+   "section": "bact",
+   "why": "BSI-B3 asks scrub typhus alone, and Weil–Felix comes only as a heterophile test (IMM-C7)."
+  },
+  {
+   "q": "Chikungunya: the virus, the illness, and lab diagnosis.",
+   "section": "arbo",
+   "why": "Arboviruses are asked (BSI-A16), but chikungunya is never named."
+  },
+  {
+   "q": "Structure of HIV, and how CD4 count and viral load are used to follow a patient.",
+   "section": "hiv",
+   "why": "Neither HIV's structure nor viral load is asked; the CD4 count comes only in BSI-C1 (IMM-D5 just compares CD4 and CD8 cells)."
+  },
+  {
+   "q": "Life cycle of Plasmodium vivax, in man and mosquito, with a diagram.",
+   "section": "malaria",
+   "why": "BSI-A23 lets you pick any arthropod-borne parasite and BSI-A7 asks one form; no question names the malaria life cycle."
+  },
+  {
+   "q": "Toxoplasmosis in HIV and in transplant patients.",
+   "section": "misc",
+   "why": "Only congenital toxoplasmosis is asked (MISC-B1)."
+  },
+  {
+   "q": "Human papillomavirus and cancer of the cervix.",
+   "section": "misc",
+   "why": "Oncogenic viruses are asked five times, but HPV is never named."
+  },
+  {
+   "q": "Plague: Yersinia pestis, its forms, and lab diagnosis.",
+   "section": "misc",
+   "why": "Not asked in any chapter, though bioterrorism agents are (ANX-C2)."
+  }
+ ],
+ "top": {
+  "rule": "The 15 most-asked topics, ties broken by the most recent year. Each is shown by its broadest question.",
+  "flagship": {
+   "typhoid": [
+    "BSI-A5",
+    [
+     "BSI-C11",
+     "BSI-D9"
+    ]
+   ],
+   "malcase": [
+    "BSI-A1",
+    [
+     "BSI-A8",
+     "BSI-C18"
+    ]
+   ],
+   "dimorph": [
+    "BSI-B8",
+    [
+     "BSI-C29",
+     "BSI-D10"
+    ]
+   ],
+   "onco": [
+    "MISC-B2",
+    [
+     "MISC-C5",
+     "MISC-C4"
+    ]
+   ],
+   "dengue": [
+    "BSI-C17",
+    [
+     "BSI-B4",
+     "BSI-C16"
+    ]
+   ],
+   "kala": [
+    "BSI-A6",
+    [
+     "BSI-A2"
+    ]
+   ],
+   "mallab": [
+    "BSI-C22",
+    [
+     "BSI-A7",
+     "BSI-C10"
+    ]
+   ],
+   "rheum": [
+    "BSI-A4",
+    [
+     "BSI-C7",
+     "BSI-C6"
+    ]
+   ],
+   "hivcase": [
+    "BSI-A9",
+    []
+   ],
+   "yeast": [
+    "BSI-D7",
+    [
+     "BSI-D8"
+    ]
+   ],
+   "relapse": [
+    "BSI-C19",
+    [
+     "BSI-C21"
+    ]
+   ],
+   "hivtest": [
+    "BSI-C30",
+    [
+     "BSI-B2",
+     "BSI-C3"
+    ]
+   ],
+   "oi": [
+    "BSI-B5",
+    [
+     "BSI-C1"
+    ]
+   ],
+   "filcase": [
+    "BSI-A3",
+    [
+     "BSI-C25"
+    ]
+   ],
+   "widal": [
+    "BSI-C8",
+    [
+     "BSI-C15"
+    ]
+   ],
+   "ldbody": [
+    "BSI-D5",
+    [
+     "BSI-C24"
+    ]
+   ],
+   "arbo": [
+    "BSI-A16",
+    []
+   ],
+   "malforms": [
+    "BSI-D2",
+    [
+     "BSI-D3"
+    ]
+   ],
+   "wbbm": [
+    "BSI-D6",
+    []
+   ],
+   "nocturnal": [
+    "BSI-C26",
+    [
+     "BSI-C27"
+    ]
+   ]
+  },
+  "n": 15,
+  "next": 5
+ },
+ "group_a": {
+  "archetypes": [
+   {
+    "who": "The fever that climbs for a week",
+    "ids": [
+     "BSI-A5"
+    ],
+    "leads": "enteric fever, blood culture, Widal"
+   },
+   {
+    "who": "Fever with chills, or a child who fits",
+    "ids": [
+     "BSI-A1",
+     "BSI-A7",
+     "BSI-A10",
+     "BSI-A23"
+    ],
+    "leads": "malaria and its lab diagnosis; arthropod-borne parasites"
+   },
+   {
+    "who": "From Bihar: big spleen, dark skin",
+    "ids": [
+     "BSI-A6",
+     "BSI-A2"
+    ],
+    "leads": "kala-azar, LD bodies, PKDL"
+   },
+   {
+    "who": "The truck driver's wife who is wasting",
+    "ids": [
+     "BSI-A9"
+    ],
+    "leads": "HIV, window period, opportunistic infections"
+   },
+   {
+    "who": "The swollen leg, or joints that move",
+    "ids": [
+     "BSI-A3",
+     "BSI-A4",
+     "BSI-A16"
+    ],
+    "leads": "filariasis; rheumatic fever; and the arbovirus essay"
+   }
+  ],
+  "pattern": [
+   "Name the disease from the case",
+   "Name the agent (and the vector)",
+   "Explain the pathogenesis",
+   "Diagnose it in the lab"
+  ],
+  "marks_labels": {
+   "BSI-A1": [
+    "diagnosis",
+    "agents",
+    "pathogenesis",
+    "lab diagnosis",
+    "relapse vs recrudescence"
+   ],
+   "BSI-A5": [
+    "condition",
+    "agents",
+    "lab diagnosis",
+    "treatment",
+    "prevention"
+   ],
+   "BSI-A6": [
+    "diagnosis, vector",
+    "protozoan",
+    "immunopathogenesis",
+    "lab diagnosis"
+   ],
+   "BSI-A9": [
+    "diagnosis",
+    "agent",
+    "lab diagnosis",
+    "opportunistic infections",
+    "window period"
+   ]
+  },
+  "notes": [
+   "Four of the six cases are fevers. All six ask for the laboratory diagnosis, and it is the biggest part in the malaria, typhoid and filariasis cases.",
+   "The other five are essays with no patient: kala-azar forms (BSI-A2), the malaria sample and transfusion (BSI-A7, BSI-A10), arboviruses (BSI-A16) and arthropod-borne parasites (BSI-A23)."
+  ]
+ },
+ "insights": [
+  {
+   "h": "A Paper 2 block",
+   "t": "{p2_dated} of {n_dated} dated appearances were in Paper 2; only {p1_dated} came in Paper 1."
+  },
+  {
+   "h": "Malaria and the bacterial fevers carry the block",
+   "t": "Malaria ({sec_malaria}), the bacterial fevers ({sec_bact}) and the miscellaneous topics ({sec_misc}) make up {top3} of the {n_asks} times this block was asked."
+  },
+  {
+   "h": "Bacterial fevers are rising",
+   "t": "Typhoid, rheumatic fever and the rest came {early_bact} times in 2010–2017 and {late_bact} times in 2018–2025. Since 2022 they are the most-asked area: {recent_bact} of {recent_n}."
+  },
+  {
+   "h": "HIV is back",
+   "t": "HIV came {early_hiv} times in 2010–2017 and {late_hiv} times in 2018–2025, {recent_hiv} of them since 2022."
+  },
+  {
+   "h": "Fungi and filariasis have gone quiet",
+   "t": "Fungi went from {early_fungi} in 2010–2017 to {late_fungi} in 2018–2025, and filariasis from {early_filaria} to {late_filaria}. Since 2022: fungi {recent_fungi}, filariasis {recent_filaria}."
+  },
+  {
+   "h": "Supplementary papers repeat the classics",
+   "t": "{supple_topic_repeat} of the {n_supple} undated supplementary questions are on topics that also came in dated papers, and {supple_entry_repeat} are near-copies of a dated question."
+  }
+ ]
+}

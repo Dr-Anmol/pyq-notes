@@ -1,0 +1,1380 @@
+{
+ "rule": "Merged only inside one chapter and one group. The lead (first ID) is the first version in the PDF; every other version keeps its own exact wording in questions.json. case clusters: add = sub-parts the lead does not ask [id, sub_index, other ids that ask it]; stems = versions whose case details differ. plain clusters: also = versions whose wording adds a part or uses another name.",
+ "clusters": [
+  {
+   "ids": [
+    "GP-A7",
+    "GP-A9"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "GP-A9",
+     0,
+     []
+    ],
+    [
+     "GP-A9",
+     1,
+     []
+    ],
+    [
+     "GP-A9",
+     2,
+     []
+    ]
+   ],
+   "stems": []
+  },
+  {
+   "ids": [
+    "GP-B10",
+    "GP-B11",
+    "GP-B30"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-B12",
+    "GP-B24",
+    "GP-B35"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-B4",
+    "GP-B22"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-B29",
+    "GP-B37",
+    "GP-B47"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-B9",
+    "GP-B36"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-B5",
+    "GP-B41"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-B38",
+    "GP-B43"
+   ],
+   "kind": "plain",
+   "also": [
+    "GP-B43"
+   ]
+  },
+  {
+   "ids": [
+    "GP-B8",
+    "GP-B44"
+   ],
+   "kind": "plain",
+   "also": [
+    "GP-B44"
+   ]
+  },
+  {
+   "ids": [
+    "GP-C10",
+    "GP-C19"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-C18",
+    "GP-C33"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-C24",
+    "GP-C29"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-C31",
+    "GP-C37"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-D1",
+    "GP-D15",
+    "GP-D26",
+    "GP-D59"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-D3",
+    "GP-D44",
+    "GP-D58"
+   ],
+   "kind": "plain",
+   "also": [
+    "GP-D44"
+   ]
+  },
+  {
+   "ids": [
+    "GP-D4",
+    "GP-D41"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-D5",
+    "GP-D60"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-D7",
+    "GP-D31"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-D9",
+    "GP-D56"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-D11",
+    "GP-D18",
+    "GP-D55"
+   ],
+   "kind": "plain",
+   "also": [
+    "GP-D18"
+   ]
+  },
+  {
+   "ids": [
+    "GP-D19",
+    "GP-D30",
+    "GP-D47"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-D20",
+    "GP-D45"
+   ],
+   "kind": "plain",
+   "also": [
+    "GP-D45"
+   ]
+  },
+  {
+   "ids": [
+    "GP-D21",
+    "GP-D28"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-D34",
+    "GP-D36"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-D35",
+    "GP-D43",
+    "GP-D57"
+   ],
+   "kind": "plain",
+   "also": [
+    "GP-D57"
+   ]
+  },
+  {
+   "ids": [
+    "GP-D37",
+    "GP-D46"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GP-D39",
+    "GP-D49"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "HAEM-A1",
+    "HAEM-A9",
+    "HAEM-A12",
+    "HAEM-A17"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "HAEM-A9",
+    "HAEM-A12",
+    "HAEM-A17"
+   ]
+  },
+  {
+   "ids": [
+    "HAEM-A3",
+    "HAEM-A11"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "HAEM-A11"
+   ]
+  },
+  {
+   "ids": [
+    "HAEM-A4",
+    "HAEM-A6",
+    "HAEM-A13"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "HAEM-A6",
+     2,
+     []
+    ],
+    [
+     "HAEM-A6",
+     3,
+     []
+    ],
+    [
+     "HAEM-A13",
+     2,
+     []
+    ]
+   ],
+   "stems": [
+    "HAEM-A6",
+    "HAEM-A13"
+   ]
+  },
+  {
+   "ids": [
+    "HAEM-A5",
+    "HAEM-A18",
+    "HAEM-A23"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "HAEM-A23",
+     1,
+     []
+    ],
+    [
+     "HAEM-A23",
+     2,
+     []
+    ]
+   ],
+   "stems": [
+    "HAEM-A18",
+    "HAEM-A23"
+   ]
+  },
+  {
+   "ids": [
+    "HAEM-A7",
+    "HAEM-A20"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "HAEM-A20",
+     2,
+     []
+    ]
+   ],
+   "stems": [
+    "HAEM-A20"
+   ]
+  },
+  {
+   "ids": [
+    "HAEM-A8",
+    "HAEM-A21"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "HAEM-A21"
+   ]
+  },
+  {
+   "ids": [
+    "HAEM-A10",
+    "HAEM-A15"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": []
+  },
+  {
+   "ids": [
+    "HAEM-A14",
+    "HAEM-A22"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "HAEM-A22",
+     2,
+     []
+    ]
+   ],
+   "stems": [
+    "HAEM-A22"
+   ]
+  },
+  {
+   "ids": [
+    "HAEM-B1",
+    "HAEM-B3"
+   ],
+   "kind": "plain",
+   "also": [
+    "HAEM-B3"
+   ]
+  },
+  {
+   "ids": [
+    "HAEM-B8",
+    "HAEM-B13"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "HAEM-B10",
+    "HAEM-B12"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "HAEM-C3",
+    "HAEM-C10"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "HAEM-C4",
+    "HAEM-C20"
+   ],
+   "kind": "plain",
+   "also": [
+    "HAEM-C20"
+   ]
+  },
+  {
+   "ids": [
+    "HAEM-C6",
+    "HAEM-C9"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "HAEM-C12",
+    "HAEM-C19"
+   ],
+   "kind": "plain",
+   "also": [
+    "HAEM-C19"
+   ]
+  },
+  {
+   "ids": [
+    "HAEM-D3",
+    "HAEM-D8"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "HAEM-D5",
+    "HAEM-D9"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "HAEM-D10",
+    "HAEM-D20"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "HAEM-D11",
+    "HAEM-D16",
+    "HAEM-D31"
+   ],
+   "kind": "plain",
+   "also": [
+    "HAEM-D31"
+   ]
+  },
+  {
+   "ids": [
+    "HAEM-D12",
+    "HAEM-D23"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "HAEM-D14",
+    "HAEM-D25"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "CVS-A2",
+    "CVS-A3",
+    "CVS-A4",
+    "CVS-A5",
+    "CVS-A6"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "CVS-A4",
+     1,
+     []
+    ],
+    [
+     "CVS-A6",
+     0,
+     []
+    ],
+    [
+     "CVS-A6",
+     2,
+     []
+    ]
+   ],
+   "stems": [
+    "CVS-A3",
+    "CVS-A4",
+    "CVS-A5",
+    "CVS-A6"
+   ]
+  },
+  {
+   "ids": [
+    "CVS-B1",
+    "CVS-B5"
+   ],
+   "kind": "plain",
+   "also": [
+    "CVS-B5"
+   ]
+  },
+  {
+   "ids": [
+    "CVS-B2",
+    "CVS-B4"
+   ],
+   "kind": "plain",
+   "also": [
+    "CVS-B4"
+   ]
+  },
+  {
+   "ids": [
+    "CVS-C2",
+    "CVS-C5"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "CVS-C3",
+    "CVS-C4"
+   ],
+   "kind": "plain",
+   "also": [
+    "CVS-C4"
+   ]
+  },
+  {
+   "ids": [
+    "KID-A1",
+    "KID-A3",
+    "KID-A8"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "KID-A8",
+     0,
+     []
+    ]
+   ],
+   "stems": [
+    "KID-A3"
+   ]
+  },
+  {
+   "ids": [
+    "KID-A2",
+    "KID-A4",
+    "KID-A5",
+    "KID-A6",
+    "KID-A7"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "KID-A6",
+     1,
+     []
+    ]
+   ],
+   "stems": [
+    "KID-A6",
+    "KID-A7"
+   ]
+  },
+  {
+   "ids": [
+    "KID-C2",
+    "KID-C7"
+   ],
+   "kind": "plain",
+   "also": [
+    "KID-C7"
+   ]
+  },
+  {
+   "ids": [
+    "KID-C3",
+    "KID-C4"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "KID-D1",
+    "KID-D4"
+   ],
+   "kind": "plain",
+   "also": [
+    "KID-D4"
+   ]
+  },
+  {
+   "ids": [
+    "KID-D3",
+    "KID-D6"
+   ],
+   "kind": "plain",
+   "also": [
+    "KID-D6"
+   ]
+  },
+  {
+   "ids": [
+    "GIT-A1",
+    "GIT-A4"
+   ],
+   "kind": "case",
+   "add": [],
+   "stems": [
+    "GIT-A4"
+   ]
+  },
+  {
+   "ids": [
+    "GIT-B1",
+    "GIT-B4",
+    "GIT-B6"
+   ],
+   "kind": "plain",
+   "also": [
+    "GIT-B4"
+   ]
+  },
+  {
+   "ids": [
+    "GIT-B2",
+    "GIT-B7",
+    "GIT-B8"
+   ],
+   "kind": "plain",
+   "also": [
+    "GIT-B7",
+    "GIT-B8"
+   ]
+  },
+  {
+   "ids": [
+    "GIT-B9",
+    "GIT-B10"
+   ],
+   "kind": "plain",
+   "also": [
+    "GIT-B10"
+   ]
+  },
+  {
+   "ids": [
+    "GIT-B11",
+    "GIT-B14"
+   ],
+   "kind": "plain",
+   "also": [
+    "GIT-B14"
+   ]
+  },
+  {
+   "ids": [
+    "GIT-C3",
+    "GIT-C4"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GIT-D1",
+    "GIT-D2",
+    "GIT-D4",
+    "GIT-D7"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "GIT-D5",
+    "GIT-D10"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "LIV-A3",
+    "LIV-A4"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "LIV-A4",
+     2,
+     []
+    ]
+   ],
+   "stems": []
+  },
+  {
+   "ids": [
+    "LIV-B2",
+    "LIV-B4"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "LIV-B6",
+    "LIV-B13"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "LIV-B7",
+    "LIV-B10"
+   ],
+   "kind": "plain",
+   "also": [
+    "LIV-B10"
+   ]
+  },
+  {
+   "ids": [
+    "LIV-C1",
+    "LIV-C9"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "LIV-C3",
+    "LIV-C5",
+    "LIV-C6"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "LIV-C4",
+    "LIV-C8"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "LIV-D1",
+    "LIV-D2"
+   ],
+   "kind": "plain",
+   "also": [
+    "LIV-D2"
+   ]
+  },
+  {
+   "ids": [
+    "RS-A1",
+    "RS-A2"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "RS-A2",
+     1,
+     []
+    ],
+    [
+     "RS-A2",
+     2,
+     []
+    ]
+   ],
+   "stems": [
+    "RS-A2"
+   ]
+  },
+  {
+   "ids": [
+    "RS-B1",
+    "RS-B9",
+    "RS-B12",
+    "RS-B13"
+   ],
+   "kind": "plain",
+   "also": [
+    "RS-B9",
+    "RS-B12",
+    "RS-B13"
+   ]
+  },
+  {
+   "ids": [
+    "RS-B2",
+    "RS-B20"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "RS-B14",
+    "RS-B19"
+   ],
+   "kind": "plain",
+   "also": [
+    "RS-B19"
+   ]
+  },
+  {
+   "ids": [
+    "RS-B15",
+    "RS-B17"
+   ],
+   "kind": "plain",
+   "also": [
+    "RS-B17"
+   ]
+  },
+  {
+   "ids": [
+    "ENDO-C2",
+    "ENDO-C3",
+    "ENDO-C5",
+    "ENDO-C6"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "ENDO-C4",
+    "ENDO-C8"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "ENDO-D1",
+    "ENDO-D3",
+    "ENDO-D6",
+    "ENDO-D7"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "ENDO-D5",
+    "ENDO-D8"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "BR-A1",
+    "BR-A2",
+    "BR-A3"
+   ],
+   "kind": "case",
+   "add": [
+    [
+     "BR-A2",
+     1,
+     [
+      "BR-A3"
+     ]
+    ],
+    [
+     "BR-A2",
+     2,
+     [
+      "BR-A3"
+     ]
+    ]
+   ],
+   "stems": [
+    "BR-A2",
+    "BR-A3"
+   ]
+  },
+  {
+   "ids": [
+    "BR-C1",
+    "BR-C4"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "CNS-C2",
+    "CNS-C3"
+   ],
+   "kind": "plain",
+   "also": [
+    "CNS-C3"
+   ]
+  },
+  {
+   "ids": [
+    "CNS-D1",
+    "CNS-D2",
+    "CNS-D3",
+    "CNS-D4"
+   ],
+   "kind": "plain",
+   "also": [
+    "CNS-D2",
+    "CNS-D3",
+    "CNS-D4"
+   ]
+  },
+  {
+   "ids": [
+    "SKIN-D1",
+    "SKIN-D2"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "CYTO-B1",
+    "CYTO-B6"
+   ],
+   "kind": "plain",
+   "also": [
+    "CYTO-B6"
+   ]
+  },
+  {
+   "ids": [
+    "CYTO-B2",
+    "CYTO-B3",
+    "CYTO-B5"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "BONE-B1",
+    "BONE-B2",
+    "BONE-B5",
+    "BONE-B7"
+   ],
+   "kind": "plain",
+   "also": [
+    "BONE-B2",
+    "BONE-B5",
+    "BONE-B7"
+   ]
+  },
+  {
+   "ids": [
+    "BONE-C1",
+    "BONE-C6"
+   ],
+   "kind": "plain",
+   "also": [
+    "BONE-C6"
+   ]
+  },
+  {
+   "ids": [
+    "BONE-C3",
+    "BONE-C5",
+    "BONE-C7",
+    "BONE-C8"
+   ],
+   "kind": "plain",
+   "also": [
+    "BONE-C5",
+    "BONE-C7",
+    "BONE-C8"
+   ]
+  },
+  {
+   "ids": [
+    "FGT-B1",
+    "FGT-B2",
+    "FGT-B4"
+   ],
+   "kind": "plain",
+   "also": [
+    "FGT-B2",
+    "FGT-B4"
+   ]
+  },
+  {
+   "ids": [
+    "FGT-C1",
+    "FGT-C3",
+    "FGT-C9"
+   ],
+   "kind": "plain",
+   "also": [
+    "FGT-C3",
+    "FGT-C9"
+   ]
+  },
+  {
+   "ids": [
+    "FGT-C7",
+    "FGT-C10"
+   ],
+   "kind": "plain",
+   "also": []
+  },
+  {
+   "ids": [
+    "FGT-D1",
+    "FGT-D2"
+   ],
+   "kind": "plain",
+   "also": [
+    "FGT-D2"
+   ]
+  },
+  {
+   "ids": [
+    "MGT-D1",
+    "MGT-D2",
+    "MGT-D3",
+    "MGT-D6",
+    "MGT-D7"
+   ],
+   "kind": "plain",
+   "also": [
+    "MGT-D2",
+    "MGT-D3",
+    "MGT-D7"
+   ]
+  },
+  {
+   "ids": [
+    "MGT-D4",
+    "MGT-D5",
+    "MGT-D8"
+   ],
+   "kind": "plain",
+   "also": []
+  }
+ ],
+ "close_calls": [
+  {
+   "ids": [
+    "GP-A1",
+    "GP-A10"
+   ],
+   "why": "Oedema mechanisms in general vs a renal-oedema case that compares cardiac and renal oedema"
+  },
+  {
+   "ids": [
+    "GP-A3",
+    "GP-A6"
+   ],
+   "why": "Acute inflammation case (events and mediators) vs vascular events plus complement pathways"
+  },
+  {
+   "ids": [
+    "GP-B2",
+    "GP-B38"
+   ],
+   "why": "Renal oedema vs oedema in general and cardiac oedema"
+  },
+  {
+   "ids": [
+    "GP-B7",
+    "GP-B46"
+   ],
+   "why": "Shock with hypovolaemic pathogenesis vs reversible and irreversible shock"
+  },
+  {
+   "ids": [
+    "GP-B4",
+    "GP-B51"
+   ],
+   "why": "Healing by first vs second intention vs healing of a lacerated wound"
+  },
+  {
+   "ids": [
+    "GP-B18",
+    "GP-B29"
+   ],
+   "why": "Direct spread vs metastasis, against all routes of spread"
+  },
+  {
+   "ids": [
+    "GP-B14",
+    "GP-B45"
+   ],
+   "why": "Cell changes of irreversible injury vs necrosis (definition, pathogenesis, example)"
+  },
+  {
+   "ids": [
+    "GP-C12",
+    "GP-C20",
+    "GP-C26"
+   ],
+   "why": "Causes of oedema vs cardiac oedema vs renal oedema"
+  },
+  {
+   "ids": [
+    "GP-D17",
+    "GP-D37"
+   ],
+   "why": "Langhans giant cell is one type; GP-D37 is giant cells in general"
+  },
+  {
+   "ids": [
+    "HAEM-A8",
+    "HAEM-A14"
+   ],
+   "why": "Chronic ITP (adult) vs acute ITP (child)"
+  },
+  {
+   "ids": [
+    "HAEM-A4",
+    "HAEM-A16"
+   ],
+   "why": "Thalassaemia case vs the differential diagnosis of pallor with splenomegaly"
+  },
+  {
+   "ids": [
+    "HAEM-B5",
+    "HAEM-B7"
+   ],
+   "why": "Rational use of blood vs component therapy over whole blood"
+  },
+  {
+   "ids": [
+    "HAEM-C3",
+    "HAEM-C5"
+   ],
+   "why": "Screening blood for infections vs avoiding all transfusion-related diseases"
+  },
+  {
+   "ids": [
+    "HAEM-C2",
+    "HAEM-C24"
+   ],
+   "why": "Why PT rises in DIC vs the full pathogenesis of DIC"
+  },
+  {
+   "ids": [
+    "HAEM-D7",
+    "HAEM-D11"
+   ],
+   "why": "Hodgkin lymphoma vs the Reed-Sternberg cell"
+  },
+  {
+   "ids": [
+    "HAEM-D1",
+    "HAEM-D28"
+   ],
+   "why": "Plasma cell dyscrasias vs urine analysis in multiple myeloma"
+  },
+  {
+   "ids": [
+    "CVS-C3",
+    "CVS-C8",
+    "CVS-C9"
+   ],
+   "why": "Rheumatic heart disease vs rheumatic vegetations vs the Aschoff nodule"
+  },
+  {
+   "ids": [
+    "CVS-C6",
+    "CVS-C11"
+   ],
+   "why": "Lipid profile vs causes of atherosclerosis other than hyperlipidaemia"
+  },
+  {
+   "ids": [
+    "KID-A2",
+    "KID-A9"
+   ],
+   "why": "PSGN case vs classifying glomerulonephritis"
+  },
+  {
+   "ids": [
+    "KID-C3",
+    "KID-C6"
+   ],
+   "why": "Immune mechanisms vs classification of glomerulonephritis"
+  },
+  {
+   "ids": [
+    "KID-D9",
+    "KID-D10"
+   ],
+   "why": "Acute glomerulonephritis vs proteinuria in nephritic syndrome"
+  },
+  {
+   "ids": [
+    "GIT-A1",
+    "GIT-A5"
+   ],
+   "why": "Gastric carcinoma case vs stomach tumours essay (classification, benign vs malignant ulcer)"
+  },
+  {
+   "ids": [
+    "GIT-B3",
+    "GIT-B5",
+    "GIT-B11"
+   ],
+   "why": "Benign vs malignant ulcer, a shared cause of ulcer and cancer, and peptic ulcer itself"
+  },
+  {
+   "ids": [
+    "GIT-B12",
+    "GIT-B13"
+   ],
+   "why": "Classifying stomach tumours vs the pathogenesis of gastric carcinoma"
+  },
+  {
+   "ids": [
+    "GIT-C1",
+    "GIT-C5"
+   ],
+   "why": "Genetics of colon cancer vs familial adenomatous polyposis"
+  },
+  {
+   "ids": [
+    "GIT-D3",
+    "GIT-D9"
+   ],
+   "why": "Peptic ulcer disease vs H. pylori in all gastric disease"
+  },
+  {
+   "ids": [
+    "LIV-A1",
+    "LIV-A2"
+   ],
+   "why": "Cirrhosis case vs alcoholic liver disease case"
+  },
+  {
+   "ids": [
+    "LIV-B1",
+    "LIV-B7"
+   ],
+   "why": "Pathogenesis of cirrhosis in general vs alcoholic cirrhosis"
+  },
+  {
+   "ids": [
+    "LIV-B2",
+    "LIV-B9"
+   ],
+   "why": "Non-alcoholic causes of cirrhosis vs its definition and classification"
+  },
+  {
+   "ids": [
+    "LIV-C1",
+    "LIV-C4"
+   ],
+   "why": "Ascites in cirrhosis in depth vs all complications of cirrhosis"
+  },
+  {
+   "ids": [
+    "RS-B1",
+    "RS-B7",
+    "RS-B10"
+   ],
+   "why": "Primary TB (pathogenesis, site, fate) vs lung changes in adult TB vs primary compared with secondary TB"
+  },
+  {
+   "ids": [
+    "RS-B15",
+    "RS-B16"
+   ],
+   "why": "Lung cancer classification vs small cell carcinoma morphology"
+  },
+  {
+   "ids": [
+    "RS-B5",
+    "RS-B8"
+   ],
+   "why": "Pneumococcal pneumonia histology vs bronchopneumonia compared with lobar pneumonia"
+  },
+  {
+   "ids": [
+    "RS-D1",
+    "RS-D3"
+   ],
+   "why": "Emphysema in general vs one type of emphysema"
+  },
+  {
+   "ids": [
+    "CNS-C1",
+    "CNS-C2"
+   ],
+   "why": "Pyogenic vs viral meningitis, against diagnosis and complications of pyogenic meningitis"
+  },
+  {
+   "ids": [
+    "BONE-B6",
+    "BONE-B8"
+   ],
+   "why": "Microscopy of giant cell tumour vs telling giant-cell lesions apart from it"
+  },
+  {
+   "ids": [
+    "BONE-D2",
+    "BONE-D3"
+   ],
+   "why": "Giant cell tumour vs all osteoclastic giant-cell lesions"
+  },
+  {
+   "ids": [
+    "FGT-C2",
+    "FGT-C5",
+    "FGT-C8"
+   ],
+   "why": "Dysgerminoma and ovarian teratoma vs germ cell tumours in general"
+  },
+  {
+   "ids": [
+    "MGT-B1",
+    "MGT-B2"
+   ],
+   "why": "The clinical problem in BPH vs the role of DHT"
+  }
+ ]
+}

@@ -1,0 +1,1855 @@
+{
+ "block": "general-immunology",
+ "title": "General Microbiology, Immunology and Hospital Infection Control",
+ "chapters": [
+  "GM",
+  "IMM",
+  "HIC"
+ ],
+ "meta": "MICROBIOLOGY PYQ · GENERAL, IMMUNOLOGY, INFECTION CONTROL",
+ "cover": {
+  "poster": "GENERAL<br>IMMUNOLOGY<br>INFECTION CONTROL",
+  "kicker": "MICROBIOLOGY · PREVIOUS-YEAR QUESTIONS · 2010–2025 AND SUPPLEMENTARY PAPERS"
+ },
+ "layout": "chapters",
+ "recent_from": 2022,
+ "overdue_before": 2020,
+ "hot_from": 2024,
+ "early": [
+  2010,
+  2017
+ ],
+ "late": [
+  2018,
+  2025
+ ],
+ "sections": [
+  {
+   "key": "struct",
+   "n": 1,
+   "title": "Bacterial structure and physiology",
+   "short": "Bacterial cell",
+   "colour": "sand",
+   "topics": [
+    {
+     "key": "cellwall",
+     "title": "Cell wall: Gram-positive vs Gram-negative",
+     "short": "Cell wall",
+     "ids": [
+      "GM-B2",
+      "GM-C7",
+      "GM-C10",
+      "GM-D2",
+      "GM-C1"
+     ]
+    },
+    {
+     "key": "flagella",
+     "title": "Flagella, fimbriae and motility",
+     "short": "Flagella, motility",
+     "ids": [
+      "GM-A1",
+      "GM-A3",
+      "GM-B4",
+      "GM-B15",
+      "GM-C26",
+      "GM-D3",
+      "GM-C4"
+     ]
+    },
+    {
+     "key": "capsule",
+     "title": "Capsule and virulence",
+     "short": "Capsule",
+     "ids": [
+      "GM-B3",
+      "GM-C2"
+     ]
+    },
+    {
+     "key": "spore",
+     "title": "Bacterial spore",
+     "short": "Spore",
+     "ids": [
+      "GM-B5"
+     ]
+    },
+    {
+     "key": "prokaryote",
+     "title": "Prokaryotes vs eukaryotes",
+     "short": "Prokaryote, eukaryote",
+     "ids": [
+      "GM-D1"
+     ]
+    },
+    {
+     "key": "growth",
+     "title": "Bacterial growth curve",
+     "short": "Growth curve",
+     "ids": [
+      "GM-B16",
+      "GM-D4"
+     ]
+    },
+    {
+     "key": "toxins",
+     "title": "Exotoxin vs endotoxin",
+     "short": "Exo- vs endotoxin",
+     "ids": [
+      "GM-D6"
+     ]
+    },
+    {
+     "key": "cocci",
+     "title": "Streptococcus vs Staphylococcus",
+     "short": "Strep vs Staph",
+     "ids": [
+      "GM-D7"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lab",
+   "n": 2,
+   "title": "Culture and laboratory diagnosis",
+   "short": "Lab diagnosis",
+   "colour": "apricot",
+   "topics": [
+    {
+     "key": "koch",
+     "title": "Koch's postulates",
+     "short": "Koch's postulates",
+     "ids": [
+      "GM-B1",
+      "GM-C9"
+     ]
+    },
+    {
+     "key": "media",
+     "title": "Culture media: selective, enrichment, transport, indicator",
+     "short": "Culture media",
+     "ids": [
+      "GM-B6",
+      "GM-B7",
+      "GM-B8",
+      "GM-B14",
+      "GM-C3",
+      "GM-C8",
+      "GM-D12",
+      "IMM-C22"
+     ]
+    },
+    {
+     "key": "anaerobes",
+     "title": "Anaerobic culture",
+     "short": "Anaerobic culture",
+     "ids": [
+      "GM-C12",
+      "GM-C13"
+     ]
+    },
+    {
+     "key": "rapid",
+     "title": "Rapid methods of bacterial isolation",
+     "short": "Rapid methods",
+     "ids": [
+      "GM-C27"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "genetics",
+   "n": 3,
+   "title": "Bacterial genetics and drug resistance",
+   "short": "Genetics, resistance",
+   "colour": "mint",
+   "topics": [
+    {
+     "key": "transfer",
+     "title": "Gene transfer: conjugation, transduction, transformation",
+     "short": "Gene transfer",
+     "ids": [
+      "GM-A2",
+      "GM-B18",
+      "GM-C14"
+     ]
+    },
+    {
+     "key": "phage",
+     "title": "Bacteriophage and the lysogenic cycle",
+     "short": "Phage, lysogeny",
+     "ids": [
+      "GM-C15",
+      "GM-C16",
+      "GM-C17"
+     ]
+    },
+    {
+     "key": "mutation",
+     "title": "Mutation",
+     "short": "Mutation",
+     "ids": [
+      "GM-B9",
+      "GM-C5"
+     ]
+    },
+    {
+     "key": "plasmid",
+     "title": "Plasmids",
+     "short": "Plasmids",
+     "ids": [
+      "GM-B10",
+      "GM-C19"
+     ]
+    },
+    {
+     "key": "amr",
+     "title": "Drug resistance, susceptibility testing, stewardship",
+     "short": "Drug resistance",
+     "ids": [
+      "GM-C18",
+      "GM-C6",
+      "IMM-C19"
+     ]
+    },
+    {
+     "key": "dogma",
+     "title": "Transcription vs translation",
+     "short": "Transcription",
+     "ids": [
+      "GM-D5"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vfp",
+   "n": 4,
+   "title": "Viruses, fungi and parasites: the basics",
+   "short": "Virus, fungi, worms",
+   "colour": "grey",
+   "topics": [
+    {
+     "key": "viruscult",
+     "title": "Cultivating viruses, cytopathic effect",
+     "short": "Virus culture, CPE",
+     "ids": [
+      "GM-B12",
+      "GM-C20",
+      "GM-C21",
+      "GM-C22"
+     ]
+    },
+    {
+     "key": "inclusion",
+     "title": "Inclusion bodies",
+     "short": "Inclusion bodies",
+     "ids": [
+      "GM-B11"
+     ]
+    },
+    {
+     "key": "bactvirus",
+     "title": "Bacteria vs viruses",
+     "short": "Bacteria vs virus",
+     "ids": [
+      "GM-D8"
+     ]
+    },
+    {
+     "key": "fungi",
+     "title": "Fungi: opportunistic mycoses, SDA, germ tube, India ink",
+     "short": "Fungal basics",
+     "ids": [
+      "GM-B13",
+      "GM-B19",
+      "GM-C11",
+      "GM-C25"
+     ]
+    },
+    {
+     "key": "parasites",
+     "title": "Parasites: hosts, worms, stool concentration",
+     "short": "Parasite basics",
+     "ids": [
+      "GM-C24",
+      "GM-D9",
+      "GM-D10",
+      "GM-D11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "immune",
+   "n": 5,
+   "title": "Immunity and the immune response",
+   "short": "Immune response",
+   "colour": "sky",
+   "topics": [
+    {
+     "key": "innate",
+     "title": "Innate vs adaptive immunity, NK cells",
+     "short": "Innate, adaptive",
+     "ids": [
+      "IMM-A3",
+      "IMM-A2",
+      "IMM-B13"
+     ]
+    },
+    {
+     "key": "interferon",
+     "title": "Interferons",
+     "short": "Interferons",
+     "ids": [
+      "GM-C23",
+      "IMM-C23"
+     ]
+    },
+    {
+     "key": "response",
+     "title": "Primary and secondary immune response",
+     "short": "Primary, secondary",
+     "ids": [
+      "IMM-B2",
+      "IMM-C5",
+      "IMM-D2",
+      "IMM-C4"
+     ]
+    },
+    {
+     "key": "cells",
+     "title": "T cells, B cells, cytokines, cell-mediated immunity",
+     "short": "T and B cells",
+     "ids": [
+      "IMM-C10",
+      "IMM-C11",
+      "IMM-D5",
+      "IMM-D6",
+      "IMM-B10"
+     ]
+    },
+    {
+     "key": "antigen",
+     "title": "Antigens: haptens, heterophile, self and superantigens",
+     "short": "Antigens",
+     "ids": [
+      "IMM-B3",
+      "IMM-C1",
+      "IMM-C13",
+      "IMM-D9",
+      "IMM-C6",
+      "IMM-C7"
+     ]
+    },
+    {
+     "key": "vaccines",
+     "title": "Active and passive immunity, vaccines",
+     "short": "Immunisation",
+     "ids": [
+      "IMM-C14",
+      "IMM-C15",
+      "IMM-D1",
+      "IMM-D8"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "serology",
+   "n": 6,
+   "title": "Antibodies, complement and serology",
+   "short": "Antibodies, serology",
+   "colour": "lilac",
+   "topics": [
+    {
+     "key": "ig",
+     "title": "Immunoglobulins: IgM, IgA, IgE",
+     "short": "Immunoglobulins",
+     "ids": [
+      "IMM-B4",
+      "IMM-B5",
+      "IMM-B6"
+     ]
+    },
+    {
+     "key": "mab",
+     "title": "Monoclonal antibodies",
+     "short": "Monoclonal Ab",
+     "ids": [
+      "IMM-B7"
+     ]
+    },
+    {
+     "key": "complement",
+     "title": "Complement: pathways and C3",
+     "short": "Complement",
+     "ids": [
+      "IMM-A1",
+      "IMM-C3",
+      "IMM-C9",
+      "IMM-C21"
+     ]
+    },
+    {
+     "key": "tests",
+     "title": "Antigen-antibody tests: agglutination, precipitation, ELISA, IF, Coombs",
+     "short": "Serological tests",
+     "ids": [
+      "IMM-B8",
+      "IMM-B9",
+      "IMM-D3",
+      "IMM-D4",
+      "IMM-C18"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hyper",
+   "n": 7,
+   "title": "Hypersensitivity",
+   "short": "Hypersensitivity",
+   "colour": "butter",
+   "topics": [
+    {
+     "key": "type1",
+     "title": "Type I: anaphylaxis and IgE",
+     "short": "Type I, anaphylaxis",
+     "ids": [
+      "IMM-A4",
+      "IMM-B11",
+      "IMM-C2",
+      "IMM-C8",
+      "IMM-C17",
+      "IMM-C12",
+      "IMM-D10"
+     ]
+    },
+    {
+     "key": "type2",
+     "title": "Type II hypersensitivity",
+     "short": "Type II",
+     "ids": [
+      "IMM-B1",
+      "IMM-B14"
+     ]
+    },
+    {
+     "key": "type3",
+     "title": "Type III hypersensitivity",
+     "short": "Type III",
+     "ids": [
+      "IMM-B12"
+     ]
+    },
+    {
+     "key": "type4",
+     "title": "Type IV (delayed) hypersensitivity",
+     "short": "Type IV",
+     "ids": [
+      "IMM-A5"
+     ]
+    },
+    {
+     "key": "hstypes",
+     "title": "The types compared: immediate vs delayed",
+     "short": "Types compared",
+     "ids": [
+      "IMM-C16",
+      "IMM-D7",
+      "IMM-C20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hic",
+   "n": 8,
+   "title": "Sterilisation and hospital infection control",
+   "short": "Infection control",
+   "colour": "rose",
+   "topics": [
+    {
+     "key": "steril",
+     "title": "Sterilisation: heat, filtration, autoclave checks",
+     "short": "Sterilisation",
+     "ids": [
+      "HIC-B1",
+      "HIC-C5",
+      "HIC-C6",
+      "HIC-C9",
+      "HIC-D1",
+      "HIC-D3",
+      "HIC-D4",
+      "GM-B17"
+     ]
+    },
+    {
+     "key": "disinf",
+     "title": "Disinfectants and antiseptics",
+     "short": "Disinfectants",
+     "ids": [
+      "HIC-A4",
+      "HIC-B2",
+      "HIC-B3",
+      "HIC-B4",
+      "HIC-B5",
+      "HIC-C1",
+      "HIC-D2"
+     ]
+    },
+    {
+     "key": "hai",
+     "title": "Hospital-acquired infections, ventilator pneumonia",
+     "short": "Hospital infections",
+     "ids": [
+      "HIC-A3",
+      "HIC-A5",
+      "HIC-C4",
+      "HIC-C3"
+     ]
+    },
+    {
+     "key": "nsi",
+     "title": "Needle-stick injury and post-exposure prophylaxis",
+     "short": "Needle-stick, PEP",
+     "ids": [
+      "HIC-A1",
+      "HIC-C2",
+      "HIC-C8"
+     ]
+    },
+    {
+     "key": "bmw",
+     "title": "Biomedical waste",
+     "short": "Biomedical waste",
+     "ids": [
+      "HIC-A2",
+      "HIC-C7"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "title": "Every topic, and the way through them",
+  "aside": "Study the areas in number order: General Microbiology is areas 1–4, Immunology 5–7, Infection Control 8. Blue arrows: where one area leads into another (key below).",
+  "rows": [
+   [
+    "struct",
+    "lab",
+    "genetics"
+   ],
+   [
+    "hic",
+    "immune",
+    "vfp"
+   ],
+   [
+    "hyper:2",
+    "serology"
+   ]
+  ],
+  "node_cols": {
+   "struct": 2,
+   "lab": 2,
+   "genetics": 2,
+   "hic": 2,
+   "immune": 2,
+   "vfp": 2,
+   "hyper": 3,
+   "serology": 2
+  },
+  "links": [
+   {
+    "from": "struct",
+    "to": "lab",
+    "a": "Gram-positive vs Gram-negative wall",
+    "b": "stains and media",
+    "why": "the wall decides how a bacterium stains and which media select it",
+    "bend": 0.0
+   },
+   {
+    "from": "lab",
+    "to": "genetics",
+    "a": "Culture",
+    "b": "susceptibility testing",
+    "why": "a grown isolate is what gets tested against antibiotics",
+    "bend": 0.0
+   },
+   {
+    "from": "struct",
+    "to": "hic",
+    "a": "Spores",
+    "b": "sterilisation",
+    "why": "spores are the hardest form to kill, so they test a sterilising method",
+    "bend": 0.0
+   },
+   {
+    "from": "vfp",
+    "to": "immune",
+    "a": "Viruses",
+    "b": "interferon, T cells",
+    "why": "the body controls viruses with interferon and cell-mediated immunity",
+    "bend": 0.0
+   },
+   {
+    "from": "immune",
+    "to": "serology",
+    "a": "B cells",
+    "b": "antibodies",
+    "why": "B cells become plasma cells that make antibodies",
+    "bend": 0.0
+   },
+   {
+    "from": "serology",
+    "to": "hyper",
+    "a": "IgE, complement",
+    "b": "hypersensitivity",
+    "why": "IgE drives type I; antibody and complement drive types II and III",
+    "bend": 0.0
+   },
+   {
+    "from": "immune",
+    "to": "hyper",
+    "a": "T helper cells",
+    "b": "type IV",
+    "why": "type IV hypersensitivity is T-cell mediated",
+    "bend": 0.0
+   }
+  ]
+ },
+ "families": [
+  {
+   "title": "The bacterial cell, outside in",
+   "colour": "sand",
+   "why": "One drawing answers most of these: the wall, what sits outside it, and how the cell moves.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GM-D1"
+      ],
+      "label": "Prokaryote vs eukaryote"
+     },
+     {
+      "ids": [
+       "GM-B2"
+      ],
+      "label": "Cell wall"
+     },
+     {
+      "ids": [
+       "GM-D2",
+       "GM-C7"
+      ],
+      "label": "Gram-positive vs Gram-negative"
+     },
+     {
+      "ids": [
+       "GM-C1"
+      ],
+      "label": "Penicillin hits the wall"
+     },
+     {
+      "ids": [
+       "GM-B3"
+      ],
+      "label": "Capsule"
+     },
+     {
+      "ids": [
+       "GM-C2"
+      ],
+      "label": "Capsule and virulence"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GM-A1"
+      ],
+      "label": "Flagella"
+     },
+     {
+      "ids": [
+       "GM-C26"
+      ],
+      "label": "Flagellar arrangement"
+     },
+     {
+      "ids": [
+       "GM-D3"
+      ],
+      "label": "Flagella vs fimbriae"
+     },
+     {
+      "ids": [
+       "GM-B4"
+      ],
+      "label": "Motility"
+     },
+     {
+      "ids": [
+       "GM-C4"
+      ],
+      "label": "Motility in syphilis"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Growing bacteria in the lab",
+   "colour": "apricot",
+   "why": "Proof that a germ causes disease, then the media that grow it and the media that pick it out.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GM-B1"
+      ],
+      "label": "Koch's postulates"
+     },
+     {
+      "ids": [
+       "GM-C9"
+      ],
+      "label": "Germs that break them"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GM-B7"
+      ],
+      "label": "Transport media"
+     },
+     {
+      "ids": [
+       "GM-B8"
+      ],
+      "label": "Enrichment media"
+     },
+     {
+      "ids": [
+       "GM-B14"
+      ],
+      "label": "Selective media"
+     },
+     {
+      "ids": [
+       "GM-D12"
+      ],
+      "label": "Selective vs enrichment"
+     },
+     {
+      "ids": [
+       "GM-C8"
+      ],
+      "label": "MacConkey agar"
+     },
+     {
+      "ids": [
+       "GM-C12"
+      ],
+      "label": "Anaerobic culture"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "How drug resistance arises and spreads",
+   "colour": "mint",
+   "why": "Resistance comes from new mutations or from genes passed between bacteria; stewardship is the response.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GM-B9"
+      ],
+      "label": "Mutation"
+     },
+     {
+      "ids": [
+       "GM-C5"
+      ],
+      "label": "Chemical mutagens"
+     },
+     {
+      "ids": [
+       "GM-C14"
+      ],
+      "label": "Ways of genetic change"
+     },
+     {
+      "ids": [
+       "GM-A2",
+       "GM-B18"
+      ],
+      "label": "Conjugation"
+     },
+     {
+      "ids": [
+       "GM-B10"
+      ],
+      "label": "Plasmid"
+     },
+     {
+      "ids": [
+       "GM-C19"
+      ],
+      "label": "Plasmids carry resistance"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GM-C15"
+      ],
+      "label": "Lysogenic cycle"
+     },
+     {
+      "ids": [
+       "GM-C16"
+      ],
+      "label": "Phages move genes"
+     },
+     {
+      "ids": [
+       "GM-C18"
+      ],
+      "label": "Causes of resistance"
+     },
+     {
+      "ids": [
+       "IMM-C19"
+      ],
+      "label": "Lab result vs patient"
+     },
+     {
+      "ids": [
+       "GM-C6"
+      ],
+      "label": "Antibiotic stewardship"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Viruses: grow them, see them, stop them",
+   "colour": "grey",
+   "why": "Viruses need living cells, so the lab looks for cell damage; the body answers with interferon and T cells.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GM-D8"
+      ],
+      "label": "Bacteria vs virus"
+     },
+     {
+      "ids": [
+       "GM-C20"
+      ],
+      "label": "Cultivating viruses"
+     },
+     {
+      "ids": [
+       "GM-B12"
+      ],
+      "label": "Cytopathic effect"
+     },
+     {
+      "ids": [
+       "GM-C22"
+      ],
+      "label": "CPE in diagnosis"
+     },
+     {
+      "ids": [
+       "GM-B11"
+      ],
+      "label": "Inclusion bodies"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GM-C23",
+       "IMM-C23"
+      ],
+      "label": "Interferon"
+     },
+     {
+      "ids": [
+       "IMM-C11"
+      ],
+      "label": "Cell-mediated immunity"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "One immune response, start to finish",
+   "colour": "sky",
+   "why": "Follow a microbe into the body; the second row is how we give that protection on purpose.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "IMM-A3",
+       "IMM-A2"
+      ],
+      "label": "Innate, then adaptive"
+     },
+     {
+      "ids": [
+       "IMM-D6"
+      ],
+      "label": "T vs B cells"
+     },
+     {
+      "ids": [
+       "IMM-C10"
+      ],
+      "label": "T helper cells"
+     },
+     {
+      "ids": [
+       "IMM-B2"
+      ],
+      "label": "Primary response"
+     },
+     {
+      "ids": [
+       "IMM-D2",
+       "IMM-C5"
+      ],
+      "label": "Secondary is faster"
+     },
+     {
+      "ids": [
+       "IMM-C4"
+      ],
+      "label": "Rising titre"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "IMM-D1"
+      ],
+      "label": "Active vs passive"
+     },
+     {
+      "ids": [
+       "IMM-C15"
+      ],
+      "label": "Passive immunisation"
+     },
+     {
+      "ids": [
+       "IMM-D8"
+      ],
+      "label": "Live vs killed vaccine"
+     },
+     {
+      "ids": [
+       "IMM-C14"
+      ],
+      "label": "Live vaccines are stronger"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Complement: three ways in, one hub",
+   "colour": "lilac",
+   "why": "Three pathways all meet at C3, which is why one essay covers four questions.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "IMM-C21"
+      ],
+      "label": "Activated in many ways"
+     },
+     {
+      "ids": [
+       "IMM-A1"
+      ],
+      "label": "Pathways and regulators"
+     },
+     {
+      "ids": [
+       "IMM-C9"
+      ],
+      "label": "C3 is the hub"
+     },
+     {
+      "ids": [
+       "IMM-C3"
+      ],
+      "label": "Innate and adaptive"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Hypersensitivity, type by type",
+   "colour": "butter",
+   "why": "Learn type I in depth, then the other three by what does the damage.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "IMM-C16"
+      ],
+      "label": "Many types"
+     },
+     {
+      "ids": [
+       "IMM-B11"
+      ],
+      "label": "Type I"
+     },
+     {
+      "ids": [
+       "IMM-C8"
+      ],
+      "label": "IgE mediates it"
+     },
+     {
+      "ids": [
+       "IMM-A4"
+      ],
+      "label": "Anaphylaxis, mediators"
+     },
+     {
+      "ids": [
+       "IMM-C12"
+      ],
+      "label": "It can kill"
+     },
+     {
+      "ids": [
+       "IMM-D10"
+      ],
+      "label": "Atopy vs anaphylaxis"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "IMM-B1"
+      ],
+      "label": "Type II"
+     },
+     {
+      "ids": [
+       "IMM-C18"
+      ],
+      "label": "Coombs test"
+     },
+     {
+      "ids": [
+       "IMM-B12"
+      ],
+      "label": "Type III"
+     },
+     {
+      "ids": [
+       "IMM-C20"
+      ],
+      "label": "Type I vs III skin test"
+     },
+     {
+      "ids": [
+       "IMM-A5"
+      ],
+      "label": "Type IV"
+     },
+     {
+      "ids": [
+       "IMM-D7"
+      ],
+      "label": "Immediate vs delayed"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Killing microbes, and keeping the hospital safe",
+   "colour": "rose",
+   "why": "Methods first (heat, then chemicals), then where hospitals use them: infections, sharps and waste.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "HIC-D1"
+      ],
+      "label": "Sterilisation vs disinfection"
+     },
+     {
+      "ids": [
+       "HIC-D3",
+       "HIC-C6"
+      ],
+      "label": "Moist vs dry heat"
+     },
+     {
+      "ids": [
+       "HIC-C5"
+      ],
+      "label": "Autoclave checks"
+     },
+     {
+      "ids": [
+       "HIC-A4"
+      ],
+      "label": "Cold sterilisation"
+     },
+     {
+      "ids": [
+       "HIC-B5",
+       "HIC-C1"
+      ],
+      "label": "Killing spores"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "HIC-A5"
+      ],
+      "label": "Hospital infections"
+     },
+     {
+      "ids": [
+       "HIC-A3"
+      ],
+      "label": "Ventilator pneumonia"
+     },
+     {
+      "ids": [
+       "HIC-A1"
+      ],
+      "label": "Needle-stick injury"
+     },
+     {
+      "ids": [
+       "HIC-C8"
+      ],
+      "label": "Post-exposure prophylaxis"
+     },
+     {
+      "ids": [
+       "HIC-A2"
+      ],
+      "label": "Biomedical waste"
+     },
+     {
+      "ids": [
+       "HIC-C7"
+      ],
+      "label": "Segregation"
+     }
+    ]
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "here": [
+    "GM-C23",
+    "IMM-C23"
+   ],
+   "there": [
+    "HEP-B4"
+   ],
+   "note": "Interferons, asked again as a short note under Hepatobiliary"
+  },
+  {
+   "here": [
+    "GM-C11"
+   ],
+   "there": [
+    "CNS-C4",
+    "UGT-C3"
+   ],
+   "note": "India ink is the quick test for cryptococcal (fungal) meningitis"
+  },
+  {
+   "here": [
+    "GM-B19"
+   ],
+   "there": [
+    "BSI-B1",
+    "BSI-B7"
+   ],
+   "note": "The germ tube test identifies Candida albicans"
+  },
+  {
+   "here": [
+    "GM-B13"
+   ],
+   "there": [
+    "BSI-B5"
+   ],
+   "note": "Opportunistic fungi, asked again as infections in HIV"
+  },
+  {
+   "here": [
+    "GM-C4"
+   ],
+   "there": [
+    "UGT-C6",
+    "UGT-C8"
+   ],
+   "note": "Dark-ground motility and serology both diagnose syphilis"
+  },
+  {
+   "here": [
+    "GM-C12"
+   ],
+   "there": [
+    "SST-C5",
+    "CNS-C5"
+   ],
+   "note": "Anaerobic culture is needed for gas gangrene and tetanus"
+  },
+  {
+   "here": [
+    "GM-D6"
+   ],
+   "there": [
+    "SST-C2"
+   ],
+   "note": "Exotoxins in practice: the toxins of Clostridium perfringens"
+  },
+  {
+   "here": [
+    "GM-C24"
+   ],
+   "there": [
+    "CNS-C12"
+   ],
+   "note": "Autoinfection with Taenia solium eggs causes cysticercosis"
+  },
+  {
+   "here": [
+    "GM-D11"
+   ],
+   "there": [
+    "GIT-C10",
+    "BSI-C28"
+   ],
+   "note": "Cestodes in practice: the Taenia gravid segment gives the species"
+  },
+  {
+   "here": [
+    "GM-C18",
+    "GM-C6"
+   ],
+   "there": [
+    "UGT-C5",
+    "UGT-C2"
+   ],
+   "note": "Drug resistance in practice: multidrug-resistant and vancomycin-resistant enterococci"
+  },
+  {
+   "here": [
+    "IMM-C1"
+   ],
+   "there": [
+    "SST-B2",
+    "SST-C6"
+   ],
+   "note": "The toxic shock syndrome toxin is a superantigen"
+  },
+  {
+   "here": [
+    "IMM-C4"
+   ],
+   "there": [
+    "BSI-C8",
+    "BSI-C14",
+    "BSI-C15"
+   ],
+   "note": "A rising titre is why a single Widal test is read with caution"
+  },
+  {
+   "here": [
+    "IMM-D8",
+    "IMM-C14"
+   ],
+   "there": [
+    "CNS-D1",
+    "CNS-D2"
+   ],
+   "note": "Live vs killed vaccines, asked again as oral vs injected polio vaccine"
+  },
+  {
+   "here": [
+    "IMM-C15",
+    "IMM-D1"
+   ],
+   "there": [
+    "HEP-C1",
+    "CNS-B5"
+   ],
+   "note": "Active plus passive immunisation for hepatitis B and rabies"
+  },
+  {
+   "here": [
+    "HIC-A1"
+   ],
+   "there": [
+    "HEP-B1",
+    "BSI-B2"
+   ],
+   "note": "After a needle-stick: hepatitis B markers and HIV testing"
+  }
+ ],
+ "differences": [
+  {
+   "a": "Prokaryote",
+   "b": "eukaryote",
+   "ids": [
+    "GM-D1"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Gram-positive cell wall",
+   "b": "Gram-negative cell wall",
+   "ids": [
+    "GM-D2",
+    "GM-C7",
+    "GM-C10"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Flagella",
+   "b": "fimbriae",
+   "ids": [
+    "GM-D3"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Lag phase",
+   "b": "log phase",
+   "ids": [
+    "GM-D4"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Transcription",
+   "b": "translation",
+   "ids": [
+    "GM-D5"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Exotoxin",
+   "b": "endotoxin",
+   "ids": [
+    "GM-D6"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Streptococcus",
+   "b": "Staphylococcus",
+   "ids": [
+    "GM-D7"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Bacteria",
+   "b": "viruses",
+   "ids": [
+    "GM-D8"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Definitive host",
+   "b": "intermediate host",
+   "ids": [
+    "GM-D9"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Floatation",
+   "b": "sedimentation",
+   "ids": [
+    "GM-D10"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Cestode",
+   "b": "nematode",
+   "ids": [
+    "GM-D11"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Selective media",
+   "b": "enrichment media",
+   "ids": [
+    "GM-D12"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Innate immunity",
+   "b": "adaptive immunity",
+   "ids": [
+    "IMM-A3"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Alternative pathway",
+   "b": "lectin pathway",
+   "ids": [
+    "IMM-A1"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Active immunity",
+   "b": "passive immunity",
+   "ids": [
+    "IMM-D1"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Primary immune response",
+   "b": "secondary",
+   "ids": [
+    "IMM-D2",
+    "IMM-C5"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Agglutination",
+   "b": "precipitation",
+   "ids": [
+    "IMM-D3"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Immunofluorescence",
+   "b": "ELISA",
+   "ids": [
+    "IMM-D4"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "CD4+ cells",
+   "b": "CD8+ cells",
+   "ids": [
+    "IMM-D5"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "T lymphocytes",
+   "b": "B lymphocytes",
+   "ids": [
+    "IMM-D6"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Immediate hypersensitivity",
+   "b": "delayed",
+   "ids": [
+    "IMM-D7"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Live vaccine",
+   "b": "killed vaccine",
+   "ids": [
+    "IMM-D8",
+    "IMM-C14"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Antigen",
+   "b": "hapten",
+   "ids": [
+    "IMM-D9"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Atopy",
+   "b": "anaphylaxis",
+   "ids": [
+    "IMM-D10"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Type I skin test",
+   "b": "type III skin test",
+   "ids": [
+    "IMM-C20"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Direct Coombs test",
+   "b": "indirect",
+   "ids": [
+    "IMM-C18"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Sterilisation",
+   "b": "disinfection",
+   "ids": [
+    "HIC-D1"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Antiseptic",
+   "b": "disinfectant",
+   "ids": [
+    "HIC-D2"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Dry heat",
+   "b": "moist heat",
+   "ids": [
+    "HIC-D3",
+    "HIC-C6"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Tyndallisation",
+   "b": "inspissation",
+   "ids": [
+    "HIC-D4"
+   ],
+   "parts": {}
+  }
+ ],
+ "missing": [
+  {
+   "q": "Gram staining: principle, steps, and why Gram-positive bacteria keep the violet stain.",
+   "section": "lab",
+   "why": "No question asks how the Gram stain works; it comes up only inside a case (RS-A2) and a comment (CNS-C5)."
+  },
+  {
+   "q": "Ziehl–Neelsen (acid-fast) staining: principle and steps.",
+   "section": "lab",
+   "why": "Acid-fast bacilli appear only inside a tuberculosis case (RS-A12); the staining method itself is never asked."
+  },
+  {
+   "q": "Antimicrobial susceptibility testing: disc diffusion (Kirby–Bauer) and MIC.",
+   "section": "genetics",
+   "why": "IMM-C19 asks why the lab result may not predict the patient's response, and RS-A11 asks it only for TB; no question asks how disc diffusion or MIC is done."
+  },
+  {
+   "q": "MHC (HLA) molecules: classes, and their role in presenting antigen.",
+   "section": "immune",
+   "why": "MHC is not asked in any chapter of your papers."
+  },
+  {
+   "q": "Phagocytosis: the steps, and how opsonins help.",
+   "section": "immune",
+   "why": "Not asked in any chapter; innate immunity comes only as a whole (IMM-A3)."
+  },
+  {
+   "q": "Primary immunodeficiency disorders: classify them with examples.",
+   "section": "immune",
+   "why": "Never asked; weak immunity appears only as HIV and transplant infections (BSI-B5, ANX-C3)."
+  },
+  {
+   "q": "Autoimmunity: how self-tolerance breaks down, with examples.",
+   "section": "immune",
+   "why": "Only IMM-C13 (self antigens and their exceptions) comes near it; autoimmunity itself is never asked."
+  },
+  {
+   "q": "Transplant immunology: the types of graft rejection.",
+   "section": "immune",
+   "why": "ANX-C3 asks about infections in transplant recipients, but rejection is never asked."
+  },
+  {
+   "q": "Hand hygiene: the WHO five moments and the steps of hand rubbing.",
+   "section": "hic",
+   "why": "Not asked in any chapter, though HIC-A5 asks how hospital infections are prevented."
+  },
+  {
+   "q": "Standard precautions and personal protective equipment (PPE).",
+   "section": "hic",
+   "why": "Never asked by name; the nearest are HIC-A5 (preventing hospital infections) and HIC-C2 (needle-stick)."
+  }
+ ],
+ "top": {
+  "rule": "The 15 most-asked topics, ties broken by the most recent year. Each is shown by its broadest question.",
+  "flagship": {
+   "media": [
+    "GM-C8",
+    [
+     "GM-B7",
+     "GM-D12"
+    ]
+   ],
+   "steril": [
+    "HIC-D3",
+    [
+     "HIC-C6",
+     "HIC-C5"
+    ]
+   ],
+   "flagella": [
+    "GM-A1",
+    [
+     "GM-D3",
+     "GM-C4"
+    ]
+   ],
+   "ig": [
+    "IMM-B5",
+    [
+     "IMM-B6",
+     "IMM-B4"
+    ]
+   ],
+   "fungi": [
+    "GM-C25",
+    [
+     "GM-B13",
+     "GM-C11"
+    ]
+   ],
+   "type1": [
+    "IMM-A4",
+    [
+     "IMM-B11",
+     "IMM-C12"
+    ]
+   ],
+   "cellwall": [
+    "GM-D2",
+    [
+     "GM-C7",
+     "GM-B2"
+    ]
+   ],
+   "disinf": [
+    "HIC-A4",
+    [
+     "HIC-B3",
+     "HIC-C1"
+    ]
+   ],
+   "response": [
+    "IMM-D2",
+    [
+     "IMM-C5",
+     "IMM-C4"
+    ]
+   ],
+   "tests": [
+    "IMM-B9",
+    [
+     "IMM-D3",
+     "IMM-C18"
+    ]
+   ],
+   "antigen": [
+    "IMM-D9",
+    [
+     "IMM-C1",
+     "IMM-B3"
+    ]
+   ],
+   "cells": [
+    "IMM-D6",
+    [
+     "IMM-D5",
+     "IMM-C10"
+    ]
+   ],
+   "capsule": [
+    "GM-B3",
+    [
+     "GM-C2"
+    ]
+   ],
+   "vaccines": [
+    "IMM-D1",
+    [
+     "IMM-D8",
+     "IMM-C15"
+    ]
+   ],
+   "viruscult": [
+    "GM-C20",
+    [
+     "GM-B12",
+     "GM-C22"
+    ]
+   ],
+   "complement": [
+    "IMM-A1",
+    [
+     "IMM-C9",
+     "IMM-C21"
+    ]
+   ],
+   "hai": [
+    "HIC-A5",
+    [
+     "HIC-A3",
+     "HIC-C4"
+    ]
+   ]
+  },
+  "n": 15,
+  "next": 5
+ },
+ "group_a": {
+  "archetypes": [
+   {
+    "who": "The ventilated ICU patient",
+    "ids": [
+     "HIC-A3"
+    ],
+    "leads": "ventilator-associated pneumonia, hospital infections"
+   },
+   {
+    "who": "No patient: the bacterial cell",
+    "ids": [
+     "GM-A1",
+     "GM-A3",
+     "GM-A2"
+    ],
+    "leads": "flagella; gene transfer and conjugation"
+   },
+   {
+    "who": "No patient: the immune system",
+    "ids": [
+     "IMM-A1",
+     "IMM-A2",
+     "IMM-A3"
+    ],
+    "leads": "complement; the immune response; innate vs adaptive"
+   },
+   {
+    "who": "No patient: hypersensitivity",
+    "ids": [
+     "IMM-A4",
+     "IMM-A5"
+    ],
+    "leads": "anaphylaxis; type IV"
+   },
+   {
+    "who": "No patient: infection control",
+    "ids": [
+     "HIC-A1",
+     "HIC-A2",
+     "HIC-A4",
+     "HIC-A5"
+    ],
+    "leads": "needle-stick injury, biomedical waste, disinfectants, hospital infections"
+   }
+  ],
+  "pattern": [
+   "Define or name it",
+   "Classify it (types, pathways, categories)",
+   "Explain how it works (structure, mechanism)",
+   "Apply it (detect, prevent, dispose)"
+  ],
+  "marks_labels": {
+   "HIC-A3": [
+    "diagnosis",
+    "agents",
+    "why pneumonia develops",
+    "lab diagnosis",
+    "types of HAI"
+   ]
+  },
+  "notes": [
+   "Only HIC-A3 is a case: a patient, then five parts. The rest are essays in two to five parts.",
+   "Every dated long question in this block is from 2022 to 2025."
+  ]
+ },
+ "insights": [
+  {
+   "h": "Long questions arrived in 2022",
+   "t": "Every dated Group A question is from 2022 to 2025. Before 2022 this block came only as short notes, comments and differences."
+  },
+  {
+   "h": "A Paper 1 block",
+   "t": "{p1_dated} of {n_dated} dated appearances were in Paper 1; only {p2_dated} came in Paper 2."
+  },
+  {
+   "h": "Three areas carry the block",
+   "t": "The bacterial cell ({sec_struct}), the immune response ({sec_immune}) and infection control ({sec_hic}) make up {top3} of the {n_asks} times this block was asked."
+  },
+  {
+   "h": "Infection control is rising",
+   "t": "It came {early_hic} times in 2010–2017 and {late_hic} times in 2018–2025. Since 2022 it is the most-asked area: {recent_hic} of {recent_n}."
+  },
+  {
+   "h": "Serology has gone quiet, hypersensitivity has not",
+   "t": "Antibodies and serology came {early_serology} times in 2010–2017 but {late_serology} in 2018–2025; hypersensitivity went from {early_hyper} to {late_hyper}."
+  },
+  {
+   "h": "Supplementary papers repeat the classics",
+   "t": "{supple_topic_repeat} of the {n_supple} undated supplementary questions are on topics that also came in dated papers, and {supple_entry_repeat} are near-copies of a dated question."
+  }
+ ]
+}

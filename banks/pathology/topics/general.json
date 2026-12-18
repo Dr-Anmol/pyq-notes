@@ -1,0 +1,1911 @@
+{
+ "block": "general",
+ "title": "General Pathology",
+ "chapters": [
+  "GP"
+ ],
+ "meta": "PATHOLOGY PYQ · GENERAL PATHOLOGY",
+ "cover": {
+  "poster": "GENERAL<br>PATHOLOGY",
+  "kicker": "PATHOLOGY · PREVIOUS-YEAR QUESTIONS · 2010–2025 AND SUPPLEMENTARY PAPERS"
+ },
+ "recent_from": 2022,
+ "overdue_before": 2020,
+ "hot_from": 2024,
+ "early": [
+  2010,
+  2017
+ ],
+ "late": [
+  2018,
+  2025
+ ],
+ "sections": [
+  {
+   "key": "injury",
+   "n": 1,
+   "title": "Cell injury, adaptation and death",
+   "short": "Cell injury",
+   "colour": "sand",
+   "topics": [
+    {
+     "key": "adapt",
+     "title": "Cellular adaptations",
+     "short": "Adaptations",
+     "ids": [
+      "GP-B15",
+      "GP-B17",
+      "GP-C11",
+      "GP-C34",
+      "GP-C35",
+      "GP-D32",
+      "GP-D54"
+     ]
+    },
+    {
+     "key": "ros",
+     "title": "Free radicals (ROS)",
+     "short": "Free radicals",
+     "ids": [
+      "GP-D3",
+      "GP-D44",
+      "GP-D58"
+     ]
+    },
+    {
+     "key": "irrev",
+     "title": "Irreversible cell injury",
+     "short": "Irreversible injury",
+     "ids": [
+      "GP-B14"
+     ]
+    },
+    {
+     "key": "necrosis",
+     "title": "Necrosis, gangrene, autolysis",
+     "short": "Necrosis, gangrene",
+     "ids": [
+      "GP-B34",
+      "GP-B45",
+      "GP-C21",
+      "GP-D33",
+      "GP-C38"
+     ]
+    },
+    {
+     "key": "apoptosis",
+     "title": "Apoptosis",
+     "short": "Apoptosis",
+     "ids": [
+      "GP-D39",
+      "GP-D49",
+      "GP-B50"
+     ]
+    },
+    {
+     "key": "apo-nec",
+     "title": "Apoptosis vs necrosis",
+     "short": "Apoptosis vs necrosis",
+     "ids": [
+      "GP-B10",
+      "GP-B11",
+      "GP-B30",
+      "GP-C18",
+      "GP-C33"
+     ]
+    },
+    {
+     "key": "calcif",
+     "title": "Pathological calcification",
+     "short": "Calcification",
+     "ids": [
+      "GP-B12",
+      "GP-B24",
+      "GP-B35",
+      "GP-C17",
+      "GP-D38"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "inflam",
+   "n": 2,
+   "title": "Inflammation",
+   "short": "Inflammation",
+   "colour": "apricot",
+   "topics": [
+    {
+     "key": "acute",
+     "title": "Acute inflammation: vascular and cellular events",
+     "short": "Acute inflammation",
+     "ids": [
+      "GP-A3",
+      "GP-A6",
+      "GP-D13"
+     ]
+    },
+    {
+     "key": "mediators",
+     "title": "Chemical mediators, complement",
+     "short": "Mediators, complement",
+     "ids": [
+      "GP-B19",
+      "GP-D51"
+     ]
+    },
+    {
+     "key": "storm",
+     "title": "Cytokine storm (COVID-19)",
+     "short": "Cytokine storm",
+     "ids": [
+      "GP-C3"
+     ]
+    },
+    {
+     "key": "fluids",
+     "title": "Transudate vs exudate",
+     "short": "Transudate vs exudate",
+     "ids": [
+      "GP-B27",
+      "GP-C31",
+      "GP-C37"
+     ]
+    },
+    {
+     "key": "benefit",
+     "title": "Inflammation is beneficial",
+     "short": "Inflammation is useful",
+     "ids": [
+      "GP-B21"
+     ]
+    },
+    {
+     "key": "granuloma",
+     "title": "Granuloma, chronic inflammation",
+     "short": "Granuloma, chronic",
+     "ids": [
+      "GP-B3",
+      "GP-B16",
+      "GP-B28",
+      "GP-D4",
+      "GP-D41",
+      "GP-C1"
+     ]
+    },
+    {
+     "key": "giant",
+     "title": "Giant cells",
+     "short": "Giant cells",
+     "ids": [
+      "GP-B13",
+      "GP-D17",
+      "GP-D37",
+      "GP-D46"
+     ]
+    },
+    {
+     "key": "leprosy",
+     "title": "Lepromatous leprosy",
+     "short": "Leprosy",
+     "ids": [
+      "GP-D50"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "repair",
+   "n": 3,
+   "title": "Healing and repair",
+   "short": "Healing",
+   "colour": "mint",
+   "topics": [
+    {
+     "key": "healing",
+     "title": "Wound healing: first and second intention",
+     "short": "Wound healing",
+     "ids": [
+      "GP-A8",
+      "GP-B4",
+      "GP-B22",
+      "GP-B51",
+      "GP-C10",
+      "GP-C19"
+     ]
+    },
+    {
+     "key": "angio",
+     "title": "Angiogenesis in repair",
+     "short": "Angiogenesis",
+     "ids": [
+      "GP-B49"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "haemo",
+   "n": 4,
+   "title": "Haemodynamic disorders",
+   "short": "Haemodynamics",
+   "colour": "sky",
+   "topics": [
+    {
+     "key": "hyperaemia",
+     "title": "Hyperaemia and congestion",
+     "short": "Hyperaemia",
+     "ids": [
+      "GP-D10"
+     ]
+    },
+    {
+     "key": "oedema",
+     "title": "Oedema",
+     "short": "Oedema",
+     "ids": [
+      "GP-A1",
+      "GP-A10",
+      "GP-B2",
+      "GP-B38",
+      "GP-B43",
+      "GP-C12",
+      "GP-C20",
+      "GP-C26"
+     ]
+    },
+    {
+     "key": "thrombosis",
+     "title": "Thrombosis",
+     "short": "Thrombosis",
+     "ids": [
+      "GP-A2",
+      "GP-B20",
+      "GP-B25",
+      "GP-B52",
+      "GP-C22",
+      "GP-C30",
+      "GP-D8"
+     ]
+    },
+    {
+     "key": "embolism",
+     "title": "Embolism",
+     "short": "Embolism",
+     "ids": [
+      "GP-C36",
+      "GP-D27",
+      "GP-D53"
+     ]
+    },
+    {
+     "key": "infarct",
+     "title": "Infarction",
+     "short": "Infarction",
+     "ids": [
+      "GP-B8",
+      "GP-B44",
+      "GP-D12"
+     ]
+    },
+    {
+     "key": "shock",
+     "title": "Shock",
+     "short": "Shock",
+     "ids": [
+      "GP-A7",
+      "GP-A9",
+      "GP-B7",
+      "GP-B9",
+      "GP-B36",
+      "GP-B46",
+      "GP-D20",
+      "GP-D22",
+      "GP-D45"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "immuno",
+   "n": 5,
+   "title": "Immunopathology and amyloidosis",
+   "short": "Immunopathology",
+   "colour": "lilac",
+   "topics": [
+    {
+     "key": "hs",
+     "title": "Hypersensitivity reactions",
+     "short": "Hypersensitivity",
+     "ids": [
+      "GP-A5",
+      "GP-B42",
+      "GP-C32",
+      "GP-D6",
+      "GP-D9",
+      "GP-D56",
+      "GP-D48"
+     ]
+    },
+    {
+     "key": "adcc",
+     "title": "Antibody-dependent cytotoxicity (ADCC)",
+     "short": "ADCC",
+     "ids": [
+      "GP-C28"
+     ]
+    },
+    {
+     "key": "viral",
+     "title": "Immunity in viral infection",
+     "short": "Viral immunity",
+     "ids": [
+      "GP-B48"
+     ]
+    },
+    {
+     "key": "amyloid",
+     "title": "Amyloidosis",
+     "short": "Amyloidosis",
+     "ids": [
+      "GP-B5",
+      "GP-B31",
+      "GP-B41",
+      "GP-C16",
+      "GP-C25",
+      "GP-D42"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "genetics",
+   "n": 6,
+   "title": "Genetic disorders",
+   "short": "Genetics",
+   "colour": "butter",
+   "topics": [
+    {
+     "key": "cytogen",
+     "title": "Karyotyping, Barr body",
+     "short": "Karyotype, Barr body",
+     "ids": [
+      "GP-D7",
+      "GP-D31",
+      "GP-D52"
+     ]
+    },
+    {
+     "key": "down",
+     "title": "Down syndrome (trisomy 21)",
+     "short": "Down syndrome",
+     "ids": [
+      "GP-C9",
+      "GP-D35",
+      "GP-D43",
+      "GP-D57"
+     ]
+    },
+    {
+     "key": "klinefelter",
+     "title": "Klinefelter syndrome",
+     "short": "Klinefelter",
+     "ids": [
+      "GP-D1",
+      "GP-D15",
+      "GP-D26",
+      "GP-D59"
+     ]
+    },
+    {
+     "key": "turner",
+     "title": "Turner syndrome",
+     "short": "Turner",
+     "ids": [
+      "GP-D19",
+      "GP-D30",
+      "GP-D47"
+     ]
+    },
+    {
+     "key": "mendelian",
+     "title": "Single-gene disorders",
+     "short": "Single-gene disorders",
+     "ids": [
+      "GP-C8",
+      "GP-D40",
+      "GP-D29"
+     ]
+    },
+    {
+     "key": "ph",
+     "title": "Philadelphia chromosome, BCR-ABL",
+     "short": "Philadelphia chromosome",
+     "ids": [
+      "GP-C15",
+      "GP-D11",
+      "GP-D18",
+      "GP-D55"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "env",
+   "n": 7,
+   "title": "Environmental pathology",
+   "short": "Environment",
+   "colour": "grey",
+   "topics": [
+    {
+     "key": "tobacco",
+     "title": "Tobacco and health",
+     "short": "Tobacco",
+     "ids": [
+      "GP-B32",
+      "GP-C14",
+      "GP-D16"
+     ]
+    },
+    {
+     "key": "radiation",
+     "title": "Radiation injury",
+     "short": "Radiation",
+     "ids": [
+      "GP-D21",
+      "GP-D28"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neo",
+   "n": 8,
+   "title": "Neoplasia",
+   "short": "Neoplasia",
+   "colour": "rose",
+   "topics": [
+    {
+     "key": "nomen",
+     "title": "Benign vs malignant, nomenclature",
+     "short": "Benign vs malignant",
+     "ids": [
+      "GP-B39",
+      "GP-B40",
+      "GP-C24",
+      "GP-C29",
+      "GP-B23",
+      "GP-D61"
+     ]
+    },
+    {
+     "key": "hallmarks",
+     "title": "Hallmarks, multistep carcinogenesis",
+     "short": "Hallmarks, multistep",
+     "ids": [
+      "GP-B1",
+      "GP-C23"
+     ]
+    },
+    {
+     "key": "cellcycle",
+     "title": "Cell cycle, cyclins, p53",
+     "short": "Cell cycle, p53",
+     "ids": [
+      "GP-C2",
+      "GP-C5"
+     ]
+    },
+    {
+     "key": "rb",
+     "title": "Retinoblastoma",
+     "short": "Retinoblastoma",
+     "ids": [
+      "GP-A4",
+      "GP-D2"
+     ]
+    },
+    {
+     "key": "carcinogens",
+     "title": "Carcinogens: chemical, viral",
+     "short": "Carcinogens",
+     "ids": [
+      "GP-D14",
+      "GP-C13"
+     ]
+    },
+    {
+     "key": "cis",
+     "title": "Carcinoma in situ",
+     "short": "Carcinoma in situ",
+     "ids": [
+      "GP-D34",
+      "GP-D36"
+     ]
+    },
+    {
+     "key": "spread",
+     "title": "Spread and metastasis",
+     "short": "Spread, metastasis",
+     "ids": [
+      "GP-B6",
+      "GP-B18",
+      "GP-B29",
+      "GP-B37",
+      "GP-B47",
+      "GP-D23"
+     ]
+    },
+    {
+     "key": "grading",
+     "title": "Grading and staging",
+     "short": "Grade and stage",
+     "ids": [
+      "GP-B33"
+     ]
+    },
+    {
+     "key": "paraneo",
+     "title": "Paraneoplastic syndromes",
+     "short": "Paraneoplastic",
+     "ids": [
+      "GP-B26",
+      "GP-D62"
+     ]
+    },
+    {
+     "key": "labdx",
+     "title": "Laboratory diagnosis of cancer",
+     "short": "Lab diagnosis",
+     "ids": [
+      "GP-C7",
+      "GP-D5",
+      "GP-D60",
+      "GP-C4",
+      "GP-D24",
+      "GP-C6",
+      "GP-C39"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "liver",
+   "n": 0,
+   "title": "Asked here, belongs to Liver",
+   "short": "Liver",
+   "colour": "grey",
+   "topics": [
+    {
+     "key": "jaundice",
+     "title": "Hyperbilirubinaemia",
+     "short": "Hyperbilirubinaemia",
+     "ids": [
+      "GP-C27",
+      "GP-D25"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "title": "Every topic, and the way through them",
+  "aside": "Study the areas in number order. Blue arrows: where one area leads into another (key below).",
+  "rows": [
+   [
+    "injury",
+    "inflam",
+    "repair+liver"
+   ],
+   [
+    "haemo",
+    "immuno",
+    "genetics"
+   ],
+   [
+    "env",
+    "neo:2"
+   ]
+  ],
+  "node_cols": {
+   "injury": 2,
+   "inflam": 2,
+   "repair": 1,
+   "haemo": 2,
+   "immuno": 2,
+   "genetics": 2,
+   "env": 1,
+   "neo": 4,
+   "liver": 1
+  },
+  "links": [
+   {
+    "from": "injury",
+    "to": "inflam",
+    "a": "Necrosis",
+    "b": "acute inflammation",
+    "why": "dead cells call in inflammation",
+    "bend": 0.0
+   },
+   {
+    "from": "inflam",
+    "to": "repair",
+    "a": "Acute inflammation",
+    "b": "wound healing",
+    "why": "repair follows",
+    "bend": 0.0
+   },
+   {
+    "from": "haemo",
+    "to": "injury",
+    "a": "Infarction",
+    "b": "necrosis",
+    "why": "an infarct is ischaemic necrosis",
+    "bend": 0.0
+   },
+   {
+    "from": "immuno",
+    "to": "inflam",
+    "a": "Type IV hypersensitivity",
+    "b": "granuloma",
+    "why": "type IV builds granulomas",
+    "bend": 0.0,
+    "lane": "L"
+   },
+   {
+    "from": "inflam",
+    "to": "immuno",
+    "a": "Chronic inflammation",
+    "b": "amyloidosis",
+    "why": "long-standing inflammation can cause secondary amyloid",
+    "bend": 0.0,
+    "lane": "R"
+   },
+   {
+    "from": "env",
+    "to": "neo",
+    "a": "Tobacco, radiation",
+    "b": "carcinogens",
+    "why": "both can cause cancer",
+    "bend": 0.0
+   },
+   {
+    "from": "genetics",
+    "to": "neo",
+    "a": "Philadelphia chromosome",
+    "b": "cancer",
+    "why": "the BCR-ABL fusion drives chronic myeloid leukaemia",
+    "bend": 0.0
+   }
+  ],
+  "outside": {
+   "liver": "Study with the Liver chapter (jaundice)."
+  }
+ },
+ "families": [
+  {
+   "title": "Cell injury to cell death",
+   "colour": "sand",
+   "why": "One story: what hurts the cell, the point of no return, and the two ways a cell dies.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GP-D3"
+      ],
+      "label": "Free radicals"
+     },
+     {
+      "ids": [
+       "GP-B14"
+      ],
+      "label": "Irreversible injury"
+     },
+     {
+      "ids": [
+       "GP-B45",
+       "GP-C21",
+       "GP-D33"
+      ],
+      "label": "Necrosis and its types"
+     },
+     {
+      "ids": [
+       "GP-C38"
+      ],
+      "label": "Autolysis vs necrosis"
+     },
+     {
+      "ids": [
+       "GP-B34"
+      ],
+      "label": "Gangrene"
+     },
+     {
+      "ids": [
+       "GP-B12",
+       "GP-C17",
+       "GP-D38"
+      ],
+      "label": "Calcification"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GP-D39"
+      ],
+      "label": "Apoptosis"
+     },
+     {
+      "ids": [
+       "GP-B50"
+      ],
+      "label": "Apoptosis is useful"
+     },
+     {
+      "ids": [
+       "GP-B10",
+       "GP-C18"
+      ],
+      "label": "Apoptosis vs necrosis"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Inflammation, then repair",
+   "colour": "apricot",
+   "why": "The same wound, followed in time: vessels, cells, mediators, fluid, then new tissue.",
+   "rows": [
+    [
+     {
+      "ids": [
+       "GP-D13"
+      ],
+      "label": "Vascular changes"
+     },
+     {
+      "ids": [
+       "GP-A6",
+       "GP-A3"
+      ],
+      "label": "Vascular and cellular events"
+     },
+     {
+      "ids": [
+       "GP-B19",
+       "GP-D51"
+      ],
+      "label": "Complement, mediators"
+     },
+     {
+      "ids": [
+       "GP-C3"
+      ],
+      "label": "Cytokine storm"
+     },
+     {
+      "ids": [
+       "GP-B27",
+       "GP-C31"
+      ],
+      "label": "Transudate vs exudate"
+     },
+     {
+      "ids": [
+       "GP-B21"
+      ],
+      "label": "Why inflammation helps"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GP-B28"
+      ],
+      "label": "Chronic inflammation"
+     },
+     {
+      "ids": [
+       "GP-B16"
+      ],
+      "label": "Granuloma vs granulation tissue"
+     },
+     {
+      "ids": [
+       "GP-B49"
+      ],
+      "label": "Angiogenesis"
+     },
+     {
+      "ids": [
+       "GP-B4",
+       "GP-C10"
+      ],
+      "label": "First vs second intention"
+     },
+     {
+      "ids": [
+       "GP-B51"
+      ],
+      "label": "Lacerated wound"
+     },
+     {
+      "ids": [
+       "GP-A8"
+      ],
+      "label": "The healing case"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "The granuloma web",
+   "colour": "lilac",
+   "why": "Type IV hypersensitivity, granuloma, giant cells and leprosy share one answer core.",
+   "rows": [
+    [
+     {
+      "ids": [
+       "GP-B42",
+       "GP-D48"
+      ],
+      "label": "Type IV hypersensitivity"
+     },
+     {
+      "ids": [
+       "GP-C1"
+      ],
+      "label": "Type IV makes granulomas"
+     },
+     {
+      "ids": [
+       "GP-B3",
+       "GP-D4"
+      ],
+      "label": "Granuloma"
+     },
+     {
+      "ids": [
+       "GP-D17",
+       "GP-D37",
+       "GP-B13"
+      ],
+      "label": "Giant cells"
+     },
+     {
+      "ids": [
+       "GP-D50"
+      ],
+      "label": "Lepromatous leprosy"
+     },
+     {
+      "ids": [
+       "RS-B1"
+      ],
+      "label": "Primary tuberculosis"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Clot to infarct",
+   "colour": "sky",
+   "why": "Why blood clots inside a vessel, what the clot does next, and the tissue it kills.",
+   "rows": [
+    [
+     {
+      "ids": [
+       "GP-A2"
+      ],
+      "label": "Virchow's triad"
+     },
+     {
+      "ids": [
+       "GP-B52"
+      ],
+      "label": "Endothelium resists clotting"
+     },
+     {
+      "ids": [
+       "GP-C22"
+      ],
+      "label": "Pathogenesis of thrombosis"
+     },
+     {
+      "ids": [
+       "GP-C30",
+       "GP-B20",
+       "GP-B25"
+      ],
+      "label": "Kinds of thrombus"
+     },
+     {
+      "ids": [
+       "GP-D8"
+      ],
+      "label": "Fate of a thrombus"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GP-D53",
+       "GP-C36",
+       "GP-D27"
+      ],
+      "label": "Fat, gas, decompression emboli"
+     },
+     {
+      "ids": [
+       "GP-B8",
+       "GP-D12"
+      ],
+      "label": "Infarct"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Fluid and shock",
+   "colour": "sky",
+   "why": "Fluid shifts across vessel walls explain oedema; failing perfusion explains shock.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GP-D10"
+      ],
+      "label": "Hyperaemia, congestion"
+     },
+     {
+      "ids": [
+       "GP-A1",
+       "GP-C12"
+      ],
+      "label": "Mechanisms of oedema"
+     },
+     {
+      "ids": [
+       "GP-B38",
+       "GP-C20"
+      ],
+      "label": "Cardiac oedema"
+     },
+     {
+      "ids": [
+       "GP-B2",
+       "GP-C26"
+      ],
+      "label": "Renal oedema"
+     },
+     {
+      "ids": [
+       "GP-A10"
+      ],
+      "label": "The puffy-eyelid case"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GP-D22",
+       "GP-B7"
+      ],
+      "label": "Hypovolaemic shock"
+     },
+     {
+      "ids": [
+       "GP-A7"
+      ],
+      "label": "The haemorrhage case"
+     },
+     {
+      "ids": [
+       "GP-B46"
+      ],
+      "label": "Reversible vs irreversible"
+     },
+     {
+      "ids": [
+       "GP-B9",
+       "GP-D20"
+      ],
+      "label": "Septic shock"
+     },
+     {
+      "ids": [
+       "GP-C3"
+      ],
+      "label": "Cytokine storm"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Immune damage and amyloid",
+   "colour": "lilac",
+   "why": "Four hypersensitivity types, then amyloid: misfolded protein laid down in tissues.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GP-A5",
+       "GP-D9"
+      ],
+      "label": "Type I and all four types"
+     },
+     {
+      "ids": [
+       "GP-D6",
+       "GP-C28"
+      ],
+      "label": "Type II, ADCC"
+     },
+     {
+      "ids": [
+       "GP-C32"
+      ],
+      "label": "Type III"
+     },
+     {
+      "ids": [
+       "GP-B42"
+      ],
+      "label": "Type IV"
+     },
+     {
+      "ids": [
+       "GP-B48"
+      ],
+      "label": "Immunity in viral infection"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GP-B31"
+      ],
+      "label": "Amyloid follows chronic disease"
+     },
+     {
+      "ids": [
+       "GP-C25"
+      ],
+      "label": "Pathogenesis"
+     },
+     {
+      "ids": [
+       "GP-C16",
+       "GP-D42"
+      ],
+      "label": "Primary vs secondary"
+     },
+     {
+      "ids": [
+       "GP-B5"
+      ],
+      "label": "Pathogenesis and staining"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "From gene to cancer",
+   "colour": "butter",
+   "why": "Chromosomes first, then the genes whose faults start cancer.",
+   "rows": [
+    [
+     {
+      "ids": [
+       "GP-D7"
+      ],
+      "label": "Karyotyping"
+     },
+     {
+      "ids": [
+       "GP-D52"
+      ],
+      "label": "Barr body"
+     },
+     {
+      "ids": [
+       "GP-D35",
+       "GP-D1",
+       "GP-D19"
+      ],
+      "label": "Down, Klinefelter, Turner"
+     },
+     {
+      "ids": [
+       "GP-D40",
+       "GP-C8",
+       "GP-D29"
+      ],
+      "label": "Single-gene disorders"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GP-C15",
+       "GP-D11"
+      ],
+      "label": "Philadelphia chromosome"
+     },
+     {
+      "ids": [
+       "GP-C2"
+      ],
+      "label": "Cyclins"
+     },
+     {
+      "ids": [
+       "GP-C5"
+      ],
+      "label": "p53"
+     },
+     {
+      "ids": [
+       "GP-A4",
+       "GP-D2"
+      ],
+      "label": "Retinoblastoma"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "The cancer journey",
+   "colour": "rose",
+   "why": "Name the tumour, explain how it starts, follow its spread, then prove it in the lab.",
+   "rows": [
+    [
+     {
+      "ids": [
+       "GP-B40"
+      ],
+      "label": "Benign vs malignant"
+     },
+     {
+      "ids": [
+       "GP-C24",
+       "GP-B23",
+       "GP-D61"
+      ],
+      "label": "Carcinoma, sarcoma, teratoma"
+     },
+     {
+      "ids": [
+       "GP-B1",
+       "GP-C23"
+      ],
+      "label": "Hallmarks, multistep"
+     },
+     {
+      "ids": [
+       "GP-D14",
+       "GP-C13",
+       "GP-B32",
+       "GP-D21"
+      ],
+      "label": "Carcinogens"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GP-D34"
+      ],
+      "label": "Carcinoma in situ"
+     },
+     {
+      "ids": [
+       "GP-B6",
+       "GP-B29",
+       "GP-B18",
+       "GP-D23"
+      ],
+      "label": "Spread"
+     },
+     {
+      "ids": [
+       "GP-B33"
+      ],
+      "label": "Grade and stage"
+     },
+     {
+      "ids": [
+       "GP-B26"
+      ],
+      "label": "Paraneoplastic"
+     },
+     {
+      "ids": [
+       "GP-C7",
+       "GP-C4",
+       "GP-C6",
+       "GP-C39"
+      ],
+      "label": "Lab diagnosis"
+     }
+    ]
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "here": [
+    "GP-B25"
+   ],
+   "there": [
+    "HAEM-C14"
+   ],
+   "note": "Phlebothrombosis vs thrombophlebitis, asked again under Haematology"
+  },
+  {
+   "here": [
+    "GP-D27"
+   ],
+   "there": [
+    "HAEM-D22"
+   ],
+   "note": "Decompression (Caisson's) disease, asked again under Haematology"
+  },
+  {
+   "here": [
+    "GP-C15",
+    "GP-D11"
+   ],
+   "there": [
+    "HAEM-D5",
+    "HAEM-C21"
+   ],
+   "note": "Philadelphia chromosome, then CML: blood picture and blast phase"
+  },
+  {
+   "here": [
+    "GP-B5",
+    "GP-C16"
+   ],
+   "there": [
+    "HAEM-D1",
+    "HAEM-A10"
+   ],
+   "note": "Primary (AL) amyloid, then plasma cell disorders and myeloma"
+  },
+  {
+   "here": [
+    "GP-A4"
+   ],
+   "there": [
+    "BONE-A3"
+   ],
+   "note": "An inherited RB1 mutation also raises the risk of osteosarcoma: the sibling's bone sarcoma"
+  },
+  {
+   "here": [
+    "GP-C13"
+   ],
+   "there": [
+    "FGT-C1",
+    "FGT-A1"
+   ],
+   "note": "HPV as an oncogenic virus, then cancer of the cervix"
+  },
+  {
+   "here": [
+    "GP-B32",
+    "GP-C14"
+   ],
+   "there": [
+    "RS-A1",
+    "RS-A2"
+   ],
+   "note": "Tobacco, then the smoker with lung cancer"
+  },
+  {
+   "here": [
+    "GP-B26"
+   ],
+   "there": [
+    "RS-A2"
+   ],
+   "note": "Paraneoplastic syndrome: RS-A2 asks why serum calcium is raised"
+  },
+  {
+   "here": [
+    "GP-B2",
+    "GP-A10"
+   ],
+   "there": [
+    "KID-A2"
+   ],
+   "note": "Renal oedema, then the child with a puffy face after a sore throat"
+  },
+  {
+   "here": [
+    "GP-B3",
+    "GP-D4"
+   ],
+   "there": [
+    "RS-B1"
+   ],
+   "note": "Granuloma, then primary tuberculosis"
+  },
+  {
+   "here": [
+    "GP-A3",
+    "GP-D13"
+   ],
+   "there": [
+    "GIT-A2"
+   ],
+   "note": "Acute inflammation, then acute appendicitis and the role of leukocytes"
+  },
+  {
+   "here": [
+    "GP-B8",
+    "GP-D12"
+   ],
+   "there": [
+    "CVS-C2"
+   ],
+   "note": "Infarct, then investigations of myocardial infarction"
+  },
+  {
+   "here": [
+    "GP-A2",
+    "GP-B52"
+   ],
+   "there": [
+    "CVS-B3"
+   ],
+   "note": "Endothelium, then atherosclerosis as a response to injury"
+  },
+  {
+   "here": [
+    "GP-C27",
+    "GP-D25"
+   ],
+   "there": [
+    "LIV-B8"
+   ],
+   "note": "Hyperbilirubinaemia, then jaundice in the Liver chapter"
+  },
+  {
+   "here": [
+    "GP-C4",
+    "GP-D24"
+   ],
+   "there": [
+    "CYTO-B2"
+   ],
+   "note": "FNAC, then why FNAC cannot replace histology"
+  }
+ ],
+ "differences": [
+  {
+   "a": "Apoptosis",
+   "b": "necrosis",
+   "ids": [
+    "GP-B10",
+    "GP-B11",
+    "GP-B30",
+    "GP-C18",
+    "GP-C33"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Healing by first intention",
+   "b": "second intention",
+   "ids": [
+    "GP-B4",
+    "GP-B22",
+    "GP-C10",
+    "GP-C19",
+    "GP-A8"
+   ],
+   "parts": {
+    "GP-A8": "c"
+   }
+  },
+  {
+   "a": "Dystrophic calcification",
+   "b": "metastatic calcification",
+   "ids": [
+    "GP-B12",
+    "GP-B24",
+    "GP-B35",
+    "GP-C17"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Hyperplasia",
+   "b": "hypertrophy",
+   "ids": [
+    "GP-B17",
+    "GP-C34",
+    "GP-D32"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Transudate",
+   "b": "exudate",
+   "ids": [
+    "GP-B27",
+    "GP-C31",
+    "GP-C37"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Carcinoma",
+   "b": "sarcoma",
+   "ids": [
+    "GP-B39",
+    "GP-C24",
+    "GP-C29"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Conjugated",
+   "b": "unconjugated hyperbilirubinaemia",
+   "ids": [
+    "GP-C27",
+    "GP-D25"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Cardiac oedema",
+   "b": "renal oedema",
+   "ids": [
+    "GP-A10"
+   ],
+   "parts": {
+    "GP-A10": "b"
+   }
+  },
+  {
+   "a": "Metaplasia",
+   "b": "neoplasia",
+   "ids": [
+    "GP-B15"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Metaplasia",
+   "b": "dysplasia",
+   "ids": [
+    "GP-C35"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Coagulative necrosis",
+   "b": "liquefactive necrosis",
+   "ids": [
+    "GP-C21"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Autolysis",
+   "b": "necrosis",
+   "ids": [
+    "GP-C38"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Granuloma",
+   "b": "granulation tissue",
+   "ids": [
+    "GP-B16"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Physiological giant cells",
+   "b": "pathological giant cells",
+   "ids": [
+    "GP-B13"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Hyperaemia",
+   "b": "congestion",
+   "ids": [
+    "GP-D10"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Thrombus",
+   "b": "clot",
+   "ids": [
+    "GP-B20"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Arterial thrombosis",
+   "b": "venous thrombosis",
+   "ids": [
+    "GP-C30"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Phlebothrombosis",
+   "b": "thrombophlebitis",
+   "ids": [
+    "GP-B25",
+    "HAEM-C14"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Reversible shock",
+   "b": "irreversible shock",
+   "ids": [
+    "GP-B46"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Humoral immunity",
+   "b": "cell-mediated immunity",
+   "ids": [
+    "GP-B48"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Primary amyloidosis",
+   "b": "secondary amyloidosis",
+   "ids": [
+    "GP-C16"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Benign tumour",
+   "b": "malignant tumour",
+   "ids": [
+    "GP-B40"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Teratoma",
+   "b": "hamartoma",
+   "ids": [
+    "GP-B23"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Direct spread",
+   "b": "metastasis",
+   "ids": [
+    "GP-B18"
+   ],
+   "parts": {}
+  }
+ ],
+ "missing": [
+  {
+   "q": "Pathogenesis of systemic lupus erythematosus (SLE). Add a note on the LE cell.",
+   "section": "immuno",
+   "why": "SLE and the mechanisms of autoimmunity are never asked; autoimmunity appears only as thyroid disease (ENDO-C1)."
+  },
+  {
+   "q": "Transplant rejection: types and their mechanisms.",
+   "section": "immuno",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Pathogenesis of HIV infection and AIDS.",
+   "section": "immuno",
+   "why": "HIV appears only inside a TB question (RS-B6), never on its own."
+  },
+  {
+   "q": "Oncogenes: how a proto-oncogene becomes an oncogene, with examples.",
+   "section": "neo",
+   "why": "Hallmarks came twice (GP-B1, GP-C23) and p53 and Rb are asked; oncogenes never on their own."
+  },
+  {
+   "q": "Factors that influence wound healing.",
+   "section": "repair",
+   "why": "Healing came 6 times, always the process, never what helps or delays it."
+  },
+  {
+   "q": "Healing of a fracture.",
+   "section": "repair",
+   "why": "Not asked in any chapter; even the healing case (GP-A8) has no fracture."
+  },
+  {
+   "q": "Fatty change (steatosis): causes and morphology.",
+   "section": "injury",
+   "why": "Never in General Pathology; Liver asks fatty liver once (LIV-D5)."
+  },
+  {
+   "q": "Pigments: haemosiderin and lipofuscin.",
+   "section": "injury",
+   "why": "Never asked; the only pigment question is pigment gallstones (LIV-C2)."
+  },
+  {
+   "q": "Pulmonary thromboembolism.",
+   "section": "haemo",
+   "why": "Embolism came 3 times (fat, gas, decompression); the pulmonary kind never."
+  },
+  {
+   "q": "Protein-energy malnutrition: kwashiorkor vs marasmus.",
+   "section": "env",
+   "why": "Malnutrition is not asked in any chapter; vitamin B12 comes only as anaemia."
+  }
+ ],
+ "top": {
+  "rule": "The 15 most-asked topics, ties broken by the most recent year. Each is shown by its broadest question.",
+  "flagship": {
+   "shock": [
+    "GP-A7",
+    [
+     "GP-B9",
+     "GP-B46"
+    ]
+   ],
+   "oedema": [
+    "GP-A1",
+    [
+     "GP-A10",
+     "GP-B38"
+    ]
+   ],
+   "thrombosis": [
+    "GP-A2",
+    [
+     "GP-C22",
+     "GP-D8"
+    ]
+   ],
+   "labdx": [
+    "GP-C7",
+    [
+     "GP-D5",
+     "GP-C4"
+    ]
+   ],
+   "hs": [
+    "GP-A5",
+    [
+     "GP-B42",
+     "GP-C32"
+    ]
+   ],
+   "adapt": [
+    "GP-C11",
+    [
+     "GP-B17",
+     "GP-C35"
+    ]
+   ],
+   "granuloma": [
+    "GP-B3",
+    [
+     "GP-C1",
+     "GP-D4"
+    ]
+   ],
+   "spread": [
+    "GP-B29",
+    [
+     "GP-B6",
+     "GP-D23"
+    ]
+   ],
+   "healing": [
+    "GP-A8",
+    [
+     "GP-B4",
+     "GP-C10"
+    ]
+   ],
+   "amyloid": [
+    "GP-B5",
+    [
+     "GP-C16",
+     "GP-C25"
+    ]
+   ],
+   "nomen": [
+    "GP-C24",
+    [
+     "GP-B40",
+     "GP-B23"
+    ]
+   ],
+   "apo-nec": [
+    "GP-B10",
+    [
+     "GP-C18"
+    ]
+   ],
+   "calcif": [
+    "GP-B12",
+    [
+     "GP-C17"
+    ]
+   ],
+   "necrosis": [
+    "GP-B45",
+    [
+     "GP-C21",
+     "GP-B34"
+    ]
+   ],
+   "klinefelter": [
+    "GP-D1",
+    []
+   ],
+   "down": [
+    "GP-D35",
+    [
+     "GP-C9"
+    ]
+   ],
+   "ph": [
+    "GP-D11",
+    [
+     "GP-C15"
+    ]
+   ],
+   "giant": [
+    "GP-D37",
+    [
+     "GP-D17",
+     "GP-B13"
+    ]
+   ],
+   "acute": [
+    "GP-A3",
+    [
+     "GP-A6"
+    ]
+   ],
+   "ros": [
+    "GP-D3",
+    []
+   ],
+   "mendelian": [
+    "GP-C8",
+    [
+     "GP-D40"
+    ]
+   ]
+  },
+  "n": 15,
+  "next": 5
+ },
+ "group_a": {
+  "archetypes": [
+   {
+    "who": "The road-traffic accident",
+    "ids": [
+     "GP-A7",
+     "GP-A8"
+    ],
+    "leads": "shock; wound healing"
+   },
+   {
+    "who": "The injured child",
+    "ids": [
+     "GP-A3"
+    ],
+    "leads": "acute inflammation"
+   },
+   {
+    "who": "The infant with a family history",
+    "ids": [
+     "GP-A4"
+    ],
+    "leads": "retinoblastoma, cell cycle, cancer genes"
+   },
+   {
+    "who": "The puffy eyelids",
+    "ids": [
+     "GP-A10"
+    ],
+    "leads": "renal vs cardiac oedema"
+   },
+   {
+    "who": "No patient: the essay",
+    "ids": [
+     "GP-A1",
+     "GP-A2",
+     "GP-A5",
+     "GP-A6",
+     "GP-A9"
+    ],
+    "leads": "oedema, thrombosis, hypersensitivity, inflammation, shock"
+   }
+  ],
+  "pattern": [
+   "What is it? (diagnosis, type)",
+   "How does it happen? (pathogenesis, mechanism, molecular)",
+   "Sort it (classify, stages, mediators)",
+   "What follows? (complications, differences)"
+  ],
+  "marks_labels": {
+   "GP-A3": [
+    "type",
+    "vascular and cellular events",
+    "mediators"
+   ],
+   "GP-A4": [
+    "diagnosis, molecular",
+    "cell cycle",
+    "other genes"
+   ],
+   "GP-A7": [
+    "diagnosis",
+    "classify",
+    "stages, pathophysiology"
+   ],
+   "GP-A8": [
+    "tissue",
+    "stages",
+    "1st vs 2nd",
+    "complications"
+   ]
+  },
+  "notes": [
+   "In GP-A3 and GP-A7 naming the condition is worth 2 marks; explaining how it happens is worth 7 to 10.",
+   "Five of the ten are cases: a patient, then two to four parts."
+  ]
+ },
+ "insights": [
+  {
+   "h": "Long questions arrived in 2022",
+   "t": "Every dated Group A question is from 2022 to 2025. Short notes fell from {d_early_min}–{d_early_max} a year (2010–2021) to {d_recent_min}–{d_recent_max} (2022–2025)."
+  },
+  {
+   "h": "General Pathology lives in Paper 1",
+   "t": "{p1_dated} of {n_dated} dated questions are Paper 1; only {p2_dated} came in Paper 2."
+  },
+  {
+   "h": "Three areas carry the block",
+   "t": "Neoplasia ({sec_neo}), haemodynamics ({sec_haemo}) and cell injury ({sec_injury}) make up {top3} of {n_total} questions."
+  },
+  {
+   "h": "Recent papers lean to cancer",
+   "t": "In 2024 and the 2024 supplementary paper, {y2024all_neo} of {y2024all_n} questions were neoplasia."
+  },
+  {
+   "h": "Genetics has gone quiet",
+   "t": "{recent_genetics} of {recent_n} questions since 2022 were genetics, against {early_genetics} of {early_n} in 2010–2017."
+  },
+  {
+   "h": "Supplementary papers repeat the classics",
+   "t": "{supple_topic_repeat} of the {n_supple} undated supplementary questions are on topics that also came in dated papers, and {supple_entry_repeat} are near-copies of a dated question."
+  }
+ ]
+}

@@ -1,0 +1,1467 @@
+{
+ "block": "general-ans",
+ "title": "General Pharmacology, Autonomic Nervous System and Respiratory System",
+ "chapters": [
+  "GEN",
+  "ANS",
+  "RS"
+ ],
+ "meta": "PHARMACOLOGY PYQ · GENERAL, AUTONOMIC, RESPIRATORY",
+ "cover": {
+  "poster": "GENERAL<br>AUTONOMIC<br>RESPIRATORY",
+  "kicker": "PHARMACOLOGY · PREVIOUS-YEAR QUESTIONS · 2010–2025 AND SUPPLEMENTARY PAPERS"
+ },
+ "layout": "chapters",
+ "recent_from": 2022,
+ "overdue_before": 2020,
+ "hot_from": 2024,
+ "early": [
+  2010,
+  2017
+ ],
+ "late": [
+  2018,
+  2025
+ ],
+ "sections": [
+  {
+   "key": "pk",
+   "n": 1,
+   "title": "How drugs move: routes, absorption, distribution, elimination",
+   "short": "Pharmacokinetics",
+   "colour": "sand",
+   "topics": [
+    {
+     "key": "routes",
+     "title": "Routes of administration; why inhalation and topical routes",
+     "short": "Routes",
+     "ids": [
+      "GEN-A3",
+      "GEN-A7",
+      "GEN-B6",
+      "GEN-B4",
+      "GEN-C1",
+      "GEN-D33",
+      "GEN-D38",
+      "GEN-A5"
+     ]
+    },
+    {
+     "key": "bioavail",
+     "title": "Bioavailability and drug absorption",
+     "short": "Bioavailability",
+     "ids": [
+      "GEN-A6",
+      "GEN-B2",
+      "GEN-D3"
+     ]
+    },
+    {
+     "key": "distrib",
+     "title": "Distribution: volume, protein binding, redistribution",
+     "short": "Distribution",
+     "ids": [
+      "GEN-D5",
+      "GEN-D19",
+      "GEN-D25"
+     ]
+    },
+    {
+     "key": "metab",
+     "title": "Biotransformation: first pass, phase I and II, enzyme induction",
+     "short": "Metabolism",
+     "ids": [
+      "GEN-A4",
+      "GEN-D12",
+      "GEN-D23",
+      "GEN-D24",
+      "GEN-D30",
+      "GEN-A8"
+     ]
+    },
+    {
+     "key": "kinetics",
+     "title": "Clearance, half-life, loading dose, kinetic orders, drug monitoring",
+     "short": "Clearance, half-life",
+     "ids": [
+      "GEN-A2",
+      "GEN-D17",
+      "GEN-D18",
+      "GEN-D31",
+      "GEN-D34",
+      "GEN-B5",
+      "GEN-D9"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pd",
+   "n": 2,
+   "title": "How drugs act: receptors, dose response, antagonism, tolerance",
+   "short": "Pharmacodynamics",
+   "colour": "apricot",
+   "topics": [
+    {
+     "key": "receptors",
+     "title": "Receptors, agonists, dose response and therapeutic index",
+     "short": "Receptors",
+     "ids": [
+      "GEN-D37",
+      "GEN-D21",
+      "GEN-D26",
+      "GEN-D28",
+      "GEN-D6"
+     ]
+    },
+    {
+     "key": "antag",
+     "title": "Drug antagonism and synergism",
+     "short": "Antagonism",
+     "ids": [
+      "GEN-D4",
+      "GEN-D13",
+      "GEN-D22"
+     ]
+    },
+    {
+     "key": "tolerance",
+     "title": "Tolerance and tachyphylaxis",
+     "short": "Tolerance",
+     "ids": [
+      "GEN-A1",
+      "GEN-D8",
+      "GEN-D35",
+      "GEN-D36"
+     ]
+    },
+    {
+     "key": "factors",
+     "title": "Factors that modify drug action: children, genes",
+     "short": "Modifying factors",
+     "ids": [
+      "GEN-B7",
+      "GEN-D29"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "rational",
+   "n": 3,
+   "title": "Drugs in practice: names, essential drugs, trials, safety",
+   "short": "Rational use",
+   "colour": "mint",
+   "topics": [
+    {
+     "key": "names",
+     "title": "Sources, nomenclature and diagnostic uses of drugs",
+     "short": "Sources, names",
+     "ids": [
+      "GEN-D10",
+      "GEN-D11",
+      "GEN-D27"
+     ]
+    },
+    {
+     "key": "essential",
+     "title": "Essential, orphan and P-drugs; fixed-dose combinations",
+     "short": "Essential drugs",
+     "ids": [
+      "GEN-D15",
+      "GEN-D14",
+      "GEN-D20",
+      "GEN-D7",
+      "GEN-D32"
+     ]
+    },
+    {
+     "key": "trials",
+     "title": "Clinical trials",
+     "short": "Clinical trials",
+     "ids": [
+      "GEN-B3",
+      "GEN-D16"
+     ]
+    },
+    {
+     "key": "pv",
+     "title": "Pharmacovigilance, adherence and the medical history",
+     "short": "Pharmacovigilance",
+     "ids": [
+      "GEN-D2",
+      "GEN-D1",
+      "GEN-B1"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "chol",
+   "n": 4,
+   "title": "Cholinergic drugs: organophosphorus poisoning and myasthenia",
+   "short": "Cholinergic drugs",
+   "colour": "sky",
+   "topics": [
+    {
+     "key": "op",
+     "title": "Organophosphorus poisoning: atropine and oximes",
+     "short": "OP poisoning",
+     "ids": [
+      "ANS-A1",
+      "ANS-A10",
+      "ANS-A12",
+      "ANS-C1",
+      "ANS-B11",
+      "ANS-A5",
+      "ANS-C5"
+     ]
+    },
+    {
+     "key": "mg",
+     "title": "Anticholinesterases in myasthenia gravis",
+     "short": "Myasthenia gravis",
+     "ids": [
+      "ANS-A4",
+      "ANS-A7",
+      "ANS-B4",
+      "ANS-B13",
+      "ANS-C3",
+      "ANS-D2"
+     ]
+    },
+    {
+     "key": "cholrec",
+     "title": "Cholinergic receptors; anticholinesterase in Alzheimer's",
+     "short": "Receptors, Alzheimer's",
+     "ids": [
+      "ANS-A9",
+      "ANS-B17"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "antichol",
+   "n": 5,
+   "title": "Atropine and its substitutes; drugs for glaucoma",
+   "short": "Atropine, glaucoma",
+   "colour": "lilac",
+   "topics": [
+    {
+     "key": "atropine",
+     "title": "Atropine, its substitutes and datura poisoning",
+     "short": "Atropine",
+     "ids": [
+      "ANS-A14",
+      "ANS-D1",
+      "ANS-D3",
+      "ANS-B5",
+      "ANS-C6",
+      "ANS-B1",
+      "ANS-D4"
+     ]
+    },
+    {
+     "key": "glaucoma",
+     "title": "Drugs for glaucoma",
+     "short": "Glaucoma",
+     "ids": [
+      "ANS-A8",
+      "ANS-A3",
+      "ANS-B3",
+      "ANS-B6",
+      "ANS-B15",
+      "ANS-C2",
+      "ANS-D5",
+      "ANS-A11",
+      "ANS-A13"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "adren",
+   "n": 6,
+   "title": "Adrenergic drugs: anaphylaxis, shock and the blockers",
+   "short": "Adrenergic drugs",
+   "colour": "rose",
+   "topics": [
+    {
+     "key": "anaph",
+     "title": "Adrenaline in anaphylaxis and epistaxis",
+     "short": "Anaphylaxis",
+     "ids": [
+      "ANS-A2",
+      "ANS-B2",
+      "ANS-C4",
+      "ANS-A6",
+      "ANS-B7"
+     ]
+    },
+    {
+     "key": "shock",
+     "title": "Dopamine in shock",
+     "short": "Dopamine",
+     "ids": [
+      "ANS-B9",
+      "ANS-C8",
+      "ANS-B10"
+     ]
+    },
+    {
+     "key": "alpha",
+     "title": "Alpha blockers: phaeochromocytoma and prostate",
+     "short": "Alpha blockers",
+     "ids": [
+      "ANS-B12",
+      "ANS-B16",
+      "ANS-C7"
+     ]
+    },
+    {
+     "key": "beta",
+     "title": "Beta blockers",
+     "short": "Beta blockers",
+     "ids": [
+      "ANS-A15",
+      "ANS-B8",
+      "ANS-B14"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "asthma",
+   "n": 7,
+   "title": "Bronchial asthma and cough",
+   "short": "Asthma, cough",
+   "colour": "butter",
+   "topics": [
+    {
+     "key": "acute",
+     "title": "Acute severe asthma: what to give and by which route",
+     "short": "Acute asthma",
+     "ids": [
+      "RS-A1",
+      "RS-A4",
+      "RS-B2",
+      "RS-B3",
+      "RS-A3",
+      "RS-A7",
+      "RS-A5",
+      "RS-A6"
+     ]
+    },
+    {
+     "key": "classes",
+     "title": "Bronchodilators, theophylline, leukotriene antagonists, mast-cell stabilisers",
+     "short": "Asthma drugs",
+     "ids": [
+      "RS-A2",
+      "RS-A8",
+      "RS-D1",
+      "RS-B8",
+      "RS-D2",
+      "RS-B4",
+      "RS-B5",
+      "RS-B7"
+     ]
+    },
+    {
+     "key": "aspirin",
+     "title": "Aspirin-induced asthma",
+     "short": "Aspirin asthma",
+     "ids": [
+      "RS-B1"
+     ]
+    },
+    {
+     "key": "cough",
+     "title": "Codeine and mucolytics for cough",
+     "short": "Cough",
+     "ids": [
+      "RS-B6",
+      "RS-D3"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "title": "Every topic, and the way through them",
+  "aside": "Study the areas in number order: general pharmacology is areas 1–3, the autonomic system 4–6, then asthma. Blue arrows: where one area leads into another (key below).",
+  "rows": [
+   [
+    "pk",
+    "pd",
+    "rational"
+   ],
+   [
+    "chol",
+    "antichol",
+    "adren"
+   ],
+   [
+    "asthma:3"
+   ]
+  ],
+  "node_cols": {
+   "pk": 2,
+   "pd": 2,
+   "rational": 2,
+   "chol": 1,
+   "antichol": 1,
+   "adren": 2,
+   "asthma": 4
+  },
+  "links": [
+   {
+    "from": "pk",
+    "to": "pd",
+    "a": "Plasma level",
+    "b": "the effect",
+    "why": "the dose and kinetics decide how much drug reaches the receptor",
+    "bend": 0.0
+   },
+   {
+    "from": "pd",
+    "to": "rational",
+    "a": "Therapeutic index",
+    "b": "drug safety",
+    "why": "a narrow margin is why some drugs need monitoring and pharmacovigilance",
+    "bend": 0.0
+   },
+   {
+    "from": "pk",
+    "to": "chol",
+    "a": "Route and dose",
+    "b": "the poisoned farmer",
+    "why": "the atropine dose in poisoning is titrated, not fixed",
+    "bend": 0.0
+   },
+   {
+    "from": "pd",
+    "to": "antichol",
+    "a": "Competitive antagonism",
+    "b": "atropine",
+    "why": "atropine is the classic competitive antagonist",
+    "bend": 0.0
+   },
+   {
+    "from": "chol",
+    "to": "antichol",
+    "a": "Too much acetylcholine",
+    "b": "atropine",
+    "why": "atropine blocks the muscarinic effects of organophosphates",
+    "bend": 0.0
+   },
+   {
+    "from": "antichol",
+    "to": "adren",
+    "a": "Glaucoma drops",
+    "b": "beta and alpha blockers",
+    "why": "timolol for glaucoma is a beta blocker",
+    "bend": 0.0
+   },
+   {
+    "from": "antichol",
+    "to": "asthma",
+    "a": "Timolol eye drops",
+    "b": "an asthma attack",
+    "why": "a non-selective beta blocker can trigger asthma (ANS-A3)",
+    "bend": 0.0
+   },
+   {
+    "from": "adren",
+    "to": "asthma",
+    "a": "Beta-2 receptors",
+    "b": "salbutamol",
+    "why": "salbutamol relaxes the bronchi through beta-2 receptors",
+    "bend": 0.0
+   }
+  ]
+ },
+ "families": [
+  {
+   "title": "Routes, from the vein to the lung",
+   "colour": "sand",
+   "why": "Which route, why it is chosen, and what first-pass metabolism takes away.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GEN-A3"
+      ],
+      "label": "Routes"
+     },
+     {
+      "ids": [
+       "GEN-B6"
+      ],
+      "label": "IV in emergencies"
+     },
+     {
+      "ids": [
+       "GEN-D12"
+      ],
+      "label": "First pass"
+     },
+     {
+      "ids": [
+       "GEN-D33"
+      ],
+      "label": "Sublingual"
+     },
+     {
+      "ids": [
+       "GEN-C1"
+      ],
+      "label": "Transdermal"
+     },
+     {
+      "ids": [
+       "GEN-A7"
+      ],
+      "label": "Inhalation"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "From dose to plasma level",
+   "colour": "sand",
+   "why": "How much gets in, where it goes, and how fast it leaves.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GEN-A6"
+      ],
+      "label": "Bioavailability"
+     },
+     {
+      "ids": [
+       "GEN-D19"
+      ],
+      "label": "Protein binding"
+     },
+     {
+      "ids": [
+       "GEN-D5"
+      ],
+      "label": "Volume of distribution"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GEN-A2"
+      ],
+      "label": "Clearance"
+     },
+     {
+      "ids": [
+       "GEN-D17"
+      ],
+      "label": "Half-life"
+     },
+     {
+      "ids": [
+       "GEN-D18"
+      ],
+      "label": "Loading dose"
+     },
+     {
+      "ids": [
+       "GEN-D31"
+      ],
+      "label": "Zero vs first order"
+     },
+     {
+      "ids": [
+       "GEN-D9"
+      ],
+      "label": "Drug monitoring"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Biotransformation",
+   "colour": "sand",
+   "why": "The liver makes drugs easier to excrete, and other drugs can speed it up.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GEN-A4"
+      ],
+      "label": "Biotransformation"
+     },
+     {
+      "ids": [
+       "GEN-D23"
+      ],
+      "label": "Phase I"
+     },
+     {
+      "ids": [
+       "GEN-D30"
+      ],
+      "label": "Phase II"
+     },
+     {
+      "ids": [
+       "GEN-D24"
+      ],
+      "label": "Enzyme induction"
+     },
+     {
+      "ids": [
+       "GEN-D29"
+      ],
+      "label": "Pharmacogenetics"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Receptors, antagonism and tolerance",
+   "colour": "apricot",
+   "why": "What a drug does at the receptor, how another drug can oppose it, and why the effect fades.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GEN-D37"
+      ],
+      "label": "G-protein receptors"
+     },
+     {
+      "ids": [
+       "GEN-D21"
+      ],
+      "label": "Partial and inverse agonists"
+     },
+     {
+      "ids": [
+       "GEN-D28"
+      ],
+      "label": "Dose response"
+     },
+     {
+      "ids": [
+       "GEN-D6"
+      ],
+      "label": "Therapeutic index"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GEN-D4"
+      ],
+      "label": "Antagonism"
+     },
+     {
+      "ids": [
+       "GEN-D13"
+      ],
+      "label": "Physiological antagonism"
+     },
+     {
+      "ids": [
+       "GEN-D22"
+      ],
+      "label": "Synergism"
+     },
+     {
+      "ids": [
+       "GEN-A1"
+      ],
+      "label": "Tolerance"
+     },
+     {
+      "ids": [
+       "GEN-D35"
+      ],
+      "label": "Tachyphylaxis"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Using drugs safely",
+   "colour": "mint",
+   "why": "Choosing the drug, testing it, then watching it after it is sold.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GEN-D15"
+      ],
+      "label": "Essential drugs"
+     },
+     {
+      "ids": [
+       "GEN-D14"
+      ],
+      "label": "Orphan drugs"
+     },
+     {
+      "ids": [
+       "GEN-D7"
+      ],
+      "label": "P-drug"
+     },
+     {
+      "ids": [
+       "GEN-D32"
+      ],
+      "label": "Fixed-dose combinations"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GEN-D16"
+      ],
+      "label": "Clinical trials"
+     },
+     {
+      "ids": [
+       "GEN-B3"
+      ],
+      "label": "Why trials are needed"
+     },
+     {
+      "ids": [
+       "GEN-D2"
+      ],
+      "label": "Pharmacovigilance"
+     },
+     {
+      "ids": [
+       "GEN-D1"
+      ],
+      "label": "Adherence"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Organophosphorus poisoning",
+   "colour": "sky",
+   "why": "Atropine for the muscarinic effects, an oxime before the enzyme ages, and why not in carbamates.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "ANS-A1"
+      ],
+      "label": "The farmer"
+     },
+     {
+      "ids": [
+       "ANS-A10"
+      ],
+      "label": "Drugs and doses"
+     },
+     {
+      "ids": [
+       "ANS-C1"
+      ],
+      "label": "Oximes"
+     },
+     {
+      "ids": [
+       "ANS-B11"
+      ],
+      "label": "Not in carbamates"
+     },
+     {
+      "ids": [
+       "ANS-A12"
+      ],
+      "label": "Anticholinergics"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Myasthenia gravis",
+   "colour": "sky",
+   "why": "Diagnose it with edrophonium, treat it with a quaternary anticholinesterase.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "ANS-A4"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "ANS-B4"
+      ],
+      "label": "Edrophonium test"
+     },
+     {
+      "ids": [
+       "ANS-A7"
+      ],
+      "label": "Anticholinesterases"
+     },
+     {
+      "ids": [
+       "ANS-C3"
+      ],
+      "label": "Pyridostigmine"
+     },
+     {
+      "ids": [
+       "ANS-B13"
+      ],
+      "label": "Neostigmine over physostigmine"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Glaucoma",
+   "colour": "lilac",
+   "why": "Drops that open the drainage or cut the fluid; atropine makes it worse; timolol can trigger asthma.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "ANS-A8"
+      ],
+      "label": "Drugs for glaucoma"
+     },
+     {
+      "ids": [
+       "ANS-B3"
+      ],
+      "label": "Pilocarpine"
+     },
+     {
+      "ids": [
+       "ANS-B15"
+      ],
+      "label": "Timolol"
+     },
+     {
+      "ids": [
+       "ANS-C2"
+      ],
+      "label": "Acetazolamide"
+     },
+     {
+      "ids": [
+       "ANS-B6"
+      ],
+      "label": "Not atropine"
+     },
+     {
+      "ids": [
+       "ANS-A3"
+      ],
+      "label": "Timolol and asthma"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Bronchial asthma",
+   "colour": "butter",
+   "why": "Relievers for the attack, preventers for the rest, and what not to use in an attack.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "RS-A1"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "RS-B2"
+      ],
+      "label": "Salbutamol rescues"
+     },
+     {
+      "ids": [
+       "RS-B3"
+      ],
+      "label": "Nebulised"
+     },
+     {
+      "ids": [
+       "RS-A2"
+      ],
+      "label": "Bronchodilators"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "RS-D1"
+      ],
+      "label": "Theophylline"
+     },
+     {
+      "ids": [
+       "RS-B4"
+      ],
+      "label": "Not montelukast"
+     },
+     {
+      "ids": [
+       "RS-B5"
+      ],
+      "label": "Not cromoglycate"
+     },
+     {
+      "ids": [
+       "RS-B1"
+      ],
+      "label": "Aspirin asthma"
+     }
+    ]
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "here": [
+    "ANS-A15",
+    "ANS-B8",
+    "ANS-B14"
+   ],
+   "there": [
+    "CVS-B4",
+    "CVS-B5",
+    "HOR-C10"
+   ],
+   "note": "Beta blockers in heart disease, variant angina and hyperthyroidism"
+  },
+  {
+   "here": [
+    "RS-B1"
+   ],
+   "there": [
+    "AUT-B5",
+    "AUT-C13"
+   ],
+   "note": "Aspirin and other NSAIDs, under Autacoids"
+  },
+  {
+   "here": [
+    "ANS-B5"
+   ],
+   "there": [
+    "AUT-C4",
+    "GIT-A1"
+   ],
+   "note": "Promethazine and other drugs for motion sickness"
+  },
+  {
+   "here": [
+    "GEN-B4",
+    "RS-A2"
+   ],
+   "there": [
+    "HOR-D13",
+    "HOR-A13",
+    "HOR-B4"
+   ],
+   "note": "Topical and inhaled steroids, and the harm of long-term steroids, under Hormones"
+  },
+  {
+   "here": [
+    "GEN-D24"
+   ],
+   "there": [
+    "AMA-B18",
+    "HOR-A3"
+   ],
+   "note": "Rifampicin induces enzymes and makes oral contraceptives fail"
+  },
+  {
+   "here": [
+    "GEN-D18",
+    "GEN-D17"
+   ],
+   "there": [
+    "AMA-B20",
+    "AMA-B1"
+   ],
+   "note": "Loading dose of chloroquine; a long half-life partner for artemisinin"
+  },
+  {
+   "here": [
+    "GEN-D32"
+   ],
+   "there": [
+    "AMA-B15"
+   ],
+   "note": "Cotrimoxazole is a fixed-dose combination"
+  },
+  {
+   "here": [
+    "GEN-B5",
+    "GEN-D9"
+   ],
+   "there": [
+    "CNS-C1",
+    "CNS-D7",
+    "AMA-C9"
+   ],
+   "note": "Lithium and aminoglycosides need their levels watched"
+  },
+  {
+   "here": [
+    "GEN-B7"
+   ],
+   "there": [
+    "AUT-C3",
+    "AMA-B7"
+   ],
+   "note": "Aspirin in children; tetracycline in pregnancy"
+  },
+  {
+   "here": [
+    "RS-B6"
+   ],
+   "there": [
+    "CNS-A17",
+    "CNS-A18"
+   ],
+   "note": "Codeine is an opioid: morphine and its relatives, under CNS"
+  },
+  {
+   "here": [
+    "ANS-B2",
+    "ANS-C4"
+   ],
+   "there": [
+    "CNS-B1",
+    "PNS-B3"
+   ],
+   "note": "Adrenaline added to local anaesthetics"
+  },
+  {
+   "here": [
+    "ANS-D2",
+    "ANS-A7"
+   ],
+   "there": [
+    "PNS-A1"
+   ],
+   "note": "Neostigmine reverses the muscle relaxants, under PNS"
+  }
+ ],
+ "differences": [
+  {
+   "a": "Partial agonist",
+   "b": "inverse agonist",
+   "ids": [
+    "GEN-D21"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Essential drugs",
+   "b": "orphan drugs",
+   "ids": [
+    "GEN-D20"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Zero-order kinetics",
+   "b": "first-order kinetics",
+   "ids": [
+    "GEN-D31"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Tolerance",
+   "b": "tachyphylaxis",
+   "ids": [
+    "GEN-A1"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Neostigmine",
+   "b": "physostigmine",
+   "ids": [
+    "ANS-B13",
+    "ANS-A4"
+   ],
+   "parts": {
+    "ANS-A4": "e"
+   }
+  },
+  {
+   "a": "Cholinergic crisis",
+   "b": "myasthenic crisis",
+   "ids": [
+    "ANS-B4"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Adrenaline",
+   "b": "noradrenaline",
+   "ids": [
+    "ANS-B2"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Metoprolol",
+   "b": "propranolol",
+   "ids": [
+    "ANS-B14"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Open-angle glaucoma",
+   "b": "angle-closure",
+   "ids": [
+    "ANS-B3"
+   ],
+   "parts": {}
+  }
+ ],
+ "missing": [
+  {
+   "q": "Excretion of drugs: the kidney, urine pH and enterohepatic circulation.",
+   "section": "pk",
+   "why": "Absorption, distribution and metabolism are all asked, but excretion never is."
+  },
+  {
+   "q": "Steady state, and how many half-lives a drug takes to reach it.",
+   "section": "pk",
+   "why": "Half-life (GEN-D17) and loading dose (GEN-D18) are asked, but steady state never is."
+  },
+  {
+   "q": "Potency vs efficacy, and spare receptors.",
+   "section": "pd",
+   "why": "Dose response (GEN-D28) is asked, but potency, efficacy and spare receptors never are."
+  },
+  {
+   "q": "Adverse drug reactions: types, idiosyncrasy and drug allergy.",
+   "section": "pd",
+   "why": "Side effects come only with named drugs; the kinds of adverse reaction are never asked."
+  },
+  {
+   "q": "Drug interactions: pharmacokinetic and pharmacodynamic.",
+   "section": "pd",
+   "why": "Never asked as a topic; GEN-A8 touches them only through biotransformation."
+  },
+  {
+   "q": "Placebo and the placebo effect.",
+   "section": "rational",
+   "why": "Not asked in any chapter, though clinical trials are (GEN-B3, GEN-D16)."
+  },
+  {
+   "q": "Ganglion blockers and nicotine.",
+   "section": "chol",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Sympathomimetics: their classification, and Dale's vasomotor reversal.",
+   "section": "adren",
+   "why": "Adrenaline and dopamine are asked by name; the classification and vasomotor reversal never are."
+  },
+  {
+   "q": "Beta blockers with extra actions: labetalol, carvedilol, esmolol.",
+   "section": "adren",
+   "why": "Beta blockers are asked (ANS-A15), but these three never are, in any chapter."
+  },
+  {
+   "q": "Inhaled anticholinergics (ipratropium, tiotropium) and COPD.",
+   "section": "asthma",
+   "why": "Ipratropium appears only in passing inside the ANS-A3 case; COPD is never asked."
+  }
+ ],
+ "top": {
+  "rule": "The 15 most-asked topics, ties broken by the most recent year. Each is shown by its broadest question.",
+  "flagship": {
+   "routes": [
+    "GEN-A3",
+    [
+     "GEN-A7",
+     "GEN-B6"
+    ]
+   ],
+   "anaph": [
+    "ANS-A2",
+    [
+     "ANS-B2",
+     "ANS-C4"
+    ]
+   ],
+   "classes": [
+    "RS-A2",
+    [
+     "RS-D1",
+     "RS-B4"
+    ]
+   ],
+   "acute": [
+    "RS-A1",
+    [
+     "RS-A4",
+     "RS-B3"
+    ]
+   ],
+   "op": [
+    "ANS-A1",
+    [
+     "ANS-C1",
+     "ANS-B11"
+    ]
+   ],
+   "glaucoma": [
+    "ANS-A8",
+    [
+     "ANS-B3",
+     "ANS-C2"
+    ]
+   ],
+   "essential": [
+    "GEN-D15",
+    [
+     "GEN-D14",
+     "GEN-D7"
+    ]
+   ],
+   "kinetics": [
+    "GEN-A2",
+    [
+     "GEN-D17",
+     "GEN-D18"
+    ]
+   ],
+   "pv": [
+    "GEN-D2",
+    [
+     "GEN-D1"
+    ]
+   ],
+   "mg": [
+    "ANS-A4",
+    [
+     "ANS-B4",
+     "ANS-B13"
+    ]
+   ],
+   "atropine": [
+    "ANS-A14",
+    [
+     "ANS-D1",
+     "ANS-B5"
+    ]
+   ],
+   "receptors": [
+    "GEN-D21",
+    [
+     "GEN-D6",
+     "GEN-D28"
+    ]
+   ],
+   "metab": [
+    "GEN-A4",
+    [
+     "GEN-D12",
+     "GEN-D24"
+    ]
+   ],
+   "distrib": [
+    "GEN-D5",
+    [
+     "GEN-D19"
+    ]
+   ],
+   "alpha": [
+    "ANS-B16",
+    [
+     "ANS-C7",
+     "ANS-B12"
+    ]
+   ],
+   "tolerance": [
+    "GEN-A1",
+    [
+     "GEN-D35"
+    ]
+   ],
+   "antag": [
+    "GEN-D4",
+    [
+     "GEN-D13"
+    ]
+   ],
+   "shock": [
+    "ANS-B9",
+    [
+     "ANS-C8"
+    ]
+   ],
+   "bioavail": [
+    "GEN-A6",
+    [
+     "GEN-B2"
+    ]
+   ],
+   "names": [
+    "GEN-D11",
+    [
+     "GEN-D10"
+    ]
+   ]
+  },
+  "n": 15,
+  "next": 5
+ },
+ "group_a": {
+  "archetypes": [
+   {
+    "who": "The farmer who drank insecticide",
+    "ids": [
+     "ANS-A1",
+     "ANS-A10",
+     "ANS-A12"
+    ],
+    "leads": "organophosphorus poisoning, atropine, oximes"
+   },
+   {
+    "who": "Weak muscles, an insect bite, datura seeds",
+    "ids": [
+     "ANS-A4",
+     "ANS-A2",
+     "ANS-A14"
+    ],
+    "leads": "myasthenia gravis, anaphylaxis, atropine poisoning"
+   },
+   {
+    "who": "The wheezing patient",
+    "ids": [
+     "RS-A1",
+     "RS-A4",
+     "ANS-A3"
+    ],
+    "leads": "acute severe asthma; asthma from timolol drops"
+   },
+   {
+    "who": "Classify a drug group and explain it",
+    "ids": [
+     "ANS-A7",
+     "ANS-A8",
+     "ANS-A9",
+     "ANS-A15",
+     "RS-A2",
+     "RS-A8"
+    ],
+    "leads": "anticholinesterases, glaucoma drugs, receptors, beta blockers, bronchodilators"
+   },
+   {
+    "who": "A concept of general pharmacology",
+    "ids": [
+     "GEN-A1",
+     "GEN-A2",
+     "GEN-A3",
+     "GEN-A4",
+     "GEN-A6",
+     "GEN-A7"
+    ],
+    "leads": "tolerance, clearance, routes, metabolism, bioavailability"
+   }
+  ],
+  "pattern": [
+   "Name the condition or define the term",
+   "Classify or list the drugs",
+   "Give the mechanism of action",
+   "Manage the case step by step",
+   "Explain one 'why'"
+  ],
+  "marks_labels": {
+   "ANS-A1": [
+    "management",
+    "oximes and ageing",
+    "mechanism; carbamates"
+   ],
+   "ANS-A2": [
+    "drugs and why",
+    "reversing anaphylaxis"
+   ],
+   "ANS-A4": [
+    "diagnosis",
+    "confirming test",
+    "mechanism",
+    "treatment",
+    "neostigmine vs physostigmine"
+   ],
+   "RS-A3": [
+    "classify",
+    "acute management",
+    "why inhaled"
+   ]
+  },
+  "notes": [
+   "Every long question here is a case from the emergency room or a 'classify and explain'. Management and mechanism carry most of the marks.",
+   "General pharmacology long questions have no patient: they ask a concept, its types and an example."
+  ]
+ },
+ "insights": [
+  {
+   "h": "A Paper 1 block",
+   "t": "{p1_dated} appearances were in Paper 1 and only {p2_dated} in Paper 2; the rest are supplementary papers that print no paper number."
+  },
+  {
+   "h": "Pharmacokinetics leads",
+   "t": "Routes, absorption, distribution, metabolism and clearance came {sec_pk} times, more than any other area in the block."
+  },
+  {
+   "h": "General pharmacology is asked less now",
+   "t": "Pharmacokinetics came {early_pk} times up to 2017 but {late_pk} in 2018–2025, and pharmacodynamics went from {early_pd} to {late_pd}."
+  },
+  {
+   "h": "Cholinergic drugs are rising",
+   "t": "Organophosphorus poisoning and myasthenia went from {early_chol} up to 2017 to {late_chol} in 2018–2025, {recent_chol} of them since 2022."
+  },
+  {
+   "h": "Adrenergic drugs have faded",
+   "t": "Anaphylaxis, shock and the blockers came {early_adren} times up to 2017 but only {late_adren} in 2018–2025."
+  },
+  {
+   "h": "Asthma keeps coming",
+   "t": "Asthma came {late_asthma} times in 2018–2025, {recent_asthma} of them since 2022, including the long case in 2025 (RS-A1)."
+  }
+ ]
+}

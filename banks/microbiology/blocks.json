@@ -1,0 +1,150 @@
+{
+ "subject": "microbiology",
+ "blocks": [
+  {
+   "key": "general-immunology",
+   "title": "General Microbiology, Immunology and Hospital Infection Control",
+   "chapters": [
+    "GM",
+    "IMM",
+    "HIC"
+   ],
+   "aliases": [
+    "block 1",
+    "part 1",
+    "general immunology",
+    "general immunology hic",
+    "gen immuno"
+   ]
+  },
+  {
+   "key": "bloodstream",
+   "title": "Bloodstream and Cardiovascular Infections, Miscellaneous and Annexures",
+   "chapters": [
+    "BSI",
+    "MISC",
+    "ANX"
+   ],
+   "aliases": [
+    "block 2",
+    "part 2",
+    "bloodstream block",
+    "blood stream"
+   ]
+  },
+  {
+   "key": "gut-urogenital",
+   "title": "Gastrointestinal, Hepatobiliary and Urogenital Infections",
+   "chapters": [
+    "GIT",
+    "HEP",
+    "UGT"
+   ],
+   "aliases": [
+    "block 3",
+    "part 3",
+    "gut urogenital",
+    "abdomen",
+    "git hep ugt"
+   ]
+  },
+  {
+   "key": "resp-cns-skin",
+   "title": "Respiratory, Central Nervous System and Skin–Soft Tissue Infections",
+   "chapters": [
+    "RS",
+    "CNS",
+    "SST"
+   ],
+   "aliases": [
+    "block 4",
+    "part 4",
+    "resp cns skin",
+    "respiratory cns skin",
+    "rs cns sst"
+   ]
+  }
+ ],
+ "chapters": {
+  "GM": [
+   "general",
+   "general microbiology",
+   "gm",
+   "general micro"
+  ],
+  "IMM": [
+   "immunology",
+   "immuno",
+   "imm",
+   "immunity",
+   "hypersensitivity"
+  ],
+  "HIC": [
+   "hospital infection control",
+   "hic",
+   "hospital infection",
+   "sterilisation",
+   "sterilization",
+   "infection control",
+   "biomedical waste"
+  ],
+  "BSI": [
+   "bsi",
+   "cvs",
+   "cardiovascular",
+   "blood",
+   "bloodstream chapter"
+  ],
+  "GIT": [
+   "git",
+   "gastrointestinal",
+   "gi",
+   "gut",
+   "intestine",
+   "diarrhoea"
+  ],
+  "HEP": [
+   "hepatobiliary",
+   "hep",
+   "liver",
+   "hepatitis"
+  ],
+  "SST": [
+   "skin",
+   "soft tissue",
+   "sst",
+   "musculoskeletal"
+  ],
+  "RS": [
+   "rs",
+   "respiratory",
+   "respiratory tract",
+   "lung",
+   "lungs"
+  ],
+  "CNS": [
+   "cns",
+   "central nervous system",
+   "nervous system",
+   "meningitis"
+  ],
+  "UGT": [
+   "ugt",
+   "urogenital",
+   "urogenital tract",
+   "uti",
+   "sti",
+   "genital"
+  ],
+  "MISC": [
+   "misc",
+   "miscellaneous",
+   "miscellaneous infections"
+  ],
+  "ANX": [
+   "anx",
+   "annexures",
+   "annexure"
+  ]
+ }
+}

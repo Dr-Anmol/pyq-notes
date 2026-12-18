@@ -1,0 +1,1573 @@
+{
+ "block": "systemic-1",
+ "title": "Systemic Pathology I",
+ "chapters": [
+  "CVS",
+  "KID",
+  "GIT",
+  "LIV",
+  "RS"
+ ],
+ "meta": "PATHOLOGY PYQ · SYSTEMIC PATHOLOGY I",
+ "cover": {
+  "poster": "SYSTEMIC<br>PATHOLOGY I",
+  "kicker": "PATHOLOGY · HEART · KIDNEY · GUT · LIVER · LUNG · 2010–2025 AND SUPPLEMENTARY PAPERS"
+ },
+ "layout": "chapters",
+ "recent_from": 2022,
+ "overdue_before": 2020,
+ "hot_from": 2024,
+ "early": [
+  2010,
+  2017
+ ],
+ "late": [
+  2018,
+  2025
+ ],
+ "sections": [
+  {
+   "key": "cvs",
+   "n": 1,
+   "title": "Heart and blood vessels",
+   "short": "Heart",
+   "colour": "sand",
+   "topics": [
+    {
+     "key": "athero",
+     "title": "Atherosclerosis, lipids, familial hypercholesterolaemia, complications of atheroma",
+     "short": "Atherosclerosis",
+     "ids": [
+      "CVS-A1",
+      "CVS-B3",
+      "CVS-C11",
+      "CVS-C6",
+      "CVS-D2"
+     ]
+    },
+    {
+     "key": "mi",
+     "title": "Myocardial infarction: the case, laboratory diagnosis, reperfusion injury",
+     "short": "Myocardial infarction",
+     "ids": [
+      "CVS-A2",
+      "CVS-C2",
+      "CVS-D4",
+      "CVS-C1",
+      "CVS-A3",
+      "CVS-A4",
+      "CVS-A5",
+      "CVS-A6",
+      "CVS-C5"
+     ]
+    },
+    {
+     "key": "rhd",
+     "title": "Rheumatic heart disease, Aschoff nodule, Jones criteria",
+     "short": "Rheumatic heart",
+     "ids": [
+      "CVS-B1",
+      "CVS-B2",
+      "CVS-C3",
+      "CVS-C8",
+      "CVS-C9",
+      "CVS-D6",
+      "CVS-D3",
+      "CVS-B5",
+      "CVS-B4",
+      "CVS-C4"
+     ]
+    },
+    {
+     "key": "heartother",
+     "title": "Infective endocarditis, LVH, pericarditis, capillary haemangioma",
+     "short": "Other heart, vessels",
+     "ids": [
+      "CVS-C10",
+      "CVS-C7",
+      "CVS-D5",
+      "CVS-D1"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kidney",
+   "n": 2,
+   "title": "Kidney",
+   "short": "Kidney",
+   "colour": "apricot",
+   "topics": [
+    {
+     "key": "apgn",
+     "title": "Acute post-streptococcal glomerulonephritis",
+     "short": "Acute nephritis",
+     "ids": [
+      "KID-A2",
+      "KID-A9",
+      "KID-D9",
+      "KID-D10",
+      "KID-A4",
+      "KID-A5",
+      "KID-A6",
+      "KID-A7"
+     ]
+    },
+    {
+     "key": "gn",
+     "title": "Glomerular injury: immune basis, classification, RPGN, nephrotic syndrome, diabetic kidney",
+     "short": "Glomerular disease",
+     "ids": [
+      "KID-C3",
+      "KID-C6",
+      "KID-C2",
+      "KID-D2",
+      "KID-C10",
+      "KID-C8",
+      "KID-C7",
+      "KID-C4"
+     ]
+    },
+    {
+     "key": "rcc",
+     "title": "Renal cell carcinoma",
+     "short": "Renal cell carcinoma",
+     "ids": [
+      "KID-A1",
+      "KID-D3",
+      "KID-C5",
+      "KID-A3",
+      "KID-A8",
+      "KID-D6"
+     ]
+    },
+    {
+     "key": "kidother",
+     "title": "Polycystic kidney, pyelonephritis, hydronephrosis, flea-bitten kidney, renal failure, sterile pyuria",
+     "short": "Other kidney",
+     "ids": [
+      "KID-D1",
+      "KID-D8",
+      "KID-D7",
+      "KID-D5",
+      "KID-C9",
+      "KID-C1",
+      "KID-D4"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "stomach",
+   "n": 3,
+   "title": "Stomach, oesophagus and salivary glands",
+   "short": "Stomach",
+   "colour": "mint",
+   "topics": [
+    {
+     "key": "pu",
+     "title": "Peptic ulcer and H. pylori",
+     "short": "Peptic ulcer",
+     "ids": [
+      "GIT-A3",
+      "GIT-B11",
+      "GIT-C3",
+      "GIT-D3",
+      "GIT-D9",
+      "GIT-B5",
+      "GIT-B14",
+      "GIT-C4"
+     ]
+    },
+    {
+     "key": "gca",
+     "title": "Gastric carcinoma: classification, causes, benign vs malignant ulcer",
+     "short": "Gastric carcinoma",
+     "ids": [
+      "GIT-A1",
+      "GIT-A5",
+      "GIT-B3",
+      "GIT-B12",
+      "GIT-B13",
+      "GIT-C6",
+      "GIT-A4"
+     ]
+    },
+    {
+     "key": "barrett",
+     "title": "Barrett's oesophagus",
+     "short": "Barrett's oesophagus",
+     "ids": [
+      "GIT-D5",
+      "GIT-D10"
+     ]
+    },
+    {
+     "key": "salivary",
+     "title": "Pleomorphic salivary adenoma",
+     "short": "Salivary adenoma",
+     "ids": [
+      "GIT-D1",
+      "GIT-D2",
+      "GIT-D4",
+      "GIT-D7"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bowel",
+   "n": 4,
+   "title": "Intestine and appendix",
+   "short": "Intestine",
+   "colour": "sky",
+   "topics": [
+    {
+     "key": "ibd",
+     "title": "Ulcerative colitis and Crohn's disease",
+     "short": "Inflammatory bowel",
+     "ids": [
+      "GIT-B1",
+      "GIT-D8",
+      "GIT-D11",
+      "GIT-B4",
+      "GIT-B6"
+     ]
+    },
+    {
+     "key": "crc",
+     "title": "Colonic polyps, FAP and colorectal carcinoma",
+     "short": "Colorectal cancer",
+     "ids": [
+      "GIT-B2",
+      "GIT-C1",
+      "GIT-C2",
+      "GIT-C5",
+      "GIT-B7",
+      "GIT-B8"
+     ]
+    },
+    {
+     "key": "ulcers",
+     "title": "Typhoid and tubercular ulcers of the small intestine",
+     "short": "Intestinal ulcers",
+     "ids": [
+      "GIT-B9",
+      "GIT-D12",
+      "GIT-B10"
+     ]
+    },
+    {
+     "key": "appendix",
+     "title": "Acute appendicitis",
+     "short": "Appendicitis",
+     "ids": [
+      "GIT-A2",
+      "GIT-D6"
+     ]
+    },
+    {
+     "key": "psa",
+     "title": "Prostate-specific antigen (filed under GIT; it belongs with the prostate)",
+     "short": "PSA",
+     "ids": [
+      "GIT-D13"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "liver",
+   "n": 5,
+   "title": "Liver, gallbladder and pancreas",
+   "short": "Liver",
+   "colour": "lilac",
+   "topics": [
+    {
+     "key": "cirrhosis",
+     "title": "Cirrhosis: causes, classification, alcoholic cirrhosis",
+     "short": "Cirrhosis",
+     "ids": [
+      "LIV-A1",
+      "LIV-B1",
+      "LIV-B2",
+      "LIV-B7",
+      "LIV-B9",
+      "LIV-C3",
+      "LIV-C7",
+      "LIV-B4",
+      "LIV-B10",
+      "LIV-C5",
+      "LIV-C6"
+     ]
+    },
+    {
+     "key": "ascites",
+     "title": "Ascites and the complications of cirrhosis",
+     "short": "Ascites, complications",
+     "ids": [
+      "LIV-C1",
+      "LIV-C4",
+      "LIV-B15",
+      "LIV-C9",
+      "LIV-C8"
+     ]
+    },
+    {
+     "key": "hepatitis",
+     "title": "Viral hepatitis, hepatitis B markers, hepatocellular carcinoma",
+     "short": "Viral hepatitis",
+     "ids": [
+      "LIV-A2",
+      "LIV-B3",
+      "LIV-B5",
+      "LIV-B6",
+      "LIV-D3",
+      "LIV-B13"
+     ]
+    },
+    {
+     "key": "jaundice",
+     "title": "Jaundice: types, obstructive jaundice",
+     "short": "Jaundice",
+     "ids": [
+      "LIV-A3",
+      "LIV-B8",
+      "LIV-A4"
+     ]
+    },
+    {
+     "key": "gallstones",
+     "title": "Gallstones and their complications",
+     "short": "Gallstones",
+     "ids": [
+      "LIV-C2",
+      "LIV-D1",
+      "LIV-D2"
+     ]
+    },
+    {
+     "key": "livother",
+     "title": "Fatty liver, nutmeg liver, amoebic abscess, hydatid cyst, glucose tolerance test",
+     "short": "Other liver",
+     "ids": [
+      "LIV-D5",
+      "LIV-D4",
+      "LIV-B12",
+      "LIV-B14",
+      "LIV-B11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lung",
+   "n": 6,
+   "title": "Lung",
+   "short": "Lung",
+   "colour": "butter",
+   "topics": [
+    {
+     "key": "tb",
+     "title": "Pulmonary tuberculosis: primary and secondary, cavities, in HIV",
+     "short": "Tuberculosis",
+     "ids": [
+      "RS-B1",
+      "RS-B10",
+      "RS-B7",
+      "RS-B2",
+      "RS-B6",
+      "RS-B9",
+      "RS-B12",
+      "RS-B13",
+      "RS-B20"
+     ]
+    },
+    {
+     "key": "pneumonia",
+     "title": "Lobar pneumonia and bronchopneumonia",
+     "short": "Pneumonia",
+     "ids": [
+      "RS-B5",
+      "RS-B8",
+      "RS-D4"
+     ]
+    },
+    {
+     "key": "copd",
+     "title": "Emphysema and bronchiectasis",
+     "short": "Emphysema",
+     "ids": [
+      "RS-B14",
+      "RS-D1",
+      "RS-D3",
+      "RS-B3",
+      "RS-B19"
+     ]
+    },
+    {
+     "key": "lungca",
+     "title": "Lung cancer: bronchogenic, small cell, carcinoid, spread to the brain",
+     "short": "Lung cancer",
+     "ids": [
+      "RS-A1",
+      "RS-B15",
+      "RS-B16",
+      "RS-B4",
+      "RS-D2",
+      "RS-B18",
+      "RS-A2",
+      "RS-B17"
+     ]
+    },
+    {
+     "key": "pneumoconiosis",
+     "title": "Pneumoconiosis",
+     "short": "Pneumoconiosis",
+     "ids": [
+      "RS-B11"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "title": "Every topic, and the way through them",
+  "aside": "Each block is a chapter, in the order of the questions: heart, kidney, gut (two areas), liver, lung. Blue arrows: where one chapter leads into another (key below).",
+  "rows": [
+   [
+    "cvs",
+    "kidney",
+    "stomach+bowel"
+   ],
+   [
+    "liver:2",
+    "lung"
+   ]
+  ],
+  "node_cols": {
+   "cvs": 1,
+   "kidney": 1,
+   "stomach": 2,
+   "bowel": 2,
+   "liver": 3,
+   "lung": 1
+  },
+  "outside": {
+   "bowel": "PSA (GIT-D13) is filed here but belongs with the prostate."
+  },
+  "links": [
+   {
+    "from": "cvs",
+    "to": "kidney",
+    "a": "Rheumatic fever",
+    "b": "acute nephritis",
+    "why": "both follow a streptococcal sore throat",
+    "bend": 0.0
+   },
+   {
+    "from": "cvs",
+    "to": "liver",
+    "a": "Heart failure",
+    "b": "nutmeg liver",
+    "why": "right heart failure congests the liver (LIV-D4)",
+    "bend": 0.0
+   },
+   {
+    "from": "liver",
+    "to": "kidney",
+    "a": "Hepatitis B",
+    "b": "membranous glomerulopathy",
+    "why": "hepatitis B is a cause of membranous glomerulopathy (KID-C10)",
+    "bend": 0.0,
+    "lane": "R"
+   },
+   {
+    "from": "bowel",
+    "to": "liver",
+    "a": "Amoebic colitis",
+    "b": "amoebic liver abscess",
+    "why": "amoebae reach the liver from the colon through the portal vein",
+    "bend": 0.0
+   },
+   {
+    "from": "lung",
+    "to": "bowel",
+    "a": "Cavitary TB",
+    "b": "tubercular ulcer",
+    "why": "swallowed bacilli from lung cavities cause intestinal TB",
+    "bend": 0.0
+   }
+  ]
+ },
+ "families": [
+  {
+   "title": "Atherosclerosis to infarction",
+   "colour": "sand",
+   "why": "How plaques form, then the heart attack they cause and how it is proved.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CVS-B3"
+      ],
+      "label": "Pathogenesis"
+     },
+     {
+      "ids": [
+       "CVS-C11"
+      ],
+      "label": "Not only lipids"
+     },
+     {
+      "ids": [
+       "CVS-C6"
+      ],
+      "label": "Lipid profile"
+     },
+     {
+      "ids": [
+       "CVS-A1"
+      ],
+      "label": "Familial case"
+     },
+     {
+      "ids": [
+       "CVS-D2"
+      ],
+      "label": "Complications of atheroma"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "CVS-A2"
+      ],
+      "label": "The infarct case"
+     },
+     {
+      "ids": [
+       "CVS-C2"
+      ],
+      "label": "Lab investigation"
+     },
+     {
+      "ids": [
+       "CVS-D4"
+      ],
+      "label": "Biochemical findings"
+     },
+     {
+      "ids": [
+       "CVS-C1"
+      ],
+      "label": "Reperfusion injury"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Rheumatic heart disease",
+   "colour": "sand",
+   "why": "A sore throat, then joints, then every layer of the heart.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CVS-D3"
+      ],
+      "label": "Jones criteria"
+     },
+     {
+      "ids": [
+       "CVS-B2"
+      ],
+      "label": "Joints and heart"
+     },
+     {
+      "ids": [
+       "CVS-B1"
+      ],
+      "label": "Pathogenesis, pathology"
+     },
+     {
+      "ids": [
+       "CVS-C3"
+      ],
+      "label": "Lesions in the heart"
+     },
+     {
+      "ids": [
+       "CVS-C8"
+      ],
+      "label": "Vegetations"
+     },
+     {
+      "ids": [
+       "CVS-C9"
+      ],
+      "label": "Aschoff nodule"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Glomerulonephritis",
+   "colour": "apricot",
+   "why": "The classic child after a sore throat, then the immune basis and the other patterns.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "KID-A2"
+      ],
+      "label": "The child's case"
+     },
+     {
+      "ids": [
+       "KID-D9"
+      ],
+      "label": "Acute nephritis"
+     },
+     {
+      "ids": [
+       "KID-A9"
+      ],
+      "label": "Classify, APGN"
+     },
+     {
+      "ids": [
+       "KID-D10"
+      ],
+      "label": "Proteinuria"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "KID-C3"
+      ],
+      "label": "Immune basis"
+     },
+     {
+      "ids": [
+       "KID-C6"
+      ],
+      "label": "Classification"
+     },
+     {
+      "ids": [
+       "KID-C2"
+      ],
+      "label": "RPGN"
+     },
+     {
+      "ids": [
+       "KID-C10"
+      ],
+      "label": "Nephrotic syndrome"
+     },
+     {
+      "ids": [
+       "KID-C8"
+      ],
+      "label": "Diabetic kidney"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Peptic ulcer to gastric cancer",
+   "colour": "mint",
+   "why": "One stomach, two ulcers: tell the benign from the malignant.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GIT-B11"
+      ],
+      "label": "Peptic ulcer"
+     },
+     {
+      "ids": [
+       "GIT-D9"
+      ],
+      "label": "H. pylori"
+     },
+     {
+      "ids": [
+       "GIT-C3"
+      ],
+      "label": "Pathogenesis"
+     },
+     {
+      "ids": [
+       "GIT-A3"
+      ],
+      "label": "The case"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GIT-B5"
+      ],
+      "label": "Same causes"
+     },
+     {
+      "ids": [
+       "GIT-B3"
+      ],
+      "label": "Not always benign"
+     },
+     {
+      "ids": [
+       "GIT-C6"
+      ],
+      "label": "Benign vs malignant"
+     },
+     {
+      "ids": [
+       "GIT-A1"
+      ],
+      "label": "Gastric cancer case"
+     },
+     {
+      "ids": [
+       "GIT-A5"
+      ],
+      "label": "Classify, causes"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "The colon",
+   "colour": "sky",
+   "why": "Two inflammatory diseases to tell apart, then polyps to cancer.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "GIT-B1"
+      ],
+      "label": "UC vs Crohn's"
+     },
+     {
+      "ids": [
+       "GIT-D8"
+      ],
+      "label": "Crohn's disease"
+     },
+     {
+      "ids": [
+       "GIT-D11"
+      ],
+      "label": "Ulcerative colitis"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "GIT-B2"
+      ],
+      "label": "Polyp to cancer"
+     },
+     {
+      "ids": [
+       "GIT-C5"
+      ],
+      "label": "FAP"
+     },
+     {
+      "ids": [
+       "GIT-C1"
+      ],
+      "label": "A genetic disorder"
+     },
+     {
+      "ids": [
+       "GIT-C2"
+      ],
+      "label": "Prognostic factors"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Cirrhosis",
+   "colour": "lilac",
+   "why": "Causes, how alcohol scars the liver, then what follows.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "LIV-B9"
+      ],
+      "label": "Definition, classes"
+     },
+     {
+      "ids": [
+       "LIV-C7"
+      ],
+      "label": "Causes"
+     },
+     {
+      "ids": [
+       "LIV-B2"
+      ],
+      "label": "Not only alcohol"
+     },
+     {
+      "ids": [
+       "LIV-C3"
+      ],
+      "label": "Alcoholic cirrhosis"
+     },
+     {
+      "ids": [
+       "LIV-A1"
+      ],
+      "label": "The case"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "LIV-C4"
+      ],
+      "label": "Complications"
+     },
+     {
+      "ids": [
+       "LIV-C1"
+      ],
+      "label": "Ascites"
+     },
+     {
+      "ids": [
+       "LIV-B15"
+      ],
+      "label": "Many reasons for ascites"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Hepatitis, jaundice and gallstones",
+   "colour": "lilac",
+   "why": "Hepatitis B from markers to cancer; then jaundice and stones.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "LIV-B6"
+      ],
+      "label": "HBV markers"
+     },
+     {
+      "ids": [
+       "LIV-D3"
+      ],
+      "label": "Serology"
+     },
+     {
+      "ids": [
+       "LIV-A2"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "LIV-B5"
+      ],
+      "label": "To cirrhosis"
+     },
+     {
+      "ids": [
+       "LIV-B3"
+      ],
+      "label": "To liver cancer"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "LIV-B8"
+      ],
+      "label": "Jaundice"
+     },
+     {
+      "ids": [
+       "LIV-A3"
+      ],
+      "label": "Obstructive jaundice"
+     },
+     {
+      "ids": [
+       "LIV-C2"
+      ],
+      "label": "Pigment stones"
+     },
+     {
+      "ids": [
+       "LIV-D1"
+      ],
+      "label": "Gallstones"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Pulmonary tuberculosis",
+   "colour": "butter",
+   "why": "Primary complex in the child, cavities in the adult.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "RS-B1"
+      ],
+      "label": "Primary TB"
+     },
+     {
+      "ids": [
+       "RS-B10"
+      ],
+      "label": "Primary vs secondary"
+     },
+     {
+      "ids": [
+       "RS-B7"
+      ],
+      "label": "Adult lung changes"
+     },
+     {
+      "ids": [
+       "RS-B2"
+      ],
+      "label": "Cavities, haemoptysis"
+     },
+     {
+      "ids": [
+       "RS-B6"
+      ],
+      "label": "In HIV"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Lung cancer",
+   "colour": "butter",
+   "why": "The smoker's case, the types, and spread beyond the lung.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "RS-A1"
+      ],
+      "label": "The smoker's case"
+     },
+     {
+      "ids": [
+       "RS-B15"
+      ],
+      "label": "Classify, causes"
+     },
+     {
+      "ids": [
+       "RS-B16"
+      ],
+      "label": "Small cell"
+     },
+     {
+      "ids": [
+       "RS-B4"
+      ],
+      "label": "Carcinoid"
+     },
+     {
+      "ids": [
+       "RS-D2"
+      ],
+      "label": "Neuroendocrine"
+     },
+     {
+      "ids": [
+       "RS-B18"
+      ],
+      "label": "Spread to the brain"
+     }
+    ]
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "here": [
+    "CVS-A2",
+    "CVS-C2"
+   ],
+   "there": [
+    "GP-B8",
+    "GP-D12"
+   ],
+   "note": "Infarcts, under General Pathology"
+  },
+  {
+   "here": [
+    "CVS-C1"
+   ],
+   "there": [
+    "GP-D3"
+   ],
+   "note": "Free radicals, under General Pathology"
+  },
+  {
+   "here": [
+    "RS-B1",
+    "RS-B10"
+   ],
+   "there": [
+    "GP-B3",
+    "GP-C1",
+    "GP-D4"
+   ],
+   "note": "Granuloma, under General Pathology"
+  },
+  {
+   "here": [
+    "RS-B6"
+   ],
+   "there": [
+    "HAEM-D13",
+    "CNS-B1"
+   ],
+   "note": "Tuberculosis in lymph nodes and the meninges"
+  },
+  {
+   "here": [
+    "RS-A1",
+    "RS-B15"
+   ],
+   "there": [
+    "GP-B32",
+    "GP-C14"
+   ],
+   "note": "Tobacco and disease, under General Pathology"
+  },
+  {
+   "here": [
+    "KID-C5",
+    "KID-D3"
+   ],
+   "there": [
+    "GP-B26"
+   ],
+   "note": "Paraneoplastic syndromes, under General Pathology"
+  },
+  {
+   "here": [
+    "KID-A2",
+    "KID-C10"
+   ],
+   "there": [
+    "GP-B2",
+    "GP-C26",
+    "GP-A10"
+   ],
+   "note": "Renal oedema, under General Pathology"
+  },
+  {
+   "here": [
+    "KID-C8"
+   ],
+   "there": [
+    "ENDO-B1",
+    "ENDO-C2"
+   ],
+   "note": "Complications of diabetes, under Endocrine"
+  },
+  {
+   "here": [
+    "GIT-D5"
+   ],
+   "there": [
+    "GP-B15",
+    "GP-C11"
+   ],
+   "note": "Metaplasia, under General Pathology"
+  },
+  {
+   "here": [
+    "GIT-B2",
+    "GIT-C1"
+   ],
+   "there": [
+    "GP-B1"
+   ],
+   "note": "Hallmarks of carcinogenesis, under General Pathology"
+  },
+  {
+   "here": [
+    "GIT-D13"
+   ],
+   "there": [
+    "MGT-D9",
+    "MGT-D1"
+   ],
+   "note": "PSA and the prostate, under Male genital tract"
+  },
+  {
+   "here": [
+    "LIV-A3",
+    "LIV-B8"
+   ],
+   "there": [
+    "GP-C27",
+    "GP-D25"
+   ],
+   "note": "Hyperbilirubinaemia, filed under General Pathology"
+  },
+  {
+   "here": [
+    "LIV-C2"
+   ],
+   "there": [
+    "HAEM-C22",
+    "HAEM-B8"
+   ],
+   "note": "Haemolytic anaemia, under Haematology"
+  },
+  {
+   "here": [
+    "LIV-B11"
+   ],
+   "there": [
+    "ENDO-C4"
+   ],
+   "note": "Laboratory diagnosis of diabetes, under Endocrine"
+  }
+ ],
+ "differences": [
+  {
+   "a": "Ulcerative colitis",
+   "b": "Crohn's disease",
+   "ids": [
+    "GIT-B1",
+    "GIT-B4",
+    "GIT-B6"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Benign gastric ulcer",
+   "b": "malignant ulcer",
+   "ids": [
+    "GIT-C6",
+    "GIT-B3"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Typhoid ulcer",
+   "b": "tubercular ulcer",
+   "ids": [
+    "GIT-B10"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Lobar pneumonia",
+   "b": "bronchopneumonia",
+   "ids": [
+    "RS-B8"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Primary tuberculosis",
+   "b": "secondary tuberculosis",
+   "ids": [
+    "RS-B10"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Hydatidiform mole",
+   "b": "hydatid cyst",
+   "ids": [
+    "LIV-B14"
+   ],
+   "parts": {}
+  }
+ ],
+ "missing": [
+  {
+   "q": "Hypertension: hypertensive heart disease and benign nephrosclerosis.",
+   "section": "cvs",
+   "why": "Never asked as a topic; hypertension appears only in case details (CVS-A3, KID-A2)."
+  },
+  {
+   "q": "Cardiomyopathies: types and morphology.",
+   "section": "cvs",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Aortic aneurysm and dissection.",
+   "section": "cvs",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Acute kidney injury and acute tubular necrosis.",
+   "section": "kidney",
+   "why": "Not asked; only renal function in chronic renal failure is (KID-C9)."
+  },
+  {
+   "q": "Wilms tumour.",
+   "section": "kidney",
+   "why": "Not asked; renal cell carcinoma is the only kidney tumour asked."
+  },
+  {
+   "q": "Carcinoma of the oesophagus.",
+   "section": "stomach",
+   "why": "Not asked; only Barrett's oesophagus is (GIT-D5)."
+  },
+  {
+   "q": "Malabsorption and coeliac disease.",
+   "section": "bowel",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Hepatocellular carcinoma: causes and morphology.",
+   "section": "liver",
+   "why": "Asked only in passing, as a result of hepatitis B (LIV-B3)."
+  },
+  {
+   "q": "Acute pancreatitis.",
+   "section": "liver",
+   "why": "No pancreas question apart from a glucose tolerance test (LIV-B11)."
+  },
+  {
+   "q": "Bronchial asthma.",
+   "section": "lung",
+   "why": "Not asked in any chapter of your papers."
+  }
+ ],
+ "top": {
+  "rule": "The 15 most-asked topics, ties broken by the most recent year. Each is shown by its broadest question.",
+  "flagship": {
+   "cirrhosis": [
+    "LIV-A1",
+    [
+     "LIV-C3",
+     "LIV-B2"
+    ]
+   ],
+   "rhd": [
+    "CVS-B1",
+    [
+     "CVS-C3",
+     "CVS-C9"
+    ]
+   ],
+   "tb": [
+    "RS-B1",
+    [
+     "RS-B10",
+     "RS-B2"
+    ]
+   ],
+   "mi": [
+    "CVS-A2",
+    [
+     "CVS-C2",
+     "CVS-C1"
+    ]
+   ],
+   "gn": [
+    "KID-C6",
+    [
+     "KID-C3",
+     "KID-C2"
+    ]
+   ],
+   "apgn": [
+    "KID-A2",
+    [
+     "KID-A9",
+     "KID-D9"
+    ]
+   ],
+   "lungca": [
+    "RS-A1",
+    [
+     "RS-B15",
+     "RS-B4"
+    ]
+   ],
+   "pu": [
+    "GIT-A3",
+    [
+     "GIT-C3",
+     "GIT-B11"
+    ]
+   ],
+   "gca": [
+    "GIT-A1",
+    [
+     "GIT-A5",
+     "GIT-C6"
+    ]
+   ],
+   "kidother": [
+    "KID-D1",
+    [
+     "KID-D8",
+     "KID-C9"
+    ]
+   ],
+   "crc": [
+    "GIT-B2",
+    [
+     "GIT-C2",
+     "GIT-C5"
+    ]
+   ],
+   "rcc": [
+    "KID-A1",
+    [
+     "KID-D3",
+     "KID-C5"
+    ]
+   ],
+   "hepatitis": [
+    "LIV-A2",
+    [
+     "LIV-B6",
+     "LIV-B3"
+    ]
+   ],
+   "athero": [
+    "CVS-B3",
+    [
+     "CVS-A1",
+     "CVS-D2"
+    ]
+   ],
+   "copd": [
+    "RS-B14",
+    [
+     "RS-D1",
+     "RS-B3"
+    ]
+   ],
+   "ascites": [
+    "LIV-C4",
+    [
+     "LIV-C1",
+     "LIV-B15"
+    ]
+   ],
+   "ibd": [
+    "GIT-B1",
+    [
+     "GIT-D8",
+     "GIT-D11"
+    ]
+   ],
+   "livother": [
+    "LIV-D5",
+    [
+     "LIV-D4",
+     "LIV-B12"
+    ]
+   ],
+   "salivary": [
+    "GIT-D1",
+    []
+   ],
+   "heartother": [
+    "CVS-C10",
+    [
+     "CVS-D5",
+     "CVS-C7"
+    ]
+   ],
+   "gallstones": [
+    "LIV-D1",
+    [
+     "LIV-C2"
+    ]
+   ],
+   "pneumonia": [
+    "RS-B8",
+    [
+     "RS-B5",
+     "RS-D4"
+    ]
+   ],
+   "jaundice": [
+    "LIV-A3",
+    [
+     "LIV-B8"
+    ]
+   ],
+   "ulcers": [
+    "GIT-B9",
+    [
+     "GIT-D12"
+    ]
+   ],
+   "appendix": [
+    "GIT-A2",
+    [
+     "GIT-D6"
+    ]
+   ],
+   "barrett": [
+    "GIT-D5",
+    []
+   ],
+   "pneumoconiosis": [
+    "RS-B11",
+    []
+   ],
+   "psa": [
+    "GIT-D13",
+    []
+   ]
+  },
+  "n": 15,
+  "next": 5
+ },
+ "group_a": {
+  "archetypes": [
+   {
+    "who": "Chest pain in a smoker or hypertensive",
+    "ids": [
+     "CVS-A1",
+     "CVS-A2"
+    ],
+    "leads": "myocardial infarction, atherosclerosis"
+   },
+   {
+    "who": "Puffy face after a sore throat, or blood in the urine",
+    "ids": [
+     "KID-A2",
+     "KID-A1",
+     "KID-A9"
+    ],
+    "leads": "acute nephritis, renal cell carcinoma"
+   },
+   {
+    "who": "Abdominal pain: ulcer, cancer, appendix",
+    "ids": [
+     "GIT-A3",
+     "GIT-A1",
+     "GIT-A5",
+     "GIT-A2"
+    ],
+    "leads": "peptic ulcer, gastric carcinoma, appendicitis"
+   },
+   {
+    "who": "Jaundice or the alcoholic's liver",
+    "ids": [
+     "LIV-A1",
+     "LIV-A2",
+     "LIV-A3"
+    ],
+    "leads": "cirrhosis, hepatitis, obstructive jaundice"
+   },
+   {
+    "who": "The smoker with a cough",
+    "ids": [
+     "RS-A1"
+    ],
+    "leads": "lung cancer"
+   }
+  ],
+  "pattern": [
+   "What is your provisional diagnosis?",
+   "How will you investigate it?",
+   "Describe the pathogenesis",
+   "Describe the gross and microscopic features",
+   "List the complications or fates"
+  ],
+  "marks_labels": {
+   "CVS-A1": [
+    "diagnosis",
+    "confirm it",
+    "genetic basis"
+   ],
+   "KID-A4": [
+    "diagnosis",
+    "lab tests",
+    "pathogenesis"
+   ],
+   "GIT-A3": [
+    "diagnosis",
+    "risk factors, pathogenesis",
+    "morphology",
+    "complications"
+   ],
+   "LIV-A1": [
+    "diagnosis",
+    "etiopathogenesis",
+    "features, complications"
+   ]
+  },
+  "notes": [
+   "Nearly every long question here is a case: a patient, then the diagnosis, the tests and the pathology.",
+   "The child with a puffy face after a sore throat and the man with chest pain are the two long cases that come back most often."
+  ]
+ },
+ "insights": [
+  {
+   "h": "Systemic Pathology lives in Paper 2",
+   "t": "{p2_dated} of {n_dated} dated questions are Paper 2; only {p1_dated} came in Paper 1."
+  },
+  {
+   "h": "Asked more in recent years",
+   "t": "{early_n} dated questions came in 2010–2017 and {late_n} in 2018–2025, {recent_n} of them since 2022."
+  },
+  {
+   "h": "Lung is hot now",
+   "t": "Lung came {early_lung} times up to 2017 and {late_lung} in 2018–2025; its {recent_lung} questions since 2022 are the most of any area."
+  },
+  {
+   "h": "Kidney keeps coming",
+   "t": "Kidney came {early_kidney} times up to 2017 and {late_kidney} in 2018–2025, {recent_kidney} of them since 2022."
+  },
+  {
+   "h": "The liver is the biggest area",
+   "t": "The liver area holds {sec_liver} questions; the gut chapter is bigger only when its two areas, stomach ({sec_stomach}) and intestine ({sec_bowel}), are counted together."
+  },
+  {
+   "h": "Supplementary papers repeat the classics",
+   "t": "{supple_topic_repeat} of the {n_supple} undated supplementary questions are on topics that also came in dated papers, and {supple_entry_repeat} are near-copies of a dated question."
+  }
+ ]
+}

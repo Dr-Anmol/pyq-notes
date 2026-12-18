@@ -1,0 +1,1346 @@
+{
+ "block": "cvs-blood",
+ "title": "Cardiovascular System, Kidney and Blood",
+ "chapters": [
+  "CVS",
+  "KID",
+  "BLD"
+ ],
+ "meta": "PHARMACOLOGY PYQ · HEART, KIDNEY AND BLOOD",
+ "cover": {
+  "poster": "HEART<br>KIDNEY<br>BLOOD",
+  "kicker": "PHARMACOLOGY · PREVIOUS-YEAR QUESTIONS · 2010–2025 AND SUPPLEMENTARY PAPERS"
+ },
+ "layout": "chapters",
+ "recent_from": 2022,
+ "overdue_before": 2020,
+ "hot_from": 2024,
+ "early": [
+  2010,
+  2017
+ ],
+ "late": [
+  2018,
+  2025
+ ],
+ "sections": [
+  {
+   "key": "htn",
+   "n": 1,
+   "title": "Hypertension and the renin–angiotensin system",
+   "short": "Hypertension",
+   "colour": "sand",
+   "topics": [
+    {
+     "key": "htn",
+     "title": "Antihypertensives, calcium channel blockers, hypertensive emergency",
+     "short": "Antihypertensives",
+     "ids": [
+      "CVS-A8",
+      "CVS-A9",
+      "CVS-A17",
+      "CVS-C8",
+      "CVS-D1"
+     ]
+    },
+    {
+     "key": "ras",
+     "title": "ACE inhibitors and angiotensin receptor blockers",
+     "short": "ACE inhibitors, ARBs",
+     "ids": [
+      "CVS-A3",
+      "CVS-B2",
+      "CVS-B6",
+      "CVS-C6",
+      "CVS-D2",
+      "KID-A3",
+      "KID-C3",
+      "KID-C5"
+     ]
+    },
+    {
+     "key": "beta",
+     "title": "Beta blockers in heart disease",
+     "short": "Beta blockers",
+     "ids": [
+      "CVS-B4",
+      "CVS-B5",
+      "CVS-B11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "angina",
+   "n": 2,
+   "title": "Angina, myocardial infarction and PSVT",
+   "short": "Angina, MI",
+   "colour": "apricot",
+   "topics": [
+    {
+     "key": "nitrates",
+     "title": "Nitrates in angina",
+     "short": "Nitrates",
+     "ids": [
+      "CVS-A7",
+      "CVS-C4",
+      "CVS-B10",
+      "CVS-A10",
+      "CVS-A15",
+      "CVS-C5",
+      "CVS-C11"
+     ]
+    },
+    {
+     "key": "mi",
+     "title": "Acute myocardial infarction: drugs and prevention",
+     "short": "Myocardial infarction",
+     "ids": [
+      "CVS-A5",
+      "CVS-A14",
+      "CVS-B8",
+      "CVS-B9"
+     ]
+    },
+    {
+     "key": "psvt",
+     "title": "Adenosine and verapamil in arrhythmia",
+     "short": "PSVT",
+     "ids": [
+      "CVS-B1",
+      "CVS-C12",
+      "CVS-C9"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lipids",
+   "n": 3,
+   "title": "Lipid-lowering drugs",
+   "short": "Lipids",
+   "colour": "mint",
+   "topics": [
+    {
+     "key": "statins",
+     "title": "Statins and ezetimibe",
+     "short": "Statins",
+     "ids": [
+      "CVS-A1",
+      "CVS-B3",
+      "CVS-C1",
+      "CVS-C7"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "diuretics",
+   "n": 4,
+   "title": "Diuretics and the bladder",
+   "short": "Diuretics",
+   "colour": "lilac",
+   "topics": [
+    {
+     "key": "loop",
+     "title": "Classification of diuretics; furosemide",
+     "short": "Furosemide",
+     "ids": [
+      "KID-A1",
+      "KID-A4",
+      "KID-D1",
+      "KID-B2",
+      "KID-B5"
+     ]
+    },
+    {
+     "key": "thiazide",
+     "title": "Thiazides: hypertension, adverse effects, diabetes insipidus",
+     "short": "Thiazides",
+     "ids": [
+      "KID-B1",
+      "KID-C4",
+      "CVS-B7"
+     ]
+    },
+    {
+     "key": "ksparing",
+     "title": "Spironolactone and diuretics in cirrhosis",
+     "short": "Spironolactone",
+     "ids": [
+      "KID-A2",
+      "KID-B3",
+      "KID-B4",
+      "KID-C6"
+     ]
+    },
+    {
+     "key": "bladder",
+     "title": "Solifenacin for an overactive bladder",
+     "short": "Overactive bladder",
+     "ids": [
+      "KID-C1",
+      "KID-C2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "failure",
+   "n": 5,
+   "title": "Heart failure",
+   "short": "Heart failure",
+   "colour": "sky",
+   "topics": [
+    {
+     "key": "chf",
+     "title": "Drugs for heart failure; acute left ventricular failure",
+     "short": "Heart failure",
+     "ids": [
+      "CVS-A2",
+      "CVS-A4",
+      "CVS-A6",
+      "CVS-A11",
+      "CVS-A12",
+      "CVS-C2",
+      "CVS-C3",
+      "CVS-A13"
+     ]
+    },
+    {
+     "key": "digoxin",
+     "title": "Digoxin and cardiac glycosides",
+     "short": "Digoxin",
+     "ids": [
+      "CVS-C10",
+      "CVS-D3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "coag",
+   "n": 6,
+   "title": "Anticoagulants, antiplatelets and thrombolytics",
+   "short": "Clotting",
+   "colour": "rose",
+   "topics": [
+    {
+     "key": "heparin",
+     "title": "Heparin and low molecular weight heparin",
+     "short": "Heparin",
+     "ids": [
+      "BLD-A2",
+      "BLD-B7",
+      "BLD-C5",
+      "BLD-C8",
+      "BLD-D4",
+      "BLD-B10",
+      "BLD-C9"
+     ]
+    },
+    {
+     "key": "warfarin",
+     "title": "Warfarin and vitamin K",
+     "short": "Warfarin",
+     "ids": [
+      "BLD-C3",
+      "BLD-B5",
+      "BLD-C7",
+      "BLD-B6"
+     ]
+    },
+    {
+     "key": "antiplatelet",
+     "title": "Clopidogrel, ticagrelor and dual antiplatelet therapy",
+     "short": "Antiplatelets",
+     "ids": [
+      "BLD-B2",
+      "BLD-B3",
+      "BLD-B13",
+      "BLD-C1",
+      "BLD-C4"
+     ]
+    },
+    {
+     "key": "thrombo",
+     "title": "Thrombolytics: streptokinase and alteplase",
+     "short": "Thrombolytics",
+     "ids": [
+      "BLD-D1",
+      "BLD-D3",
+      "BLD-D6",
+      "BLD-C10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "anaemia",
+   "n": 7,
+   "title": "Anaemia: iron, vitamin B12, folate, erythropoietin",
+   "short": "Anaemia",
+   "colour": "butter",
+   "topics": [
+    {
+     "key": "iron",
+     "title": "Oral and parenteral iron; anaemia in pregnancy",
+     "short": "Iron",
+     "ids": [
+      "BLD-A1",
+      "BLD-A3",
+      "BLD-A6",
+      "BLD-D2",
+      "BLD-D7",
+      "BLD-B9",
+      "CVS-A16",
+      "BLD-B12"
+     ]
+    },
+    {
+     "key": "chelation",
+     "title": "Iron overload in thalassaemia: chelating agents",
+     "short": "Iron chelation",
+     "ids": [
+      "BLD-A4",
+      "BLD-B4",
+      "BLD-B8"
+     ]
+    },
+    {
+     "key": "mega",
+     "title": "Megaloblastic anaemia: folic acid and vitamin B12",
+     "short": "B12, folate",
+     "ids": [
+      "BLD-A5",
+      "BLD-B1",
+      "BLD-C6",
+      "BLD-B11"
+     ]
+    },
+    {
+     "key": "epo",
+     "title": "Erythropoietin; whole blood",
+     "short": "Erythropoietin",
+     "ids": [
+      "BLD-C2",
+      "BLD-D5",
+      "BLD-D8",
+      "BLD-C11"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "title": "Every topic, and the way through them",
+  "aside": "Study the areas in number order: the heart is areas 1–3 and 5, the kidney 4, blood 6–7. Blue arrows: where one area leads into another (key below).",
+  "rows": [
+   [
+    "htn",
+    "angina",
+    "lipids"
+   ],
+   [
+    "diuretics",
+    "failure",
+    "coag"
+   ],
+   [
+    "anaemia:3"
+   ]
+  ],
+  "node_cols": {
+   "htn": 2,
+   "angina": 2,
+   "lipids": 1,
+   "diuretics": 2,
+   "failure": 1,
+   "coag": 2,
+   "anaemia": 4
+  },
+  "links": [
+   {
+    "from": "htn",
+    "to": "angina",
+    "a": "Beta blockers, calcium blockers",
+    "b": "angina",
+    "why": "the same drugs lower pressure and prevent angina",
+    "bend": 0.0
+   },
+   {
+    "from": "angina",
+    "to": "lipids",
+    "a": "Myocardial infarction",
+    "b": "statins",
+    "why": "statins are part of preventing a second heart attack",
+    "bend": 0.0
+   },
+   {
+    "from": "htn",
+    "to": "diuretics",
+    "a": "Hypertension",
+    "b": "thiazides",
+    "why": "thiazides are first-line antihypertensives",
+    "bend": 0.0
+   },
+   {
+    "from": "diuretics",
+    "to": "failure",
+    "a": "Furosemide",
+    "b": "acute LVF",
+    "why": "furosemide is the drug of choice in acute pulmonary oedema",
+    "bend": 0.0
+   },
+   {
+    "from": "angina",
+    "to": "failure",
+    "a": "A damaged heart",
+    "b": "heart failure",
+    "why": "ACE inhibitors and beta blockers protect the heart after both",
+    "bend": 0.0
+   },
+   {
+    "from": "lipids",
+    "to": "coag",
+    "a": "Atherosclerosis",
+    "b": "thrombosis",
+    "why": "a clot on a plaque is what aspirin and thrombolytics treat",
+    "bend": 0.0
+   },
+   {
+    "from": "diuretics",
+    "to": "anaemia",
+    "a": "Kidney failure",
+    "b": "erythropoietin",
+    "why": "the failing kidney stops making erythropoietin",
+    "bend": 0.0
+   }
+  ]
+ },
+ "families": [
+  {
+   "title": "Treating high blood pressure",
+   "colour": "sand",
+   "why": "Which drug for which patient, then the emergency.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CVS-A8"
+      ],
+      "label": "First choice, with diabetes"
+     },
+     {
+      "ids": [
+       "CVS-A17"
+      ],
+      "label": "Calcium channel blockers"
+     },
+     {
+      "ids": [
+       "CVS-C8"
+      ],
+      "label": "Nifedipine"
+     },
+     {
+      "ids": [
+       "CVS-D1"
+      ],
+      "label": "Amlodipine"
+     },
+     {
+      "ids": [
+       "CVS-A9"
+      ],
+      "label": "Hypertensive emergency"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "CVS-B4"
+      ],
+      "label": "Beta blockers"
+     },
+     {
+      "ids": [
+       "CVS-B5"
+      ],
+      "label": "Not in variant angina"
+     },
+     {
+      "ids": [
+       "CVS-B11"
+      ],
+      "label": "Not with verapamil"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "The renin–angiotensin system",
+   "colour": "sand",
+   "why": "Six ways to block it; ACE inhibitors cause cough and harm kidneys with narrowed arteries.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CVS-A3"
+      ],
+      "label": "Six drug classes"
+     },
+     {
+      "ids": [
+       "KID-C5"
+      ],
+      "label": "ACE inhibitors"
+     },
+     {
+      "ids": [
+       "KID-C3"
+      ],
+      "label": "The cough"
+     },
+     {
+      "ids": [
+       "CVS-B2"
+      ],
+      "label": "Not in renal artery stenosis"
+     },
+     {
+      "ids": [
+       "CVS-B6"
+      ],
+      "label": "Telmisartan"
+     },
+     {
+      "ids": [
+       "CVS-D2"
+      ],
+      "label": "Losartan"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Angina and heart attack",
+   "colour": "apricot",
+   "why": "Nitrates for the pain, then drugs that open the artery and prevent the next one.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CVS-A7"
+      ],
+      "label": "Drugs for angina"
+     },
+     {
+      "ids": [
+       "CVS-C4"
+      ],
+      "label": "Nitrates"
+     },
+     {
+      "ids": [
+       "CVS-B10"
+      ],
+      "label": "Why sublingual"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "CVS-A5"
+      ],
+      "label": "The chest pain case"
+     },
+     {
+      "ids": [
+       "CVS-A14"
+      ],
+      "label": "Drugs in acute MI"
+     },
+     {
+      "ids": [
+       "CVS-B9"
+      ],
+      "label": "Low-dose aspirin"
+     },
+     {
+      "ids": [
+       "CVS-B8"
+      ],
+      "label": "Alteplase over streptokinase"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Heart failure",
+   "colour": "sky",
+   "why": "Drugs that relieve congestion and drugs that let the heart live longer.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CVS-A12"
+      ],
+      "label": "Ideal regimen"
+     },
+     {
+      "ids": [
+       "CVS-A6"
+      ],
+      "label": "Drugs for CHF"
+     },
+     {
+      "ids": [
+       "CVS-C2"
+      ],
+      "label": "Ramipril"
+     },
+     {
+      "ids": [
+       "CVS-A4"
+      ],
+      "label": "ARNI"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "CVS-A11"
+      ],
+      "label": "Acute LVF"
+     },
+     {
+      "ids": [
+       "CVS-C3"
+      ],
+      "label": "Frusemide"
+     },
+     {
+      "ids": [
+       "CVS-D3"
+      ],
+      "label": "Cardiac glycosides"
+     },
+     {
+      "ids": [
+       "CVS-C10"
+      ],
+      "label": "Digoxin"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Diuretics, loop to potassium-sparing",
+   "colour": "lilac",
+   "why": "Where in the nephron each acts, and why cirrhosis needs spironolactone.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "KID-A1"
+      ],
+      "label": "Classify"
+     },
+     {
+      "ids": [
+       "KID-D1"
+      ],
+      "label": "Furosemide"
+     },
+     {
+      "ids": [
+       "KID-B2"
+      ],
+      "label": "Pulmonary oedema"
+     },
+     {
+      "ids": [
+       "KID-B1"
+      ],
+      "label": "Long-term thiazides"
+     },
+     {
+      "ids": [
+       "CVS-B7"
+      ],
+      "label": "Diabetes insipidus"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "KID-A2"
+      ],
+      "label": "The cirrhosis case"
+     },
+     {
+      "ids": [
+       "KID-B3"
+      ],
+      "label": "Spironolactone"
+     },
+     {
+      "ids": [
+       "KID-B4"
+      ],
+      "label": "Combined with furosemide"
+     },
+     {
+      "ids": [
+       "KID-C6"
+      ],
+      "label": "Hepatic oedema"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Iron, too little and too much",
+   "colour": "butter",
+   "why": "Oral iron first, parenteral when it fails, chelation after many transfusions.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BLD-A1"
+      ],
+      "label": "Iron deficiency"
+     },
+     {
+      "ids": [
+       "BLD-D7"
+      ],
+      "label": "Oral iron"
+     },
+     {
+      "ids": [
+       "BLD-A3"
+      ],
+      "label": "Parenteral iron"
+     },
+     {
+      "ids": [
+       "BLD-B9"
+      ],
+      "label": "In pregnancy"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "BLD-A4"
+      ],
+      "label": "Thalassaemia"
+     },
+     {
+      "ids": [
+       "BLD-B4"
+      ],
+      "label": "Desferrioxamine"
+     },
+     {
+      "ids": [
+       "BLD-B8"
+      ],
+      "label": "No iron in thalassaemia"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "The other anaemias",
+   "colour": "butter",
+   "why": "Give B12 with folate, and erythropoietin when the kidney fails.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BLD-A5"
+      ],
+      "label": "Megaloblastic anaemia"
+     },
+     {
+      "ids": [
+       "BLD-B1"
+      ],
+      "label": "Never folate alone"
+     },
+     {
+      "ids": [
+       "BLD-C6"
+      ],
+      "label": "Cyanocobalamin"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "BLD-C2"
+      ],
+      "label": "Erythropoietin"
+     },
+     {
+      "ids": [
+       "BLD-D5"
+      ],
+      "label": "Erythropoietin notes"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Anticoagulants",
+   "colour": "rose",
+   "why": "Heparin works at once by injection; warfarin works slowly by mouth and is reversed by vitamin K.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BLD-A2"
+      ],
+      "label": "Heparin"
+     },
+     {
+      "ids": [
+       "BLD-B7"
+      ],
+      "label": "LMWH is better"
+     },
+     {
+      "ids": [
+       "BLD-C8"
+      ],
+      "label": "LMWH in DVT"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "BLD-C3"
+      ],
+      "label": "Warfarin"
+     },
+     {
+      "ids": [
+       "BLD-B5"
+      ],
+      "label": "Vitamin K reverses it"
+     },
+     {
+      "ids": [
+       "BLD-C7"
+      ],
+      "label": "Vitamin K"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Antiplatelets and clot-busters",
+   "colour": "rose",
+   "why": "Stop new clots forming, or dissolve the one already there.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "BLD-C4"
+      ],
+      "label": "Clopidogrel"
+     },
+     {
+      "ids": [
+       "BLD-B2"
+      ],
+      "label": "Not with omeprazole"
+     },
+     {
+      "ids": [
+       "BLD-B3"
+      ],
+      "label": "Ticagrelor over clopidogrel"
+     },
+     {
+      "ids": [
+       "BLD-B13"
+      ],
+      "label": "Aspirin with clopidogrel"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "BLD-D3"
+      ],
+      "label": "Thrombolytics"
+     },
+     {
+      "ids": [
+       "BLD-D6"
+      ],
+      "label": "Streptokinase"
+     },
+     {
+      "ids": [
+       "BLD-D1"
+      ],
+      "label": "Alteplase"
+     }
+    ]
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "here": [
+    "CVS-B4",
+    "CVS-B5",
+    "CVS-B11"
+   ],
+   "there": [
+    "ANS-A15",
+    "ANS-B8",
+    "ANS-B14"
+   ],
+   "note": "Beta blockers, their contraindications and selectivity, under ANS"
+  },
+  {
+   "here": [
+    "CVS-B9",
+    "BLD-B13"
+   ],
+   "there": [
+    "AUT-B1",
+    "AUT-C13"
+   ],
+   "note": "Low-dose aspirin, under Autacoids"
+  },
+  {
+   "here": [
+    "KID-C1"
+   ],
+   "there": [
+    "ANS-D3",
+    "ANS-D1"
+   ],
+   "note": "Solifenacin is an antimuscarinic: atropine substitutes, under ANS"
+  },
+  {
+   "here": [
+    "CVS-C3",
+    "KID-B2"
+   ],
+   "there": [
+    "CNS-B11"
+   ],
+   "note": "Morphine in pulmonary oedema, under CNS"
+  },
+  {
+   "here": [
+    "BLD-B2"
+   ],
+   "there": [
+    "GIT-A2",
+    "GIT-D1"
+   ],
+   "note": "Omeprazole and proton pump inhibitors, under GIT"
+  },
+  {
+   "here": [
+    "CVS-B10"
+   ],
+   "there": [
+    "GEN-D33",
+    "GEN-D12"
+   ],
+   "note": "The sublingual route and first-pass metabolism, from General"
+  },
+  {
+   "here": [
+    "BLD-B9"
+   ],
+   "there": [
+    "AMA-B7"
+   ],
+   "note": "Drugs in pregnancy: tetracycline, under Antimicrobials"
+  },
+  {
+   "here": [
+    "BLD-B1"
+   ],
+   "there": [
+    "AUT-B2"
+   ],
+   "note": "Folinic acid rescue in methotrexate toxicity, under Autacoids"
+  }
+ ],
+ "differences": [
+  {
+   "a": "Alteplase",
+   "b": "streptokinase",
+   "ids": [
+    "CVS-B8"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Low molecular weight heparin",
+   "b": "unfractionated heparin",
+   "ids": [
+    "BLD-B7",
+    "BLD-A2"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Ticagrelor",
+   "b": "clopidogrel",
+   "ids": [
+    "BLD-B3"
+   ],
+   "parts": {}
+  }
+ ],
+ "missing": [
+  {
+   "q": "Centrally acting antihypertensives (clonidine, methyldopa) and hypertension in pregnancy.",
+   "section": "htn",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Vasodilators: hydralazine and sodium nitroprusside.",
+   "section": "htn",
+   "why": "Not asked, though hypertensive emergency is (CVS-A9)."
+  },
+  {
+   "q": "Antiarrhythmic drugs: their classes, and amiodarone.",
+   "section": "angina",
+   "why": "Only verapamil (CVS-C9) and adenosine (CVS-B1) are asked; the classes never are."
+  },
+  {
+   "q": "Other lipid-lowering drugs: fibrates, niacin, PCSK9 inhibitors.",
+   "section": "lipids",
+   "why": "Only statins and ezetimibe are asked (CVS-A1, CVS-B3, CVS-C1)."
+  },
+  {
+   "q": "Carbonic anhydrase inhibitors and osmotic diuretics as diuretics.",
+   "section": "diuretics",
+   "why": "Acetazolamide comes only in glaucoma (ANS-C2), and osmotic diuretics only as one part of KID-A2."
+  },
+  {
+   "q": "SGLT2 inhibitors in heart failure.",
+   "section": "failure",
+   "why": "Not asked in any chapter; ARNI came once (CVS-A4)."
+  },
+  {
+   "q": "Inotropes other than digoxin: dobutamine and PDE inhibitors.",
+   "section": "failure",
+   "why": "Digoxin is asked again and again; dobutamine never is."
+  },
+  {
+   "q": "Direct oral anticoagulants: dabigatran, rivaroxaban, apixaban.",
+   "section": "coag",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Heparin overdose and protamine sulfate.",
+   "section": "coag",
+   "why": "Vitamin K for warfarin is asked (BLD-B5); the antidote for heparin never is."
+  },
+  {
+   "q": "Haemostatics and antifibrinolytics: tranexamic acid.",
+   "section": "coag",
+   "why": "Not asked in any chapter of your papers."
+  }
+ ],
+ "top": {
+  "rule": "The 15 most-asked topics, ties broken by the most recent year. Each is shown by its broadest question.",
+  "flagship": {
+   "heparin": [
+    "BLD-A2",
+    [
+     "BLD-B7",
+     "BLD-C8"
+    ]
+   ],
+   "ras": [
+    "CVS-A3",
+    [
+     "CVS-B2",
+     "KID-C3"
+    ]
+   ],
+   "iron": [
+    "BLD-A1",
+    [
+     "BLD-A3",
+     "BLD-B9"
+    ]
+   ],
+   "loop": [
+    "KID-A1",
+    [
+     "KID-B2",
+     "KID-D1"
+    ]
+   ],
+   "warfarin": [
+    "BLD-C3",
+    [
+     "BLD-B5",
+     "BLD-C7"
+    ]
+   ],
+   "chf": [
+    "CVS-A4",
+    [
+     "CVS-A12",
+     "CVS-C3"
+    ]
+   ],
+   "chelation": [
+    "BLD-A4",
+    [
+     "BLD-B4",
+     "BLD-B8"
+    ]
+   ],
+   "nitrates": [
+    "CVS-A7",
+    [
+     "CVS-B10",
+     "CVS-C4"
+    ]
+   ],
+   "antiplatelet": [
+    "BLD-B3",
+    [
+     "BLD-B2",
+     "BLD-B13"
+    ]
+   ],
+   "mi": [
+    "CVS-A5",
+    [
+     "CVS-A14",
+     "CVS-B8"
+    ]
+   ],
+   "htn": [
+    "CVS-A8",
+    [
+     "CVS-A9",
+     "CVS-A17"
+    ]
+   ],
+   "mega": [
+    "BLD-A5",
+    [
+     "BLD-B1",
+     "BLD-C6"
+    ]
+   ],
+   "statins": [
+    "CVS-A1",
+    [
+     "CVS-B3",
+     "CVS-C1"
+    ]
+   ],
+   "thrombo": [
+    "BLD-D3",
+    [
+     "BLD-D1",
+     "BLD-D6"
+    ]
+   ],
+   "thiazide": [
+    "KID-B1",
+    [
+     "KID-C4",
+     "CVS-B7"
+    ]
+   ],
+   "beta": [
+    "CVS-B4",
+    [
+     "CVS-B5",
+     "CVS-B11"
+    ]
+   ],
+   "ksparing": [
+    "KID-A2",
+    [
+     "KID-B3",
+     "KID-B4"
+    ]
+   ],
+   "epo": [
+    "BLD-C2",
+    [
+     "BLD-D5"
+    ]
+   ],
+   "psvt": [
+    "CVS-B1",
+    [
+     "CVS-C9"
+    ]
+   ],
+   "digoxin": [
+    "CVS-D3",
+    [
+     "CVS-C10"
+    ]
+   ]
+  },
+  "n": 15,
+  "next": 5
+ },
+ "group_a": {
+  "archetypes": [
+   {
+    "who": "Breathless with swollen legs",
+    "ids": [
+     "CVS-A2",
+     "CVS-A4",
+     "CVS-A12",
+     "CVS-A11"
+    ],
+    "leads": "heart failure, digoxin, ARNI, acute LVF"
+   },
+   {
+    "who": "Chest pain on the stairs",
+    "ids": [
+     "CVS-A5",
+     "CVS-A7",
+     "CVS-A14"
+    ],
+    "leads": "nitrates, acute MI, prevention"
+   },
+   {
+    "who": "High blood pressure and cholesterol",
+    "ids": [
+     "CVS-A8",
+     "CVS-A9",
+     "CVS-A17",
+     "CVS-A3",
+     "CVS-A1"
+    ],
+    "leads": "antihypertensives, emergency, RAS drugs, statins"
+   },
+   {
+    "who": "Oedema that won't go",
+    "ids": [
+     "KID-A2",
+     "KID-A1",
+     "KID-A4"
+    ],
+    "leads": "loop, thiazide and potassium-sparing diuretics"
+   },
+   {
+    "who": "The pale patient, and the blood thinners",
+    "ids": [
+     "BLD-A1",
+     "BLD-A4",
+     "BLD-A5",
+     "BLD-A2"
+    ],
+    "leads": "iron, chelation, B12 and folate, heparin"
+   }
+  ],
+  "pattern": [
+   "Recognise the condition",
+   "List the drugs, by group",
+   "Explain how the key drug works",
+   "Give its adverse effects",
+   "Say why one drug or route is chosen"
+  ],
+  "marks_labels": {
+   "CVS-A5": [
+    "two sublingual drugs",
+    "how much",
+    "why sublingual",
+    "other drugs",
+    "prevent MI"
+   ],
+   "KID-A2": [
+    "why they failed",
+    "which diuretic",
+    "high ceiling",
+    "thiazide electrolytes",
+    "osmotic diuretic"
+   ],
+   "BLD-A1": [
+    "oral iron",
+    "parenteral iron",
+    "antidote"
+   ],
+   "BLD-A4": [
+    "chelators",
+    "folic acid",
+    "penicillamine"
+   ]
+  },
+  "notes": [
+   "Heart failure and angina cases ask you to list the drugs and then justify each one.",
+   "Anaemia long questions came every year from 2022 to 2025, and a heparin essay in the 2024 supplementary paper."
+  ]
+ },
+ "insights": [
+  {
+   "h": "A Paper 1 block",
+   "t": "{p1_dated} appearances were in Paper 1 and only {p2_dated} in Paper 2; the rest are supplementary papers that print no paper number."
+  },
+  {
+   "h": "Blood carries the block",
+   "t": "Clotting drugs ({sec_coag}) and anaemia ({sec_anaemia}) together are asked more often than the whole heart."
+  },
+  {
+   "h": "Anaemia is the area to watch",
+   "t": "Anaemia came {late_anaemia} times in 2018–2025, {recent_anaemia} of them since 2022, the most of any area lately."
+  },
+  {
+   "h": "Angina has faded",
+   "t": "Angina, MI and PSVT came {early_angina} times up to 2017 but only {late_angina} in 2018–2025."
+  },
+  {
+   "h": "Heart failure is rising",
+   "t": "Heart failure went from {early_failure} up to 2017 to {late_failure} in 2018–2025, with ARNI new in 2023 (CVS-A4)."
+  },
+  {
+   "h": "Anticoagulants are asked less, but still asked",
+   "t": "Clotting drugs came {early_coag} times up to 2017 and {late_coag} in 2018–2025; heparin is still the most-asked topic."
+  }
+ ]
+}

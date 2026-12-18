@@ -1,0 +1,1406 @@
+{
+ "block": "antimicrobials",
+ "title": "Antimicrobial and Anticancer Drugs",
+ "chapters": [
+  "AMA"
+ ],
+ "meta": "PHARMACOLOGY PYQ · ANTIMICROBIALS AND ANTICANCER DRUGS",
+ "cover": {
+  "poster": "ANTIMICROBIALS<br>ANTICANCER",
+  "kicker": "PHARMACOLOGY · PREVIOUS-YEAR QUESTIONS · 2010–2025 AND SUPPLEMENTARY PAPERS"
+ },
+ "layout": "chapters",
+ "recent_from": 2022,
+ "overdue_before": 2020,
+ "hot_from": 2024,
+ "early": [
+  2010,
+  2017
+ ],
+ "late": [
+  2018,
+  2025
+ ],
+ "sections": [
+  {
+   "key": "general",
+   "n": 1,
+   "title": "General principles: resistance, superinfection, prophylaxis",
+   "short": "General principles",
+   "colour": "sand",
+   "topics": [
+    {
+     "key": "resist",
+     "title": "Antibiotic resistance, superinfection and antibiotic-associated diarrhoea",
+     "short": "Resistance, superinfection",
+     "ids": [
+      "AMA-D7",
+      "AMA-D16",
+      "AMA-D22"
+     ]
+    },
+    {
+     "key": "prophylaxis",
+     "title": "Chemoprophylaxis",
+     "short": "Chemoprophylaxis",
+     "ids": [
+      "AMA-D3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "betalactam",
+   "n": 2,
+   "title": "Penicillins and other beta-lactams",
+   "short": "Beta-lactams",
+   "colour": "apricot",
+   "topics": [
+    {
+     "key": "penicillin",
+     "title": "Penicillin, probenecid and rheumatic fever",
+     "short": "Penicillin",
+     "ids": [
+      "AMA-C7",
+      "AMA-A8",
+      "AMA-B21"
+     ]
+    },
+    {
+     "key": "newbl",
+     "title": "Beta-lactamase inhibitors, carbapenems, cephalosporins, antipseudomonal drugs",
+     "short": "Other beta-lactams",
+     "ids": [
+      "AMA-D11",
+      "AMA-B6",
+      "AMA-B3",
+      "AMA-D18",
+      "AMA-D25",
+      "AMA-D2",
+      "AMA-B24"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "n": 3,
+   "title": "Other antibacterials and typhoid",
+   "short": "Other antibacterials",
+   "colour": "mint",
+   "topics": [
+    {
+     "key": "amino",
+     "title": "Aminoglycosides and amikacin",
+     "short": "Aminoglycosides",
+     "ids": [
+      "AMA-C9",
+      "AMA-B9",
+      "AMA-D15"
+     ]
+    },
+    {
+     "key": "fq",
+     "title": "Fluoroquinolones: ciprofloxacin",
+     "short": "Fluoroquinolones",
+     "ids": [
+      "AMA-C8",
+      "AMA-D21",
+      "AMA-D24",
+      "AMA-B16"
+     ]
+    },
+    {
+     "key": "tetra",
+     "title": "Tetracyclines: doxycycline, pregnancy",
+     "short": "Tetracyclines",
+     "ids": [
+      "AMA-B7",
+      "AMA-B19",
+      "AMA-D27"
+     ]
+    },
+    {
+     "key": "macro",
+     "title": "Macrolides: azithromycin",
+     "short": "Macrolides",
+     "ids": [
+      "AMA-B22",
+      "AMA-D19"
+     ]
+    },
+    {
+     "key": "cotri",
+     "title": "Cotrimoxazole",
+     "short": "Cotrimoxazole",
+     "ids": [
+      "AMA-B15"
+     ]
+    },
+    {
+     "key": "typhoid",
+     "title": "Drugs for typhoid fever",
+     "short": "Typhoid",
+     "ids": [
+      "AMA-A1"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tb",
+   "n": 4,
+   "title": "Tuberculosis and leprosy",
+   "short": "TB, leprosy",
+   "colour": "sky",
+   "topics": [
+    {
+     "key": "tbdrugs",
+     "title": "Antitubercular drugs, combinations, isoniazid, pyridoxine",
+     "short": "TB drugs",
+     "ids": [
+      "AMA-A9",
+      "AMA-B8",
+      "AMA-B5",
+      "AMA-C3",
+      "AMA-A12"
+     ]
+    },
+    {
+     "key": "rif",
+     "title": "Rifampicin: action, uses, adverse effects, interactions",
+     "short": "Rifampicin",
+     "ids": [
+      "AMA-C2",
+      "AMA-D13",
+      "AMA-A11",
+      "AMA-B18"
+     ]
+    },
+    {
+     "key": "leprosy",
+     "title": "Multidrug therapy for leprosy and lepra reaction",
+     "short": "Leprosy",
+     "ids": [
+      "AMA-A13",
+      "AMA-B12",
+      "AMA-B10",
+      "AMA-D8"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "malaria",
+   "n": 5,
+   "title": "Malaria",
+   "short": "Malaria",
+   "colour": "lilac",
+   "topics": [
+    {
+     "key": "falci",
+     "title": "Antimalarials, resistant falciparum and combination therapy",
+     "short": "Antimalarials",
+     "ids": [
+      "AMA-A5",
+      "AMA-A2",
+      "AMA-B1",
+      "AMA-A6",
+      "AMA-A10",
+      "AMA-B13"
+     ]
+    },
+    {
+     "key": "chloroquine",
+     "title": "Chloroquine and its loading dose",
+     "short": "Chloroquine",
+     "ids": [
+      "AMA-D5",
+      "AMA-B20"
+     ]
+    },
+    {
+     "key": "primaquine",
+     "title": "Primaquine and radical cure",
+     "short": "Primaquine",
+     "ids": [
+      "AMA-B11",
+      "AMA-B23"
+     ]
+    },
+    {
+     "key": "malprophy",
+     "title": "Prophylaxis of malaria",
+     "short": "Prophylaxis",
+     "ids": [
+      "AMA-A4"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fungi",
+   "n": 6,
+   "title": "Amoebiasis, kala-azar, worms and fungi",
+   "short": "Protozoa, worms, fungi",
+   "colour": "rose",
+   "topics": [
+    {
+     "key": "amoeba",
+     "title": "Metronidazole and drugs for amoebiasis",
+     "short": "Amoebiasis",
+     "ids": [
+      "AMA-D12",
+      "AMA-B2",
+      "AMA-B17",
+      "AMA-B14",
+      "AMA-B25"
+     ]
+    },
+    {
+     "key": "worms",
+     "title": "Anthelmintics: albendazole, mebendazole, ivermectin",
+     "short": "Worms",
+     "ids": [
+      "AMA-D20",
+      "AMA-D23",
+      "AMA-C5"
+     ]
+    },
+    {
+     "key": "antifungal",
+     "title": "Amphotericin B, azoles, griseofulvin; kala-azar",
+     "short": "Antifungals",
+     "ids": [
+      "AMA-D9",
+      "AMA-C6",
+      "AMA-D17",
+      "AMA-C11",
+      "AMA-C10",
+      "AMA-C14",
+      "AMA-D29"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "antiviral",
+   "n": 7,
+   "title": "HIV and other viruses",
+   "short": "Antivirals",
+   "colour": "butter",
+   "topics": [
+    {
+     "key": "hiv",
+     "title": "Antiretroviral drugs, HAART and post-exposure prophylaxis",
+     "short": "HIV",
+     "ids": [
+      "AMA-A3",
+      "AMA-A7",
+      "AMA-D14",
+      "AMA-D10",
+      "AMA-D4"
+     ]
+    },
+    {
+     "key": "herpes",
+     "title": "Acyclovir and interferon alpha",
+     "short": "Herpes, interferon",
+     "ids": [
+      "AMA-C12",
+      "AMA-D26",
+      "AMA-D1"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cancer",
+   "n": 8,
+   "title": "Anticancer drugs",
+   "short": "Anticancer",
+   "colour": "grey",
+   "topics": [
+    {
+     "key": "cytotoxic",
+     "title": "Methotrexate, cisplatin, cyclophosphamide with mesna; granisetron",
+     "short": "Cytotoxic drugs",
+     "ids": [
+      "AMA-C4",
+      "AMA-C13",
+      "AMA-B4",
+      "AMA-D28"
+     ]
+    },
+    {
+     "key": "mab",
+     "title": "Monoclonal antibodies",
+     "short": "Monoclonal antibodies",
+     "ids": [
+      "AMA-C1",
+      "AMA-D6"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "title": "Every topic, and the way through them",
+  "aside": "Study the areas in number order: bacteria first (1–4), then parasites and fungi (5–6), viruses, and anticancer drugs last. Blue arrows: where one area leads into another (key below).",
+  "rows": [
+   [
+    "general",
+    "betalactam",
+    "other"
+   ],
+   [
+    "tb",
+    "malaria",
+    "fungi"
+   ],
+   [
+    "antiviral",
+    "cancer:2"
+   ]
+  ],
+  "node_cols": {
+   "general": 1,
+   "betalactam": 1,
+   "other": 2,
+   "tb": 1,
+   "malaria": 1,
+   "fungi": 1,
+   "antiviral": 1,
+   "cancer": 2
+  },
+  "links": [
+   {
+    "from": "general",
+    "to": "betalactam",
+    "a": "Resistance",
+    "b": "clavulanic acid",
+    "why": "beta-lactamase inhibitors protect penicillins from resistant bacteria",
+    "bend": 0.0
+   },
+   {
+    "from": "betalactam",
+    "to": "other",
+    "a": "Penicillin",
+    "b": "aminoglycosides",
+    "why": "together they act synergistically, as in enterococcal endocarditis",
+    "bend": 0.0
+   },
+   {
+    "from": "general",
+    "to": "tb",
+    "a": "Resistance",
+    "b": "TB combinations",
+    "why": "TB drugs are combined to stop resistance (AMA-B8)",
+    "bend": 0.0
+   },
+   {
+    "from": "tb",
+    "to": "malaria",
+    "a": "TB regimens",
+    "b": "artemisinin combinations",
+    "why": "both combine drugs to delay resistance",
+    "bend": 0.0
+   },
+   {
+    "from": "malaria",
+    "to": "fungi",
+    "a": "Chloroquine",
+    "b": "amoebic liver abscess",
+    "why": "chloroquine also treats extra-intestinal amoebiasis (AMA-B25)",
+    "bend": 0.0
+   },
+   {
+    "from": "tb",
+    "to": "antiviral",
+    "a": "Rifampicin",
+    "b": "HIV drugs",
+    "why": "rifampicin induces enzymes that break down protease inhibitors, a problem when TB and HIV come together",
+    "bend": 0.0
+   },
+   {
+    "from": "antiviral",
+    "to": "cancer",
+    "a": "Interferon alpha",
+    "b": "monoclonal antibodies",
+    "why": "both are biological drugs, and interferon alpha is also used in some cancers",
+    "bend": 0.0
+   }
+  ]
+ },
+ "families": [
+  {
+   "title": "Penicillin and the beta-lactams",
+   "colour": "apricot",
+   "why": "Penicillin for gram-positive infections; inhibitors and carbapenems for resistant ones.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "AMA-C7"
+      ],
+      "label": "Penicillin"
+     },
+     {
+      "ids": [
+       "AMA-A8"
+      ],
+      "label": "Rheumatic fever"
+     },
+     {
+      "ids": [
+       "AMA-B21"
+      ],
+      "label": "With probenecid"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "AMA-D11"
+      ],
+      "label": "Beta-lactams"
+     },
+     {
+      "ids": [
+       "AMA-B6"
+      ],
+      "label": "Clavulanic acid"
+     },
+     {
+      "ids": [
+       "AMA-B3"
+      ],
+      "label": "With cilastatin"
+     },
+     {
+      "ids": [
+       "AMA-D18"
+      ],
+      "label": "Meropenem"
+     },
+     {
+      "ids": [
+       "AMA-D25"
+      ],
+      "label": "Fourth generation"
+     },
+     {
+      "ids": [
+       "AMA-D2"
+      ],
+      "label": "Antipseudomonal"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Other antibacterials",
+   "colour": "mint",
+   "why": "Kill with aminoglycosides and quinolones, or stop protein synthesis with tetracyclines and macrolides.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "AMA-C9"
+      ],
+      "label": "Aminoglycosides"
+     },
+     {
+      "ids": [
+       "AMA-B9"
+      ],
+      "label": "Amikacin"
+     },
+     {
+      "ids": [
+       "AMA-C8"
+      ],
+      "label": "Ciprofloxacin"
+     },
+     {
+      "ids": [
+       "AMA-D24"
+      ],
+      "label": "Quinolone uses"
+     },
+     {
+      "ids": [
+       "AMA-B16"
+      ],
+      "label": "Not with theophylline"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "AMA-B7"
+      ],
+      "label": "Not in pregnancy"
+     },
+     {
+      "ids": [
+       "AMA-B19"
+      ],
+      "label": "Doxycycline"
+     },
+     {
+      "ids": [
+       "AMA-B22"
+      ],
+      "label": "Azithromycin"
+     },
+     {
+      "ids": [
+       "AMA-B15"
+      ],
+      "label": "Cotrimoxazole"
+     },
+     {
+      "ids": [
+       "AMA-A1"
+      ],
+      "label": "Typhoid"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Tuberculosis",
+   "colour": "sky",
+   "why": "Combine drugs to prevent resistance; know rifampicin's interactions.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "AMA-A9"
+      ],
+      "label": "Classify"
+     },
+     {
+      "ids": [
+       "AMA-B8"
+      ],
+      "label": "Why combine"
+     },
+     {
+      "ids": [
+       "AMA-B5"
+      ],
+      "label": "Isoniazid"
+     },
+     {
+      "ids": [
+       "AMA-C3"
+      ],
+      "label": "Pyridoxine"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "AMA-C2"
+      ],
+      "label": "Rifampicin"
+     },
+     {
+      "ids": [
+       "AMA-B18"
+      ],
+      "label": "With the pill"
+     },
+     {
+      "ids": [
+       "AMA-A12"
+      ],
+      "label": "New patient, MDR TB"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Leprosy",
+   "colour": "sky",
+   "why": "Multidrug therapy, with rifampicin once a month.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "AMA-A13"
+      ],
+      "label": "Drugs and regimen"
+     },
+     {
+      "ids": [
+       "AMA-B12"
+      ],
+      "label": "Multidrug therapy"
+     },
+     {
+      "ids": [
+       "AMA-B10"
+      ],
+      "label": "Monthly rifampicin"
+     },
+     {
+      "ids": [
+       "AMA-D8"
+      ],
+      "label": "Lepra reaction"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Malaria",
+   "colour": "lilac",
+   "why": "Kill the blood forms, fight resistance with combinations, clear the liver with primaquine, then prevent.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "AMA-A5"
+      ],
+      "label": "Classify"
+     },
+     {
+      "ids": [
+       "AMA-D5"
+      ],
+      "label": "Chloroquine"
+     },
+     {
+      "ids": [
+       "AMA-B20"
+      ],
+      "label": "Loading dose"
+     },
+     {
+      "ids": [
+       "AMA-A2"
+      ],
+      "label": "Resistant falciparum"
+     },
+     {
+      "ids": [
+       "AMA-B1"
+      ],
+      "label": "Artemisinin partner"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "AMA-B11"
+      ],
+      "label": "Primaquine"
+     },
+     {
+      "ids": [
+       "AMA-A4"
+      ],
+      "label": "Prophylaxis"
+     },
+     {
+      "ids": [
+       "AMA-D3"
+      ],
+      "label": "Chemoprophylaxis"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Amoebiasis and worms",
+   "colour": "rose",
+   "why": "Metronidazole for tissue amoebae, a luminal drug to finish, and the benzimidazoles for worms.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "AMA-D12"
+      ],
+      "label": "Metronidazole"
+     },
+     {
+      "ids": [
+       "AMA-B2"
+      ],
+      "label": "Only anaerobes"
+     },
+     {
+      "ids": [
+       "AMA-B17"
+      ],
+      "label": "Not with alcohol"
+     },
+     {
+      "ids": [
+       "AMA-B14"
+      ],
+      "label": "With diloxanide"
+     },
+     {
+      "ids": [
+       "AMA-B25"
+      ],
+      "label": "Chloroquine"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "AMA-D20"
+      ],
+      "label": "Albendazole"
+     },
+     {
+      "ids": [
+       "AMA-D23"
+      ],
+      "label": "Mebendazole"
+     },
+     {
+      "ids": [
+       "AMA-C5"
+      ],
+      "label": "Ivermectin"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Antifungals and kala-azar",
+   "colour": "rose",
+   "why": "Amphotericin for serious infections, azoles by mouth, griseofulvin for skin and nails.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "AMA-D9"
+      ],
+      "label": "Amphotericin B"
+     },
+     {
+      "ids": [
+       "AMA-C6"
+      ],
+      "label": "Liposomal, in kala-azar"
+     },
+     {
+      "ids": [
+       "AMA-D17"
+      ],
+      "label": "Ketoconazole"
+     },
+     {
+      "ids": [
+       "AMA-C11"
+      ],
+      "label": "Fluconazole"
+     },
+     {
+      "ids": [
+       "AMA-C10"
+      ],
+      "label": "Itraconazole"
+     },
+     {
+      "ids": [
+       "AMA-C14"
+      ],
+      "label": "Griseofulvin"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "HIV and herpes",
+   "colour": "butter",
+   "why": "Classify antiretrovirals, combine them, and prevent infection after exposure.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "AMA-A3"
+      ],
+      "label": "Classify"
+     },
+     {
+      "ids": [
+       "AMA-A7"
+      ],
+      "label": "Regimens"
+     },
+     {
+      "ids": [
+       "AMA-D14"
+      ],
+      "label": "HAART"
+     },
+     {
+      "ids": [
+       "AMA-D10"
+      ],
+      "label": "Lamivudine"
+     },
+     {
+      "ids": [
+       "AMA-D4"
+      ],
+      "label": "Post-exposure"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "AMA-C12"
+      ],
+      "label": "Acyclovir"
+     },
+     {
+      "ids": [
+       "AMA-D1"
+      ],
+      "label": "Interferon alpha"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Anticancer drugs",
+   "colour": "grey",
+   "why": "Cytotoxic drugs with their antidotes, then targeted antibodies.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "AMA-C4"
+      ],
+      "label": "Methotrexate"
+     },
+     {
+      "ids": [
+       "AMA-C13"
+      ],
+      "label": "Cisplatin"
+     },
+     {
+      "ids": [
+       "AMA-B4"
+      ],
+      "label": "Mesna"
+     },
+     {
+      "ids": [
+       "AMA-D28"
+      ],
+      "label": "Granisetron"
+     },
+     {
+      "ids": [
+       "AMA-C1"
+      ],
+      "label": "Monoclonal antibodies"
+     },
+     {
+      "ids": [
+       "AMA-D6"
+      ],
+      "label": "Naming, uses"
+     }
+    ]
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "here": [
+    "AMA-B18"
+   ],
+   "there": [
+    "HOR-A3",
+    "GEN-D24"
+   ],
+   "note": "Rifampicin with the pill, and enzyme induction"
+  },
+  {
+   "here": [
+    "AMA-B8",
+    "AMA-B1"
+   ],
+   "there": [
+    "GEN-D22"
+   ],
+   "note": "Drug synergism, from General"
+  },
+  {
+   "here": [
+    "AMA-B15"
+   ],
+   "there": [
+    "GEN-D32"
+   ],
+   "note": "Fixed-dose combinations, from General"
+  },
+  {
+   "here": [
+    "AMA-B20"
+   ],
+   "there": [
+    "GEN-D18",
+    "GEN-D17"
+   ],
+   "note": "Loading dose and half-life, from General"
+  },
+  {
+   "here": [
+    "AMA-C9",
+    "AMA-D15"
+   ],
+   "there": [
+    "GEN-D9"
+   ],
+   "note": "Therapeutic drug monitoring, from General"
+  },
+  {
+   "here": [
+    "AMA-B16"
+   ],
+   "there": [
+    "RS-D1"
+   ],
+   "note": "Theophylline, under RS"
+  },
+  {
+   "here": [
+    "AMA-A8"
+   ],
+   "there": [
+    "AUT-C13"
+   ],
+   "note": "Aspirin, under Autacoids"
+  },
+  {
+   "here": [
+    "AMA-B21"
+   ],
+   "there": [
+    "AUT-A1"
+   ],
+   "note": "Probenecid also treats gout; gout drugs under Autacoids"
+  },
+  {
+   "here": [
+    "AMA-C4"
+   ],
+   "there": [
+    "AUT-D1",
+    "AUT-B2"
+   ],
+   "note": "Methotrexate in rheumatoid arthritis and folinic acid rescue, under Autacoids"
+  },
+  {
+   "here": [
+    "AMA-D28",
+    "AMA-B4"
+   ],
+   "there": [
+    "GIT-A1",
+    "GIT-B1"
+   ],
+   "note": "Chemotherapy vomiting, under GIT"
+  },
+  {
+   "here": [
+    "AMA-C1",
+    "AMA-C13"
+   ],
+   "there": [
+    "HOR-C7",
+    "HOR-B1"
+   ],
+   "note": "Hormonal anticancer drugs, under Hormones"
+  },
+  {
+   "here": [
+    "AMA-D1"
+   ],
+   "there": [
+    "MISC-D1"
+   ],
+   "note": "Interferons, filed under Miscellaneous"
+  }
+ ],
+ "differences": [
+  {
+   "a": "Imipenem",
+   "b": "meropenem",
+   "ids": [
+    "AMA-B3",
+    "AMA-D18"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Azithromycin",
+   "b": "erythromycin",
+   "ids": [
+    "AMA-B22"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Doxycycline",
+   "b": "other tetracyclines",
+   "ids": [
+    "AMA-B19"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Chloroquine",
+   "b": "primaquine",
+   "ids": [
+    "AMA-D5",
+    "AMA-B11"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Metronidazole",
+   "b": "diloxanide furoate",
+   "ids": [
+    "AMA-B14"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Liposomal",
+   "b": "conventional amphotericin B",
+   "ids": [
+    "AMA-C6",
+    "AMA-D9"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Fluconazole",
+   "b": "itraconazole",
+   "ids": [
+    "AMA-C11",
+    "AMA-C10"
+   ],
+   "parts": {}
+  }
+ ],
+ "missing": [
+  {
+   "q": "Classify antimicrobials by how they act.",
+   "section": "general",
+   "why": "Classification is asked only for antiretrovirals, antimalarials and TB drugs."
+  },
+  {
+   "q": "Cephalosporins: the generations and their uses, ceftriaxone.",
+   "section": "betalactam",
+   "why": "Only the fourth generation is asked (AMA-D25)."
+  },
+  {
+   "q": "Vancomycin and linezolid for MRSA.",
+   "section": "other",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Chloramphenicol and grey baby syndrome.",
+   "section": "other",
+   "why": "Never named; typhoid is asked only as a list of drugs (AMA-A1)."
+  },
+  {
+   "q": "Drugs for urinary tract infection: nitrofurantoin.",
+   "section": "other",
+   "why": "Not asked; cotrimoxazole appears only as a fixed-dose combination (AMA-B15)."
+  },
+  {
+   "q": "Praziquantel for tapeworms and flukes.",
+   "section": "fungi",
+   "why": "Not asked; albendazole, mebendazole and ivermectin are."
+  },
+  {
+   "q": "Terbinafine, echinocandins and topical antifungals.",
+   "section": "fungi",
+   "why": "Not asked; amphotericin, the azoles and griseofulvin are."
+  },
+  {
+   "q": "Oseltamivir for influenza.",
+   "section": "antiviral",
+   "why": "No influenza drug is asked."
+  },
+  {
+   "q": "Drugs for hepatitis B and C.",
+   "section": "antiviral",
+   "why": "Not asked; lamivudine comes only as an HIV drug (AMA-D10)."
+  },
+  {
+   "q": "Classify anticancer drugs; alkylating agents and vinca alkaloids.",
+   "section": "cancer",
+   "why": "Never asked as a group; cyclophosphamide appears only in the mesna question (AMA-B4)."
+  }
+ ],
+ "top": {
+  "rule": "The 15 most-asked topics, ties broken by the most recent year. Each is shown by its broadest question.",
+  "flagship": {
+   "antifungal": [
+    "AMA-D9",
+    [
+     "AMA-C6",
+     "AMA-C11"
+    ]
+   ],
+   "tbdrugs": [
+    "AMA-A9",
+    [
+     "AMA-B8",
+     "AMA-A12"
+    ]
+   ],
+   "newbl": [
+    "AMA-D11",
+    [
+     "AMA-B6",
+     "AMA-B3"
+    ]
+   ],
+   "hiv": [
+    "AMA-A3",
+    [
+     "AMA-A7",
+     "AMA-D4"
+    ]
+   ],
+   "tetra": [
+    "AMA-B7",
+    [
+     "AMA-B19",
+     "AMA-D27"
+    ]
+   ],
+   "falci": [
+    "AMA-A5",
+    [
+     "AMA-A2",
+     "AMA-B1"
+    ]
+   ],
+   "amoeba": [
+    "AMA-D12",
+    [
+     "AMA-B14",
+     "AMA-B17"
+    ]
+   ],
+   "cytotoxic": [
+    "AMA-C4",
+    [
+     "AMA-C13",
+     "AMA-B4"
+    ]
+   ],
+   "rif": [
+    "AMA-C2",
+    [
+     "AMA-A11",
+     "AMA-B18"
+    ]
+   ],
+   "resist": [
+    "AMA-D7",
+    [
+     "AMA-D16",
+     "AMA-D22"
+    ]
+   ],
+   "leprosy": [
+    "AMA-A13",
+    [
+     "AMA-B12",
+     "AMA-D8"
+    ]
+   ],
+   "penicillin": [
+    "AMA-C7",
+    [
+     "AMA-A8",
+     "AMA-B21"
+    ]
+   ],
+   "worms": [
+    "AMA-D20",
+    [
+     "AMA-D23",
+     "AMA-C5"
+    ]
+   ],
+   "fq": [
+    "AMA-D24",
+    [
+     "AMA-C8",
+     "AMA-B16"
+    ]
+   ],
+   "herpes": [
+    "AMA-C12",
+    [
+     "AMA-D26",
+     "AMA-D1"
+    ]
+   ],
+   "prophylaxis": [
+    "AMA-D3",
+    []
+   ],
+   "amino": [
+    "AMA-C9",
+    [
+     "AMA-B9",
+     "AMA-D15"
+    ]
+   ],
+   "chloroquine": [
+    "AMA-D5",
+    [
+     "AMA-B20"
+    ]
+   ],
+   "mab": [
+    "AMA-D6",
+    [
+     "AMA-C1"
+    ]
+   ],
+   "primaquine": [
+    "AMA-B11",
+    []
+   ],
+   "macro": [
+    "AMA-B22",
+    [
+     "AMA-D19"
+    ]
+   ],
+   "typhoid": [
+    "AMA-A1",
+    []
+   ]
+  },
+  "n": 15,
+  "next": 5
+ },
+ "group_a": {
+  "archetypes": [
+   {
+    "who": "Fever with chills: malaria",
+    "ids": [
+     "AMA-A2",
+     "AMA-A4",
+     "AMA-A5"
+    ],
+    "leads": "antimalarials, resistant falciparum, prophylaxis, primaquine"
+   },
+   {
+    "who": "Cough for weeks: tuberculosis",
+    "ids": [
+     "AMA-A9",
+     "AMA-A11",
+     "AMA-A12"
+    ],
+    "leads": "TB drugs, why combine, rifampicin, MDR TB"
+   },
+   {
+    "who": "Skin patches: leprosy",
+    "ids": [
+     "AMA-A13"
+    ],
+    "leads": "multidrug therapy, lepra reaction"
+   },
+   {
+    "who": "HIV",
+    "ids": [
+     "AMA-A3",
+     "AMA-A7"
+    ],
+    "leads": "classes of antiretrovirals, regimens"
+   },
+   {
+    "who": "Typhoid or rheumatic fever",
+    "ids": [
+     "AMA-A1",
+     "AMA-A8"
+    ],
+    "leads": "typhoid drugs, penicillin and its prophylaxis"
+   }
+  ],
+  "pattern": [
+   "Classify or list the drugs",
+   "Give the mechanism of the key drug",
+   "Say why drugs are combined",
+   "Give the adverse effects",
+   "Outline the regimen or prophylaxis"
+  ],
+  "marks_labels": {},
+  "notes": [
+   "Malaria and tuberculosis make up 8 of the 13 long questions, counting repeats.",
+   "No long question here splits into labelled parts in your papers, so there is no marks chart for this block."
+  ]
+ },
+ "insights": [
+  {
+   "h": "A Paper 2 block",
+   "t": "{p2_dated} appearances were in Paper 2 and {p1_dated} in Paper 1; the rest are supplementary papers that print no paper number."
+  },
+  {
+   "h": "Protozoa, worms and fungi lead",
+   "t": "They came {sec_fungi} times, just ahead of other antibacterials ({sec_other}) and TB with leprosy ({sec_tb})."
+  },
+  {
+   "h": "But they have faded",
+   "t": "Amoebiasis, worms and fungi came {early_fungi} times up to 2017 and only {late_fungi} in 2018–2025."
+  },
+  {
+   "h": "Malaria holds steady",
+   "t": "Malaria came {early_malaria} times up to 2017 and {late_malaria} in 2018–2025, {recent_malaria} of them since 2022."
+  },
+  {
+   "h": "Anticancer drugs are rising",
+   "t": "They came {early_cancer} times up to 2017 and {late_cancer} in 2018–2025."
+  },
+  {
+   "h": "Older antibacterials are asked less",
+   "t": "Aminoglycosides, quinolones, tetracyclines, macrolides and typhoid drugs came {early_other} times up to 2017 and {late_other} in 2018–2025."
+  }
+ ]
+}

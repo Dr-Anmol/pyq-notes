@@ -1,0 +1,1807 @@
+{
+ "block": "resp-cns-skin",
+ "title": "Respiratory, Central Nervous System and Skin–Soft Tissue Infections",
+ "chapters": [
+  "RS",
+  "CNS",
+  "SST"
+ ],
+ "meta": "MICROBIOLOGY PYQ · RESPIRATORY, CNS, SKIN AND SOFT TISSUE",
+ "cover": {
+  "poster": "RESPIRATORY<br>NERVOUS SYSTEM<br>SKIN · WOUNDS",
+  "kicker": "MICROBIOLOGY · PREVIOUS-YEAR QUESTIONS · 2010–2025 AND SUPPLEMENTARY PAPERS"
+ },
+ "layout": "chapters",
+ "recent_from": 2022,
+ "overdue_before": 2020,
+ "hot_from": 2024,
+ "early": [
+  2010,
+  2017
+ ],
+ "late": [
+  2018,
+  2025
+ ],
+ "sections": [
+  {
+   "key": "tb",
+   "n": 1,
+   "title": "Chronic cough: tuberculosis and its mimics",
+   "short": "Tuberculosis",
+   "colour": "sand",
+   "topics": [
+    {
+     "key": "tbcase",
+     "title": "Pulmonary tuberculosis: the case, lab diagnosis, drug resistance",
+     "short": "TB case",
+     "ids": [
+      "RS-A6",
+      "RS-A7",
+      "RS-A8",
+      "RS-A11",
+      "RS-A12",
+      "RS-A15"
+     ]
+    },
+    {
+     "key": "tbdx",
+     "title": "M. tuberculosis complex, molecular tests, tuberculin test",
+     "short": "TB tests",
+     "ids": [
+      "RS-A4",
+      "RS-B7",
+      "RS-C12"
+     ]
+    },
+    {
+     "key": "primary",
+     "title": "Primary vs post-primary tuberculosis",
+     "short": "Primary vs post-primary",
+     "ids": [
+      "RS-C8"
+     ]
+    },
+    {
+     "key": "atypical",
+     "title": "Atypical (environmental) mycobacteria",
+     "short": "Atypical mycobacteria",
+     "ids": [
+      "RS-B1",
+      "RS-B2",
+      "RS-C4",
+      "RS-D2"
+     ]
+    },
+    {
+     "key": "occult",
+     "title": "Occult filariasis",
+     "short": "Occult filariasis",
+     "ids": [
+      "RS-B3"
+     ]
+    },
+    {
+     "key": "asperg",
+     "title": "Aspergillosis",
+     "short": "Aspergillosis",
+     "ids": [
+      "RS-B4"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "throat",
+   "n": 2,
+   "title": "Sore throat, diphtheria and pneumonia",
+   "short": "Throat, pneumonia",
+   "colour": "apricot",
+   "topics": [
+    {
+     "key": "strep",
+     "title": "Streptococcal sore throat and the ASO titre",
+     "short": "Strep throat",
+     "ids": [
+      "RS-A9",
+      "RS-C1",
+      "RS-C13"
+     ]
+    },
+    {
+     "key": "rheum",
+     "title": "Rheumatic fever as a sequel",
+     "short": "Rheumatic fever",
+     "ids": [
+      "RS-C3",
+      "RS-C15"
+     ]
+    },
+    {
+     "key": "diph",
+     "title": "Diphtheria: the case and toxigenicity",
+     "short": "Diphtheria",
+     "ids": [
+      "RS-A10",
+      "RS-A13",
+      "RS-A14",
+      "RS-C2",
+      "RS-C6",
+      "RS-C5"
+     ]
+    },
+    {
+     "key": "pneumo",
+     "title": "Pneumococcal pneumonia; viridans vs pneumoniae",
+     "short": "Pneumonia",
+     "ids": [
+      "RS-A2",
+      "RS-D1"
+     ]
+    },
+    {
+     "key": "hib",
+     "title": "Haemophilus influenzae: satellitism and vaccine",
+     "short": "H. influenzae",
+     "ids": [
+      "RS-C7",
+      "RS-B5"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "flu",
+   "n": 3,
+   "title": "Influenza and other respiratory viruses",
+   "short": "Influenza",
+   "colour": "sky",
+   "topics": [
+    {
+     "key": "influenza",
+     "title": "Influenza: types, antigenic shift and drift, pandemics",
+     "short": "Influenza",
+     "ids": [
+      "RS-A1",
+      "RS-A5",
+      "RS-C9",
+      "RS-C11",
+      "RS-D4"
+     ]
+    },
+    {
+     "key": "fluvax",
+     "title": "Influenza vaccine",
+     "short": "Flu vaccine",
+     "ids": [
+      "RS-C10"
+     ]
+    },
+    {
+     "key": "ortho",
+     "title": "Orthomyxovirus vs paramyxovirus",
+     "short": "Ortho vs paramyxo",
+     "ids": [
+      "RS-D3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mening",
+   "n": 4,
+   "title": "Meningitis: pyogenic, neonatal, fungal, amoebic",
+   "short": "Meningitis",
+   "colour": "lilac",
+   "topics": [
+    {
+     "key": "pyogenic",
+     "title": "Acute pyogenic meningitis: agents and lab diagnosis",
+     "short": "Pyogenic meningitis",
+     "ids": [
+      "CNS-A1",
+      "CNS-A9",
+      "CNS-A16",
+      "CNS-A17",
+      "CNS-A7"
+     ]
+    },
+    {
+     "key": "neonatal",
+     "title": "Neonatal meningitis",
+     "short": "Neonatal meningitis",
+     "ids": [
+      "CNS-A8",
+      "CNS-A10",
+      "CNS-A2"
+     ]
+    },
+    {
+     "key": "fungal",
+     "title": "Fungal (cryptococcal) meningitis in HIV",
+     "short": "Fungal meningitis",
+     "ids": [
+      "CNS-A13",
+      "CNS-A14",
+      "CNS-A19",
+      "CNS-B8",
+      "CNS-C4",
+      "CNS-D5"
+     ]
+    },
+    {
+     "key": "pam",
+     "title": "Primary amoebic meningoencephalitis",
+     "short": "Amoebic meningitis",
+     "ids": [
+      "CNS-A5",
+      "CNS-B9",
+      "CNS-C11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enceph",
+   "n": 5,
+   "title": "Rabies, polio, encephalitis and prions",
+   "short": "Rabies, polio, JE",
+   "colour": "rose",
+   "topics": [
+    {
+     "key": "rabies",
+     "title": "Rabies: the case, Negri bodies, street and fixed virus",
+     "short": "Rabies",
+     "ids": [
+      "CNS-A4",
+      "CNS-A12",
+      "CNS-B4",
+      "CNS-D3",
+      "CNS-C8"
+     ]
+    },
+    {
+     "key": "rabvax",
+     "title": "Rabies prophylaxis and vaccines",
+     "short": "Rabies vaccines",
+     "ids": [
+      "CNS-B5",
+      "CNS-C6",
+      "CNS-C7",
+      "CNS-D4"
+     ]
+    },
+    {
+     "key": "polio",
+     "title": "Poliomyelitis and polio vaccines",
+     "short": "Polio",
+     "ids": [
+      "CNS-A11",
+      "CNS-A20",
+      "CNS-D1",
+      "CNS-D2"
+     ]
+    },
+    {
+     "key": "je",
+     "title": "Japanese encephalitis",
+     "short": "Japanese encephalitis",
+     "ids": [
+      "CNS-A18",
+      "CNS-A21",
+      "CNS-A22",
+      "CNS-A23",
+      "CNS-B2",
+      "CNS-B3"
+     ]
+    },
+    {
+     "key": "prion",
+     "title": "Prions and slow virus disease",
+     "short": "Prions",
+     "ids": [
+      "CNS-B6",
+      "CNS-C9",
+      "CNS-D6"
+     ]
+    },
+    {
+     "key": "vpd",
+     "title": "Vaccine-preventable diseases, zoonoses, measles in the CNS",
+     "short": "Vaccines, zoonoses",
+     "ids": [
+      "CNS-C1",
+      "CNS-C3",
+      "CNS-C10"
+     ]
+    },
+    {
+     "key": "cysti",
+     "title": "Cysticercosis",
+     "short": "Cysticercosis",
+     "ids": [
+      "CNS-B7",
+      "CNS-C12"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "wound",
+   "n": 6,
+   "title": "Tetanus, gas gangrene and wound infections",
+   "short": "Wounds, clostridia",
+   "colour": "butter",
+   "topics": [
+    {
+     "key": "tetanus",
+     "title": "Tetanus: the case, toxin, lab diagnosis",
+     "short": "Tetanus",
+     "ids": [
+      "CNS-A3",
+      "CNS-A6",
+      "CNS-A15",
+      "CNS-B1",
+      "CNS-C2",
+      "CNS-C5"
+     ]
+    },
+    {
+     "key": "gasgang",
+     "title": "Gas gangrene: polymicrobial, toxins, Nagler's reaction",
+     "short": "Gas gangrene",
+     "ids": [
+      "SST-A3",
+      "SST-A4",
+      "SST-A7",
+      "SST-C5",
+      "SST-C7",
+      "SST-C2",
+      "SST-B3"
+     ]
+    },
+    {
+     "key": "anthrax",
+     "title": "Anthrax",
+     "short": "Anthrax",
+     "ids": [
+      "SST-C1",
+      "SST-C8",
+      "SST-D1"
+     ]
+    },
+    {
+     "key": "burn",
+     "title": "Burn wound infection in hospital",
+     "short": "Burn wound",
+     "ids": [
+      "RS-A3"
+     ]
+    },
+    {
+     "key": "staph",
+     "title": "Staphylococcal toxins and toxic shock syndrome",
+     "short": "Toxic shock",
+     "ids": [
+      "RS-B6",
+      "SST-B2",
+      "SST-C6"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "skin",
+   "n": 7,
+   "title": "Leprosy and other skin infections",
+   "short": "Leprosy, rashes",
+   "colour": "mint",
+   "topics": [
+    {
+     "key": "leprosy",
+     "title": "Leprosy: the case and bacterial index",
+     "short": "Leprosy",
+     "ids": [
+      "SST-A5",
+      "SST-A6",
+      "SST-A2"
+     ]
+    },
+    {
+     "key": "yaws",
+     "title": "Treponema pertenue (yaws)",
+     "short": "Yaws",
+     "ids": [
+      "SST-B4"
+     ]
+    },
+    {
+     "key": "rash",
+     "title": "Measles vs rubella; zoster vs chickenpox",
+     "short": "Viral rashes",
+     "ids": [
+      "SST-B5",
+      "SST-C10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fungi",
+   "n": 8,
+   "title": "Fungi of skin and tissue: dermatophytes and mycetoma",
+   "short": "Skin fungi, mycetoma",
+   "colour": "grey",
+   "topics": [
+    {
+     "key": "dermato",
+     "title": "Dermatophytes: culture, KOH, species",
+     "short": "Dermatophytes",
+     "ids": [
+      "SST-B6",
+      "SST-B7",
+      "SST-C4",
+      "SST-C11",
+      "SST-D2",
+      "SST-D3",
+      "SST-D4",
+      "SST-C14",
+      "SST-C3"
+     ]
+    },
+    {
+     "key": "mycetoma",
+     "title": "Mycetoma: actinomycotic vs eumycotic, grains",
+     "short": "Mycetoma",
+     "ids": [
+      "SST-A1",
+      "SST-A8",
+      "SST-B1",
+      "SST-B8",
+      "SST-C12",
+      "SST-C13",
+      "SST-D5"
+     ]
+    },
+    {
+     "key": "nocardia",
+     "title": "Nocardia vs Actinomyces",
+     "short": "Nocardia",
+     "ids": [
+      "SST-C9"
+     ]
+    },
+    {
+     "key": "mucor",
+     "title": "Mucor vs Rhizopus",
+     "short": "Mucor",
+     "ids": [
+      "RS-C14"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "title": "Every topic, and the way through them",
+  "aside": "Study the areas in number order: the respiratory tract is areas 1–3, the nervous system 4–5, skin and wounds 6–8. Blue arrows: where one area leads into another (key below).",
+  "rows": [
+   [
+    "tb",
+    "throat",
+    "flu"
+   ],
+   [
+    "skin",
+    "mening",
+    "enceph"
+   ],
+   [
+    "fungi:2",
+    "wound"
+   ]
+  ],
+  "node_cols": {
+   "tb": 2,
+   "throat": 2,
+   "flu": 1,
+   "skin": 1,
+   "mening": 2,
+   "enceph": 2,
+   "fungi": 2,
+   "wound": 2
+  },
+  "links": [
+   {
+    "from": "tb",
+    "to": "skin",
+    "a": "Acid-fast bacilli",
+    "b": "leprosy",
+    "why": "both mycobacteria",
+    "bend": 0.0
+   },
+   {
+    "from": "flu",
+    "to": "throat",
+    "a": "Influenza",
+    "b": "pneumonia",
+    "why": "flu opens the way",
+    "bend": 0.0
+   },
+   {
+    "from": "throat",
+    "to": "mening",
+    "a": "Pneumococcus, Hib",
+    "b": "meningitis",
+    "why": "same bacteria",
+    "bend": 0.0
+   },
+   {
+    "from": "mening",
+    "to": "enceph",
+    "a": "Stiff neck",
+    "b": "encephalitis",
+    "why": "CSF tells them apart",
+    "bend": 0.0
+   },
+   {
+    "from": "enceph",
+    "to": "wound",
+    "a": "Rabies bite",
+    "b": "tetanus wound",
+    "why": "both need prophylaxis",
+    "bend": 0.0
+   },
+   {
+    "from": "wound",
+    "to": "fungi",
+    "a": "Soil in a wound",
+    "b": "mycetoma",
+    "why": "both enter broken skin",
+    "bend": 0.0
+   },
+   {
+    "from": "skin",
+    "to": "fungi",
+    "a": "Skin patch",
+    "b": "KOH mount",
+    "why": "leprosy or fungus?",
+    "bend": 0.0
+   }
+  ]
+ },
+ "families": [
+  {
+   "title": "Tuberculosis, from cough to culture",
+   "colour": "sand",
+   "why": "The case, the tests, then the mycobacteria that are not M. tuberculosis.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "RS-A6"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "RS-C8"
+      ],
+      "label": "Primary vs post-primary"
+     },
+     {
+      "ids": [
+       "RS-B7"
+      ],
+      "label": "Mantoux test"
+     },
+     {
+      "ids": [
+       "RS-C12"
+      ],
+      "label": "A negative test"
+     },
+     {
+      "ids": [
+       "RS-A4"
+      ],
+      "label": "Complex, molecular tests"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "RS-D2"
+      ],
+      "label": "Typical vs atypical"
+     },
+     {
+      "ids": [
+       "RS-C4"
+      ],
+      "label": "How they differ"
+     },
+     {
+      "ids": [
+       "RS-B1",
+       "RS-B2"
+      ],
+      "label": "Atypical mycobacteria"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Throat infections: streptococcus and diphtheria",
+   "colour": "apricot",
+   "why": "Pus on the tonsils is streptococcal; a grey membrane is diphtheria, and only a toxigenic strain counts.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "RS-A9"
+      ],
+      "label": "The tonsillitis case"
+     },
+     {
+      "ids": [
+       "RS-C1"
+      ],
+      "label": "Treat it properly"
+     },
+     {
+      "ids": [
+       "RS-C13"
+      ],
+      "label": "ASO titre"
+     },
+     {
+      "ids": [
+       "RS-C3",
+       "RS-C15"
+      ],
+      "label": "Rheumatic fever"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "RS-A10"
+      ],
+      "label": "The membrane case"
+     },
+     {
+      "ids": [
+       "RS-C2",
+       "RS-C6"
+      ],
+      "label": "Isolation is not enough"
+     },
+     {
+      "ids": [
+       "RS-C5"
+      ],
+      "label": "Non-toxigenic strains"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "The bacteria of pneumonia and meningitis",
+   "colour": "lilac",
+   "why": "Pneumococcus and H. influenzae do both; then the meningitis cases by age.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "RS-A2"
+      ],
+      "label": "Pneumonia case"
+     },
+     {
+      "ids": [
+       "RS-D1"
+      ],
+      "label": "Viridans vs pneumoniae"
+     },
+     {
+      "ids": [
+       "RS-B5"
+      ],
+      "label": "Satellitism"
+     },
+     {
+      "ids": [
+       "RS-C7"
+      ],
+      "label": "Hib vaccine"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "CNS-A1"
+      ],
+      "label": "Pyogenic meningitis"
+     },
+     {
+      "ids": [
+       "CNS-A7"
+      ],
+      "label": "Meningococcal"
+     },
+     {
+      "ids": [
+       "CNS-A8"
+      ],
+      "label": "Neonatal"
+     },
+     {
+      "ids": [
+       "CNS-A2"
+      ],
+      "label": "Neonatal lab diagnosis"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Influenza: drift, shift, pandemic",
+   "colour": "sky",
+   "why": "Small changes cause yearly outbreaks; a swapped segment causes a pandemic and outruns the vaccine.",
+   "joins": [],
+   "rows": [
+    [
+     {
+      "ids": [
+       "RS-D3"
+      ],
+      "label": "Ortho vs paramyxo"
+     },
+     {
+      "ids": [
+       "RS-C9"
+      ],
+      "label": "Antigenic variation"
+     },
+     {
+      "ids": [
+       "RS-D4"
+      ],
+      "label": "Shift vs drift"
+     },
+     {
+      "ids": [
+       "RS-C11"
+      ],
+      "label": "Shift causes pandemics"
+     },
+     {
+      "ids": [
+       "RS-A1"
+      ],
+      "label": "New strains"
+     },
+     {
+      "ids": [
+       "RS-C10"
+      ],
+      "label": "Short-lived vaccine"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Meningitis that is not pyogenic",
+   "colour": "lilac",
+   "why": "In HIV think of Cryptococcus; after swimming, think of free-living amoebae.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CNS-A13"
+      ],
+      "label": "The HIV case"
+     },
+     {
+      "ids": [
+       "CNS-B8"
+      ],
+      "label": "Fungal meningitis"
+     },
+     {
+      "ids": [
+       "CNS-C4"
+      ],
+      "label": "Rapid diagnosis"
+     },
+     {
+      "ids": [
+       "CNS-D5"
+      ],
+      "label": "Cryptococcus vs Candida"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "CNS-A5"
+      ],
+      "label": "Amoebic encephalitis"
+     },
+     {
+      "ids": [
+       "CNS-B9"
+      ],
+      "label": "PAM"
+     },
+     {
+      "ids": [
+       "CNS-C11"
+      ],
+      "label": "PAM vs GAE"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Rabies: from bite to vaccine",
+   "colour": "rose",
+   "why": "What the virus does, then how to stop it after the bite.",
+   "joins": [
+    "then"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CNS-A4"
+      ],
+      "label": "The case"
+     },
+     {
+      "ids": [
+       "CNS-B4"
+      ],
+      "label": "Negri bodies"
+     },
+     {
+      "ids": [
+       "CNS-D3"
+      ],
+      "label": "Street vs fixed virus"
+     },
+     {
+      "ids": [
+       "CNS-C8"
+      ],
+      "label": "Watch the dog 10 days"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "CNS-B5"
+      ],
+      "label": "Post-exposure prophylaxis"
+     },
+     {
+      "ids": [
+       "CNS-C6"
+      ],
+      "label": "It can be prevented"
+     },
+     {
+      "ids": [
+       "CNS-D4"
+      ],
+      "label": "Neural vs non-neural"
+     },
+     {
+      "ids": [
+       "CNS-C7"
+      ],
+      "label": "Neural vaccines dropped"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Other infections of the brain",
+   "colour": "rose",
+   "why": "Polio and Japanese encephalitis are prevented by vaccines; prions are not viruses at all.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CNS-A11"
+      ],
+      "label": "Polio case"
+     },
+     {
+      "ids": [
+       "CNS-D1",
+       "CNS-D2"
+      ],
+      "label": "OPV vs IPV"
+     },
+     {
+      "ids": [
+       "CNS-C1"
+      ],
+      "label": "Vaccine-preventable diseases"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "CNS-A18"
+      ],
+      "label": "Encephalitis epidemic"
+     },
+     {
+      "ids": [
+       "CNS-B2",
+       "CNS-B3"
+      ],
+      "label": "Japanese encephalitis"
+     },
+     {
+      "ids": [
+       "CNS-B6"
+      ],
+      "label": "Prion disease"
+     },
+     {
+      "ids": [
+       "CNS-C9"
+      ],
+      "label": "Slow viral disease"
+     },
+     {
+      "ids": [
+       "CNS-D6"
+      ],
+      "label": "Virion vs prion"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Clostridia in wounds",
+   "colour": "butter",
+   "why": "Tetanus acts through one toxin; gas gangrene through many toxins and many bacteria.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "CNS-A3"
+      ],
+      "label": "Tetanus case"
+     },
+     {
+      "ids": [
+       "CNS-B1"
+      ],
+      "label": "Tetanospasmin"
+     },
+     {
+      "ids": [
+       "CNS-C2"
+      ],
+      "label": "Spastic contraction"
+     },
+     {
+      "ids": [
+       "CNS-C5"
+      ],
+      "label": "Gram stain can't confirm"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "SST-A3"
+      ],
+      "label": "Gas gangrene case"
+     },
+     {
+      "ids": [
+       "SST-C5",
+       "SST-C7"
+      ],
+      "label": "Polymicrobial"
+     },
+     {
+      "ids": [
+       "SST-C2"
+      ],
+      "label": "C. perfringens toxins"
+     },
+     {
+      "ids": [
+       "SST-B3"
+      ],
+      "label": "Nagler's reaction"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Fungi in skin and tissue",
+   "colour": "grey",
+   "why": "Dermatophytes stay in the dead outer layer; mycetoma grows deep, from bacteria or fungi.",
+   "joins": [
+    "new"
+   ],
+   "rows": [
+    [
+     {
+      "ids": [
+       "SST-B6"
+      ],
+      "label": "Dermatophytes"
+     },
+     {
+      "ids": [
+       "SST-D3"
+      ],
+      "label": "Trichophyton vs Epidermophyton"
+     },
+     {
+      "ids": [
+       "SST-D4"
+      ],
+      "label": "Endothrix vs ectothrix"
+     },
+     {
+      "ids": [
+       "SST-C3"
+      ],
+      "label": "KOH mount"
+     },
+     {
+      "ids": [
+       "SST-C4",
+       "SST-C11"
+      ],
+      "label": "Culture is needed"
+     }
+    ],
+    [
+     {
+      "ids": [
+       "SST-A1"
+      ],
+      "label": "Mycetoma foot"
+     },
+     {
+      "ids": [
+       "SST-C13"
+      ],
+      "label": "Bacteria or fungi"
+     },
+     {
+      "ids": [
+       "SST-D5"
+      ],
+      "label": "Actinomycotic vs eumycotic"
+     },
+     {
+      "ids": [
+       "SST-C12"
+      ],
+      "label": "Grains"
+     },
+     {
+      "ids": [
+       "SST-C9"
+      ],
+      "label": "Nocardia vs Actinomyces"
+     }
+    ]
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "here": [
+    "RS-C3",
+    "RS-C15",
+    "RS-C1",
+    "RS-C13"
+   ],
+   "there": [
+    "BSI-A4",
+    "BSI-C7",
+    "BSI-C13"
+   ],
+   "note": "The rheumatic fever case and its timing, under Bloodstream"
+  },
+  {
+   "here": [
+    "RS-A6"
+   ],
+   "there": [
+    "IMM-C19",
+    "GM-C18"
+   ],
+   "note": "Why the lab result may not predict the response, and causes of drug resistance"
+  },
+  {
+   "here": [
+    "RS-A2"
+   ],
+   "there": [
+    "GM-D2"
+   ],
+   "note": "Why Gram-positive bacteria stain the way they do"
+  },
+  {
+   "here": [
+    "RS-B7",
+    "RS-C12"
+   ],
+   "there": [
+    "IMM-A5"
+   ],
+   "note": "The tuberculin test is a type IV (delayed) reaction"
+  },
+  {
+   "here": [
+    "RS-C5",
+    "RS-A10"
+   ],
+   "there": [
+    "GM-C15",
+    "GM-C16"
+   ],
+   "note": "Only diphtheria bacilli carrying a phage make toxin: lysogeny, from General"
+  },
+  {
+   "here": [
+    "RS-B3"
+   ],
+   "there": [
+    "BSI-A3",
+    "BSI-C26"
+   ],
+   "note": "Lymphatic filariasis and the night blood smear, under Bloodstream"
+  },
+  {
+   "here": [
+    "RS-A3"
+   ],
+   "there": [
+    "HIC-A5",
+    "HIC-A3"
+   ],
+   "note": "Hospital-acquired infections and how to prevent them"
+  },
+  {
+   "here": [
+    "RS-B6",
+    "SST-B2",
+    "SST-C6"
+   ],
+   "there": [
+    "IMM-C1",
+    "GIT-C13"
+   ],
+   "note": "Toxic shock toxin is a superantigen; staphylococcal toxin also causes food poisoning"
+  },
+  {
+   "here": [
+    "CNS-A13",
+    "CNS-D5",
+    "CNS-C4"
+   ],
+   "there": [
+    "BSI-B5",
+    "BSI-D7",
+    "GM-C11",
+    "UGT-C3"
+   ],
+   "note": "Opportunistic infections in HIV, Cryptococcus vs Candida, India ink"
+  },
+  {
+   "here": [
+    "CNS-A18",
+    "CNS-B2"
+   ],
+   "there": [
+    "BSI-A16"
+   ],
+   "note": "Arboviruses prevalent in India, under Bloodstream"
+  },
+  {
+   "here": [
+    "CNS-B7",
+    "CNS-C12"
+   ],
+   "there": [
+    "GIT-D6",
+    "BSI-C28",
+    "GM-C24"
+   ],
+   "note": "Taenia segments and cysticerci; autoinfection"
+  },
+  {
+   "here": [
+    "CNS-D1",
+    "CNS-D2"
+   ],
+   "there": [
+    "IMM-D8",
+    "IMM-C14"
+   ],
+   "note": "Live vs killed vaccines, from Immunology"
+  },
+  {
+   "here": [
+    "CNS-B5",
+    "CNS-C6"
+   ],
+   "there": [
+    "IMM-C15",
+    "IMM-D1"
+   ],
+   "note": "Active and passive immunisation together"
+  },
+  {
+   "here": [
+    "CNS-A3",
+    "SST-A3"
+   ],
+   "there": [
+    "GM-C12",
+    "GM-B5"
+   ],
+   "note": "Anaerobic culture and bacterial spores, from General"
+  },
+  {
+   "here": [
+    "SST-C2"
+   ],
+   "there": [
+    "GM-D6"
+   ],
+   "note": "Exotoxin vs endotoxin, from General"
+  },
+  {
+   "here": [
+    "SST-C1",
+    "SST-C8"
+   ],
+   "there": [
+    "ANX-C1",
+    "ANX-C2"
+   ],
+   "note": "Agents of bioterrorism, from Annexures"
+  },
+  {
+   "here": [
+    "SST-C10"
+   ],
+   "there": [
+    "MISC-C6"
+   ],
+   "note": "Herpes zoster and chickenpox, from Miscellaneous"
+  },
+  {
+   "here": [
+    "SST-B4"
+   ],
+   "there": [
+    "UGT-C7",
+    "UGT-C11"
+   ],
+   "note": "Yaws is a treponeme too, so VDRL can be positive without syphilis"
+  },
+  {
+   "here": [
+    "SST-B5"
+   ],
+   "there": [
+    "MISC-C1"
+   ],
+   "note": "Rubella is the R in TORCH screening"
+  },
+  {
+   "here": [
+    "SST-C3",
+    "SST-C4"
+   ],
+   "there": [
+    "GM-C25"
+   ],
+   "note": "Sabouraud's agar, the medium used to culture them"
+  }
+ ],
+ "differences": [
+  {
+   "a": "Primary tuberculosis",
+   "b": "post-primary",
+   "ids": [
+    "RS-C8"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Typical mycobacteria",
+   "b": "atypical",
+   "ids": [
+    "RS-D2",
+    "RS-C4"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Streptococcus viridans",
+   "b": "Streptococcus pneumoniae",
+   "ids": [
+    "RS-D1"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Orthomyxovirus",
+   "b": "paramyxovirus",
+   "ids": [
+    "RS-D3"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Antigenic shift",
+   "b": "antigenic drift",
+   "ids": [
+    "RS-D4"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Mucor",
+   "b": "Rhizopus",
+   "ids": [
+    "RS-C14"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Oral polio vaccine",
+   "b": "inactivated",
+   "ids": [
+    "CNS-D1",
+    "CNS-D2"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Street virus",
+   "b": "fixed virus",
+   "ids": [
+    "CNS-D3"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Neural rabies vaccine",
+   "b": "non-neural",
+   "ids": [
+    "CNS-D4"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Cryptococcus",
+   "b": "Candida albicans",
+   "ids": [
+    "CNS-D5"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Virion",
+   "b": "prion",
+   "ids": [
+    "CNS-D6"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Primary amoebic encephalitis",
+   "b": "granulomatous",
+   "ids": [
+    "CNS-C11"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Taenia solium",
+   "b": "Taenia saginata",
+   "ids": [
+    "CNS-C12"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Anthrax bacilli",
+   "b": "anthracoid bacilli",
+   "ids": [
+    "SST-D1"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Trichophyton",
+   "b": "Epidermophyton",
+   "ids": [
+    "SST-D3"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Endothrix",
+   "b": "ectothrix",
+   "ids": [
+    "SST-D4"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Actinomycotic mycetoma",
+   "b": "eumycotic",
+   "ids": [
+    "SST-D5",
+    "SST-C13"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Nocardia",
+   "b": "Actinomyces",
+   "ids": [
+    "SST-C9"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Measles",
+   "b": "German measles (rubella)",
+   "ids": [
+    "SST-B5"
+   ],
+   "parts": {}
+  },
+  {
+   "a": "Herpes zoster",
+   "b": "chickenpox (primary varicella)",
+   "ids": [
+    "SST-C10"
+   ],
+   "parts": {}
+  }
+ ],
+ "missing": [
+  {
+   "q": "BCG vaccine: what it is, and what it does and does not protect against.",
+   "section": "tb",
+   "why": "BCG is not asked in any chapter, though RS-A7 asks immune prophylaxis for tuberculosis in a child."
+  },
+  {
+   "q": "Pneumocystis pneumonia in HIV.",
+   "section": "tb",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Whooping cough: Bordetella pertussis, its stages, and lab diagnosis.",
+   "section": "throat",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Atypical pneumonia: Mycoplasma pneumoniae and Legionella.",
+   "section": "throat",
+   "why": "Not asked in any chapter; pneumonia comes only as pneumococcal (RS-A2)."
+  },
+  {
+   "q": "SARS-CoV-2 (COVID-19): the virus and its lab diagnosis.",
+   "section": "flu",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Mumps: the virus, its complications, and the MMR vaccine.",
+   "section": "flu",
+   "why": "Paramyxoviruses are asked only as a difference (RS-D3); mumps is never named."
+  },
+  {
+   "q": "Herpes simplex encephalitis.",
+   "section": "enceph",
+   "why": "Not asked; encephalitis comes only as Japanese and amoebic."
+  },
+  {
+   "q": "Botulism: the toxin, its forms, and how it is diagnosed.",
+   "section": "wound",
+   "why": "Not asked in any chapter, though tetanus is asked again and again."
+  },
+  {
+   "q": "MRSA: how it resists, how it is detected, and how it spreads in hospitals.",
+   "section": "wound",
+   "why": "Not asked in any chapter of your papers."
+  },
+  {
+   "q": "Pityriasis versicolor (Malassezia) and other superficial mycoses.",
+   "section": "fungi",
+   "why": "Only dermatophytes are asked among the superficial fungal infections."
+  }
+ ],
+ "top": {
+  "rule": "The 15 most-asked topics, ties broken by the most recent year. Each is shown by its broadest question.",
+  "flagship": {
+   "dermato": [
+    "SST-B6",
+    [
+     "SST-C3",
+     "SST-C4"
+    ]
+   ],
+   "rabies": [
+    "CNS-A4",
+    [
+     "CNS-B4",
+     "CNS-D3"
+    ]
+   ],
+   "gasgang": [
+    "SST-A3",
+    [
+     "SST-B3",
+     "SST-C2"
+    ]
+   ],
+   "mycetoma": [
+    "SST-A1",
+    [
+     "SST-C13",
+     "SST-C12"
+    ]
+   ],
+   "diph": [
+    "RS-A10",
+    [
+     "RS-C2",
+     "RS-C5"
+    ]
+   ],
+   "influenza": [
+    "RS-A5",
+    [
+     "RS-C11",
+     "RS-C9"
+    ]
+   ],
+   "tetanus": [
+    "CNS-A3",
+    [
+     "CNS-B1",
+     "CNS-C2"
+    ]
+   ],
+   "fungal": [
+    "CNS-A13",
+    [
+     "CNS-B8",
+     "CNS-D5"
+    ]
+   ],
+   "tbcase": [
+    "RS-A6",
+    []
+   ],
+   "cysti": [
+    "CNS-B7",
+    [
+     "CNS-C12"
+    ]
+   ],
+   "je": [
+    "CNS-A18",
+    [
+     "CNS-B2"
+    ]
+   ],
+   "polio": [
+    "CNS-A11",
+    [
+     "CNS-D1"
+    ]
+   ],
+   "pyogenic": [
+    "CNS-A1",
+    [
+     "CNS-A7"
+    ]
+   ],
+   "atypical": [
+    "RS-B1",
+    [
+     "RS-D2",
+     "RS-C4"
+    ]
+   ],
+   "rabvax": [
+    "CNS-B5",
+    [
+     "CNS-D4",
+     "CNS-C6"
+    ]
+   ],
+   "staph": [
+    "RS-B6",
+    [
+     "SST-B2",
+     "SST-C6"
+    ]
+   ],
+   "occult": [
+    "RS-B3",
+    []
+   ],
+   "prion": [
+    "CNS-B6",
+    [
+     "CNS-D6"
+    ]
+   ],
+   "anthrax": [
+    "SST-C1",
+    [
+     "SST-D1"
+    ]
+   ],
+   "leprosy": [
+    "SST-A5",
+    [
+     "SST-A2"
+    ]
+   ]
+  },
+  "n": 15,
+  "next": 5
+ },
+ "group_a": {
+  "archetypes": [
+   {
+    "who": "The cough that won't go away",
+    "ids": [
+     "RS-A6",
+     "RS-A4"
+    ],
+    "leads": "tuberculosis, lab diagnosis, drug resistance"
+   },
+   {
+    "who": "A sore throat, a membrane, or pneumonia",
+    "ids": [
+     "RS-A9",
+     "RS-A10",
+     "RS-A2"
+    ],
+    "leads": "streptococcal throat, diphtheria, pneumococcal pneumonia"
+   },
+   {
+    "who": "Fever and a stiff neck",
+    "ids": [
+     "CNS-A1",
+     "CNS-A8",
+     "CNS-A7",
+     "CNS-A13",
+     "CNS-A5"
+    ],
+    "leads": "pyogenic, neonatal, fungal and amoebic meningitis"
+   },
+   {
+    "who": "After a bite, a wound or a burn",
+    "ids": [
+     "CNS-A4",
+     "CNS-A3",
+     "SST-A3",
+     "RS-A3"
+    ],
+    "leads": "rabies, tetanus, gas gangrene, hospital infection"
+   },
+   {
+    "who": "Paralysis, an epidemic, a skin patch, a swollen foot",
+    "ids": [
+     "CNS-A11",
+     "CNS-A18",
+     "SST-A5",
+     "SST-A1"
+    ],
+    "leads": "polio, Japanese encephalitis, leprosy, mycetoma"
+   }
+  ],
+  "pattern": [
+   "Name the disease from the case",
+   "Name the agent",
+   "Explain the pathogenesis",
+   "Diagnose it in the lab",
+   "Prevent it (vaccine or prophylaxis)"
+  ],
+  "marks_labels": {
+   "RS-A6": [
+    "Dx",
+    "agent",
+    "lab diagnosis",
+    "drug resistance"
+   ],
+   "RS-A3": [
+    "type",
+    "define, explain",
+    "agent",
+    "lab diagnosis",
+    "prevention"
+   ],
+   "CNS-A4": [
+    "Dx",
+    "agent",
+    "pathogenesis",
+    "lab diagnosis",
+    "post-exposure prophylaxis"
+   ],
+   "RS-A2": [
+    "Dx",
+    "agent",
+    "lab diagnosis",
+    "choosing treatment"
+   ]
+  },
+  "notes": [
+   "This block has the most long questions in microbiology. Lab diagnosis is the biggest part of most cases, and prevention often ends them.",
+   "RS-A1 and RS-A5 (influenza), RS-A4 (tuberculosis) and SST-A2 (leprosy) are essays with no patient."
+  ]
+ },
+ "insights": [
+  {
+   "h": "Paper 2 carries this block",
+   "t": "{p2_dated} of {n_dated} dated appearances were in Paper 2 and {p1_dated} in Paper 1."
+  },
+  {
+   "h": "Three areas carry the block",
+   "t": "Rabies, polio and encephalitis ({sec_enceph}), wounds and clostridia ({sec_wound}) and skin fungi ({sec_fungi}) make up {top3} of the {n_asks} times this block was asked."
+  },
+  {
+   "h": "The brain infections have faded",
+   "t": "Rabies, polio, JE and prions came {early_enceph} times in 2010–2017 but {late_enceph} in 2018–2025, only {recent_enceph} of them since 2022."
+  },
+  {
+   "h": "Wound infections are rising fast",
+   "t": "Tetanus, gas gangrene and anthrax went from {early_wound} in 2010–2017 to {late_wound} in 2018–2025, and {recent_wound} of those came since 2022."
+  },
+  {
+   "h": "Meningitis is mostly recent",
+   "t": "Meningitis came {early_mening} times in 2010–2017 and {late_mening} in 2018–2025, and {recent_mening} of those came since 2022."
+  },
+  {
+   "h": "Supplementary papers repeat the classics",
+   "t": "{supple_topic_repeat} of the {n_supple} undated supplementary questions are on topics that also came in dated papers, and {supple_entry_repeat} are near-copies of a dated question."
+  }
+ ]
+}
