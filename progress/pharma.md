@@ -2,7 +2,7 @@
 
 ## Now
 - **Next to write (Claude Duet):** Unit 3 · Long questions · Batch 2 of 4: CNS-A6 (+A9), CNS-A7, CNS-A8 (+A10, A12), CNS-A11, CNS-A13 (Levodopa; Benzodiazepines; Phenytoin, carbamazepine; Valproate; Morphine).
-- **Next to build (PHARMA project thread):** Unit 1 · Long questions · Batch 3 of 4: ANS-A8 (+A11, A13), A9, A10, A12, A14, A15, all written. Fill the PHOTO NEEDED notes first (docs/FORMAT.md), then build all 5 in one PDF. Also written and waiting, in plan order: Unit 1 Long Batch 4, all 3 Explain why batches, the Mechanism batch, all 5 Short notes batches, and Unit 2 Long Batches 1–5, Explain why Batches 1–3 and Mechanism Batches 1–3 and Short notes Batches 1–2 (Unit 2 fully written), and Unit 3 Long Batch 1 (Unit 2 and 3 files are in questions/pharma/unit2/ and unit3/).
+- **Next to build (PHARMA project thread):** nothing for now. Every written batch is on the Needs redo list below (below the depth bar in docs/DEPTH.md), so do not build any of them. Build a batch only after its Status line says "redone to depth, passes depth_check". Before building, run `python3 tools/depth_check.py` on the batch's files: all must PASS.
 - **Depth first (Anmol, 20 Dec 2026):** no time or token limit; depth over batch count. Every file follows docs/DEPTH.md and must PASS `python3 tools/depth_check.py` before it is marked written. Reports list each question's counts next to GEN-A1/GEN-B1 (`--report`).
 - **Depth redo:** on 20 Dec 2026 only 12 of 193 written files passed the bar (GEN-A1 to A3, GEN-B1 to B4, B7, ANS-B2 to B4, B9). Redo in plan order, one batch when Anmol asks, starting with Unit 2 Long Batch 1. Each redone batch's Status line says "redone to depth".
 - Anmol only says "write the next batch" (Duet) or "build the next batch" (PHARMA thread). Each reads this section, does that batch, then moves its marker to the next batch in the plan below and updates the batch's Status line. Tell Anmol the batch by its name and topics, not just the codes.
@@ -17,6 +17,27 @@ Unit by unit (bank blocks; Unit 1 = GEN + ANS + RS). Subject order: Pharma Unit 
 - Claude Duet (no Chrome, no Wikipedia) WRITES question files, pushes them, and adds a progress row "question file only, PDF to build".
 - The PHARMA project thread (Chrome + Wikipedia) BUILDS: renders the PDF, fixes layout, adds new photos, checks facts, pushes, sends the PDF to Anmol.
 - Anmol just says "build" in the PHARMA thread; it reads this file to see what is waiting. Only one place works on a question at a time.
+
+
+## Needs redo (below the depth bar, checked 20 Dec 2026)
+Rule for the PHARMA build thread: **never build a batch on this list.** When a batch is redone and every file passes `python3 tools/depth_check.py`, the writer removes it from this list and sets its Status to "redone to depth, passes depth_check". If the batch was already built, the Status adds "REBUILD NEEDED: old PDF is the thin version".
+
+Result of the check over every written batch: **no batch passes as a whole.** Only GEN-A1 (not in a batch), GEN-A2, GEN-A3, GEN-B1 to B4, GEN-B7, ANS-B2 to B4 and ANS-B9 pass. C and D bars are provisional until Anmol approves a sample (docs/DEPTH.md).
+
+Already built from thin files, so REBUILD NEEDED after redo:
+- Unit 1 · Long questions · Batch 1 (GEN-A4, A6, A7 below the bar; GEN-A2, A3 pass)
+- Unit 1 · Long questions · Batch 2 (ANS-A1, A2, A3, A4, A7 all below)
+
+Written, not built, redo before building (plan order):
+- Unit 1 · Long questions · Batches 3 and 4
+- Unit 1 · Explain why · Batches 1, 2, 3 (in Batch 1 only GEN-B5, B6, ANS-B1 are below; in Batch 2 all but ANS-B4, B9)
+- Unit 1 · Mechanism · Batch 1
+- Unit 1 · Short notes · Batches 1 to 5
+- Unit 2 · Long questions · Batches 1 to 5 (Batch 1 is being redone first, night of 19–20 Dec, as Anmol asked)
+- Unit 2 · Explain why · Batches 1 to 3
+- Unit 2 · Mechanism · Batches 1 to 3
+- Unit 2 · Short notes · Batches 1 and 2
+- Unit 3 · Long questions · Batch 1
 
 ## Batch plan (2026-12-19)
 Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1 keeps its earlier 4-PDF split), the other groups up to 10 per PDF. Codes are lead questions; rewordings in brackets are covered on the lead's pages. Status: to write → written (not built) → built (date, PDF).
