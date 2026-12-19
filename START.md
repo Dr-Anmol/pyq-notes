@@ -36,4 +36,5 @@ Needs: Python 3 + PyYAML; Node + Playwright with Chromium (or Python Playwright:
 - Quote PYQs word for word with ID, ×N and years. Never invent a PYQ, year, count, page number, statistic, trial, approval, notification or brand. Items marked ADDED were never asked.
 - Say "I'm not certain" when true. India facts carry ✓ searched / F file / ? not checked.
 - Follow subjects/STYLE.md in every subject.
+- Reference lines marked [memory] or [Oct file] are unchecked. Before such a number goes on a page, search it; then update that line in the reference file to [checked: source, date] and commit it.
 - This repo is PUBLIC: never commit textbook PDFs, page scans or personal details.
