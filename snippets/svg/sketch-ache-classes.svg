@@ -1,0 +1,7 @@
+<svg viewBox="0 0 330 160" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="none" stroke="#5a5a5a" stroke-linecap="round" stroke-linejoin="round">
+<path d="M165,30 L80,60" stroke-width="1.6"/><path d="M165,30 L250,60" stroke-width="1.6"/>
+<path d="M80,80 L40,104" stroke-width="1.4"/><path d="M80,80 L120,104" stroke-width="1.4"/><path d="M250,80 L210,104" stroke-width="1.4"/><path d="M250,80 L290,104" stroke-width="1.4"/>
+<g fill="#5a5a5a" stroke="none" font-family="Kalam, cursive"><text x="120" y="22" font-size="12">anticholinesterases</text><text x="44" y="76" font-size="12">reversible</text><text x="212" y="76" font-size="12">irreversible</text>
+<text x="8" y="120" font-size="10.5">carbamates</text><text x="100" y="120" font-size="10.5">others</text><text x="190" y="120" font-size="10.5">OPs</text><text x="262" y="120" font-size="10.5">carbaryl</text>
+<text x="8" y="136" font-size="9.5">neo, pyrido,</text><text x="8" y="149" font-size="9.5">physo</text><text x="100" y="136" font-size="9.5">edrophonium,</text><text x="100" y="149" font-size="9.5">donepezil</text><text x="190" y="136" font-size="9.5">malathion,</text><text x="190" y="149" font-size="9.5">sarin</text><text x="262" y="136" font-size="9.5">propoxur</text></g>
+</svg>

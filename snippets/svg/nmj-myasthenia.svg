@@ -1,0 +1,17 @@
+<svg viewBox="0 0 470 230"><defs><marker id="nm" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text x="235" y="16" text-anchor="middle" font-size="13" font-weight="650">Myasthenia gravis at the neuromuscular junction</text>
+<rect x="10" y="34" width="210" height="150" rx="8" fill="#e6f2ec" stroke="#2F7D66"/><text x="115" y="52" text-anchor="middle" font-size="11" font-weight="650" fill="#2F7D66">Normal</text>
+<rect x="250" y="34" width="210" height="150" rx="8" fill="#fbe6df" stroke="#B5523B"/><text x="355" y="52" text-anchor="middle" font-size="11" font-weight="650" fill="#B5523B">Myasthenia gravis</text>
+<path d="M40,70 Q115,58 190,70" stroke="#555" fill="none" stroke-width="2"/><text x="115" y="84" text-anchor="middle" font-size="9.6" fill="#333">nerve releases ACh</text>
+<path d="M40,150 L190,150" stroke="#555" stroke-width="2"/>
+<g fill="#2F7D66"><rect x="54" y="140" width="10" height="10"/><rect x="80" y="140" width="10" height="10"/><rect x="106" y="140" width="10" height="10"/><rect x="132" y="140" width="10" height="10"/><rect x="158" y="140" width="10" height="10"/></g>
+<text x="115" y="172" text-anchor="middle" font-size="9.6" fill="#333">many nicotinic receptors: strong contraction</text>
+<path d="M280,70 Q355,58 430,70" stroke="#555" fill="none" stroke-width="2"/><text x="355" y="84" text-anchor="middle" font-size="9.6" fill="#333">same ACh released</text>
+<path d="M280,150 L430,150" stroke="#555" stroke-width="2"/>
+<g fill="#B5523B"><rect x="300" y="140" width="10" height="10"/><rect x="372" y="140" width="10" height="10"/></g>
+<g fill="#8A6A1F"><text x="326" y="136" font-size="13">Y</text><text x="350" y="136" font-size="13">Y</text><text x="398" y="136" font-size="13">Y</text></g>
+<text x="355" y="112" text-anchor="middle" font-size="9.6" fill="#8A6A1F">antibodies (Y) block and destroy receptors</text>
+<text x="355" y="172" text-anchor="middle" font-size="9.6" fill="#333">few receptors: weak, tires with use</text>
+<text x="235" y="206" text-anchor="middle" font-size="10.5" fill="#1f5f8b" font-weight="650">Neostigmine: ACh lasts longer → enough to fire the few receptors left</text>
+<text x="235" y="222" text-anchor="middle" font-size="9.6" fill="#777">Schematic.</text>
+</svg>

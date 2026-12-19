@@ -1,0 +1,8 @@
+<svg viewBox="0 0 330 150" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="none" stroke="#5a5a5a" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20,70 L310,70" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="70" cy="110" r="16" stroke-width="1.6"/><circle cx="240" cy="110" r="16" stroke-width="1.6"/>
+<path d="M240,94 L240,40" stroke-width="1.6"/><path d="M234,48 L240,38 L246,48" stroke-width="1.6"/>
+<path d="M70,94 L70,78" stroke-width="1.6"/><path d="M60,78 L80,78" stroke-width="2"/>
+<g fill="#5a5a5a" stroke="none" font-family="Kalam, cursive"><text x="100" y="64" font-size="11">blood-brain barrier</text><text x="62" y="115" font-size="13">N⁺</text><text x="232" y="115" font-size="13">N</text>
+<text x="30" y="145" font-size="11">neostigmine: stays out</text><text x="196" y="145" font-size="11">physostigmine: enters</text><text x="200" y="28" font-size="11">brain (CNS effects)</text></g>
+</svg>

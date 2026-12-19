@@ -1,0 +1,8 @@
+<svg viewBox="0 0 470 236">
+<text x="235" y="16" text-anchor="middle" font-size="13" font-weight="650">Myasthenia gravis: four layers of treatment</text>
+<rect x="10" y="30" width="450" height="40" rx="6" fill="#e6f2ec" stroke="#2F7D66"/><text x="20" y="47" font-size="11" font-weight="650" fill="#2F7D66">1. Symptoms: more ACh at the junction</text><text x="20" y="62" font-size="9.6" fill="#333">pyridostigmine or neostigmine (+ glycopyrrolate or propantheline for gut side effects)</text>
+<rect x="10" y="78" width="450" height="40" rx="6" fill="#eef3f7" stroke="#1f5f8b"/><text x="20" y="95" font-size="11" font-weight="650" fill="#1f5f8b">2. Immune attack: fewer antibodies</text><text x="20" y="110" font-size="9.6" fill="#333">prednisolone; steroid-sparing azathioprine, mycophenolate, ciclosporin, tacrolimus</text>
+<rect x="10" y="126" width="450" height="40" rx="6" fill="#fbf3e2" stroke="#8A6A1F"/><text x="20" y="143" font-size="11" font-weight="650" fill="#8A6A1F">3. Source: the thymus</text><text x="20" y="158" font-size="9.6" fill="#333">thymectomy (always if thymoma; helps many with generalised disease)</text>
+<rect x="10" y="174" width="450" height="40" rx="6" fill="#fbe6df" stroke="#B5523B"/><text x="20" y="191" font-size="11" font-weight="650" fill="#B5523B">4. Crisis: remove antibodies fast, support breathing</text><text x="20" y="206" font-size="9.6" fill="#333">plasmapheresis or IV immunoglobulin, ventilation, ICU</text>
+<text x="10" y="230" font-size="9.6" fill="#777">Throughout: avoid drugs that weaken the junction (aminoglycosides, magnesium, etc.).</text>
+</svg>
