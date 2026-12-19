@@ -1,8 +1,8 @@
 # Pharmacology progress
 
 ## Now
-- **Next to write (Claude Duet):** Unit 3 · Long questions · Batch 2 of 4: CNS-A6 (+A9), CNS-A7, CNS-A8 (+A10, A12), CNS-A11, CNS-A13 (Levodopa; Benzodiazepines; Phenytoin, carbamazepine; Valproate; Morphine).
-- **Next to build (PHARMA project thread):** nothing for now. Every written batch is on the Needs redo list below (below the depth bar in docs/DEPTH.md), so do not build any of them. Build a batch only after its Status line says "redone to depth, passes depth_check". Before building, run `python3 tools/depth_check.py` on the batch's files: all must PASS.
+- **Next to write (Claude Duet):** redo, not new batches, unless Anmol says otherwise: next is Unit 1 · Long questions · Batch 1 (GEN-A4, A6, A7 below the bar; GEN-A2, A3 pass), then Unit 1 Long Batch 2, both already built (rebuild needed). Unit 3 Long Batch 2 waits (CNS-A6, A7 drafts not pushed).
+- **Next to build (PHARMA project thread):** Unit 2 · Long questions · Batch 1 of 5 (CVS-A1 to A5), redone to depth on 20 Dec 2026 and passing depth_check. Fill its PHOTO NEEDED notes (19 keys, listed in its Status line), then build all 5 in one PDF and look at every page. Every other written batch is on the Needs redo list below: do not build those. Before any build, run `python3 tools/depth_check.py` on the batch's files: all must PASS.
 - **Depth first (Anmol, 20 Dec 2026):** no time or token limit; depth over batch count. Every file follows docs/DEPTH.md and must PASS `python3 tools/depth_check.py` before it is marked written. Reports list each question's counts next to GEN-A1/GEN-B1 (`--report`).
 - **Depth redo:** on 20 Dec 2026 only 12 of 193 written files passed the bar (GEN-A1 to A3, GEN-B1 to B4, B7, ANS-B2 to B4, B9). Redo in plan order, one batch when Anmol asks, starting with Unit 2 Long Batch 1. Each redone batch's Status line says "redone to depth".
 - Anmol only says "write the next batch" (Duet) or "build the next batch" (PHARMA thread). Each reads this section, does that batch, then moves its marker to the next batch in the plan below and updates the batch's Status line. Tell Anmol the batch by its name and topics, not just the codes.
@@ -35,7 +35,7 @@ Written, not built, redo before building (plan order):
 - Unit 1 · Explain why · Batches 1, 2, 3 (in Batch 1 only GEN-B5, B6, ANS-B1 are below; in Batch 2 all but ANS-B4, B9)
 - Unit 1 · Mechanism · Batch 1
 - Unit 1 · Short notes · Batches 1 to 5
-- Unit 2 · Long questions · Batches 1 to 5 (Batch 1 is being redone first, night of 19–20 Dec, as Anmol asked)
+- Unit 2 · Long questions · Batches 2 to 5 (Batch 1 redone and passing, 20 Dec)
 - Unit 2 · Explain why · Batches 1 to 3
 - Unit 2 · Mechanism · Batches 1 to 3
 - Unit 2 · Short notes · Batches 1 and 2
@@ -98,7 +98,7 @@ Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1
 **Long questions** (24 to prepare, 5 batches)
 1. **Unit 2 · Long questions · Batch 1 of 5**: Statins; Heart failure; ACE inhibitors, ARBs; Myocardial infarction  
    Codes: CVS-A1, CVS-A2, CVS-A3, CVS-A4, CVS-A5  
-   Status: written 2026-12-19 (night run), not built. Photo needed: xanthelasma (CVS-A1), angioedema_lips (CVS-A3), pitting_oedema (CVS-A4)
+   Status: redone to depth, passes depth_check (20 Dec 2026), not built. Photo needed: xanthelasma, tendon_xanthoma, statin_strip, aorta_atheroma, lipid_report (CVS-A1); pitting_oedema, cxr_pulm_oedema, foxglove, jvp_raised (CVS-A2); enalapril_strip, angioedema_lips, bp_measure, telmisartan_strip, urine_dipstick (CVS-A3); oxygen_sitting, cxr_pulm_oedema, arni_pack (CVS-A4); isdn_sl_tablet, gtn_spray_tongue, aspirin_low_dose, ecg_stemi (CVS-A5). Check page fit after filling photos.
 2. **Unit 2 · Long questions · Batch 2 of 5**: Heart failure; Nitrates; Antihypertensives  
    Codes: CVS-A6, CVS-A7 (+A10, A15), CVS-A8, CVS-A9, CVS-A11  
    Status: written 2026-12-19 (night run), not built
