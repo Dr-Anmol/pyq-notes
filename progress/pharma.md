@@ -1,7 +1,7 @@
 # Pharmacology progress
 
 ## Now
-- **Next to write (Claude Duet):** Unit 1 · Short notes · Batch 4 of 5: GEN-D28, GEN-D29, GEN-D30, GEN-D31, GEN-D32, GEN-D33, GEN-D34, GEN-D35, GEN-D37 (Receptors; Modifying factors; Metabolism; Clearance, half-life; Essential drugs; Routes; Tolerance).
+- **Next to write (Claude Duet):** Unit 1 · Short notes · Batch 5 of 5: GEN-D38, ANS-D1 (+D4), ANS-D2, ANS-D3, ANS-D5, RS-D1, RS-D2, RS-D3 (Routes; Atropine; Myasthenia gravis; Glaucoma; Asthma drugs; Cough).
 - **Next to build (PHARMA project thread):** Unit 1 · Long questions · Batch 1 of 4: GEN-A2, A3 (+A5), A4 (+A8), A6, A7, all written. Fill the PHOTO NEEDED notes first (docs/FORMAT.md), then build all 5 in one PDF. Long Batches 2, 3 and 4 and Explain why Batch 1 are also written and waiting.
 - Anmol only says "write the next batch" (Duet) or "build the next batch" (PHARMA thread). Each reads this section, does that batch, then moves its marker to the next batch in the plan below and updates the batch's Status line. Tell Anmol the batch by its name and topics, not just the codes.
 - Order: Pharma Unit 1 batches in the order below (long, explain why, mechanism, short notes). Patho and micro are paused until Anmol finalises their profiles (they will get the same kind of plan); until then, after Pharma Unit 1 ask Anmol what comes next.
@@ -63,7 +63,7 @@ Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1
    Status: written 2026-12-19 (night run), not built. Photo needed: barium_meal_xray (GEN-D27)
 4. **Unit 1 · Short notes · Batch 4 of 5**: Receptors; Modifying factors; Metabolism; Clearance, half-life; Essential drugs; Routes; Tolerance  
    Codes: GEN-D28, GEN-D29, GEN-D30, GEN-D31, GEN-D32, GEN-D33, GEN-D34, GEN-D35, GEN-D37  
-   Status: to write
+   Status: written 2026-12-19 (night run), not built
 5. **Unit 1 · Short notes · Batch 5 of 5**: Routes; Atropine; Myasthenia gravis; Glaucoma; Asthma drugs; Cough  
    Codes: GEN-D38, ANS-D1 (+D4), ANS-D2, ANS-D3, ANS-D5, RS-D1, RS-D2, RS-D3  
    Status: to write
@@ -276,6 +276,7 @@ Starting fresh (Anmol, 2026-12-19): nothing counts as done yet. Earlier rounds (
 | 2026-12-19 | Unit 1 · Short notes · Batch 1 of 5 written (GEN-D1 to D9: adherence, pharmacovigilance, absorption, antagonism, Vd, therapeutic index, P-drug, tolerance, TDM) · not built |
 | 2026-12-19 | GEN-D10 to GEN-D18 | Question files only; PDF to be built | Unit 1 · Short notes · Batch 2, night run; 4 pages each, backup printer only. No new photos needed (uses belladonna, digoxin_tab, nitro_forms). New charts: drug-sources, drug-names, first-pass-path, physio-antag, orphan-drugs, essential-criteria, halflife-steps, loading-dose; sketches: sketch-sources, sketch-names, sketch-physio-antag, sketch-orphan, sketch-essential, sketch-halflife, sketch-loading. Unchecked: trial subject numbers and half-life examples (as usually taught), CDSCO 2019 rules, rare disease policy, NLEM edition, generic-prescribing rules. |
 | 2026-12-19 | GEN-D19 to GEN-D27 | Question files only; PDF to be built | Unit 1 · Short notes · Batch 3, night run; 4 pages each, backup printer only. PHOTO NEEDED: barium_meal_xray (GEN-D27). New charts: ppb-binding, agonist-spectrum, synergism-types, enzyme-induction, redistribution, receptor-antagonists, diagnostic-drugs; sketches: sketch-ppb, sketch-agonists, sketch-synergism, sketch-induction, sketch-redistribution, sketch-ess-orphan, sketch-diagnostic. Unchecked: inverse agonist examples and redistribution drug list (as usually taught), edrophonium availability, KDT chapter for diagnostic agents, NLEM edition. |
+| 2026-12-19 | GEN-D28 to GEN-D35, GEN-D37 | Question files only; PDF to be built | Unit 1 · Short notes · Batch 4, night run; 4 pages each, backup printer only. No new photos needed (GEN-D33 uses nitro_forms). New charts: graded-drc, pharmacogenetics, phase2-conjugation, kinetics-orders, fdc-pros-cons, sublingual-route, pk-adme, gpcr-pathways; sketches: sketch-graded-drc, sketch-pgx, sketch-phase2, sketch-orders, sketch-fdc, sketch-sublingual, sketch-adme, sketch-gpcr, sketch-tachy. Unchecked: G6PD testing in the malaria programme, irrational-FDC ban details, desensitisation examples (as usually taught). |
 
 ## Next
 See **Now** at the top.
