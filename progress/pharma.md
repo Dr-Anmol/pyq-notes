@@ -1,8 +1,8 @@
 # Pharmacology progress
 
 ## Now
-- **Next to write (Claude Duet):** Unit 2 · Short notes · Batch 1 of 2: CVS-D1, CVS-D2, CVS-D3, KID-D1, BLD-D1, BLD-D2 (Antihypertensives; ACE inhibitors, ARBs; Digoxin; Furosemide; Thrombolytics; Iron).
-- **Next to build (PHARMA project thread):** Unit 1 · Long questions · Batch 2 of 4: ANS-A1 (+A5), A2 (+A6), A3, A4, A7, all written. Fill the PHOTO NEEDED notes first (docs/FORMAT.md), then build all 5 in one PDF. Also written and waiting, in plan order: Unit 1 Long Batches 3–4, all 3 Explain why batches, the Mechanism batch, all 5 Short notes batches, and Unit 2 Long Batches 1–5, Explain why Batches 1–3 and Mechanism Batches 1–3 (Unit 2 files are in questions/pharma/unit2/).
+- **Next to write (Claude Duet):** Unit 2 · Short notes · Batch 2 of 2: BLD-D3, BLD-D4, BLD-D5, BLD-D6, BLD-D7, BLD-D8 (Thrombolytics; Heparin; Erythropoietin; Iron).
+- **Next to build (PHARMA project thread):** Unit 1 · Long questions · Batch 2 of 4: ANS-A1 (+A5), A2 (+A6), A3, A4, A7, all written. Fill the PHOTO NEEDED notes first (docs/FORMAT.md), then build all 5 in one PDF. Also written and waiting, in plan order: Unit 1 Long Batches 3–4, all 3 Explain why batches, the Mechanism batch, all 5 Short notes batches, and Unit 2 Long Batches 1–5, Explain why Batches 1–3 and Mechanism Batches 1–3 and Short notes Batch 1 (Unit 2 files are in questions/pharma/unit2/).
 - Anmol only says "write the next batch" (Duet) or "build the next batch" (PHARMA thread). Each reads this section, does that batch, then moves its marker to the next batch in the plan below and updates the batch's Status line. Tell Anmol the batch by its name and topics, not just the codes.
 - Order: Pharma Unit 1 batches in the order below (long, explain why, mechanism, short notes). Patho and micro are paused until Anmol finalises their profiles (they will get the same kind of plan); until then, after Pharma Unit 1 ask Anmol what comes next.
 
@@ -112,7 +112,7 @@ Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1
 **Short notes** (12 to prepare, 2 batches)
 1. **Unit 2 · Short notes · Batch 1 of 2**: Antihypertensives; ACE inhibitors, ARBs; Digoxin; Furosemide; Thrombolytics; Iron  
    Codes: CVS-D1, CVS-D2, CVS-D3, KID-D1, BLD-D1, BLD-D2  
-   Status: to write
+   Status: written 2026-12-19 (night run), not built (BLD-D2 needs photo iron_tablets, same key as BLD-A1)
 2. **Unit 2 · Short notes · Batch 2 of 2**: Thrombolytics; Heparin; Erythropoietin; Iron  
    Codes: BLD-D3, BLD-D4, BLD-D5, BLD-D6, BLD-D7, BLD-D8  
    Status: to write
@@ -289,6 +289,7 @@ Starting fresh (Anmol, 2026-12-19): nothing counts as done yet. Earlier rounds (
 | 2026-12-19 | Unit 2 Mechanism B1 written (Claude Duet): CVS-C1 (+C7) atorvastatin, C2 ramipril in CCF, C3 frusemide in LVF, C4 (+C5, C11) nitrates in angina, C6 olmesartan, C8 nifedipine in hypertension, C9 verapamil in arrhythmia, C10 digoxin in CCF. 8 files, 3 pages + night page each. Photos from library: nitro_forms, digoxin_tab. Not checked: KDT chapter numbers, doses and levels 'as usually taught', NLEM lines |
 | 2026-12-19 | Unit 2 Mechanism B2 written (Claude Duet): CVS-C12 adenosine in PSVT, KID-C1 (+C2) solifenacin in overactive bladder, KID-C3 ACEi cough, KID-C4 thiazides in hypertension, KID-C5 ACEi in hypertension, KID-C6 K⁺-sparing diuretics in hepatic oedema, BLD-C1 ticagrelor, BLD-C2 (+C11) erythropoietin. 8 files, 3 pages + night page each. PHOTO NEEDED: ascites_abdomen (KID-C6). Not checked: KDT chapter numbers, doses and percentages 'as usually taught' (ACEi cough rate, solifenacin half-life, spironolactone:furosemide ratio, ticagrelor dyspnoea cause), NLEM lines |
 | 2026-12-19 | Unit 2 Mechanism B3 written (Claude Duet): BLD-C3 warfarin, C4 clopidogrel, C5 heparin, C6 cyanocobalamin, C7 vitamin K, C8 (+C9) LMWH in DVT, C10 streptokinase in AMI. 7 files, 3 pages + night page each. No photos needed. Cross-links to patho thrombosis (GP-B20, C22, C30, D8), megaloblastic (HAEM-A3, B2), MI (CVS-A2, C1). Not checked: KDT chapter numbers, doses and INR/aPTT ranges 'as usually taught', India lines |
+| 2026-12-19 | Unit 2 Short notes B1 written (Claude Duet): CVS-D1 amlodipine, CVS-D2 losartan, CVS-D3 cardiac glycosides, KID-D1 furosemide, BLD-D1 alteplase, BLD-D2 parenteral iron therapy. 6 files, 3 pages + night page each. Photos from library: dig_ecg (CVS-D3). PHOTO NEEDED: iron_tablets (BLD-D2). Not checked: KDT chapter numbers, half-lives and doses 'as usually taught' (amlodipine t½, digoxin kinetics, alteplase stroke window and fibrin selectivity figure, FCM dose), NLEM and India lines (Anaemia Mukt Bharat) |
 
 ## Next
 See **Now** at the top.
