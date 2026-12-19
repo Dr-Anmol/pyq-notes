@@ -16,6 +16,7 @@ Starting fresh (Anmol, 2026-12-19): nothing counts as done yet. Earlier rounds (
 
 | Date | Questions | Output | Notes |
 |---|---|---|---|
+| 2026-12-19 | GEN-A1 | /mnt/project-files/pyq-pharma-unit1/GEN-A1-sample.pdf (8 pages) | Approved by Anmol; also the long-question template (docs/FORMAT.md). |
 
 ## Next
-PDF 1 (GEN long questions), starting with one sample (GEN-A1) for Anmol to check. Add the first row above only after Anmol approves it.
+PDF 1, the other 5 GEN long questions: GEN-A2, A3 (+A5), A4 (+A8), A6, A7. Follow the long-question recipe in docs/FORMAT.md and copy questions/pharma/unit1/GEN-A1.html.
