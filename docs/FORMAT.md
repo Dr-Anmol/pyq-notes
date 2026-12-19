@@ -53,12 +53,12 @@ Inside, each column is `<div class="col"> ... </div>`.
 | `<div class="self" style="margin-top:auto">` | Self-check answers pinned to the bottom of the last page. |
 | `<div class="col vsum"><chart …/><div class="kws"><kw sub="one line">Keyword</kw>×3</div></div>` | Page-1 visual summary: 1 picture + 3 numbered keywords. |
 | `<ladder top="Exam line: …" bottom="Biology: …"><rung q="Why …?">answer</rung>×4–5</ladder>` | Why-ladder: exam sentence down to biology, coloured rungs. |
-| `<skeleton total="≈23 min" label="for 10–15 marks"><step t="2 min">Define</step>…</skeleton>` | Skeleton strip with time targets. Put it first inside the exam page: it spans the full width. |
+| `<skeleton total="≈23 min" label="for 15 marks"><step t="2 min">Define</step>…</skeleton>` | Skeleton strip with time targets. Put it first inside the exam page: it spans the full width. |
 | `<div class="pen"><div class="hd">ID · ×N (years) · Group · marks · priority</div><h2>Heading</h2><p>…</p></div>` | Handwritten exam answer: black-pen headings, blue-pen content (Kalam font). Tables inside: black header, blue entries. `<span class="star">★</span>` marks a top-3 point. |
 | `<sketch name="sketch-…" title="Draw: …" time="60 s"/>` | Pencil diagram the student can copy in about 60 s (SVG in `snippets/svg/`, grey strokes, Kalam labels). |
 | `<top3><li>…</li>×3</top3>` | ★ Top 3: if you remember only these. |
 | `<xlink subj="Micro" id="GM-C18" n="×1 · 2014 P1" why="how it links">exact question text</xlink>` | Cross-subject link: ID + exact question + one line on the link. |
-| (automatic) | 🌙 Night-before sheet: build.py adds it at the end of every PDF, on a new page, from each question's skeleton, top3 and first sketch (2 cards per page). |
+| (automatic) | 🌙 Night-before page: build.py adds one right after each question (Q1, its night page, Q2, its night page…): skeleton and ★ top 3 on the left, every `sketch` of the question drawn big on the right. |
 
 ## Page recipe: Explain why (5–6 marks) = 4–5 pages
 
@@ -70,7 +70,23 @@ Inside, each column is `<div class="col"> ... </div>`.
 
 Merge pages 3–4 when the topic is small (GEN-B6 used 4 pages).
 
-## Page recipe: Long question (10–15 marks) = 6–7 pages + night sheet
+## Page counts and marks (decided 2026-12-19)
+
+| Type | Marks | Pages (+ night page) |
+|---|---|---|
+| Long (A) | 15 (show the paper's split, e.g. 3+4+3, when the bank gives one) | 6–7 |
+| Explain why (B) | 5–6 | 4–5 |
+| Mechanism (C) | 5–6 | 3 |
+| Short note (D) | 5–6 | 3 |
+
+## Which questions get pages
+
+- Only the "to prepare" questions: each lead in the bank. A reworded repeat ("Same question, other wording") never gets its own pages.
+- Page 1 of the lead prints every other wording under it: exact text, ID, year and marks split.
+- If a rewording asks a part the lead doesn't (GEN-A5 adds first-pass metabolism to GEN-A3), add a heading for it in the teaching and in the pen answer, marked "for GEN-A5".
+- Same-topic questions from other groups (e.g. GEN-D8 and GEN-D35 under GEN-A1) go in the "Also asked on this topic" box with their exact wording. They still get their own FULL pages when their group comes up, even if a long answer already taught the topic: Anmol may study groups out of order, and the repeat works as revision.
+
+## Page recipe: Long question (15 marks) = 6–7 pages + night sheet
 
 Model file: `questions/pharma/unit1/GEN-A1.html`. Style rules: `subjects/STYLE.md`.
 

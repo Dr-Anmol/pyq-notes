@@ -13,6 +13,10 @@ Shared blocks in every question (see docs/FORMAT.md): visual summary on page 1 (
 5. **Exam-answer colours = what Anmol writes with:** black pen for headings, blue pen for the content and highlights, pencil (grey, sketchy) for diagrams. Tables: header row black, entries blue. Pen sketches use pencil only.
 6. **Long answers** (15 marks) are sized for about 3-4 handwritten pages.
 7. **Cross-subject links** give the ID AND the exact question wording, e.g. "🔗 Patho RS-B1 ×4: 'Discuss the pathogenesis of primary tuberculosis.'" Never a bare ID.
-8. **Night-before sheet** at the end of every PDF, starting on a new page: for each question, its skeleton strip, ★ top 3 and pen sketch.
+8. **Night-before page** right after each question, one question per page (Q1, its night page, Q2, its night page…): skeleton strip, ★ top 3 and the pencil sketches drawn big.
 9. No grading of written answers (not wanted).
 10. Subject order: Pharma Unit 1 → Patho Unit 1 → Micro Unit 1 → then the next units (Anmol decides).
+11. **Marks:** long = 15 marks; explain why, mechanism and short notes = 5-6 marks. Pages: long 6-7, explain why 4-5, mechanism 3, short note 3 (plus the night page).
+12. **Only "to prepare" questions get pages.** Reworded repeats are printed on their lead's page 1 (exact text, ID, year), and any extra part they ask gets its own heading in the lead's answer.
+13. **"Also asked on this topic" box** on page 1 lists same-topic questions from other groups with exact wording. Those still get full pages of their own later (Anmol may study out of order; repeats help revision).
+14. **Explain-the-idea photos are welcome** (e.g. a rabbit for natural tolerance to atropine, the belladonna plant), not only drugs, packs and patients.

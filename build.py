@@ -16,7 +16,6 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 PHOTOS = os.path.join(ROOT, "library", "photos")
 DB = yaml.safe_load(open(os.path.join(ROOT, "library", "photos.yaml"))) or {}
 CSS = open(os.path.join(ROOT, "template", "style.css")).read().replace("url(fonts/", "url(file://" + os.path.join(ROOT, "template", "fonts") + "/")
-NIGHT = []  # per question: (id, question, skeleton html, top3 html, sketch html) for the night-before sheet
 PRI = {"MUST": ("🔴 MUST", "pri"), "HIGH": ("🟠 HIGH", "pri h"), "ONCE": ("⚪ ONCE", "pri h"), "DUE": ("DUE", "pri h")}
 esc = html.escape
 
@@ -136,25 +135,20 @@ def build_question(path):
     whole = blocks(body)
     sk = re.search(r'<div class="skelwrap">.*?</div></div></div>', whole, re.S)
     t3 = re.search(r'<div class="top3">.*?</ol></div>', whole, re.S)
-    sh = re.search(r'<sketch\s+([^>]*?)/?>', body)
-    nbsk = ""
-    if sh:
-        a = attrs_of(sh.group(1)); a["title"] = a.get("title", "Draw this")
-        nbsk = sketch(re.match(r"(.*)", " ".join(f'{k}="{v}"' for k, v in a.items())))
-    NIGHT.append((q["id"], q["question"], sk.group(0) if sk else "", t3.group(0) if t3 else "", nbsk))
+    sks = []
+    for m in re.finditer(r'<sketch\s+([^>]*?)/?>', body):
+        a = attrs_of(m.group(1)); a["title"] = a.get("title", "Draw this")
+        sks.append(sketch(re.match(r"(.*)", " ".join(f'{k}="{v}"' for k, v in a.items()))))
+    out.append(night_page(q["id"], q["question"], sk.group(0) if sk else "", t3.group(0) if t3 else "", sks))
     return "\n".join(out)
 
 
-def night_pages():
-    if not NIGHT: return ""
-    pages, per = [], 2
-    chunks = [NIGHT[i:i + per] for i in range(0, len(NIGHT), per)]
-    for j, ch in enumerate(chunks, 1):
-        cards = "".join(f'<div class="nb"><div class="nq"><small>{esc(i)}</small>{esc(qq)}</div>{sk}{t3}{shh}</div>' for i, qq, sk, t3, shh in ch)
-        if len(ch) == 1: cards += '<div></div>'
-        head = f'<div class="run"><span><b>🌙 Night-before sheet</b> · skeleton, ★ top 3 and the sketch for every question</span><span>Page {j} of {len(chunks)}</span></div>'
-        pages.append(f'<section class="page">{head}<div class="body c2">{cards}</div></section>')
-    return "\n".join(pages)
+def night_page(qid, qq, sk, t3, sks):
+    """One night-before page, placed right after its question: skeleton + top 3 left, big sketches right."""
+    head = f'<div class="run"><span><b>🌙 Night-before</b> · {esc(qid)}</span><span>skeleton · ★ top 3 · sketches</span></div>'
+    left = f'<div class="nb"><div class="nq"><small>{esc(qid)}</small>{esc(qq)}</div>{sk}{t3}</div>'
+    right = f'<div class="nb nbsk">{"".join(sks) or "<p class=note>No sketch for this question.</p>"}</div>'
+    return f'<section class="page night">{head}<div class="body c2">{left}{right}</div></section>'
 
 
 def main(a):
@@ -162,7 +156,7 @@ def main(a):
     outpdf = a[a.index("-o") + 1] if "-o" in a else "out/out.pdf"
     os.makedirs(os.path.dirname(os.path.abspath(outpdf)), exist_ok=True)
     doc = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>PYQ</title><style>' + CSS +
-           "</style></head><body>\n" + "\n".join(build_question(f) for f in files) + "\n" + night_pages() + "\n</body></html>")
+           "</style></head><body>\n" + "\n".join(build_question(f) for f in files) + "\n</body></html>")
     tmp = os.path.abspath(outpdf)[:-4] + ".html"
     open(tmp, "w").write(doc)
     args = ["node", os.path.join(ROOT, "render.js"), tmp, os.path.abspath(outpdf)]
