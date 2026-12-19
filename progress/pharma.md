@@ -1,7 +1,7 @@
 # Pharmacology progress
 
 ## Now
-- **Next to write (Claude Duet):** Unit 1 · Short notes · Batch 2 of 5: GEN-D10, GEN-D11, GEN-D12, GEN-D13, GEN-D14, GEN-D15, GEN-D16, GEN-D17, GEN-D18 (Sources, names; Metabolism; Antagonism; Essential drugs; Clinical trials; Clearance, half-life).
+- **Next to write (Claude Duet):** Unit 1 · Short notes · Batch 3 of 5: GEN-D19, GEN-D20, GEN-D21, GEN-D22, GEN-D23, GEN-D24, GEN-D25, GEN-D26, GEN-D27 (Distribution; Essential drugs; Receptors; Antagonism; Metabolism; Sources, names).
 - **Next to build (PHARMA project thread):** Unit 1 · Long questions · Batch 1 of 4: GEN-A2, A3 (+A5), A4 (+A8), A6, A7, all written. Fill the PHOTO NEEDED notes first (docs/FORMAT.md), then build all 5 in one PDF. Long Batches 2, 3 and 4 and Explain why Batch 1 are also written and waiting.
 - Anmol only says "write the next batch" (Duet) or "build the next batch" (PHARMA thread). Each reads this section, does that batch, then moves its marker to the next batch in the plan below and updates the batch's Status line. Tell Anmol the batch by its name and topics, not just the codes.
 - Order: Pharma Unit 1 batches in the order below (long, explain why, mechanism, short notes). Patho and micro are paused until Anmol finalises their profiles (they will get the same kind of plan); until then, after Pharma Unit 1 ask Anmol what comes next.
@@ -54,10 +54,10 @@ Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1
 **Short notes** (44 to prepare, 5 batches)
 1. **Unit 1 · Short notes · Batch 1 of 5**: Pharmacovigilance; Bioavailability; Antagonism; Distribution; Receptors; Essential drugs; Tolerance; Clearance, half-life  
    Codes: GEN-D1, GEN-D2, GEN-D3, GEN-D4, GEN-D5, GEN-D6, GEN-D7, GEN-D8 (+D36), GEN-D9  
-   Status: written 2026-12-19 (night run), not built. Photo needed: pill_organiser (GEN-D1), adr_form (GEN-D2), tdm_graph (GEN-D9)
+   Status: written 2026-12-19 (night run), not built. Photo needed: pill_organiser (GEN-D1), adr_form (GEN-D2)
 2. **Unit 1 · Short notes · Batch 2 of 5**: Sources, names; Metabolism; Antagonism; Essential drugs; Clinical trials; Clearance, half-life  
    Codes: GEN-D10, GEN-D11, GEN-D12, GEN-D13, GEN-D14, GEN-D15, GEN-D16, GEN-D17, GEN-D18  
-   Status: to write
+   Status: written 2026-12-19 (night run), not built
 3. **Unit 1 · Short notes · Batch 3 of 5**: Distribution; Essential drugs; Receptors; Antagonism; Metabolism; Sources, names  
    Codes: GEN-D19, GEN-D20, GEN-D21, GEN-D22, GEN-D23, GEN-D24, GEN-D25, GEN-D26, GEN-D27  
    Status: to write
@@ -274,6 +274,7 @@ Starting fresh (Anmol, 2026-12-19): nothing counts as done yet. Earlier rounds (
 | 2026-12-19 | ANS-B16, ANS-B17, RS-B1 to RS-B8 | Question files only; PDF to be built | Unit 1 · Explain why · Batch 3, night run; 4 pages + night page each, backup printer only. PHOTO NEEDED: adrenal_ct_pheo (ANS-B16), alzheimer_brain (B17), nasal_polyps (RS-B1), nebuliser (RS-B3), montelukast_chewable (RS-B4, B7), mast_cell_histology (RS-B5), cough_syrup (RS-B6), theophylline_sr (RS-B8). New charts: alzheimer-ach, aspirin-lt-shift, leukotriene-pathway, mast-cell-stabiliser, codeine-cough, theophylline-actions; sketches: sketch-alzheimer, sketch-aspirin-asthma, sketch-montelukast, sketch-cromoglycate, sketch-codeine, sketch-theophylline. Unchecked: theophylline range (as usually taught), montelukast boxed-warning year, lecanemab India status, codeine syrup rules in India, NLEM lines. |
 | 2026-12-19 | GEN-C1, ANS-C1 (+C5), ANS-C2, ANS-C3, ANS-C4, ANS-C6, ANS-C7, ANS-C8 | Question files only; PDF to be built | Unit 1 · Mechanism · Batch 1, night run; 3 pages + night page each (idea, why-ladder + KDT facts + bedside + India, pen exam answer), backup printer only. PHOTO NEEDED: pesticide_spraying (ANS-C1), ptosis_mg (C3), nasal_pack (C4), bph_diagram (C7). New charts: tdds-layers, acetazolamide-aqueous, adrenaline-epistaxis, tamsulosin-bph, pyridostigmine-mg; sketches: sketch-tdds, sketch-acetazolamide, sketch-epistaxis, sketch-tamsulosin, sketch-atropine-eye, sketch-pyridostigmine. Several older charts had text shortened to fit their boxes. Unchecked: adrenaline strength on nasal packs, oxime outcome trials, renal-dose dopamine evidence (memory), NLEM lines. |
 | 2026-12-19 | Unit 1 · Short notes · Batch 1 of 5 written (GEN-D1 to D9: adherence, pharmacovigilance, absorption, antagonism, Vd, therapeutic index, P-drug, tolerance, TDM) · not built |
+| 2026-12-19 | GEN-D10 to GEN-D18 | Question files only; PDF to be built | Unit 1 · Short notes · Batch 2, night run; 4 pages each, backup printer only. No new photos needed (uses belladonna, digoxin_tab, nitro_forms). New charts: drug-sources, drug-names, first-pass-path, physio-antag, orphan-drugs, essential-criteria, halflife-steps, loading-dose; sketches: sketch-sources, sketch-names, sketch-physio-antag, sketch-orphan, sketch-essential, sketch-halflife, sketch-loading. Unchecked: trial subject numbers and half-life examples (as usually taught), CDSCO 2019 rules, rare disease policy, NLEM edition, generic-prescribing rules. |
 
 ## Next
 See **Now** at the top.
