@@ -1,20 +1,262 @@
 # Pharmacology progress
 
+## Now
+- **Next to write (Claude Duet):** Unit 1 · Long questions · Batch 1 of 4: GEN-A3 (+A5), A4 (+A8), A6, A7 (GEN-A2 already written).
+- **Next to build (PHARMA project thread):** GEN-A2 as a one-question test now if Anmol asks; otherwise Unit 1 · Long questions · Batch 1 of 4 once all 5 are written.
+- Anmol only says "write the next batch" (Duet) or "build the next batch" (PHARMA thread). Each reads this section, does that batch, then moves its marker to the next batch in the plan below and updates the batch's Status line. Tell Anmol the batch by its name and topics, not just the codes.
+- Order: Pharma Unit 1 batches in the order below (long, explain why, mechanism, short notes). Patho and micro are paused until Anmol finalises their profiles (they will get the same kind of plan); until then, after Pharma Unit 1 ask Anmol what comes next.
+
 Update this after every delivered PDF. IDs from banks/text/pharmacology_pyq.md.
 
 ## Plan (2026-12-19)
 Unit by unit (bank blocks; Unit 1 = GEN + ANS + RS). Subject order: Pharma Unit 1 → Patho Unit 1 → Micro Unit 1, then next units. Restart Unit 1 from the beginning: **long questions (A) first**, 5 per PDF; then Explain why (B) from GEN-B1, Mechanism (C), Short notes (D).
 
-Unit 1 long questions (21 to prepare; rewordings are covered with their lead):
-1. PDF 1: GEN-A1, A2, A3 (+A5), A4 (+A8), A6, A7
-2. PDF 2: ANS-A1 (+A5), A2 (+A6), A3, A4, A7
-3. PDF 3: ANS-A8 (+A11, A13), A9, A10, A12, A14, A15
-4. PDF 4: RS-A1 (+A3, A7), A2, A4 (+A5, A6), A8
-
 ## Workflow (decided 2026-12-19)
 - Claude Duet (no Chrome, no Wikipedia) WRITES question files, pushes them, and adds a progress row "question file only, PDF to build".
 - The PHARMA project thread (Chrome + Wikipedia) BUILDS: renders the PDF, fixes layout, adds new photos, checks facts, pushes, sends the PDF to Anmol.
 - Anmol just says "build" in the PHARMA thread; it reads this file to see what is waiting. Only one place works on a question at a time.
+
+## Batch plan (2026-12-19)
+Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1 keeps its earlier 4-PDF split), the other groups up to 10 per PDF. Codes are lead questions; rewordings in brackets are covered on the lead's pages. Status: to write → written (not built) → built (date, PDF).
+
+### Pharma Unit 1 (GEN + ANS + RS)
+
+**Long questions** (20 to prepare, plus GEN-A1 done, 4 batches)
+1. **Unit 1 · Long questions · Batch 1 of 4**: Clearance, half-life; Routes; Metabolism; Bioavailability  
+   Codes: GEN-A2, GEN-A3 (+A5), GEN-A4 (+A8), GEN-A6, GEN-A7  
+   Status: writing (GEN-A2 written 2026-12-19, not built; A3, A4, A6, A7 to write)
+2. **Unit 1 · Long questions · Batch 2 of 4**: OP poisoning; Anaphylaxis; Glaucoma; Myasthenia gravis  
+   Codes: ANS-A1 (+A5), ANS-A2 (+A6), ANS-A3, ANS-A4, ANS-A7  
+   Status: to write
+3. **Unit 1 · Long questions · Batch 3 of 4**: Glaucoma; Receptors, Alzheimer's; OP poisoning; Atropine; Beta blockers  
+   Codes: ANS-A8 (+A11, A13), ANS-A9, ANS-A10, ANS-A12, ANS-A14, ANS-A15  
+   Status: to write
+4. **Unit 1 · Long questions · Batch 4 of 4**: Acute asthma; Asthma drugs  
+   Codes: RS-A1 (+A3, A7), RS-A2, RS-A4 (+A5, A6), RS-A8  
+   Status: to write
+
+**Explain why** (30 to prepare, 3 batches)
+1. **Unit 1 · Explain why · Batch 1 of 3**: Pharmacovigilance; Bioavailability; Clinical trials; Routes; Clearance, half-life; Modifying factors; Atropine; Anaphylaxis; Glaucoma  
+   Codes: GEN-B1, GEN-B2, GEN-B3, GEN-B4, GEN-B5, GEN-B6, GEN-B7, ANS-B1, ANS-B2 (+B7), ANS-B3  
+   Status: to write
+2. **Unit 1 · Explain why · Batch 2 of 3**: Myasthenia gravis; Atropine; Glaucoma; Beta blockers; Dopamine; OP poisoning; Alpha blockers  
+   Codes: ANS-B4, ANS-B5, ANS-B6, ANS-B8, ANS-B9 (+B10), ANS-B11, ANS-B12, ANS-B13, ANS-B14, ANS-B15  
+   Status: to write
+3. **Unit 1 · Explain why · Batch 3 of 3**: Alpha blockers; Receptors, Alzheimer's; Aspirin asthma; Acute asthma; Asthma drugs; Cough  
+   Codes: ANS-B16, ANS-B17, RS-B1, RS-B2, RS-B3, RS-B4, RS-B5, RS-B6, RS-B7, RS-B8  
+   Status: to write
+
+**Mechanism** (8 to prepare, 1 batches)
+1. **Unit 1 · Mechanism · Batch 1 of 1**: Routes; OP poisoning; Glaucoma; Myasthenia gravis; Anaphylaxis; Atropine; Alpha blockers; Dopamine  
+   Codes: GEN-C1, ANS-C1 (+C5), ANS-C2, ANS-C3, ANS-C4, ANS-C6, ANS-C7, ANS-C8  
+   Status: to write
+
+**Short notes** (44 to prepare, 5 batches)
+1. **Unit 1 · Short notes · Batch 1 of 5**: Pharmacovigilance; Bioavailability; Antagonism; Distribution; Receptors; Essential drugs; Tolerance; Clearance, half-life  
+   Codes: GEN-D1, GEN-D2, GEN-D3, GEN-D4, GEN-D5, GEN-D6, GEN-D7, GEN-D8 (+D36), GEN-D9  
+   Status: to write
+2. **Unit 1 · Short notes · Batch 2 of 5**: Sources, names; Metabolism; Antagonism; Essential drugs; Clinical trials; Clearance, half-life  
+   Codes: GEN-D10, GEN-D11, GEN-D12, GEN-D13, GEN-D14, GEN-D15, GEN-D16, GEN-D17, GEN-D18  
+   Status: to write
+3. **Unit 1 · Short notes · Batch 3 of 5**: Distribution; Essential drugs; Receptors; Antagonism; Metabolism; Sources, names  
+   Codes: GEN-D19, GEN-D20, GEN-D21, GEN-D22, GEN-D23, GEN-D24, GEN-D25, GEN-D26, GEN-D27  
+   Status: to write
+4. **Unit 1 · Short notes · Batch 4 of 5**: Receptors; Modifying factors; Metabolism; Clearance, half-life; Essential drugs; Routes; Tolerance  
+   Codes: GEN-D28, GEN-D29, GEN-D30, GEN-D31, GEN-D32, GEN-D33, GEN-D34, GEN-D35, GEN-D37  
+   Status: to write
+5. **Unit 1 · Short notes · Batch 5 of 5**: Routes; Atropine; Myasthenia gravis; Glaucoma; Asthma drugs; Cough  
+   Codes: GEN-D38, ANS-D1 (+D4), ANS-D2, ANS-D3, ANS-D5, RS-D1, RS-D2, RS-D3  
+   Status: to write
+
+### Pharma Unit 2 (CVS + KID + BLD)
+
+**Long questions** (24 to prepare, 5 batches)
+1. **Unit 2 · Long questions · Batch 1 of 5**: Statins; Heart failure; ACE inhibitors, ARBs; Myocardial infarction  
+   Codes: CVS-A1, CVS-A2, CVS-A3, CVS-A4, CVS-A5  
+   Status: to write
+2. **Unit 2 · Long questions · Batch 2 of 5**: Heart failure; Nitrates; Antihypertensives  
+   Codes: CVS-A6, CVS-A7 (+A10, A15), CVS-A8, CVS-A9, CVS-A11  
+   Status: to write
+3. **Unit 2 · Long questions · Batch 3 of 5**: Heart failure; Myocardial infarction; Iron; Antihypertensives; Furosemide  
+   Codes: CVS-A12 (+A13), CVS-A14, CVS-A16, CVS-A17, KID-A1  
+   Status: to write
+4. **Unit 2 · Long questions · Batch 4 of 5**: Spironolactone; ACE inhibitors, ARBs; Furosemide; Iron; Heparin  
+   Codes: KID-A2, KID-A3, KID-A4, BLD-A1, BLD-A2  
+   Status: to write
+5. **Unit 2 · Long questions · Batch 5 of 5**: Iron; Iron chelation; B12, folate  
+   Codes: BLD-A3, BLD-A4, BLD-A5, BLD-A6  
+   Status: to write
+
+**Explain why** (24 to prepare, 3 batches)
+1. **Unit 2 · Explain why · Batch 1 of 3**: PSVT; ACE inhibitors, ARBs; Statins; Beta blockers; Thiazides; Myocardial infarction  
+   Codes: CVS-B1, CVS-B2, CVS-B3, CVS-B4, CVS-B5, CVS-B6, CVS-B7, CVS-B8  
+   Status: to write
+2. **Unit 2 · Explain why · Batch 2 of 3**: Myocardial infarction; Nitrates; Beta blockers; Thiazides; Furosemide; Spironolactone; B12, folate  
+   Codes: CVS-B9, CVS-B10, CVS-B11, KID-B1, KID-B2 (+B5), KID-B3, KID-B4, BLD-B1 (+B11)  
+   Status: to write
+3. **Unit 2 · Explain why · Batch 3 of 3**: Antiplatelets; Iron chelation; Warfarin; Heparin; Iron  
+   Codes: BLD-B2, BLD-B3, BLD-B4, BLD-B5 (+B6), BLD-B7 (+B10), BLD-B8, BLD-B9 (+B12), BLD-B13  
+   Status: to write
+
+**Mechanism** (23 to prepare, 3 batches)
+1. **Unit 2 · Mechanism · Batch 1 of 3**: Statins; Heart failure; Nitrates; ACE inhibitors, ARBs; Antihypertensives; PSVT; Digoxin  
+   Codes: CVS-C1 (+C7), CVS-C2, CVS-C3, CVS-C4 (+C5, C11), CVS-C6, CVS-C8, CVS-C9, CVS-C10  
+   Status: to write
+2. **Unit 2 · Mechanism · Batch 2 of 3**: PSVT; Overactive bladder; ACE inhibitors, ARBs; Thiazides; Spironolactone; Antiplatelets; Erythropoietin  
+   Codes: CVS-C12, KID-C1 (+C2), KID-C3, KID-C4, KID-C5, KID-C6, BLD-C1, BLD-C2 (+C11)  
+   Status: to write
+3. **Unit 2 · Mechanism · Batch 3 of 3**: Warfarin; Antiplatelets; Heparin; B12, folate; Thrombolytics  
+   Codes: BLD-C3, BLD-C4, BLD-C5, BLD-C6, BLD-C7, BLD-C8 (+C9), BLD-C10  
+   Status: to write
+
+**Short notes** (12 to prepare, 2 batches)
+1. **Unit 2 · Short notes · Batch 1 of 2**: Antihypertensives; ACE inhibitors, ARBs; Digoxin; Furosemide; Thrombolytics; Iron  
+   Codes: CVS-D1, CVS-D2, CVS-D3, KID-D1, BLD-D1, BLD-D2  
+   Status: to write
+2. **Unit 2 · Short notes · Batch 2 of 2**: Thrombolytics; Heparin; Erythropoietin; Iron  
+   Codes: BLD-D3, BLD-D4, BLD-D5, BLD-D6, BLD-D7, BLD-D8  
+   Status: to write
+
+### Pharma Unit 3 (CNS + PNS + AUT)
+
+**Long questions** (19 to prepare, 4 batches)
+1. **Unit 3 · Long questions · Batch 1 of 4**: Seizure case; Levodopa; Premedication; Morphine; Valproate  
+   Codes: CNS-A1, CNS-A2 (+A16), CNS-A3, CNS-A4, CNS-A5  
+   Status: to write
+2. **Unit 3 · Long questions · Batch 2 of 4**: Levodopa; Benzodiazepines; Phenytoin, carbamazepine; Valproate; Morphine  
+   Codes: CNS-A6 (+A9), CNS-A7, CNS-A8 (+A10, A12), CNS-A11, CNS-A13  
+   Status: to write
+3. **Unit 3 · Long questions · Batch 3 of 4**: Benzodiazepines; Phenytoin, carbamazepine; Morphine; Antipsychotics  
+   Codes: CNS-A14, CNS-A15, CNS-A17, CNS-A18, CNS-A19  
+   Status: to write
+4. **Unit 3 · Long questions · Batch 4 of 4**: Muscle relaxants; Gout; Rheumatoid arthritis  
+   Codes: PNS-A1, AUT-A1, AUT-A2, AUT-A3  
+   Status: to write
+
+**Explain why** (27 to prepare, 3 batches)
+1. **Unit 3 · Explain why · Batch 1 of 3**: Local anaesthetics; Antidepressants; Morphine; Valproate; Benzodiazepines; Drug-induced  
+   Codes: CNS-B1, CNS-B2, CNS-B3, CNS-B4, CNS-B5, CNS-B6, CNS-B7, CNS-B8, CNS-B9  
+   Status: to write
+2. **Unit 3 · Explain why · Batch 2 of 3**: Naloxone, methadone; Morphine; Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Antipsychotics; Benzodiazepines; Muscle relaxants  
+   Codes: CNS-B10, CNS-B11, CNS-B12 (+B13), CNS-B14, CNS-B15, CNS-B16, CNS-B17, CNS-B18, CNS-B19  
+   Status: to write
+3. **Unit 3 · Explain why · Batch 3 of 3**: IV anaesthetics; Muscle relaxants; Local anaesthetics; Aspirin; Rheumatoid arthritis; Migraine; Paracetamol  
+   Codes: CNS-B20, PNS-B1, PNS-B2, PNS-B3, PNS-B4, AUT-B1, AUT-B2 (+B3), AUT-B4, AUT-B5  
+   Status: to write
+
+**Mechanism** (22 to prepare, 3 batches)
+1. **Unit 3 · Mechanism · Batch 1 of 3**: Lithium; IV anaesthetics; Antidepressants; Benzodiazepines; Premedication; Naloxone, methadone; Local anaesthetics; Morphine  
+   Codes: CNS-C1, CNS-C2, CNS-C3, CNS-C4, CNS-C5, CNS-C6, CNS-C7 (+C10), CNS-C8  
+   Status: to write
+2. **Unit 3 · Mechanism · Batch 2 of 3**: Muscle relaxants; Premedication; Antihistamines; Prostaglandins; Aspirin; Paracetamol; Gout  
+   Codes: CNS-C9, CNS-C11, AUT-C1, AUT-C2, AUT-C3, AUT-C4 (+C10), AUT-C5, AUT-C6  
+   Status: to write
+3. **Unit 3 · Mechanism · Batch 3 of 3**: Migraine; Gout; Rheumatoid arthritis; Aspirin  
+   Codes: AUT-C7, AUT-C8, AUT-C9, AUT-C11, AUT-C12, AUT-C13  
+   Status: to write
+
+**Short notes** (21 to prepare, 3 batches)
+1. **Unit 3 · Short notes · Batch 1 of 3**: Antipsychotics; IV anaesthetics; Prazosin; Premedication; Benzodiazepines; Muscle relaxants; Lithium  
+   Codes: CNS-D1, CNS-D2, CNS-D3, CNS-D4, CNS-D5, CNS-D6, CNS-D7 (+D11)  
+   Status: to write
+2. **Unit 3 · Short notes · Batch 2 of 3**: Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Valproate; Local anaesthetics; Antidepressants  
+   Codes: CNS-D8, CNS-D9, CNS-D10, CNS-D12, CNS-D13, CNS-D14, PNS-D1  
+   Status: to write
+3. **Unit 3 · Short notes · Batch 3 of 3**: Rheumatoid arthritis; Prostaglandins; Gout; Antihistamines; Paracetamol  
+   Codes: AUT-D1, AUT-D2, AUT-D3, AUT-D4, AUT-D5, AUT-D6, AUT-D7  
+   Status: to write
+
+### Pharma Unit 4 (HOR + GIT + MISC)
+
+**Long questions** (16 to prepare, 4 batches)
+1. **Unit 4 · Long questions · Batch 1 of 4**: Oral drugs; Glucocorticoids; Contraceptives; Ketoacidosis  
+   Codes: HOR-A1, HOR-A2 (+A10), HOR-A3, HOR-A4  
+   Status: to write
+2. **Unit 4 · Long questions · Batch 2 of 4**: Hyperthyroidism; Insulin; Contraceptives; Oral drugs  
+   Codes: HOR-A5, HOR-A6, HOR-A7, HOR-A8 (+A15)  
+   Status: to write
+3. **Unit 4 · Long questions · Batch 3 of 4**: Hypothyroidism; Ketoacidosis; Insulin; Glucocorticoids  
+   Codes: HOR-A9, HOR-A11 (+A17), HOR-A12, HOR-A13  
+   Status: to write
+4. **Unit 4 · Long questions · Batch 4 of 4**: Insulin; Hyperthyroidism; Antiemetics; Peptic ulcer  
+   Codes: HOR-A14, HOR-A16, GIT-A1, GIT-A2 (+A3, A4)  
+   Status: to write
+
+**Explain why** (22 to prepare, 3 batches)
+1. **Unit 4 · Explain why · Batch 1 of 3**: SERMs; Oral drugs; Oxytocics; Long-term steroids; Osteoporosis; Hyperthyroidism  
+   Codes: HOR-B1, HOR-B2, HOR-B3 (+B5, B9), HOR-B4 (+B18), HOR-B6 (+B14), HOR-B7, HOR-B8 (+B13), HOR-B10  
+   Status: to write
+2. **Unit 4 · Explain why · Batch 2 of 3**: Glucocorticoids; SERMs; Osteoporosis; Oxytocics; Sildenafil; Ketoacidosis; Contraceptives; Hypothyroidism  
+   Codes: HOR-B11, HOR-B12, HOR-B15, HOR-B16, HOR-B17, HOR-B19, HOR-B20, HOR-B21  
+   Status: to write
+3. **Unit 4 · Explain why · Batch 3 of 3**: Transplant drugs; Glucocorticoids; Osteoporosis; Antiemetics; Prokinetics; Antidotes  
+   Codes: HOR-B22, HOR-B23, HOR-B24, GIT-B1, GIT-B2, MISC-B1  
+   Status: to write
+
+**Mechanism** (25 to prepare, 3 batches)
+1. **Unit 4 · Mechanism · Batch 1 of 3**: Hyperthyroidism; Osteoporosis; Oxytocics; Glucocorticoids; Oral drugs; SERMs; Contraceptives  
+   Codes: HOR-C1, HOR-C2, HOR-C3, HOR-C4, HOR-C5, HOR-C6, HOR-C7, HOR-C8, HOR-C9  
+   Status: to write
+2. **Unit 4 · Mechanism · Batch 2 of 3**: Hyperthyroidism; Oxytocics; Antiemetics; Bowel, ORS; Peptic ulcer; Prokinetics  
+   Codes: HOR-C10, HOR-C11, GIT-C1, GIT-C2, GIT-C3, GIT-C4, GIT-C5, GIT-C6, GIT-C7  
+   Status: to write
+3. **Unit 4 · Mechanism · Batch 3 of 3**: Prokinetics; Bowel, ORS; Peptic ulcer; Antiemetics  
+   Codes: GIT-C8, GIT-C9, GIT-C10, GIT-C11, GIT-C12, GIT-C13, GIT-C14  
+   Status: to write
+
+**Short notes** (21 to prepare, 3 batches)
+1. **Unit 4 · Short notes · Batch 1 of 3**: SERMs; Oral drugs; Ketoacidosis; Osteoporosis; Insulin; Contraceptives  
+   Codes: HOR-D1, HOR-D2, HOR-D3, HOR-D4, HOR-D5, HOR-D6, HOR-D7 (+D12, D14)  
+   Status: to write
+2. **Unit 4 · Short notes · Batch 2 of 3**: Anabolic steroids; Oral drugs; Oxytocics; Hyperthyroidism; Glucocorticoids; Peptic ulcer; Antiemetics  
+   Codes: HOR-D8, HOR-D9, HOR-D10, HOR-D11, HOR-D13, GIT-D1, GIT-D2  
+   Status: to write
+3. **Unit 4 · Short notes · Batch 3 of 3**: Bowel, ORS; Prokinetics; Interferons, toxoid; Antidotes  
+   Codes: GIT-D3, GIT-D4, MISC-D1, MISC-D2, MISC-D3, MISC-D4, MISC-D5  
+   Status: to write
+
+### Pharma Unit 5 (AMA)
+
+**Long questions** (11 to prepare, 3 batches)
+1. **Unit 5 · Long questions · Batch 1 of 3**: Typhoid; Antimalarials; HIV; Prophylaxis  
+   Codes: AMA-A1, AMA-A2 (+A6, A10), AMA-A3, AMA-A4  
+   Status: to write
+2. **Unit 5 · Long questions · Batch 2 of 3**: Antimalarials; HIV; Penicillin; TB drugs  
+   Codes: AMA-A5, AMA-A7, AMA-A8, AMA-A9  
+   Status: to write
+3. **Unit 5 · Long questions · Batch 3 of 3**: Rifampicin; TB drugs; Leprosy  
+   Codes: AMA-A11, AMA-A12, AMA-A13  
+   Status: to write
+
+**Explain why** (22 to prepare, 3 batches)
+1. **Unit 5 · Explain why · Batch 1 of 3**: Antimalarials; Amoebiasis; Other beta-lactams; Cytotoxic drugs; TB drugs; Tetracyclines  
+   Codes: AMA-B1 (+B13), AMA-B2, AMA-B3 (+B24), AMA-B4, AMA-B5, AMA-B6, AMA-B7, AMA-B8  
+   Status: to write
+2. **Unit 5 · Explain why · Batch 2 of 3**: Aminoglycosides; Leprosy; Primaquine; Amoebiasis; Cotrimoxazole; Fluoroquinolones  
+   Codes: AMA-B9, AMA-B10, AMA-B11 (+B23), AMA-B12, AMA-B14, AMA-B15, AMA-B16, AMA-B17  
+   Status: to write
+3. **Unit 5 · Explain why · Batch 3 of 3**: Rifampicin; Tetracyclines; Chloroquine; Penicillin; Macrolides; Amoebiasis  
+   Codes: AMA-B18, AMA-B19, AMA-B20, AMA-B21, AMA-B22, AMA-B25  
+   Status: to write
+
+**Mechanism** (14 to prepare, 2 batches)
+1. **Unit 5 · Mechanism · Batch 1 of 2**: Monoclonal antibodies; Rifampicin; TB drugs; Cytotoxic drugs; Worms; Antifungals; Penicillin  
+   Codes: AMA-C1, AMA-C2, AMA-C3, AMA-C4, AMA-C5, AMA-C6, AMA-C7  
+   Status: to write
+2. **Unit 5 · Mechanism · Batch 2 of 2**: Fluoroquinolones; Aminoglycosides; Antifungals; Herpes, interferon; Cytotoxic drugs  
+   Codes: AMA-C8, AMA-C9, AMA-C10, AMA-C11, AMA-C12, AMA-C13, AMA-C14  
+   Status: to write
+
+**Short notes** (29 to prepare, 3 batches)
+1. **Unit 5 · Short notes · Batch 1 of 3**: Herpes, interferon; Other beta-lactams; Chemoprophylaxis; HIV; Chloroquine; Monoclonal antibodies; Resistance, superinfection; Leprosy; Antifungals  
+   Codes: AMA-D1, AMA-D2, AMA-D3, AMA-D4, AMA-D5, AMA-D6, AMA-D7, AMA-D8, AMA-D9, AMA-D10  
+   Status: to write
+2. **Unit 5 · Short notes · Batch 2 of 3**: Other beta-lactams; Amoebiasis; Rifampicin; HIV; Aminoglycosides; Resistance, superinfection; Antifungals; Macrolides; Worms  
+   Codes: AMA-D11, AMA-D12, AMA-D13, AMA-D14, AMA-D15, AMA-D16, AMA-D17, AMA-D18, AMA-D19, AMA-D20  
+   Status: to write
+3. **Unit 5 · Short notes · Batch 3 of 3**: Fluoroquinolones; Resistance, superinfection; Worms; Other beta-lactams; Herpes, interferon; Tetracyclines; Cytotoxic drugs; Antifungals  
+   Codes: AMA-D21, AMA-D22, AMA-D23, AMA-D24, AMA-D25, AMA-D26, AMA-D27, AMA-D28, AMA-D29  
+   Status: to write
 
 ## Done
 Starting fresh (Anmol, 2026-12-19): nothing counts as done yet. Earlier rounds (GEN-B1-B6) were in the old format and will be redone; their files are kept only as format examples in questions/_old-format/.
@@ -25,4 +267,4 @@ Starting fresh (Anmol, 2026-12-19): nothing counts as done yet. Earlier rounds (
 | 2026-12-19 | GEN-A2 | Question file only (questions/pharma/unit1/GEN-A2.html); PDF to be built where Chromium runs | Test question, written in Claude Duet (no Chromium there). 7 pages + night page; layout checked only with WeasyPrint, so build and check it in Chrome before calling it done. Photos from the library only (Wikipedia not reachable there). New charts: clearance-rate-vs-conc, clearance-organs, css-two-clearances; sketches: sketch-clearance-def, sketch-cl-halflife. Waiting for Anmol's OK. |
 
 ## Next
-Build GEN-A2's PDF and get Anmol's OK. Then the rest of PDF 1: GEN-A3 (+A5), A4 (+A8), A6, A7 (only when Anmol says go). Follow the long-question recipe in docs/FORMAT.md and copy questions/pharma/unit1/GEN-A1.html.
+See **Now** at the top.
