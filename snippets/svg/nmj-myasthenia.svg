@@ -5,12 +5,12 @@
 <path d="M40,70 Q115,58 190,70" stroke="#555" fill="none" stroke-width="2"/><text x="115" y="84" text-anchor="middle" font-size="9.6" fill="#333">nerve releases ACh</text>
 <path d="M40,150 L190,150" stroke="#555" stroke-width="2"/>
 <g fill="#2F7D66"><rect x="54" y="140" width="10" height="10"/><rect x="80" y="140" width="10" height="10"/><rect x="106" y="140" width="10" height="10"/><rect x="132" y="140" width="10" height="10"/><rect x="158" y="140" width="10" height="10"/></g>
-<text x="115" y="172" text-anchor="middle" font-size="9.6" fill="#333">many nicotinic receptors: strong contraction</text>
+<text x="115" y="172" text-anchor="middle" font-size="9.6" fill="#333">many receptors: strong contraction</text>
 <path d="M280,70 Q355,58 430,70" stroke="#555" fill="none" stroke-width="2"/><text x="355" y="84" text-anchor="middle" font-size="9.6" fill="#333">same ACh released</text>
 <path d="M280,150 L430,150" stroke="#555" stroke-width="2"/>
 <g fill="#B5523B"><rect x="300" y="140" width="10" height="10"/><rect x="372" y="140" width="10" height="10"/></g>
 <g fill="#8A6A1F"><text x="326" y="136" font-size="13">Y</text><text x="350" y="136" font-size="13">Y</text><text x="398" y="136" font-size="13">Y</text></g>
-<text x="355" y="112" text-anchor="middle" font-size="9.6" fill="#8A6A1F">antibodies (Y) block and destroy receptors</text>
+<text x="355" y="112" text-anchor="middle" font-size="9.6" fill="#8A6A1F">antibodies (Y) destroy receptors</text>
 <text x="355" y="172" text-anchor="middle" font-size="9.6" fill="#333">few receptors: weak, tires with use</text>
 <text x="235" y="206" text-anchor="middle" font-size="10.5" fill="#1f5f8b" font-weight="650">Neostigmine: ACh lasts longer → enough to fire the few receptors left</text>
 <text x="235" y="222" text-anchor="middle" font-size="9.6" fill="#777">Schematic.</text>
