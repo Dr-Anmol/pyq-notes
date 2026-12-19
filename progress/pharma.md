@@ -1,8 +1,8 @@
 # Pharmacology progress
 
 ## Now
-- **Next to write (Claude Duet):** Unit 1 · Long questions · Batch 3 of 4: ANS-A8 (+A11, A13), A9, A10, A12, A14, A15 (glaucoma, receptors and Alzheimer's, OP poisoning, atropine, beta blockers).
-- **Next to build (PHARMA project thread):** Unit 1 · Long questions · Batch 1 of 4: GEN-A2, A3 (+A5), A4 (+A8), A6, A7, all written. Fill the PHOTO NEEDED notes first (docs/FORMAT.md), then build all 5 in one PDF. Batch 2 of 4 is also written and waiting.
+- **Next to write (Claude Duet):** Unit 1 · Long questions · Batch 4 of 4: RS-A1 (+A3, A7), RS-A2, RS-A4 (+A5, A6), RS-A8 (acute asthma, asthma drugs).
+- **Next to build (PHARMA project thread):** Unit 1 · Long questions · Batch 1 of 4: GEN-A2, A3 (+A5), A4 (+A8), A6, A7, all written. Fill the PHOTO NEEDED notes first (docs/FORMAT.md), then build all 5 in one PDF. Batches 2 and 3 of 4 are also written and waiting.
 - Anmol only says "write the next batch" (Duet) or "build the next batch" (PHARMA thread). Each reads this section, does that batch, then moves its marker to the next batch in the plan below and updates the batch's Status line. Tell Anmol the batch by its name and topics, not just the codes.
 - Order: Pharma Unit 1 batches in the order below (long, explain why, mechanism, short notes). Patho and micro are paused until Anmol finalises their profiles (they will get the same kind of plan); until then, after Pharma Unit 1 ask Anmol what comes next.
 
@@ -30,7 +30,7 @@ Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1
    Status: written 2026-12-19, not built (photo-needed notes in ANS-A1, A2, A3 and A4)
 3. **Unit 1 · Long questions · Batch 3 of 4**: Glaucoma; Receptors, Alzheimer's; OP poisoning; Atropine; Beta blockers  
    Codes: ANS-A8 (+A11, A13), ANS-A9, ANS-A10, ANS-A12, ANS-A14, ANS-A15  
-   Status: to write
+   Status: written 2026-12-19, not built (photo-needed notes in ANS-A9, A10 and A14)
 4. **Unit 1 · Long questions · Batch 4 of 4**: Acute asthma; Asthma drugs  
    Codes: RS-A1 (+A3, A7), RS-A2, RS-A4 (+A5, A6), RS-A8  
    Status: to write
@@ -267,6 +267,7 @@ Starting fresh (Anmol, 2026-12-19): nothing counts as done yet. Earlier rounds (
 | 2026-12-19 | GEN-A2 | Question file only (questions/pharma/unit1/GEN-A2.html); PDF to be built where Chromium runs | Test question, written in Claude Duet (no Chromium there). 7 pages + night page; layout checked only with WeasyPrint, so build and check it in Chrome before calling it done. Photos from the library only (Wikipedia not reachable there). New charts: clearance-rate-vs-conc, clearance-organs, css-two-clearances; sketches: sketch-clearance-def, sketch-cl-halflife. Waiting for Anmol's OK. |
 | 2026-12-19 | GEN-A3 (+A5), GEN-A4 (+A8), GEN-A6, GEN-A7 | Question files only; PDF to be built | Rest of Unit 1 · Long · Batch 1, written in Claude Duet; each 7 pages + night page on the backup printer (WeasyPrint), so check fit in Chrome. Library photos only; PHOTO NEEDED notes: nebuliser (GEN-A3, GEN-A7), spacer_mdi and oral_thrush (GEN-A7). New charts: inhaled-vs-oral-dose, biotransformation-phases, lipid-water-excretion, two-tablets-same-auc, inhalation-deposition; sketches: sketch-routes-tree, sketch-first-pass, sketch-biotrans-phases, sketch-prodrug, sketch-auc-iv-oral, sketch-oral-journey, sketch-airway-particles, sketch-inhaler-ics. Unchecked: GINA 2019 lines (memory), NLEM lines, India bioequivalence rule. |
 | 2026-12-19 | ANS-A1 (+A5), ANS-A2 (+A6), ANS-A3, ANS-A4, ANS-A7 | Question files only; PDF to be built | Unit 1 · Long · Batch 2, written in Claude Duet; checked on the backup printer (WeasyPrint) only. ANS-A3 and ANS-A4 have long case titles, so page 1 holds only the key points, photos and cross-link, and the idea moves to page 2 (8 pages + night). PHOTO NEEDED notes: pinpoint_pupils, pesticide_spraying (ANS-A1), adrenaline_autoinjector, urticaria (ANS-A2), ptosis_mg (ANS-A4); ANS-A3 uses library photos glaucoma_disc, eyedrop. New charts: op-ache-ageing, adrenaline-anaphylaxis, aqueous-flow-glaucoma, nmj-myasthenia, mg-treatment-layers, neo-vs-physo, anticholinesterase-classes; sketches: sketch-op-ache, sketch-adrenaline-receptors, sketch-aqueous-flow, sketch-timolol-path, sketch-nmj, sketch-neo-physo, sketch-ache-classes. Unchecked: atropine doubling-dose line, NLEM lines, edrophonium availability and newer MG drugs in India, netarsudil in India. |
+| 2026-12-19 | ANS-A8 (+A11, A13), ANS-A9, ANS-A10, ANS-A12, ANS-A14, ANS-A15 | Question files only; PDF to be built | Unit 1 · Long · Batch 3, written in Claude Duet; each 7 pages + night page on the backup printer (WeasyPrint) only. PHOTO NEEDED notes: nicotinic_receptor (ANS-A9), atropine_ampoule (ANS-A10), datura_plant (ANS-A14); others use library photos (glaucoma_disc, eyedrop, belladonna). New charts: pilocarpine-angle, cholinergic-receptors, atropine-titration, anticholinergic-effects, op-vs-datura, beta-blocker-bp; sketches: sketch-pilo-angle, sketch-chol-receptors, sketch-atropinisation, sketch-antichol-signs, sketch-datura-tx, sketch-beta-bp. Unchecked: ANS-A9 selective agonists/antagonists (from the KDT table as remembered), physostigmine dose and tannic-acid lavage in ANS-A14, atropine doubling-dose and infusion line in ANS-A10, NLEM lines, current Indian hypertension guideline on β blockers. |
 
 ## Next
 See **Now** at the top.

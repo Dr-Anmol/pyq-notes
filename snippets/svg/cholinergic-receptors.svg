@@ -1,0 +1,12 @@
+<svg viewBox="0 0 470 236">
+<text x="235" y="16" text-anchor="middle" font-size="13" font-weight="650">Cholinergic receptors</text>
+<rect x="10" y="28" width="450" height="92" rx="6" fill="#eef3f7" stroke="#1f5f8b"/><text x="235.0" y="45" text-anchor="middle" font-size="11" font-weight="650" fill="#1f5f8b">Muscarinic (G-protein coupled)</text>
+<text x="20" y="66" font-size="10" fill="#333"><tspan font-weight="650">M1</tspan> nerves, brain, stomach glands · Gq (IP3/DAG)</text>
+<text x="20" y="80" font-size="10" fill="#333"><tspan font-weight="650">M2</tspan> heart (slows it), nerve endings · Gi (↓cAMP, opens K⁺ channels)</text>
+<text x="20" y="94" font-size="10" fill="#333"><tspan font-weight="650">M3</tspan> glands, smooth muscle, vessel lining (NO) · Gq</text>
+<text x="20" y="108" font-size="10" fill="#333"><tspan font-weight="650">M4, M5</tspan> mainly brain · M4 Gi, M5 Gq</text>
+<rect x="10" y="130" width="450" height="74" rx="6" fill="#e6f2ec" stroke="#2F7D66"/><text x="235.0" y="147" text-anchor="middle" font-size="11" font-weight="650" fill="#2F7D66">Nicotinic (ion channel: Na⁺ in, K⁺ out)</text>
+<text x="20" y="168" font-size="10" fill="#333"><tspan font-weight="650">Nm</tspan> skeletal muscle end plate → contraction</text>
+<text x="20" y="182" font-size="10" fill="#333"><tspan font-weight="650">Nn</tspan> autonomic ganglia, adrenal medulla, brain → nerve firing, adrenaline release</text>
+<text x="235" y="226" text-anchor="middle" font-size="9.6" fill="#777">ACh is the agonist at all; selective drugs are on the table beside.</text>
+</svg>
