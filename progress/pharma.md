@@ -2,7 +2,7 @@
 
 ## Now
 - **Next to write (Claude Duet):** Unit 2 · Explain why · Batch 1 of 3: CVS-B1, CVS-B2, CVS-B3, CVS-B4, CVS-B5, CVS-B6, CVS-B7, CVS-B8 (PSVT; ACE inhibitors, ARBs; Statins; Beta blockers; Thiazides; Myocardial infarction).
-- **Next to build (PHARMA project thread):** Unit 1 · Long questions · Batch 1 of 4: GEN-A2, A3 (+A5), A4 (+A8), A6, A7, all written. Fill the PHOTO NEEDED notes first (docs/FORMAT.md), then build all 5 in one PDF. Also written and waiting, in plan order: Unit 1 Long Batches 2–4, all 3 Explain why batches, the Mechanism batch, all 5 Short notes batches, and Unit 2 Long Batches 1–2 (Unit 2 files are in questions/pharma/unit2/).
+- **Next to build (PHARMA project thread):** Unit 1 · Long questions · Batch 2 of 4: ANS-A1 (+A5), A2 (+A6), A3, A4, A7, all written. Fill the PHOTO NEEDED notes first (docs/FORMAT.md), then build all 5 in one PDF. Also written and waiting, in plan order: Unit 1 Long Batches 3–4, all 3 Explain why batches, the Mechanism batch, all 5 Short notes batches, and Unit 2 Long Batches 1–2 (Unit 2 files are in questions/pharma/unit2/).
 - Anmol only says "write the next batch" (Duet) or "build the next batch" (PHARMA thread). Each reads this section, does that batch, then moves its marker to the next batch in the plan below and updates the batch's Status line. Tell Anmol the batch by its name and topics, not just the codes.
 - Order: Pharma Unit 1 batches in the order below (long, explain why, mechanism, short notes). Patho and micro are paused until Anmol finalises their profiles (they will get the same kind of plan); until then, after Pharma Unit 1 ask Anmol what comes next.
 
@@ -24,7 +24,7 @@ Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1
 **Long questions** (20 to prepare, plus GEN-A1 done, 4 batches)
 1. **Unit 1 · Long questions · Batch 1 of 4**: Clearance, half-life; Routes; Metabolism; Bioavailability  
    Codes: GEN-A2, GEN-A3 (+A5), GEN-A4 (+A8), GEN-A6, GEN-A7  
-   Status: written 2026-12-19, not built (photo-needed notes in GEN-A3 and GEN-A7)
+   Status: built 2026-12-20, /mnt/project-files/pyq-pharma-unit1/Pharma-U1-Long-Batch1.pdf (40 pages). Fixes at build: GEN-A4 reduction example (levodopa→dopamine is decarboxylation; now chloral hydrate), GEN-A7 asthma chapter Ch 16. Awaiting Anmol's OK.
 2. **Unit 1 · Long questions · Batch 2 of 4**: OP poisoning; Anaphylaxis; Glaucoma; Myasthenia gravis  
    Codes: ANS-A1 (+A5), ANS-A2 (+A6), ANS-A3, ANS-A4, ANS-A7  
    Status: written 2026-12-19, not built (photo-needed notes in ANS-A1, A2, A3 and A4)
