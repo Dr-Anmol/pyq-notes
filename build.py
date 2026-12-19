@@ -15,7 +15,8 @@ import yaml
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PHOTOS = os.path.join(ROOT, "library", "photos")
 DB = yaml.safe_load(open(os.path.join(ROOT, "library", "photos.yaml"))) or {}
-CSS = open(os.path.join(ROOT, "template", "style.css")).read()
+CSS = open(os.path.join(ROOT, "template", "style.css")).read().replace("url(fonts/", "url(file://" + os.path.join(ROOT, "template", "fonts") + "/")
+NIGHT = []  # per question: (id, question, skeleton html, top3 html, sketch html) for the night-before sheet
 PRI = {"MUST": ("🔴 MUST", "pri"), "HIGH": ("🟠 HIGH", "pri h"), "ONCE": ("⚪ ONCE", "pri h"), "DUE": ("DUE", "pri h")}
 esc = html.escape
 
@@ -53,6 +54,61 @@ def chart(m):
     return open(p).read()
 
 
+def attrs_of(t):
+    return dict(re.findall(r'(\w[\w-]*)="([^"]*)"', t))
+
+
+def ladder(m):
+    a = attrs_of(m.group(1))
+    rungs = re.findall(r'<rung\s+q="([^"]*)"\s*>(.*?)</rung>', m.group(2), re.S)
+    out = [f'<div class="ladder"><div class="end top">⬇ {a.get("top", "The exam sentence")}</div><div class="rungs">']
+    for i, (q, ans) in enumerate(rungs, 1):
+        out.append(f'<div class="rung"><div class="n">{i}</div><div><span class="q">{q}</span><span class="a">{ans.strip()}</span></div></div>')
+    out.append(f'</div><div class="end bot">🧬 {a.get("bottom", "The biology")}</div></div>')
+    return "".join(out)
+
+
+def skeleton(m):
+    a = attrs_of(m.group(1))
+    steps = re.findall(r'<step(?:\s+t="([^"]*)")?\s*>(.*?)</step>', m.group(2), re.S)
+    cells = "".join(f'<div class="st"><b>{txt.strip()}</b><i>{t}</i></div>' for t, txt in steps)
+    tot = f'<div class="tot">{a.get("total", "")}<small>{a.get("label", "in the exam")}</small></div>' if a.get("total") else ""
+    return f'<div class="skelwrap"><div class="skelhd">Skeleton · write at least this</div><div class="skel">{cells}{tot}</div></div>'
+
+
+def top3(m):
+    return f'<div class="top3"><div class="t">★ Top 3 · if you remember only these</div><ol>{m.group(1).strip()}</ol></div>'
+
+
+def sketch(m):
+    a = attrs_of(m.group(1))
+    p = os.path.join(ROOT, "snippets", "svg", a["name"] + ".svg")
+    if not os.path.exists(p): sys.exit(f"sketch snippet '{a['name']}' missing in snippets/svg")
+    return f'<div class="sketch"><div class="sh">✏ {a.get("title", "Draw this")} · pencil · about {a.get("time", "60 s")}</div>{open(p).read()}</div>'
+
+
+def xlink(m):
+    a = attrs_of(m.group(1))
+    return (f'<div class="xlink"><span class="x">🔗 {esc(a.get("subj",""))} {esc(a.get("id",""))}</span> {esc(a.get("n",""))}: '
+            f'<q>{m.group(2).strip()}</q>{(" " + a["why"]) if a.get("why") else ""}</div>')
+
+
+def kw(m):
+    a = attrs_of(m.group(1))
+    sub = f'<span>{a["sub"]}</span>' if a.get("sub") else ""
+    return f'<div class="kw"><div><b>{m.group(2).strip()}</b>{sub}</div></div>'
+
+
+def blocks(inner):
+    inner = re.sub(r"<ladder\b([^>]*)>(.*?)</ladder>", ladder, inner, flags=re.S)
+    inner = re.sub(r"<skeleton\b([^>]*)>(.*?)</skeleton>", skeleton, inner, flags=re.S)
+    inner = re.sub(r"<top3>(.*?)</top3>", top3, inner, flags=re.S)
+    inner = re.sub(r"<sketch\s+([^>]*?)/?>", sketch, inner)
+    inner = re.sub(r"<xlink\b([^>]*)>(.*?)</xlink>", xlink, inner, flags=re.S)
+    inner = re.sub(r"<kw\b([^>]*)>(.*?)</kw>", kw, inner, flags=re.S)
+    return inner
+
+
 def build_question(path):
     src = open(path).read()
     fm, body = re.match(r"---\n(.*?)\n---\n(.*)", src, re.S).groups()
@@ -64,6 +120,7 @@ def build_question(path):
     for i, (title, layout, inner) in enumerate(pages, 1):
         inner = re.sub(r"<photo\s+([^>]*?)>(.*?)</photo>", photo, inner, flags=re.S)
         inner = re.sub(r"<chart\s+([^>]*?)/?>", chart, inner)
+        inner = blocks(inner)
         left = (f'<b>{esc(q["id"])}</b> · Unit {q.get("unit","")} · Group {q.get("group","")} · {esc(q.get("type",""))} · {esc(str(q.get("marks","")))} marks'
                 if i == 1 else f'<b>{esc(q["id"])}</b> · {esc(title or "")}')
         head = f'<div class="run"><span>{left}</span><span>Page {i} of {n} · {esc(q.get("label", q["id"]))}</span></div>'
@@ -76,7 +133,28 @@ def build_question(path):
             if q.get("note"): meta.append(f'<span>{esc(q["note"])}</span>')
             tb = f'<h1><q>{esc(q["question"])}</q></h1><div class="meta">{"".join(meta)}</div>'
         out.append(f'<section class="page">{head}{tb}<div class="body {layout or "c3"}">{inner}</div></section>')
+    whole = blocks(body)
+    sk = re.search(r'<div class="skelwrap">.*?</div></div></div>', whole, re.S)
+    t3 = re.search(r'<div class="top3">.*?</ol></div>', whole, re.S)
+    sh = re.search(r'<sketch\s+([^>]*?)/?>', body)
+    nbsk = ""
+    if sh:
+        a = attrs_of(sh.group(1)); a["title"] = a.get("title", "Draw this")
+        nbsk = sketch(re.match(r"(.*)", " ".join(f'{k}="{v}"' for k, v in a.items())))
+    NIGHT.append((q["id"], q["question"], sk.group(0) if sk else "", t3.group(0) if t3 else "", nbsk))
     return "\n".join(out)
+
+
+def night_pages():
+    if not NIGHT: return ""
+    pages, per = [], 2
+    chunks = [NIGHT[i:i + per] for i in range(0, len(NIGHT), per)]
+    for j, ch in enumerate(chunks, 1):
+        cards = "".join(f'<div class="nb"><div class="nq"><small>{esc(i)}</small>{esc(qq)}</div>{sk}{t3}{shh}</div>' for i, qq, sk, t3, shh in ch)
+        if len(ch) == 1: cards += '<div></div>'
+        head = f'<div class="run"><span><b>🌙 Night-before sheet</b> · skeleton, ★ top 3 and the sketch for every question</span><span>Page {j} of {len(chunks)}</span></div>'
+        pages.append(f'<section class="page">{head}<div class="body c2">{cards}</div></section>')
+    return "\n".join(pages)
 
 
 def main(a):
@@ -84,7 +162,7 @@ def main(a):
     outpdf = a[a.index("-o") + 1] if "-o" in a else "out/out.pdf"
     os.makedirs(os.path.dirname(os.path.abspath(outpdf)), exist_ok=True)
     doc = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>PYQ</title><style>' + CSS +
-           "</style></head><body>\n" + "\n".join(build_question(f) for f in files) + "\n</body></html>")
+           "</style></head><body>\n" + "\n".join(build_question(f) for f in files) + "\n" + night_pages() + "\n</body></html>")
     tmp = os.path.abspath(outpdf)[:-4] + ".html"
     open(tmp, "w").write(doc)
     args = ["node", os.path.join(ROOT, "render.js"), tmp, os.path.abspath(outpdf)]

@@ -1,24 +1,30 @@
 # Photo library. key -> Wikimedia Commons file, credit and what it shows.
-# Add with: python tools/photos.py get KEY "File:Exact title.jpg" [width] --tags a,b --desc "..."
-cush_face: {file: "File:CushingsFace.jpg", author: "Celik O, Niyazoglu M, Soylu H, Kadioglu P", license: "CC BY 2.5", desc: "Iatrogenic Cushing's face (moon face, acne) after inhaled fluticasone", tags: [steroids, cushing, clinical]}
-cush_body: {file: "File:CushingsBody.jpg", author: "Celik O, Niyazoglu M, Soylu H, Kadioglu P", license: "CC BY 2.5", desc: "Purple striae and central obesity, iatrogenic Cushing's", tags: [steroids, cushing, clinical]}
-ts_damage: {file: "File:Results of topical steroid damage on skin of a 47 year old female.png", author: "Corinna Kennedy", license: "CC BY-SA 3.0", desc: "Skin atrophy, purpura and ulcer after long-term potent topical steroid", tags: [steroids, skin, clinical, adr]}
-perioral: {file: "File:Periorale Dermatitis.jpg", author: "Johannes Köhler", license: "CC BY-SA 4.0", desc: "Perioral dermatitis", tags: [steroids, skin, clinical, adr]}
-eyedrop: {file: "File:Eye drop.jpg", author: "National Eye Institute", license: "CC BY 2.0", desc: "Instilling eye drops", tags: [eye, route, topical]}
-hpa: {file: "File:HPA Axis Diagram (Brian M Sweis 2012).svg", author: "ShelleyAdams (after Brian M Sweis)", license: "CC BY-SA 3.0", desc: "HPA axis diagram with negative feedback (transparent PNG)", tags: [steroids, hormones, diagram]}
-tinea: {file: "File:Yeartinfection.JPG", author: "James Heilman, MD", license: "CC BY-SA 3.0", desc: "Tinea (ringworm) with raised border and central clearing", tags: [fungal, skin, clinical]}
-glaucoma_disc: {file: "File:Glaukompapille2.jpg", author: "Snoop (German Wikipedia)", license: "CC BY-SA 3.0", desc: "Glaucomatous optic disc with deep cupping", tags: [eye, glaucoma, clinical]}
-lithium: {file: "File:Lithium300mg.jpg", author: "James Heilman, MD", license: "CC BY-SA 4.0", desc: "Bottle of lithium carbonate 300 mg capsules", tags: [lithium, cns, product]}
-digoxin_tab: {file: "File:Digoxin 0,125 mg tbl.jpg", author: "Tomino de WS", license: "CC BY-SA 4.0", desc: "Digoxin 0.125 mg tablets and pack", tags: [digoxin, cvs, product]}
-dig_ecg: {file: "File:DigToxCrop.jpg", author: "James Heilman, MD", license: "CC BY-SA 3.0", desc: "ECG in digoxin toxicity", tags: [digoxin, cvs, ecg, adr]}
-genta: {file: "File:Gentamicin for injection.jpg", author: "LHcheM", license: "CC BY-SA 3.0", desc: "Gentamicin injection 40 mg/mL ampoule", tags: [aminoglycoside, ama, product]}
-vacutainer: {file: "File:Vacutainer blood bottles.jpg", author: "Tannim101", license: "CC BY 3.0", desc: "Blood sample tubes in a hand", tags: [lab, tdm]}
-venipuncture: {file: "File:Venipuncture using a BD Vacutainer.JPG", author: "MatthewLammers", license: "CC BY-SA 4.0", desc: "Venous blood draw from the arm", tags: [lab, tdm, procedure]}
-tdm_graph: {file: "File:TDM interpretation.tif", author: "Tbuclin", license: "CC BY-SA 4.0", desc: "Graph: interpreting a TDM trough result against the target range", tags: [tdm, graph]}
-iv_hand: {file: "File:Intravenous attempt.jpg", author: "Rjgalindo", license: "Public domain", desc: "Nurse placing an IV cannula on the back of the hand", tags: [iv, route, procedure]}
-iv_bags: {file: "File:Infuuszakjes.jpg", author: "Harmid", license: "Public domain", desc: "IV infusion bags hanging on a stand", tags: [iv, route, product]}
-needle_angles: {file: "File:Needle-insertion-angles-1.png", author: "BCIT", license: "CC BY 4.0", desc: "Needle angles for IM, SC, IV, ID injections (diagram)", tags: [route, injection, diagram]}
-drip: {file: "File:Tropfkammer.jpg", author: "Giftzwerg 88", license: "CC BY-SA 3.0", desc: "Drip chamber of an infusion set", tags: [iv, route, product]}
-john_cade: {file: "File:John Cade 1971.jpg", author: "Australian Information Service", license: "Public domain", desc: "John Cade, who introduced lithium for mania (1949)", tags: [lithium, history]}
-gray574: {file: "File:Gray574.png", author: "Henry Vandyke Carter (Gray's Anatomy)", license: "Public domain", desc: "Superficial veins of the upper limb", tags: [iv, anatomy, diagram]}
-io: {file: "File:Intraosseous infusion, pediatric.jpg", author: "Tim Kubacki", license: "CC BY 2.0", desc: "Intraosseous infusion lines in children", tags: [iv, route, emergency]}
+belladonna: {"file": "File:Atropa bella-donna sl22.jpg", "author": "Stefan.lefnaer", "license": "CC BY-SA 4.0", "desc": "Atropa belladonna stem with leaves, flowers and berries", "tags": ["belladonna", "atropine", "plant"]}
+cush_body: {"file": "File:CushingsBody.jpg", "author": "Celik O, Niyazoglu M, Soylu H, Kadioglu P", "license": "CC BY 2.5", "desc": "Purple striae and central obesity, iatrogenic Cushing's", "tags": ["steroids", "cushing", "clinical"]}
+cush_face: {"file": "File:CushingsFace.jpg", "author": "Celik O, Niyazoglu M, Soylu H, Kadioglu P", "license": "CC BY 2.5", "desc": "Iatrogenic Cushing's face (moon face, acne) after inhaled fluticasone", "tags": ["steroids", "cushing", "clinical"]}
+dig_ecg: {"file": "File:DigToxCrop.jpg", "author": "James Heilman, MD", "license": "CC BY-SA 3.0", "desc": "ECG in digoxin toxicity", "tags": ["digoxin", "cvs", "ecg", "adr"]}
+digoxin_tab: {"file": "File:Digoxin 0,125 mg tbl.jpg", "author": "Tomino de WS", "license": "CC BY-SA 4.0", "desc": "Digoxin 0.125 mg tablets and pack", "tags": ["digoxin", "cvs", "product"]}
+drip: {"file": "File:Tropfkammer.jpg", "author": "Giftzwerg 88", "license": "CC BY-SA 3.0", "desc": "Drip chamber of an infusion set", "tags": ["iv", "route", "product"]}
+ephedrine_tabs: {"file": "File:Ephedrine - 10 x 30mg.jpg", "author": "", "license": "CC BY-SA 3.0", "desc": "Ephedrine 30 mg tablets", "tags": ["ephedrine", "tachyphylaxis"]}
+eyedrop: {"file": "File:Eye drop.jpg", "author": "National Eye Institute", "license": "CC BY 2.0", "desc": "Instilling eye drops", "tags": ["eye", "route", "topical"]}
+genta: {"file": "File:Gentamicin for injection.jpg", "author": "LHcheM", "license": "CC BY-SA 3.0", "desc": "Gentamicin injection 40 mg/mL ampoule", "tags": ["aminoglycoside", "ama", "product"]}
+glaucoma_disc: {"file": "File:Glaukompapille2.jpg", "author": "Snoop (German Wikipedia)", "license": "CC BY-SA 3.0", "desc": "Glaucomatous optic disc with deep cupping", "tags": ["eye", "glaucoma", "clinical"]}
+gray574: {"file": "File:Gray574.png", "author": "Henry Vandyke Carter (Gray's Anatomy)", "license": "Public domain", "desc": "Superficial veins of the upper limb", "tags": ["iv", "anatomy", "diagram"]}
+hpa: {"file": "File:HPA Axis Diagram (Brian M Sweis 2012).svg", "author": "ShelleyAdams (after Brian M Sweis)", "license": "CC BY-SA 3.0", "desc": "HPA axis diagram with negative feedback (transparent PNG)", "tags": ["steroids", "hormones", "diagram"]}
+inhaler_cipla: {"file": "File:Cipla inhaler.jpg", "author": "Kristoferb (talk)", "license": "CC BY-SA 3.0", "desc": "Cipla CFC-free salbutamol inhaler (generic Ventolin)", "tags": ["salbutamol", "inhaler", "asthma", "india"]}
+io: {"file": "File:Intraosseous infusion, pediatric.jpg", "author": "Tim Kubacki", "license": "CC BY 2.0", "desc": "Intraosseous infusion lines in children", "tags": ["iv", "route", "emergency"]}
+iv_bags: {"file": "File:Infuuszakjes.jpg", "author": "Harmid", "license": "Public domain", "desc": "IV infusion bags hanging on a stand", "tags": ["iv", "route", "product"]}
+iv_hand: {"file": "File:Intravenous attempt.jpg", "author": "Rjgalindo", "license": "Public domain", "desc": "Nurse placing an IV cannula on the back of the hand", "tags": ["iv", "route", "procedure"]}
+john_cade: {"file": "File:John Cade 1971.jpg", "author": "Australian Information Service", "license": "Public domain", "desc": "John Cade, who introduced lithium for mania (1949)", "tags": ["lithium", "history"]}
+lithium: {"file": "File:Lithium300mg.jpg", "author": "James Heilman, MD", "license": "CC BY-SA 4.0", "desc": "Bottle of lithium carbonate 300 mg capsules", "tags": ["lithium", "cns", "product"]}
+morphine_vial: {"file": "File:Morphine 1mL Vial.jpg", "author": "DanielTahar", "license": "CC BY-SA 4.0", "desc": "1 mL vial of morphine HCl 10 mg/mL", "tags": ["morphine", "opioid", "tolerance"]}
+needle_angles: {"file": "File:Needle-insertion-angles-1.png", "author": "BCIT", "license": "CC BY 4.0", "desc": "Needle angles for IM, SC, IV, ID injections (diagram)", "tags": ["route", "injection", "diagram"]}
+nitro_forms: {"file": "File:Nitro.JPG", "author": "James Heilman, MD", "license": "CC BY-SA 3.0", "desc": "Nitroglycerin as IV infusion, sublingual spray and transdermal patch", "tags": ["nitroglycerin", "nitrate", "tolerance"]}
+patch_apply: {"file": "File:Applying transdermal patch.jpg", "author": "British Columbia Institute of Technology (BCIT). Download this book for free at ", "license": "CC BY 4.0", "desc": "Applying a transdermal patch labelled with date and time", "tags": ["patch", "transdermal", "nitrate"]}
+perioral: {"file": "File:Periorale Dermatitis.jpg", "author": "Johannes Köhler", "license": "CC BY-SA 4.0", "desc": "Perioral dermatitis", "tags": ["steroids", "skin", "clinical", "adr"]}
+rabbit: {"file": "File:Oryctolagus cuniculus.011 - A Coruña (cropped 2).jpg", "author": "Fernando Losada Rodríguez", "license": "CC BY-SA 4.0", "desc": "European rabbit", "tags": ["rabbit", "atropinesterase", "natural tolerance"]}
+tdm_graph: {"file": "File:TDM interpretation.tif", "author": "Tbuclin", "license": "CC BY-SA 4.0", "desc": "Graph: interpreting a TDM trough result against the target range", "tags": ["tdm", "graph"]}
+tinea: {"file": "File:Yeartinfection.JPG", "author": "James Heilman, MD", "license": "CC BY-SA 3.0", "desc": "Tinea (ringworm) with raised border and central clearing", "tags": ["fungal", "skin", "clinical"]}
+ts_damage: {"file": "File:Results of topical steroid damage on skin of a 47 year old female.png", "author": "Corinna Kennedy", "license": "CC BY-SA 3.0", "desc": "Skin atrophy, purpura and ulcer after long-term potent topical steroid", "tags": ["steroids", "skin", "clinical", "adr"]}
+vacutainer: {"file": "File:Vacutainer blood bottles.jpg", "author": "Tannim101", "license": "CC BY 3.0", "desc": "Blood sample tubes in a hand", "tags": ["lab", "tdm"]}
+venipuncture: {"file": "File:Venipuncture using a BD Vacutainer.JPG", "author": "MatthewLammers", "license": "CC BY-SA 4.0", "desc": "Venous blood draw from the arm", "tags": ["lab", "tdm", "procedure"]}

@@ -51,6 +51,14 @@ Inside, each column is `<div class="col"> ... </div>`.
 | `<div class="exam"><div class="hd">ID · ×N (years) · Group · marks · priority</div><h2>Question</h2><p class="reason"><u>Reason:</u> …</p><ol>…</ol><div class="draw"><b>Draw:</b> …</div><p><b>Hence</b> …</p></div>` | Exam answer card. |
 | `<div class="lock">` | 🔁 Lock it in. |
 | `<div class="self" style="margin-top:auto">` | Self-check answers pinned to the bottom of the last page. |
+| `<div class="col vsum"><chart …/><div class="kws"><kw sub="one line">Keyword</kw>×3</div></div>` | Page-1 visual summary: 1 picture + 3 numbered keywords. |
+| `<ladder top="Exam line: …" bottom="Biology: …"><rung q="Why …?">answer</rung>×4–5</ladder>` | Why-ladder: exam sentence down to biology, coloured rungs. |
+| `<skeleton total="≈23 min" label="for 10–15 marks"><step t="2 min">Define</step>…</skeleton>` | Skeleton strip with time targets. Put it first inside the exam page: it spans the full width. |
+| `<div class="pen"><div class="hd">ID · ×N (years) · Group · marks · priority</div><h2>Heading</h2><p>…</p></div>` | Handwritten exam answer: black-pen headings, blue-pen content (Kalam font). Tables inside: black header, blue entries. `<span class="star">★</span>` marks a top-3 point. |
+| `<sketch name="sketch-…" title="Draw: …" time="60 s"/>` | Pencil diagram the student can copy in about 60 s (SVG in `snippets/svg/`, grey strokes, Kalam labels). |
+| `<top3><li>…</li>×3</top3>` | ★ Top 3: if you remember only these. |
+| `<xlink subj="Micro" id="GM-C18" n="×1 · 2014 P1" why="how it links">exact question text</xlink>` | Cross-subject link: ID + exact question + one line on the link. |
+| (automatic) | 🌙 Night-before sheet: build.py adds it at the end of every PDF, on a new page, from each question's skeleton, top3 and first sketch (2 cards per page). |
 
 ## Page recipe: Explain why (5–6 marks) = 4–5 pages
 
@@ -62,9 +70,24 @@ Inside, each column is `<div class="col"> ... </div>`.
 
 Merge pages 3–4 when the topic is small (GEN-B6 used 4 pages).
 
+## Page recipe: Long question (10–15 marks) = 6–7 pages + night sheet
+
+Model file: `questions/pharma/unit1/GEN-A1.html`. Style rules: `subjects/STYLE.md`.
+
+1. **Idea** (`c121`): verbatim question header · 🎯 idea · analogy · where it breaks | `vsum` (chart + 3 `kw`) | 2 photos · "Also asked" box (IDs + exact wording) · `xlink`.
+2. **Why-ladder + biology** (`c2`): `ladder` (5 rungs) | 🧱 biology bridge + mechanism chart.
+3. **KDT8 facts** (`c3`): classification table in KDT8 order | photos + box | ⚠ look-alikes table + warn/rule.
+4. **Second part of the question** (`c32`): its chart, analogy, photo | table + upd box + comparison chart.
+5. **Patient + India** (`c23`): photos + box | 🩺 patient · tell · monitor · special groups · 🇮🇳 india · 📌 since KDT8.
+6. **Exam answer 1** (`c2`): `skeleton` (full width) + `pen` columns, a `sketch` in each.
+7. **Exam answer 2** (`c2`): `pen` (importance, difference table, Hence) | `top3` · lock · Check yourself · self answers.
+
+The pen answer covers every part the question asks, written as an average student would: plain words, numbered points, examples, a diagram. About 3–4 handwritten pages.
+
 ## Design language (do not restyle per round)
 
-- A4 landscape 297 × 210 mm, white, Inter / Inter Display; body 9.6 pt; one accent blue `#1f5f8b`.
+- A4 landscape 297 × 210 mm, white, Inter / Inter Display; body 9.6 pt; one accent blue `#1f5f8b`. Fonts are bundled in `template/fonts/` (Inter, Kalam; OFL licences there).
+- Exam answers: Kalam, black pen `#1a1a1a` headings, blue pen `#1c3d9c` content, pencil `#5a5a5a` diagrams.
 - Colour roles only in charts and small labels: mint `#2F7D66` therapeutic · coral `#B5523B` toxic/danger · amber `#8A6A1F` caution · grey neutral.
 - Photos: real Wikimedia photos, rounded 1.2 mm, caption = **bold lead** + what to notice; credit added by build.
 - Charts: hand-written SVG, schematic, labelled in place, caveat line under it. Keep text in clear space (labels at the side, not on curves).

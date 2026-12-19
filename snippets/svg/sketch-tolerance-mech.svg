@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#5a5a5a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+<path d="M135,8 Q180,4 225,8 Q229,20 225,32 Q180,36 135,32 Q131,20 135,8 Z"/>
+<path d="M160,34 L92,62"/><path d="M96,56 L90,63 L99,64"/>
+<path d="M200,34 L268,62"/><path d="M262,56 L270,63 L261,64"/>
+<path d="M10,64 Q90,60 172,64 Q175,84 172,106 Q90,110 10,106 Q7,84 10,64 Z"/>
+<path d="M188,64 Q270,60 352,64 Q355,84 352,106 Q270,110 188,106 Q185,84 188,64 Z"/>
+<g fill="#5a5a5a" stroke="none" font-family="Kalam, cursive" font-size="12">
+<text x="180" y="25" text-anchor="middle" font-size="13">Tolerance</text>
+<text x="91" y="80" text-anchor="middle">Pharmacokinetic</text>
+<text x="91" y="92" text-anchor="middle" font-size="11">↑ metabolism</text><text x="91" y="103" text-anchor="middle" font-size="10">(enzyme induction)</text>
+<text x="270" y="80" text-anchor="middle">Pharmacodynamic</text>
+<text x="270" y="92" text-anchor="middle" font-size="11">↓ receptors · desensitised</text><text x="270" y="103" text-anchor="middle" font-size="10">· body adapts</text>
+<text x="91" y="124" text-anchor="middle" font-size="11">barbiturates, alcohol</text>
+<text x="270" y="124" text-anchor="middle" font-size="11">morphine, salbutamol</text>
+<text x="180" y="150" text-anchor="middle" font-size="11">Tachyphylaxis: NA store empties (ephedrine)</text>
+</g>
+</svg>
