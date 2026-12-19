@@ -1,10 +1,10 @@
 # Pharmacology progress
 
 ## Now
-- **Next to write (Claude Duet):** redo, not new batches, unless Anmol says otherwise: next is Unit 1 · Long questions · Batch 1 (GEN-A4, A6, A7 below the bar; GEN-A2, A3 pass), then Unit 1 Long Batch 2, both already built (rebuild needed). Unit 3 Long Batch 2 waits (CNS-A6, A7 drafts not pushed).
-- **Next to build (PHARMA project thread):** Unit 2 · Long questions · Batch 1 of 5 (CVS-A1 to A5), redone to depth on 20 Dec 2026 and passing depth_check. Fill its PHOTO NEEDED notes (19 keys, listed in its Status line), then build all 5 in one PDF and look at every page. Every other written batch is on the Needs redo list below: do not build those. Before any build, run `python3 tools/depth_check.py` on the batch's files: all must PASS.
+- **Next to write (Claude Duet):** redo, not new batches, unless Anmol says otherwise: next is Unit 1 · Long questions · Batch 3 (ANS-A8 to A15), then the rest of the Needs redo list in plan order. Unit 3 Long Batch 2 waits (CNS-A6, A7 drafts not pushed, written before the depth bar: redo them too).
+- **Next to build (PHARMA project thread):** three batches pass depth_check and are ready: (1) REBUILD Unit 1 · Long questions · Batch 1 (GEN-A2, A3, A4, A6, A7), (2) REBUILD Unit 1 · Long questions · Batch 2 (ANS-A1, A2, A3, A4, A7): both old PDFs are the thin version, so replace them; (3) Unit 2 · Long questions · Batch 1 (CVS-A1 to A5). Fill each batch's PHOTO NEEDED notes (keys in its Status line), build all files of the batch in one PDF and look at every page. Every other written batch is on the Needs redo list below: do not build those. Before any build, run `python3 tools/depth_check.py` on the batch's files: all must PASS.
 - **Depth first (Anmol, 20 Dec 2026):** no time or token limit; depth over batch count. Every file follows docs/DEPTH.md and must PASS `python3 tools/depth_check.py` before it is marked written. Reports list each question's counts next to GEN-A1/GEN-B1 (`--report`).
-- **Depth redo:** on 20 Dec 2026 only 12 of 193 written files passed the bar (GEN-A1 to A3, GEN-B1 to B4, B7, ANS-B2 to B4, B9). Redo in plan order, one batch when Anmol asks, starting with Unit 2 Long Batch 1. Each redone batch's Status line says "redone to depth".
+- **Depth redo:** on 20 Dec 2026 only 12 of 193 written files passed the bar (GEN-A1 to A3, GEN-B1 to B4, B7, ANS-B2 to B4, B9). Redo in plan order, one batch when Anmol asks. Done so far: Unit 2 Long Batch 1, Unit 1 Long Batches 1 and 2 (20 Dec 2026). Each redone batch's Status line says "redone to depth".
 - Anmol only says "write the next batch" (Duet) or "build the next batch" (PHARMA thread). Each reads this section, does that batch, then moves its marker to the next batch in the plan below and updates the batch's Status line. Tell Anmol the batch by its name and topics, not just the codes.
 - Order: Pharma Unit 1 batches in the order below (long, explain why, mechanism, short notes). Patho and micro are paused until Anmol finalises their profiles (they will get the same kind of plan); until then, after Pharma Unit 1 ask Anmol what comes next.
 
@@ -26,9 +26,9 @@ Result of the check over every written batch: **no batch passes as a whole.** On
 
 Redo order (Anmol, 20 Dec): Unit 2 Long Batch 1 first (night of 19–20 Dec), then Unit 1 Long Batches 1 and 2 (already built), then the rest in plan order.
 
-Already built from thin files (the two PDFs Anmol has), so REBUILD NEEDED after redo:
-- Unit 1 · Long questions · Batch 1 (GEN-A4, A6, A7 below the bar; GEN-A2, A3 pass)
-- Unit 1 · Long questions · Batch 2 (ANS-A1, A2, A3, A4, A7 all below)
+Redone on 20 Dec 2026 and now passing, but the PDFs Anmol has are the thin version, so REBUILD NEEDED (no longer on this list):
+- Unit 1 · Long questions · Batch 1 (GEN-A4, A6, A7 rewritten; GEN-A2, A3 already passed)
+- Unit 1 · Long questions · Batch 2 (ANS-A1, A2, A3, A4, A7 rewritten)
 
 Written, not built, redo before building (plan order):
 - Unit 1 · Long questions · Batches 3 and 4
@@ -49,10 +49,10 @@ Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1
 **Long questions** (20 to prepare, plus GEN-A1 done, 4 batches)
 1. **Unit 1 · Long questions · Batch 1 of 4**: Clearance, half-life; Routes; Metabolism; Bioavailability  
    Codes: GEN-A2, GEN-A3 (+A5), GEN-A4 (+A8), GEN-A6, GEN-A7  
-   Status: built 2026-12-20, /mnt/project-files/pyq-pharma-unit1/Pharma-U1-Long-Batch1.pdf (40 pages). Fixes at build: GEN-A4 reduction example (levodopa→dopamine is decarboxylation; now chloral hydrate), GEN-A7 asthma chapter Ch 16. Awaiting Anmol's OK.
+   Status: redone to depth, all 5 pass depth_check (20 Dec 2026). REBUILD NEEDED: the old PDF (built 2026-12-20, Pharma-U1-Long-Batch1.pdf, 40 pages) is the thin version. Keep the build fixes made then (GEN-A4 reduction example chloral hydrate; GEN-A7 Ch 16). Photo needed: nac_vial, grey_baby, rifampicin_caps (GEN-A4); levothyroxine_strip (GEN-A6). New page in GEN-A4, A6, A7 (look-alikes). Check page fit after filling photos.
 2. **Unit 1 · Long questions · Batch 2 of 4**: OP poisoning; Anaphylaxis; Glaucoma; Myasthenia gravis  
    Codes: ANS-A1 (+A5), ANS-A2 (+A6), ANS-A3, ANS-A4, ANS-A7  
-   Status: built 2026-12-20, /mnt/project-files/pyq-pharma-unit1/Pharma-U1-Long-Batch2.pdf (43 pages). Fixes at build: exact wording added to ANS-A2/A3 related boxes, two chart labels re-wrapped, note on KDT8's anticholinesterase grouping (ANS-A7). No free photo of pesticide spraying found. Awaiting Anmol's OK.
+   Status: redone to depth, all 5 pass depth_check (20 Dec 2026). REBUILD NEEDED: the old PDF (built 2026-12-20, Pharma-U1-Long-Batch2.pdf, 43 pages) is the thin version. Photo needed: atropine_amp, pam_vial, icu_ventilator (ANS-A1); adrenaline_amp, angioedema (ANS-A2); punctal_occlusion, acute_glaucoma_eye (ANS-A3); thymoma_ct, ice_pack_test, pyridostigmine_strip (ANS-A4); neostigmine_amp, donepezil_strip, pesticide_spraying (ANS-A7; no free spraying photo was found last time, so leave that slot out if none). New page in ANS-A7 (uses, look-alikes). Check page fit after filling photos.
 3. **Unit 1 · Long questions · Batch 3 of 4**: Glaucoma; Receptors, Alzheimer's; OP poisoning; Atropine; Beta blockers  
    Codes: ANS-A8 (+A11, A13), ANS-A9, ANS-A10, ANS-A12, ANS-A14, ANS-A15  
    Status: written 2026-12-19, not built (photo-needed notes in ANS-A9, A10 and A14)

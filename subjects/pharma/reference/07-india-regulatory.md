@@ -79,3 +79,13 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - 10.6 Hypolipidemic: atorvastatin only.
 - 15 Diuretics: furosemide, hydrochlorothiazide, mannitol, spironolactone.
 - Not in these sections: rosuvastatin, losartan, isosorbide mononitrate, alteplase.
+
+## NLEM 2022 entries: anaesthesia, anaphylaxis, antidotes, respiratory, eye [checked: same NLEM 2022 PDF, 20 Dec 2026]
+- 1.1 General anaesthetics and oxygen: halothane, isoflurane, nitrous oxide, oxygen, sevoflurane (among others).
+- 1.3 Preoperative: glycopyrrolate injection 0.2 mg/mL; midazolam. 1.4 Muscle relaxants and cholinesterase inhibitors: neostigmine tablet 15 mg, injection 0.5 mg/mL.
+- 3 Anaphylaxis and antiallergics: adrenaline injection 1 mg/mL; cetirizine; dexamethasone; hydrocortisone (powder for injection 100, 200 mg); pheniramine injection.
+- 4 Antidotes: activated charcoal; atropine injection 0.6 mg/mL; calcium gluconate; D-penicillamine; desferrioxamine; methylene blue; N-acetylcysteine; naloxone; neostigmine; pralidoxime (2-PAM) injection 25 mg/mL; snake venom antiserum; sodium nitrite; sodium thiosulphate.
+- 5.1 Anticonvulsants include diazepam, lorazepam, midazolam.
+- 21.4 Glaucoma: acetazolamide tablet 250 mg, latanoprost 0.005%, pilocarpine 2% and 4%, timolol 0.25% and 0.5%. 21.5 Mydriatics: atropine 1%, homatropine 2%, tropicamide 1%.
+- 24 Respiratory: budesonide (MDI/DPI 100, 200 mcg; nebuliser), budesonide + formoterol, ipratropium (MDI/DPI 20 mcg; nebuliser), salbutamol (tablet, syrup, MDI 100 mcg, respirator solution).
+- Not listed: chlorpheniramine, beclomethasone, physostigmine, pyridostigmine, edrophonium.
