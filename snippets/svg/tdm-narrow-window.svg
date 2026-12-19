@@ -1,0 +1,11 @@
+<svg viewBox="0 0 470 220">
+<text x="235" y="16" text-anchor="middle" font-size="13" font-weight="650">Why some drugs need blood levels: a narrow window</text>
+<path d="M50,180 L450,180" stroke="#555"/><path d="M50,180 L50,30" stroke="#555"/>
+<rect x="51" y="70" width="398" height="40" fill="#e6f2ec"/><text x="455" y="94" font-size="9.6" fill="#2F7D66" text-anchor="end">therapeutic range</text>
+<path d="M51,70 L449,70" stroke="#B5523B" stroke-dasharray="5 3"/><text x="60" y="64" font-size="9.6" fill="#B5523B">toxic above</text>
+<path d="M51,110 L449,110" stroke="#1f5f8b" stroke-dasharray="5 3"/><text x="60" y="124" font-size="9.6" fill="#1f5f8b">no effect below</text>
+<path d="M55,178 Q90,40 130,80 Q160,110 175,95 Q200,60 230,85 Q255,105 270,90 Q300,55 330,85 Q350,100 370,90 Q400,70 440,88" stroke="#333" stroke-width="2" fill="none"/>
+<text x="250" y="200" text-anchor="middle" font-size="10" fill="#333">time (repeated doses)</text>
+<text x="20" y="110" font-size="10" fill="#333" transform="rotate(-90 20 110)">plasma level</text>
+<text x="235" y="214" text-anchor="middle" font-size="9.6" fill="#777">Lithium, digoxin, phenytoin, aminoglycosides, theophylline, ciclosporin: measure and adjust. Schematic.</text>
+</svg>
