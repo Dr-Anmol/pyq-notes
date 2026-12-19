@@ -1,0 +1,10 @@
+<svg viewBox="0 0 470 214">
+<text x="235" y="16" text-anchor="middle" font-size="13" font-weight="650">Plasma level after the same dose by different routes</text>
+<path d="M50,180 L450,180" stroke="#555"/><path d="M50,180 L50,30" stroke="#555"/>
+<path d="M52,40 Q90,70 150,110 Q250,160 440,176" stroke="#B5523B" stroke-width="2.4" fill="none"/><text x="60" y="36" font-size="10" fill="#B5523B" font-weight="650">IV: peak at once, 100%</text>
+<path d="M52,178 Q80,90 120,85 Q200,100 440,165" stroke="#1f5f8b" stroke-width="2" fill="none"/><text x="125" y="78" font-size="10" fill="#1f5f8b">IM: minutes</text>
+<path d="M52,179 Q120,150 180,128 Q260,118 440,160" stroke="#2F7D66" stroke-width="2" fill="none"/><text x="185" y="122" font-size="10" fill="#2F7D66">oral: slower, lower (absorption, first pass)</text>
+<text x="250" y="200" text-anchor="middle" font-size="10" fill="#333">time</text>
+<text x="20" y="110" font-size="10" fill="#333" transform="rotate(-90 20 110)">plasma level</text>
+<text x="450" y="210" text-anchor="end" font-size="9.6" fill="#777">Schematic.</text>
+</svg>
