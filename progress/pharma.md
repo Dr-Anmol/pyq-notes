@@ -3,7 +3,7 @@
 Update this after every delivered PDF. IDs from banks/text/pharmacology_pyq.md.
 
 ## Plan (2026-12-19)
-Unit by unit (bank blocks; Unit 1 = GEN + ANS + RS). Restart Unit 1 from the beginning: **long questions (A) first**, 5 per PDF; then Explain why (B) from GEN-B1, Mechanism (C), Short notes (D).
+Unit by unit (bank blocks; Unit 1 = GEN + ANS + RS). Subject order: Pharma Unit 1 → Patho Unit 1 → Micro Unit 1, then next units. Restart Unit 1 from the beginning: **long questions (A) first**, 5 per PDF; then Explain why (B) from GEN-B1, Mechanism (C), Short notes (D).
 
 Unit 1 long questions (21 to prepare; rewordings are covered with their lead):
 1. PDF 1: GEN-A1, A2, A3 (+A5), A4 (+A8), A6, A7
