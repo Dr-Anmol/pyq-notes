@@ -2,7 +2,7 @@
 
 ## Now
 - **Next to write (Claude Duet):** Unit 2 · Long questions · Batch 3 of 5: CVS-A12 (+A13), CVS-A14, CVS-A16, CVS-A17, KID-A1 (Heart failure; Myocardial infarction; Iron; Antihypertensives; Furosemide).
-- **Next to build (PHARMA project thread):** Unit 1 · Long questions · Batch 1 of 4: GEN-A2, A3 (+A5), A4 (+A8), A6, A7, all written. Fill the PHOTO NEEDED notes first (docs/FORMAT.md), then build all 5 in one PDF. Long Batches 2, 3 and 4 and Explain why Batch 1 are also written and waiting.
+- **Next to build (PHARMA project thread):** Unit 1 · Long questions · Batch 1 of 4: GEN-A2, A3 (+A5), A4 (+A8), A6, A7, all written. Fill the PHOTO NEEDED notes first (docs/FORMAT.md), then build all 5 in one PDF. Also written and waiting, in plan order: Unit 1 Long Batches 2–4, all 3 Explain why batches, the Mechanism batch, all 5 Short notes batches, and Unit 2 Long Batches 1–2 (Unit 2 files are in questions/pharma/unit2/).
 - Anmol only says "write the next batch" (Duet) or "build the next batch" (PHARMA thread). Each reads this section, does that batch, then moves its marker to the next batch in the plan below and updates the batch's Status line. Tell Anmol the batch by its name and topics, not just the codes.
 - Order: Pharma Unit 1 batches in the order below (long, explain why, mechanism, short notes). Patho and micro are paused until Anmol finalises their profiles (they will get the same kind of plan); until then, after Pharma Unit 1 ask Anmol what comes next.
 
