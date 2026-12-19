@@ -8,7 +8,7 @@ START.md                      read first: how any Claude uses this repo, per sub
 subjects/<subject>/           PROFILE.md (PDF recipe), TUTOR.md (teaching instructions), reference/ files
 progress/<subject>.md         what's done and what's next
 banks/text/*_pyq.md          PYQ banks: pharmacology, pathology, microbiology (exact wording, counts, years) → banks/README-banks.md
-questions/pharma/unit1/GEN-B4.html   one file per question (front matter + <page> blocks)  → docs/FORMAT.md
+questions/<subject>/unit<N>/<ID>.html   one file per question (front matter + <page> blocks)  → docs/FORMAT.md
 questions/_TEMPLATE-*.html    blank skeletons to copy
 template/style.css            the fixed design language
 snippets/svg/*.svg            reusable charts (<chart name="..."/>)
@@ -20,7 +20,7 @@ build.py + render.js/.py      question files → PDF, overflow check, page previ
 ## Build
 
 ```
-python3 build.py questions/pharma/unit1/GEN-B4.html questions/pharma/unit1/GEN-B5.html -o out/Unit1-ExplainWhy-04-05.pdf --preview
+python3 build.py questions/_old-format/GEN-B4.html -o out/example.pdf --preview
 ```
 Needs Python 3 with PyYAML, Node with Playwright + Chromium, and the Inter font. Exit code 2 = a page overflows or an image is missing (the message names the page).
 

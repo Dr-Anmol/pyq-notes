@@ -12,10 +12,10 @@ Unit 1 long questions (21 to prepare; rewordings are covered with their lead):
 4. PDF 4: RS-A1 (+A3, A7), A2, A4 (+A5, A6), A8
 
 ## Done
+Starting fresh (Anmol, 2026-12-19): nothing counts as done yet. Earlier rounds (GEN-B1-B6) were in the old format and will be redone; their files are kept only as format examples in questions/_old-format/.
+
 | Date | Questions | Output | Notes |
 |---|---|---|---|
-| 2026-12-18 | GEN-B1, B2, B3 | artifact page (old format) | to redo in the new format |
-| 2026-12-18 | GEN-B4, B5, B6 | questions/pharma/unit1 → Unit1-ExplainWhy-04-06.pdf | before the 2026-12-19 style changes; redo with the new blocks |
 
 ## Next
-PDF 1 (GEN long questions), starting with one sample (GEN-A1) for Anmol to check.
+PDF 1 (GEN long questions), starting with one sample (GEN-A1) for Anmol to check. Add the first row above only after Anmol approves it.
