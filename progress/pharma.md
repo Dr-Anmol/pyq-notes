@@ -46,7 +46,7 @@ Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1
    Codes: ANS-B16, ANS-B17, RS-B1, RS-B2, RS-B3, RS-B4, RS-B5, RS-B6, RS-B7, RS-B8  
    Status: to write
 
-**Mechanism** (8 to prepare, 1 batches)
+**Mechanism** (8 to prepare, 1 batch)
 1. **Unit 1 · Mechanism · Batch 1 of 1**: Routes; OP poisoning; Glaucoma; Myasthenia gravis; Anaphylaxis; Atropine; Alpha blockers; Dopamine  
    Codes: GEN-C1, ANS-C1 (+C5), ANS-C2, ANS-C3, ANS-C4, ANS-C6, ANS-C7, ANS-C8  
    Status: to write
