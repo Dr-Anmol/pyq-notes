@@ -1,7 +1,7 @@
 # Pharmacology progress
 
 ## Now
-- **Next to write (Claude Duet):** Unit 1 · Short notes · Batch 3 of 5: GEN-D19, GEN-D20, GEN-D21, GEN-D22, GEN-D23, GEN-D24, GEN-D25, GEN-D26, GEN-D27 (Distribution; Essential drugs; Receptors; Antagonism; Metabolism; Sources, names).
+- **Next to write (Claude Duet):** Unit 1 · Short notes · Batch 4 of 5: GEN-D28, GEN-D29, GEN-D30, GEN-D31, GEN-D32, GEN-D33, GEN-D34, GEN-D35, GEN-D37 (Receptors; Modifying factors; Metabolism; Clearance, half-life; Essential drugs; Routes; Tolerance).
 - **Next to build (PHARMA project thread):** Unit 1 · Long questions · Batch 1 of 4: GEN-A2, A3 (+A5), A4 (+A8), A6, A7, all written. Fill the PHOTO NEEDED notes first (docs/FORMAT.md), then build all 5 in one PDF. Long Batches 2, 3 and 4 and Explain why Batch 1 are also written and waiting.
 - Anmol only says "write the next batch" (Duet) or "build the next batch" (PHARMA thread). Each reads this section, does that batch, then moves its marker to the next batch in the plan below and updates the batch's Status line. Tell Anmol the batch by its name and topics, not just the codes.
 - Order: Pharma Unit 1 batches in the order below (long, explain why, mechanism, short notes). Patho and micro are paused until Anmol finalises their profiles (they will get the same kind of plan); until then, after Pharma Unit 1 ask Anmol what comes next.
@@ -60,7 +60,7 @@ Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1
    Status: written 2026-12-19 (night run), not built
 3. **Unit 1 · Short notes · Batch 3 of 5**: Distribution; Essential drugs; Receptors; Antagonism; Metabolism; Sources, names  
    Codes: GEN-D19, GEN-D20, GEN-D21, GEN-D22, GEN-D23, GEN-D24, GEN-D25, GEN-D26, GEN-D27  
-   Status: to write
+   Status: written 2026-12-19 (night run), not built. Photo needed: barium_meal_xray (GEN-D27)
 4. **Unit 1 · Short notes · Batch 4 of 5**: Receptors; Modifying factors; Metabolism; Clearance, half-life; Essential drugs; Routes; Tolerance  
    Codes: GEN-D28, GEN-D29, GEN-D30, GEN-D31, GEN-D32, GEN-D33, GEN-D34, GEN-D35, GEN-D37  
    Status: to write
@@ -275,6 +275,7 @@ Starting fresh (Anmol, 2026-12-19): nothing counts as done yet. Earlier rounds (
 | 2026-12-19 | GEN-C1, ANS-C1 (+C5), ANS-C2, ANS-C3, ANS-C4, ANS-C6, ANS-C7, ANS-C8 | Question files only; PDF to be built | Unit 1 · Mechanism · Batch 1, night run; 3 pages + night page each (idea, why-ladder + KDT facts + bedside + India, pen exam answer), backup printer only. PHOTO NEEDED: pesticide_spraying (ANS-C1), ptosis_mg (C3), nasal_pack (C4), bph_diagram (C7). New charts: tdds-layers, acetazolamide-aqueous, adrenaline-epistaxis, tamsulosin-bph, pyridostigmine-mg; sketches: sketch-tdds, sketch-acetazolamide, sketch-epistaxis, sketch-tamsulosin, sketch-atropine-eye, sketch-pyridostigmine. Several older charts had text shortened to fit their boxes. Unchecked: adrenaline strength on nasal packs, oxime outcome trials, renal-dose dopamine evidence (memory), NLEM lines. |
 | 2026-12-19 | Unit 1 · Short notes · Batch 1 of 5 written (GEN-D1 to D9: adherence, pharmacovigilance, absorption, antagonism, Vd, therapeutic index, P-drug, tolerance, TDM) · not built |
 | 2026-12-19 | GEN-D10 to GEN-D18 | Question files only; PDF to be built | Unit 1 · Short notes · Batch 2, night run; 4 pages each, backup printer only. No new photos needed (uses belladonna, digoxin_tab, nitro_forms). New charts: drug-sources, drug-names, first-pass-path, physio-antag, orphan-drugs, essential-criteria, halflife-steps, loading-dose; sketches: sketch-sources, sketch-names, sketch-physio-antag, sketch-orphan, sketch-essential, sketch-halflife, sketch-loading. Unchecked: trial subject numbers and half-life examples (as usually taught), CDSCO 2019 rules, rare disease policy, NLEM edition, generic-prescribing rules. |
+| 2026-12-19 | GEN-D19 to GEN-D27 | Question files only; PDF to be built | Unit 1 · Short notes · Batch 3, night run; 4 pages each, backup printer only. PHOTO NEEDED: barium_meal_xray (GEN-D27). New charts: ppb-binding, agonist-spectrum, synergism-types, enzyme-induction, redistribution, receptor-antagonists, diagnostic-drugs; sketches: sketch-ppb, sketch-agonists, sketch-synergism, sketch-induction, sketch-redistribution, sketch-ess-orphan, sketch-diagnostic. Unchecked: inverse agonist examples and redistribution drug list (as usually taught), edrophonium availability, KDT chapter for diagnostic agents, NLEM edition. |
 
 ## Next
 See **Now** at the top.
