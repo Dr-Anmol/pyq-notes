@@ -1,0 +1,18 @@
+<svg viewBox="0 0 440 250">
+<defs><marker id="ra" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text x="220" y="16" text-anchor="middle" font-size="13" font-weight="650">Elimination rate rises with the drug level</text>
+<line x1="60" y1="222" x2="430" y2="222" stroke="#555" marker-end="url(#ra)"/><line x1="60" y1="222" x2="60" y2="28" stroke="#555" marker-end="url(#ra)"/>
+<path d="M60,222 L330,52" stroke="#1f5f8b" stroke-width="2.8" fill="none"/>
+<path d="M60,222 C130,150 190,124 260,116 C310,111 360,110 420,110" stroke="#B5523B" stroke-width="2.4" fill="none" stroke-dasharray="7 4"/>
+<line x1="150" y1="222" x2="150" y2="165" stroke="#9a9a9a" stroke-dasharray="2 3"/><line x1="60" y1="165" x2="150" y2="165" stroke="#9a9a9a" stroke-dasharray="2 3"/>
+<line x1="240" y1="222" x2="240" y2="109" stroke="#9a9a9a" stroke-dasharray="2 3"/><line x1="60" y1="109" x2="240" y2="109" stroke="#9a9a9a" stroke-dasharray="2 3"/>
+<text x="150" y="236" text-anchor="middle" font-size="10" fill="#555">C</text><text x="240" y="236" text-anchor="middle" font-size="10" fill="#555">2C</text>
+<text x="54" y="168" text-anchor="end" font-size="10" fill="#555">R</text><text x="54" y="112" text-anchor="end" font-size="10" fill="#555">2R</text>
+<text x="72" y="40" font-size="11" fill="#1f5f8b" font-weight="650">First order (most drugs):</text>
+<text x="72" y="54" font-size="10.5" fill="#1f5f8b">rate = CL × C, so CL stays the same</text>
+<text x="275" y="140" font-size="11" fill="#B5523B" font-weight="650">Saturation (zero order):</text>
+<text x="275" y="154" font-size="10.5" fill="#B5523B">rate stops rising,</text>
+<text x="275" y="167" font-size="10.5" fill="#B5523B">so CL falls at high levels</text>
+<text x="245" y="249" text-anchor="middle" font-size="11" fill="#555">Plasma concentration (C) →</text>
+<text x="20" y="125" text-anchor="middle" font-size="11" fill="#555" transform="rotate(-90 20 125)">Elimination rate (mg/h)</text>
+</svg>

@@ -1,0 +1,227 @@
+---
+id: GEN-A2
+label: Unit 1 · Long 2
+unit: 1
+group: A
+type: Long question
+marks: 15
+question: Define drug clearance. Write down the factors influence drug clearance. Mention two pharmacokinetic parameters which depend on clearance with suitable explanations.
+pyq: ×1 · 2024 P1
+priority: MUST
+priority_note: RECENT; topic "Clearance, half-life, loading dose, kinetic orders, drug monitoring" ×8, TOP HOT, last 2024
+kdt: KDT8 Ch 3 · Kinetics of elimination (chapter from my roadmap: check on your PDF)
+note: The paper's split is 2+4+4 (a 10-mark question in 2024); sized here for 15 marks. "Factors influence" = factors that influence.
+---
+<page layout="c121">
+<div class="col">
+<h2>🎯 The idea in one line</h2>
+<p><span class="k">Clearance (CL)</span> = how much <b>plasma the body cleans completely of the drug every minute</b> (or hour). It is a <b>volume per time</b> (mL/min, L/h), not an amount.</p>
+<h3>Analogy: the filter in a fish tank</h3>
+<p>The filter cleans <b>60 litres of water an hour</b>. Dirty water: it pulls out a lot of dirt each hour. Nearly clean water: a little. But it always cleans <b>60 L/h</b>. That fixed 60 L/h is the <b>clearance</b>; the dirt removed per hour is the <b>elimination rate</b>.</p>
+<h3>Where the analogy breaks</h3>
+<p>1. No real litre of plasma is ever fully cleaned: kidney and liver remove <b>part of the drug</b> from all the blood that passes. Clearance is a <b>theoretical</b> volume. 2. Some "filters" <b>clog</b>: for phenytoin and alcohol the enzymes saturate, so at high levels clearance falls (zero-order kinetics).</p>
+</div>
+<div class="col vsum">
+<chart name="clearance-rate-vs-conc"/>
+<p class="note">Schematic. For a first-order drug, double the level gives double the removal rate: CL (the slope) stays the same.</p>
+<div class="kws">
+<kw sub="plasma volume fully cleared of drug per unit time = rate ÷ conc.">Volume per time</kw>
+<kw sub="kidney, liver, age, other drugs, genes, urine pH">Organs + modifiers</kw>
+<kw sub="t½ = 0.693 Vd / CL · dose rate = CL × Css">Half-life and dose rate</kw>
+</div>
+</div>
+<div class="col">
+<div class="ph2">
+<photo key="genta" h="30mm" pos="center 50%"><b>Gentamicin</b>: cleared almost only by the kidney. Kidney falls, level rises.</photo>
+<photo key="lithium" h="30mm" fit="contain"><b>Lithium</b>: renal clearance; thiazides and dehydration lower it.</photo>
+</div>
+<div class="box"><b>Also asked on this topic</b><br>
+<b>GEN-D17</b> ×1 (2016 P1): "Plasma half-life."<br>
+<b>GEN-D18</b> ×1 (2016 P1): "Loading dose."<br>
+<b>GEN-D31</b> ×2 (2010 Supple, 2016 Supple): "Zero order kinetics and first order kinetics"<br>
+<b>GEN-B5</b> ×1 (2014 P1): "Plasma concentration of some drugs need to be monitored therapeutically."<br>
+<b>GEN-D9</b> ×1 (2019 P1): "Therapeutic drug monitoring (When required, Significant for which drugs)."<br>
+<b>GEN-D34</b> ×1 (2014 Supple): "Pharmacokinetic"</div>
+<xlink subj="Patho" id="KID-C9" n="×1 · 2010 P2" why="Creatinine clearance is the kidney test you use to cut the dose of renally cleared drugs.">Renal function tests in chronic renal failure.</xlink>
+</div>
+</page>
+
+<page title="Why-ladder · the biology underneath" layout="c2">
+<div class="col">
+<h2>🪜 Why-ladder: from the exam line down to biology</h2>
+<ladder top="Exam line: clearance is plasma volume cleared per unit time" bottom="Biology: the kidney filters blood; the liver changes chemicals">
+<rung q="Why does a drug level fall after a dose?">Organs keep <b>removing</b> it: the kidney puts it into urine, the liver breaks it down. Together that is <b>elimination</b>.</rung>
+<rung q="Why measure removal as volume per time, not mg per time?">For most drugs the mg removed per hour <b>rises and falls with the level</b> (first order). The ratio <b>rate ÷ concentration</b> stays the same, so it describes the drug and the patient, whatever the level.</rung>
+<rung q="Why can the kidney clear a drug?">Blood is <b>filtered</b> at the glomerulus (only the free, unbound drug), some drugs are <b>secreted</b> into the tubule, and lipid-soluble drug leaks back (<b>reabsorption</b>).</rung>
+<rung q="Why can the liver clear a drug?">Liver <b>enzymes</b> (CYP450, conjugation) turn the drug into water-soluble products the kidney can pass. How much depends on <b>enzyme activity</b> and <b>blood flow</b> to the liver.</rung>
+<rung q="So why does clearance change in a patient?">Anything that changes <b>filtration, enzymes or blood flow</b> changes clearance: kidney or liver disease, heart failure, age, other drugs, genes.</rung>
+</ladder>
+</div>
+<div class="col">
+<h2>🧱 The biology behind it</h2>
+<p><b>From physiology:</b> you met "clearance" with <b>inulin</b>: it is filtered and neither secreted nor reabsorbed, so its clearance = <b>GFR ≈ 120 mL/min</b>. Creatinine behaves nearly the same, which is why <b>creatinine clearance</b> measures kidney function.</p>
+<p><b>Renal clearance</b> = filtration + secretion − reabsorption. A drug that is also secreted (penicillin) can be cleared faster than GFR. A drug that is reabsorbed is cleared slower.</p>
+<p><b>Hepatic clearance</b> = liver blood flow (about 1.5 L/min) × the fraction the liver pulls out in one pass (<b>extraction ratio</b>). High-extraction drugs (propranolol, lignocaine, morphine) depend on <b>blood flow</b>; low-extraction drugs (phenytoin, warfarin, theophylline) depend on <b>enzyme activity</b> and protein binding.</p>
+<p><b>Total clearance adds up</b>: each organ removes its share, so the body's CL is the sum of the organs' clearances.</p>
+<chart name="clearance-organs"/>
+<p class="note">Schematic. Clearance by the lungs and blood enzymes is small for most drugs.</p>
+</div>
+</page>
+
+<page title="Definition and factors (KDT8)" layout="c32">
+<div class="col">
+<h2>📖 Definition and the formulas</h2>
+<div class="rule"><b>Clearance:</b> the theoretical volume of plasma from which the drug is <b>completely removed in unit time</b>.<br><b>CL = rate of elimination ÷ plasma concentration</b> (mL/min or L/h)</div>
+<table>
+<tr><th>Term</th><th>What it means</th></tr>
+<tr><td class="k">CL total</td><td>CL renal + CL hepatic + CL other</td></tr>
+<tr><td class="k">First order</td><td>Constant fraction removed per unit time; <b>CL stays constant</b> (most drugs)</td></tr>
+<tr><td class="k">Zero order</td><td>Constant amount removed per unit time (enzymes saturated); <b>CL falls as the level rises</b>: alcohol, phenytoin, high-dose aspirin</td></tr>
+<tr><td class="k">Elimination rate constant (k)</td><td>k = CL ÷ Vd = 0.693 ÷ t½</td></tr>
+</table>
+<chart name="phenytoin-saturation"/>
+<p class="note">Schematic. Phenytoin: once the enzymes saturate, a small dose increase gives a large rise in level.</p>
+<div class="warn"><b>Common mix-up:</b> clearance is <b>not</b> the elimination rate. The rate is mg/h and changes with the level; clearance is mL/min and stays the same for a first-order drug.</div>
+</div>
+<div class="col">
+<h2>⚙ Factors that influence clearance</h2>
+<table>
+<tr><th>Factor</th><th>Effect on CL</th><th>Example</th></tr>
+<tr><td class="k">Kidney function</td><td>↓ GFR → ↓ renal CL</td><td>Gentamicin, digoxin, lithium: cut dose in renal failure</td></tr>
+<tr><td class="k">Liver function</td><td>Cirrhosis → ↓ hepatic CL</td><td>Morphine, diazepam, theophylline</td></tr>
+<tr><td class="k">Liver blood flow</td><td>Heart failure, shock → ↓ CL of high-extraction drugs</td><td>Lignocaine, propranolol</td></tr>
+<tr><td class="k">Age</td><td>Newborn: immature enzymes, low GFR. Elderly: GFR falls</td><td>Chloramphenicol (grey baby); digoxin in the elderly</td></tr>
+<tr><td class="k">Enzyme induction</td><td>↑ CL → level falls</td><td>Rifampicin, phenytoin, carbamazepine, smoking (theophylline)</td></tr>
+<tr><td class="k">Enzyme inhibition</td><td>↓ CL → level rises</td><td>Erythromycin, ketoconazole, cimetidine</td></tr>
+<tr><td class="k">Genes</td><td>Slow vs fast metabolisers</td><td>Isoniazid acetylators; succinylcholine and pseudocholinesterase</td></tr>
+<tr><td class="k">Protein binding</td><td>Only free drug is filtered</td><td>Highly bound drugs filter little</td></tr>
+<tr><td class="k">Urine pH</td><td>Ionised drug isn't reabsorbed → ↑ CL</td><td>Alkaline urine for aspirin, phenobarbitone poisoning</td></tr>
+<tr><td class="k">Competition for secretion</td><td>↓ tubular secretion</td><td>Probenecid ↓ penicillin CL; thiazides, NSAIDs ↓ lithium CL</td></tr>
+<tr><td class="k">Dose (saturation)</td><td>Zero order at high levels → ↓ CL</td><td>Phenytoin, alcohol</td></tr>
+<tr><td class="k">Pregnancy</td><td>↑ GFR → ↑ renal CL</td><td>Lithium levels can fall</td></tr>
+</table>
+</div>
+</page>
+
+<page title="Parameters that depend on clearance" layout="c32">
+<div class="col">
+<h2>⏳ Two parameters that depend on clearance</h2>
+<div class="grid4">
+<div class="box"><b>1. Plasma half-life (t½)</b><span class="k">t½ = 0.693 × Vd ÷ CL</span><br>Lower CL → longer t½ → the drug stays longer and takes longer (4–5 t½) to reach steady state.</div>
+<div class="box"><b>2. Maintenance dose rate</b><span class="k">Dose rate = CL × target Css</span> (oral: ÷ F, the bioavailability)<br>Lower CL → the same dose builds a higher level, so the dose must come down.</div>
+</div>
+<chart name="css-two-clearances"/>
+<p class="note">Schematic constant infusion. Steady-state level Css = dose rate ÷ CL.</p>
+<h3>Tap and bucket with a hole</h3>
+<p>The tap is your dose; the hole is clearance. The water level stops rising when <b>water in = water out</b>: that level is the steady state. Make the hole smaller (kidney failure) and the water rises <b>higher</b> before it settles, and takes <b>longer</b> to settle.</p>
+</div>
+<div class="col">
+<h2>🧮 Worked example (made-up numbers)</h2>
+<table>
+<tr><th></th><th>Normal kidney</th><th>Kidney at half</th></tr>
+<tr><td class="k">Vd</td><td>50 L</td><td>50 L</td></tr>
+<tr><td class="k">CL</td><td>5 L/h</td><td>2.5 L/h</td></tr>
+<tr><td class="k">t½ = 0.693 × Vd ÷ CL</td><td>≈ 7 h</td><td>≈ 14 h</td></tr>
+<tr><td class="k">Dose rate for Css 2 mg/L</td><td>5 × 2 = 10 mg/h</td><td>2.5 × 2 = 5 mg/h</td></tr>
+</table>
+<h2>📖 Also depend on CL (for extra marks)</h2>
+<table>
+<tr><th>Parameter</th><th>Formula</th></tr>
+<tr><td class="k">Steady-state level</td><td>Css = dose rate ÷ CL</td></tr>
+<tr><td class="k">Area under the curve</td><td>AUC = F × dose ÷ CL</td></tr>
+<tr><td class="k">Elimination rate constant</td><td>k = CL ÷ Vd</td></tr>
+</table>
+<div class="warn"><b>Exam trap:</b> the <b>loading dose</b> depends on <b>Vd</b> (loading dose = target C × Vd), <b>not on CL</b>. Don't write it as one of the two parameters.</div>
+<div class="upd"><b>📌 KDT8 → now:</b> kidney function on lab reports is now usually given as <b>eGFR</b> (the CKD-EPI 2021 equation, without a race term). I'm sure of the idea, but I didn't search it for this page.</div>
+</div>
+</page>
+
+<page title="Patient · India" layout="c23">
+<div class="col">
+<div class="ph2">
+<photo key="digoxin_tab" h="44mm"><b>Digoxin 0.125 mg.</b> Cleared mostly by the kidney; narrow safety margin.</photo>
+<photo key="dig_ecg" h="44mm" fit="contain"><b>ECG in digoxin toxicity.</b> What a falling clearance can end in.</photo>
+</div>
+<div class="ph2">
+<photo key="venipuncture" h="36mm"><b>Blood for levels.</b> Creatinine, digoxin or lithium level.</photo>
+<photo key="tdm_graph" h="36mm" fit="contain"><b>Reading a drug level</b> against the target range, then adjusting the dose.</photo>
+</div>
+<div class="box"><b>Ward formula: creatinine clearance (Cockcroft–Gault)</b><br>CrCl (mL/min) = (140 − age) × weight in kg ÷ (72 × serum creatinine in mg/dL); × 0.85 for women. Used to <b>cut doses</b> of renally cleared drugs.</div>
+</div>
+<div class="col">
+<h2>🩺 A patient in India</h2>
+<p>Mrs Das, 72, from Behala, takes <b>digoxin 0.25 mg daily</b> for heart failure with atrial fibrillation. She has 3 days of loose motions, stops eating, and gets dehydrated. Her creatinine rises (acute kidney injury). Now she vomits, sees things <b>yellow</b>, and her pulse is 48.</p>
+<p><b>What happened:</b> digoxin is cleared mainly by the kidney. Less kidney function = <b>lower clearance</b> = the same daily dose builds a <b>higher level</b> (and diarrhoea lowered her potassium, which makes digoxin more toxic). The team stops digoxin, checks the digoxin level, potassium and ECG, and rehydrates her.</p>
+<p><b>What I tell the patient:</b> "If you get loose motions or can't eat or drink, call us before your next digoxin tablet."</p>
+<p><b>What I monitor:</b> creatinine (eGFR), pulse, potassium; levels where useful: digoxin at least 6 h after a dose, lithium 12 h after a dose, aminoglycoside trough.</p>
+<p><b>Special groups:</b> newborns and the elderly (low clearance: smaller doses), cirrhosis and heart failure (low hepatic clearance), pregnancy (higher renal clearance), smokers (faster theophylline clearance).</p>
+<div class="india"><b>🇮🇳 India status</b><br>
+• Lithium carbonate is sold as Lithosun (an example brand) · F file 07 (as of 15 Nov 2026)<br>
+• Digoxin, gentamicin, lithium in NLEM 2022: ? not checked</div>
+<div class="upd"><b>📌 Since KDT8 (2019):</b> nothing I know of changes this exam answer.</div>
+</div>
+</page>
+
+<page title="✍ Exam answer · page 1 of 2" layout="c2">
+<skeleton total="≈27 min" label="for 15 marks"><step t="3 min">Define + formula</step><step t="3 min">Renal and hepatic CL</step><step t="8 min">Factors + examples</step><step t="2 min">Sketch</step><step t="4 min">Half-life</step><step t="4 min">Maintenance dose</step><step t="3 min">Extra + Hence</step></skeleton>
+<div class="col">
+<div class="pen">
+<div class="hd">GEN-A2 · ×1 (2024 P1) · Group A · long · 🔴 MUST · paper split 2+4+4</div>
+<h2>Drug clearance</h2>
+<p><b>Definition:</b> Clearance is the <b>theoretical volume of plasma from which the drug is completely removed in unit time</b>. <span class="star">★</span></p>
+<p><b>CL = rate of elimination ÷ plasma concentration</b><br>Unit: mL/min or L/h.</p>
+<p><b>Total CL = renal CL + hepatic CL + other CL</b> (lungs etc.)</p>
+<p><b>Renal CL</b> = filtration + secretion − reabsorption.<br><b>Hepatic CL</b> = liver blood flow × extraction ratio.</p>
+<p>In <b>first order</b> kinetics CL is constant. In <b>zero order</b> kinetics (phenytoin, alcohol) CL falls as the level rises.</p>
+<sketch name="sketch-clearance-def" title="Draw: what clearance means"/>
+</div>
+</div>
+<div class="col">
+<div class="pen">
+<h2>Factors influencing clearance <span class="star">★</span></h2>
+<ol>
+<li><b>Kidney function:</b> renal failure ↓ CL of gentamicin, digoxin, lithium. Dose is reduced.</li>
+<li><b>Liver function:</b> cirrhosis ↓ CL of morphine, theophylline.</li>
+<li><b>Liver blood flow:</b> heart failure ↓ CL of lignocaine, propranolol.</li>
+<li><b>Age:</b> newborn (chloramphenicol, grey baby) and elderly have low CL.</li>
+<li><b>Enzyme induction</b> ↑ CL: rifampicin, phenytoin, smoking.<br><b>Enzyme inhibition</b> ↓ CL: erythromycin, ketoconazole, cimetidine.</li>
+<li><b>Genetic:</b> slow acetylators of isoniazid.</li>
+<li><b>Plasma protein binding:</b> only free drug is filtered.</li>
+<li><b>Urine pH:</b> alkaline urine ↑ CL of aspirin, phenobarbitone.</li>
+<li><b>Competition for secretion:</b> probenecid ↓ CL of penicillin; thiazides ↓ CL of lithium.</li>
+<li><b>Dose:</b> high dose saturates enzymes (phenytoin) → ↓ CL.</li>
+<li><b>Pregnancy:</b> ↑ GFR → ↑ CL.</li>
+</ol>
+</div>
+</div>
+</page>
+
+<page title="✍ Exam answer · page 2 of 2 · lock it in" layout="c2">
+<div class="col">
+<div class="pen">
+<h2>Two parameters depending on clearance</h2>
+<h3>1. Plasma half-life (t½)</h3>
+<p><b>t½ = 0.693 × Vd ÷ CL</b> <span class="star">★</span></p>
+<p>Time in which plasma concentration falls to half. If <b>CL falls</b> (e.g. renal failure), <b>t½ increases</b>, the drug stays longer and takes longer (4–5 t½) to reach steady state. So the dosing interval is increased (e.g. gentamicin).</p>
+<h3>2. Maintenance dose</h3>
+<p><b>Maintenance dose rate = CL × target steady-state conc. (Css)</b>; for oral drug ÷ F.</p>
+<p>The dose given must equal the drug removed. If <b>CL is halved</b>, the same dose gives <b>double Css</b> → toxicity. So the maintenance dose is reduced (digoxin in renal failure).</p>
+<p><b>Also:</b> AUC = F × dose ÷ CL; Css = dose rate ÷ CL.<br><b>Note:</b> loading dose depends on Vd, not CL.</p>
+<sketch name="sketch-cl-halflife" title="Draw: low CL, slower fall"/>
+<p><b>Hence,</b> clearance is the volume of plasma cleared of drug per unit time; it depends on kidney, liver, age, drugs and genes, and it decides the half-life and the maintenance dose.</p>
+</div>
+</div>
+<div class="col">
+<top3>
+<li>CL = volume of plasma completely cleared of drug per unit time = rate of elimination ÷ plasma conc.</li>
+<li>Main factors: kidney function, liver function and blood flow, age, enzyme induction or inhibition</li>
+<li>t½ = 0.693 × Vd ÷ CL, and maintenance dose rate = CL × target Css</li>
+</top3>
+<div class="lock"><b>🔁 Lock it in</b><br>
+<b>Must-write keywords:</b> theoretical volume · unit time · rate ÷ concentration · renal + hepatic · first order constant · enzyme induction / inhibition · t½ = 0.693 Vd/CL · dose rate = CL × Css<br>
+<b>Common mistake:</b> writing clearance as "amount of drug removed" (that is the elimination rate); giving loading dose as a clearance-dependent parameter (it depends on Vd).<br>
+<b>Related PYQs:</b> GEN-D17 "Plasma half-life." · GEN-D18 "Loading dose." · GEN-D31 "Zero order kinetics and first order kinetics"</div>
+<div class="box"><b>Check yourself</b><br>1. A patient's creatinine clearance halves. What happens to gentamicin's half-life, and why?<br>2. Why does a smoker need a bigger theophylline dose?<br>3. Doubling a phenytoin dose can more than double its level. Why?<br>4. Which needs changing in renal failure: the loading dose or the maintenance dose?</div>
+<div class="self" style="margin-top:auto"><b>Answers:</b> 1. It about doubles: t½ = 0.693 × Vd ÷ CL, and gentamicin is cleared by the kidney. 2. Smoking induces the liver enzymes that clear theophylline, so CL rises. 3. Its enzymes saturate (zero order), so CL falls as the level rises. 4. The maintenance dose (it depends on CL); the loading dose depends on Vd.</div>
+</div>
+</page>

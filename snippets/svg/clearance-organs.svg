@@ -1,0 +1,21 @@
+<svg viewBox="0 0 470 230">
+<defs><marker id="oa" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text x="235" y="16" text-anchor="middle" font-size="13" font-weight="650">Where clearance happens</text>
+<rect x="10" y="80" width="110" height="52" rx="6" fill="#eef3f7" stroke="#1f5f8b"/>
+<text x="65" y="102" text-anchor="middle" font-size="11.5" font-weight="650" fill="#1f5f8b">Blood</text><text x="65" y="118" text-anchor="middle" font-size="10" fill="#333">carrying the drug</text>
+<path d="M120,96 L172,52" stroke="#555" marker-end="url(#oa)"/><path d="M120,106 L172,106" stroke="#555" marker-end="url(#oa)"/><path d="M120,116 L172,162" stroke="#555" marker-end="url(#oa)"/>
+<rect x="176" y="28" width="168" height="50" rx="6" fill="#e6f2ec" stroke="#2F7D66"/>
+<text x="186" y="46" font-size="11.5" font-weight="650" fill="#2F7D66">Kidney: CL renal</text>
+<text x="186" y="61" font-size="9.6" fill="#333">filtration + secretion</text><text x="186" y="73" font-size="9.6" fill="#333">− reabsorption</text>
+<rect x="176" y="84" width="168" height="50" rx="6" fill="#fbf3e2" stroke="#8A6A1F"/>
+<text x="186" y="102" font-size="11.5" font-weight="650" fill="#8A6A1F">Liver: CL hepatic</text>
+<text x="186" y="117" font-size="9.6" fill="#333">enzymes (metabolism)</text><text x="186" y="129" font-size="9.6" fill="#333">+ bile; needs blood flow</text>
+<rect x="176" y="140" width="168" height="42" rx="6" fill="#f3f3f3" stroke="#9a9a9a"/>
+<text x="186" y="158" font-size="11.5" font-weight="650" fill="#555">Others</text>
+<text x="186" y="173" font-size="9.6" fill="#333">lungs (anaesthetic gases), blood enzymes</text>
+<path d="M344,53 L382,53" stroke="#555" marker-end="url(#oa)"/><text x="388" y="57" font-size="10.5" fill="#333">urine</text>
+<path d="M344,109 L382,109" stroke="#555" marker-end="url(#oa)"/><text x="388" y="106" font-size="10.5" fill="#333">metabolites,</text><text x="388" y="119" font-size="10.5" fill="#333">bile</text>
+<path d="M344,161 L382,161" stroke="#555" marker-end="url(#oa)"/><text x="388" y="165" font-size="10.5" fill="#333">air, breakdown</text>
+<rect x="60" y="196" width="350" height="26" rx="5" fill="#1f5f8b"/>
+<text x="235" y="214" text-anchor="middle" font-size="12" font-weight="650" fill="#fff">CL total = CL renal + CL hepatic + CL other</text>
+</svg>

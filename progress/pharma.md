@@ -17,6 +17,7 @@ Starting fresh (Anmol, 2026-12-19): nothing counts as done yet. Earlier rounds (
 | Date | Questions | Output | Notes |
 |---|---|---|---|
 | 2026-12-19 | GEN-A1 | /mnt/project-files/pyq-pharma-unit1/GEN-A1-sample.pdf (8 pages) | Approved by Anmol; also the long-question template (docs/FORMAT.md). |
+| 2026-12-19 | GEN-A2 | Question file only (questions/pharma/unit1/GEN-A2.html); PDF to be built where Chromium runs | Test question, written in Claude Duet (no Chromium there). 7 pages + night page; layout checked only with WeasyPrint, so build and check it in Chrome before calling it done. Photos from the library only (Wikipedia not reachable there). New charts: clearance-rate-vs-conc, clearance-organs, css-two-clearances; sketches: sketch-clearance-def, sketch-cl-halflife. Waiting for Anmol's OK. |
 
 ## Next
-PDF 1, the other 5 GEN long questions: GEN-A2, A3 (+A5), A4 (+A8), A6, A7. Follow the long-question recipe in docs/FORMAT.md and copy questions/pharma/unit1/GEN-A1.html.
+Build GEN-A2's PDF and get Anmol's OK. Then the rest of PDF 1: GEN-A3 (+A5), A4 (+A8), A6, A7 (only when Anmol says go). Follow the long-question recipe in docs/FORMAT.md and copy questions/pharma/unit1/GEN-A1.html.
