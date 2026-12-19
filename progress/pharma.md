@@ -1,8 +1,8 @@
 # Pharmacology progress
 
 ## Now
-- **Next to write (Claude Duet):** Unit 1 · Long questions · Batch 1 of 4: GEN-A3 (+A5), A4 (+A8), A6, A7 (GEN-A2 already written).
-- **Next to build (PHARMA project thread):** GEN-A2 as a one-question test now if Anmol asks; otherwise Unit 1 · Long questions · Batch 1 of 4 once all 5 are written.
+- **Next to write (Claude Duet):** Unit 1 · Long questions · Batch 2 of 4: ANS-A1 (+A5), A2 (+A6), A3, A4, A7 (OP poisoning, anaphylaxis, glaucoma, myasthenia gravis).
+- **Next to build (PHARMA project thread):** Unit 1 · Long questions · Batch 1 of 4: GEN-A2, A3 (+A5), A4 (+A8), A6, A7, all written. Fill the PHOTO NEEDED notes first (docs/FORMAT.md), then build all 5 in one PDF.
 - Anmol only says "write the next batch" (Duet) or "build the next batch" (PHARMA thread). Each reads this section, does that batch, then moves its marker to the next batch in the plan below and updates the batch's Status line. Tell Anmol the batch by its name and topics, not just the codes.
 - Order: Pharma Unit 1 batches in the order below (long, explain why, mechanism, short notes). Patho and micro are paused until Anmol finalises their profiles (they will get the same kind of plan); until then, after Pharma Unit 1 ask Anmol what comes next.
 
@@ -24,7 +24,7 @@ Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1
 **Long questions** (20 to prepare, plus GEN-A1 done, 4 batches)
 1. **Unit 1 · Long questions · Batch 1 of 4**: Clearance, half-life; Routes; Metabolism; Bioavailability  
    Codes: GEN-A2, GEN-A3 (+A5), GEN-A4 (+A8), GEN-A6, GEN-A7  
-   Status: writing (GEN-A2 written 2026-12-19, not built; A3, A4, A6, A7 to write)
+   Status: written 2026-12-19, not built (photo-needed notes in GEN-A3 and GEN-A7)
 2. **Unit 1 · Long questions · Batch 2 of 4**: OP poisoning; Anaphylaxis; Glaucoma; Myasthenia gravis  
    Codes: ANS-A1 (+A5), ANS-A2 (+A6), ANS-A3, ANS-A4, ANS-A7  
    Status: to write
@@ -265,6 +265,7 @@ Starting fresh (Anmol, 2026-12-19): nothing counts as done yet. Earlier rounds (
 |---|---|---|---|
 | 2026-12-19 | GEN-A1 | /mnt/project-files/pyq-pharma-unit1/GEN-A1-sample.pdf (8 pages) | Approved by Anmol; also the long-question template (docs/FORMAT.md). |
 | 2026-12-19 | GEN-A2 | Question file only (questions/pharma/unit1/GEN-A2.html); PDF to be built where Chromium runs | Test question, written in Claude Duet (no Chromium there). 7 pages + night page; layout checked only with WeasyPrint, so build and check it in Chrome before calling it done. Photos from the library only (Wikipedia not reachable there). New charts: clearance-rate-vs-conc, clearance-organs, css-two-clearances; sketches: sketch-clearance-def, sketch-cl-halflife. Waiting for Anmol's OK. |
+| 2026-12-19 | GEN-A3 (+A5), GEN-A4 (+A8), GEN-A6, GEN-A7 | Question files only; PDF to be built | Rest of Unit 1 · Long · Batch 1, written in Claude Duet; each 7 pages + night page on the backup printer (WeasyPrint), so check fit in Chrome. Library photos only; PHOTO NEEDED notes: nebuliser (GEN-A3, GEN-A7), spacer_mdi and oral_thrush (GEN-A7). New charts: inhaled-vs-oral-dose, biotransformation-phases, lipid-water-excretion, two-tablets-same-auc, inhalation-deposition; sketches: sketch-routes-tree, sketch-first-pass, sketch-biotrans-phases, sketch-prodrug, sketch-auc-iv-oral, sketch-oral-journey, sketch-airway-particles, sketch-inhaler-ics. Unchecked: GINA 2019 lines (memory), NLEM lines, India bioequivalence rule. |
 
 ## Next
 See **Now** at the top.

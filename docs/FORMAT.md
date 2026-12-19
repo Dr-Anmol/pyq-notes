@@ -100,6 +100,16 @@ Model file: `questions/pharma/unit1/GEN-A1.html`. Style rules: `subjects/STYLE.m
 
 The pen answer covers every part the question asks, written as an average student would: plain words, numbered points, examples, a diagram. About 3–4 handwritten pages.
 
+## Photo-needed notes (written where no photo can be fetched)
+
+Claude Duet can't reach Wikipedia, so where a new photo belongs it leaves an HTML comment in the question file instead of a `<photo>` tag:
+
+```
+<!-- PHOTO NEEDED: key=nebuliser · show: what the photo must show · caption: "<b>Bold lead</b>: what to notice." · size h=34mm -->
+```
+
+The chat that builds the PDF searches every file in the batch for `PHOTO NEEDED`, finds a matching free photo (`python3 tools/photos.py article ...`, then `get KEY ...`, then a contact sheet), and replaces the comment with `<photo key="KEY" h="SIZE">caption</photo>`. If no suitable free photo exists, delete the comment and say so. The comment never contains a real `<photo` tag, because build.py would try to load it.
+
 ## Design language (do not restyle per round)
 
 - A4 landscape 297 × 210 mm, white, Inter / Inter Display; body 9.6 pt; one accent blue `#1f5f8b`. Fonts are bundled in `template/fonts/` (Inter, Kalam; OFL licences there).

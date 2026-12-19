@@ -1,0 +1,217 @@
+---
+id: GEN-A6
+label: Unit 1 · Long 5
+unit: 1
+group: A
+type: Long question
+marks: 15
+question: What is meant by bioavailability of drug? What are the measures/indices of bioavailability? Mention the factors that influence oral bioavailability of drug. How is the bioavailable of an oral administered drug assessed?
+pyq: ×1 · 2011 P1
+priority: ONCE
+priority_note: topic "Bioavailability and drug absorption" ×3, last 2022
+kdt: KDT8 Ch 2 · Absorption and bioavailability (chapter from my roadmap: check on your PDF)
+note: Paper split 1+2+3+4; sized for 15 marks. "Bioavailable" in the last line = bioavailability.
+---
+<page layout="c121">
+<div class="col">
+<h2>🎯 The idea in one line</h2>
+<p><span class="k">Bioavailability (F)</span> = the <b>fraction of a dose that reaches the systemic circulation unchanged</b>. IV is 100%; an oral dose is usually less.</p>
+<h3>Analogy: a box of 100 rasgullas</h3>
+<p>You carry a box of 100 rasgullas from the shop to the hostel. A few fall out on the bus (<b>not absorbed</b>), and the guard at the gate eats some (the liver's <b>first pass</b>). The ones that reach your room are the <b>bioavailable</b> ones. If 60 arrive, F = 60%.</p>
+<h3>Where the analogy breaks</h3>
+<p>Speed matters too: two boxes can deliver the same 60, one in 10 minutes and one in 2 hours. That's why we measure the <b>peak (Cmax)</b> and the <b>time to peak (tmax)</b>, not only the total (AUC).</p>
+</div>
+<div class="col vsum">
+<chart name="iv-vs-oral-auc"/>
+<p class="note">Schematic. Bioavailability compares the oral AUC with the IV AUC.</p>
+<div class="kws">
+<kw sub="fraction of the dose reaching blood unchanged; IV = 100%">Fraction reaching blood</kw>
+<kw sub="AUC (how much), Cmax (peak), tmax (how fast)">AUC, Cmax, tmax</kw>
+<kw sub="F = AUC oral ÷ AUC IV, from blood levels over time">Oral vs IV curves</kw>
+</div>
+</div>
+<div class="col">
+<div class="ph2">
+<photo key="digoxin_tab" h="22mm"><b>Digoxin</b>: brands once differed in bioavailability.</photo>
+<photo key="vacutainer" h="22mm"><b>Serial blood samples</b> are how F is measured.</photo>
+</div>
+<div class="box"><b>Also asked on this topic</b><br>
+<b>GEN-B2</b> ×1 (2022 P1): "Bioavailability of a drug is dependent on several factors."<br>
+<b>GEN-D3</b> ×1 (2022 P2): "Factors modifying drug absorption."</div>
+<xlink subj="Patho" id="LIV-B7" n="×2 · 2010 P2, Supple" why="A cirrhotic liver removes less drug on the first pass, so oral bioavailability of drugs like propranolol rises.">Alcoholic cirrhosis.</xlink>
+</div>
+</page>
+
+<page title="Why-ladder · the biology underneath" layout="c2">
+<div class="col">
+<h2>🪜 Why-ladder: from the exam line down to biology</h2>
+<ladder top="Exam line: bioavailability is the fraction reaching the circulation unchanged" bottom="Biology: dissolving, crossing membranes, and the portal vein">
+<rung q="Why doesn't all of an oral dose reach the blood?">It is lost at several steps: it may <b>not dissolve</b>, <b>not cross</b> the gut wall, be <b>destroyed</b> in the gut, or be <b>metabolised</b> in the gut wall and liver.</rung>
+<rung q="Why must a tablet dissolve first?">Only drug <b>in solution</b> can cross the gut lining. Particle size and the tablet's make decide how fast it dissolves.</rung>
+<rung q="Why does lipid solubility matter?">The gut lining is a <b>lipid membrane</b>. Lipid-soluble, <b>unionised</b> drug crosses easily; ionised drug doesn't.</rung>
+<rung q="Why does the liver cut it further?">Gut blood goes by the <b>portal vein to the liver</b> first, where enzymes break part of the drug down (first pass).</rung>
+<rung q="Why measure AUC?">The <b>area under the blood level curve</b> is proportional to the total drug that reached the blood, so comparing AUCs compares the amounts.</rung>
+</ladder>
+</div>
+<div class="col">
+<h2>🧱 The biology behind it</h2>
+<p><b>From physiology:</b> the small intestine, not the stomach, absorbs most drugs, because of its huge surface (villi and microvilli) and rich blood supply.</p>
+<p><b>pH and ionisation:</b> weak acids (aspirin) stay more unionised in the acid stomach; weak bases are more unionised in the alkaline intestine. Unionised = crosses membranes.</p>
+<p><b>P-glycoprotein</b> is a pump in gut cells that throws some drugs (digoxin, many anticancer drugs) back into the gut lumen, lowering F.</p>
+<chart name="oral-dose-journey"/>
+<p class="note">Schematic. Each step can lower bioavailability.</p>
+</div>
+</page>
+
+<page title="Definition and measures (KDT8)" layout="c32">
+<div class="col">
+<h2>📖 Definition and indices</h2>
+<div class="rule"><b>Bioavailability:</b> the fraction (as %) of the administered dose of a drug that reaches the <b>systemic circulation in unchanged form</b>. IV = 100%.</div>
+<table>
+<tr><th>Measure</th><th>What it shows</th></tr>
+<tr><td class="k">AUC (area under the plasma concentration–time curve)</td><td><b>Extent</b>: how much drug was absorbed. The main index.</td></tr>
+<tr><td class="k">Cmax (peak plasma concentration)</td><td>Extent and rate; decides whether the level reaches the effective and toxic range</td></tr>
+<tr><td class="k">tmax (time to reach the peak)</td><td><b>Rate</b> of absorption: shorter = faster</td></tr>
+</table>
+<table>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td class="k">Absolute bioavailability</td><td>Oral (or other route) compared with <b>IV</b></td></tr>
+<tr><td class="k">Relative bioavailability</td><td>One oral form compared with a <b>standard oral</b> form</td></tr>
+<tr><td class="k">Bioequivalence</td><td>Two brands with no significant difference in rate and extent (AUC, Cmax, tmax) of absorption</td></tr>
+</table>
+</div>
+<div class="col">
+<chart name="two-tablets-same-auc"/>
+<p class="note">Schematic. Same total absorbed, but brand A crosses the side-effect line at its peak; brand B acts later.</p>
+<div class="warn"><b>Why it matters:</b> for drugs with a <b>narrow safety margin</b> (digoxin, phenytoin, lithium, levothyroxine, warfarin), a brand that isn't bioequivalent can tip the patient into toxicity or failure. Don't switch brands casually.</div>
+<div class="box"><b>Generic vs brand:</b> a generic must show bioequivalence to the original before it is approved. The usual accepted range is 80–125% for AUC and Cmax (the common international standard; India's exact rule: ? not checked).</div>
+</div>
+</page>
+
+<page title="Factors that influence oral bioavailability" layout="c32">
+<div class="col">
+<h2>⚙ Factors that influence oral bioavailability</h2>
+<table>
+<tr><th>Group</th><th>Factor</th><th>Example</th></tr>
+<tr><td class="k" rowspan="5">Drug and its form</td><td>Lipid solubility, ionisation</td><td>Quaternary drugs (neostigmine) poorly absorbed</td></tr>
+<tr><td>Particle size</td><td>Micronised griseofulvin absorbed better</td></tr>
+<tr><td>Disintegration, dissolution, excipients</td><td>Digoxin and phenytoin brand differences</td></tr>
+<tr><td>Salt or crystal form</td><td>Different salts dissolve at different rates</td></tr>
+<tr><td>Stability in acid and enzymes</td><td>Penicillin G destroyed by acid; insulin by enzymes</td></tr>
+<tr><td class="k" rowspan="6">Patient</td><td>Gastric emptying, gut motility</td><td>Fast transit (diarrhoea) → less absorbed</td></tr>
+<tr><td>Food</td><td>Fatty meal ↑ griseofulvin; food ↓ ampicillin, levothyroxine</td></tr>
+<tr><td>Gut disease</td><td>Malabsorption, coeliac disease</td></tr>
+<tr><td>First-pass metabolism</td><td>Propranolol, nitroglycerin, lignocaine</td></tr>
+<tr><td>P-glycoprotein pumps</td><td>Digoxin</td></tr>
+<tr><td>Liver disease</td><td>Cirrhosis ↓ first pass → ↑ F</td></tr>
+<tr><td class="k">Other drugs</td><td>Chelation, binding, enzyme changes</td><td>Tetracycline + calcium, iron, antacids, milk; enzyme inducers</td></tr>
+</table>
+</div>
+<div class="col">
+<h2>🧠 How to remember them</h2>
+<p>Follow the tablet's journey: <b>dissolve</b> (form, particle size) → <b>survive</b> (acid, enzymes, chelation) → <b>cross</b> (lipid solubility, P-gp, gut disease, transit time) → <b>pass the liver</b> (first pass).</p>
+<photo key="tdm_graph" h="44mm" fit="contain"><b>Reading a level against the target range.</b> Absorption changes show up as levels too low or too high.</photo>
+<div class="rule"><b>Food rule of thumb:</b> most drugs are fine with food; take levothyroxine, ampicillin and some others on an <b>empty stomach</b>, and keep tetracyclines away from milk and iron.</div>
+</div>
+</page>
+
+<page title="Assessing bioavailability · patient · India" layout="c23">
+<div class="col">
+<h2>🔬 How it is assessed</h2>
+<div class="box"><b>Steps (blood level method)</b><br>1. Healthy volunteers, fasting<br>2. Give the drug <b>IV</b>; take blood samples at set times<br>3. After a <b>washout</b> (several half-lives), give the <b>same drug orally</b> to the same people (crossover)<br>4. Measure plasma levels; plot <b>concentration vs time</b><br>5. Calculate the <b>AUC</b> for each route</div>
+<div class="rule"><b>F = (AUC oral ÷ AUC IV) × (dose IV ÷ dose oral) × 100</b></div>
+<table>
+<tr><th>Worked example (made-up)</th><th></th></tr>
+<tr><td class="k">IV 100 mg: AUC</td><td>50 mg·h/L</td></tr>
+<tr><td class="k">Oral 100 mg: AUC</td><td>30 mg·h/L</td></tr>
+<tr><td class="k">F</td><td>30 ÷ 50 × 100 = <b>60%</b></td></tr>
+</table>
+<p class="note">Other methods: cumulative unchanged drug in urine; for relative F, a standard oral form replaces IV.</p>
+</div>
+<div class="col">
+<h2>🩺 A patient in India</h2>
+<p>Mr Ghosh, 64, from Dum Dum, takes <b>levothyroxine</b> for hypothyroidism. He swallows it with breakfast tea, along with his calcium and iron tablets. His TSH stays high, and the dose keeps going up.</p>
+<p><b>What happened:</b> food, calcium and iron all <b>reduce levothyroxine absorption</b>. Low bioavailability looked like "the dose isn't enough".</p>
+<p><b>What I tell the patient:</b> "Take the thyroid tablet on an empty stomach with water, half an hour before breakfast, and keep calcium and iron tablets at least 4 hours away."</p>
+<p><b>What I monitor:</b> TSH 6–8 weeks after any change of dose, timing or brand.</p>
+<p><b>Special groups:</b> diarrhoea and gut surgery (less absorbed), cirrhosis (more drug gets past the liver), the elderly (slower gastric emptying).</p>
+<div class="india"><b>🇮🇳 India status</b><br>
+• Levothyroxine is sold as Thyronorm, Eltroxin (example brands) · F file 07 (as of 15 Nov 2026)<br>
+• Bioequivalence rules for generics in India: ? not checked</div>
+<div class="upd"><b>📌 Since KDT8 (2019):</b> nothing I know of changes this exam answer.</div>
+</div>
+</page>
+
+<page title="✍ Exam answer · page 1 of 2" layout="c2">
+<skeleton total="≈27 min" label="for 15 marks"><step t="2 min">Define</step><step t="4 min">Indices</step><step t="2 min">Sketch</step><step t="7 min">Factors</step><step t="8 min">Assessment</step><step t="2 min">Importance</step><step t="2 min">Hence</step></skeleton>
+<div class="col">
+<div class="pen">
+<div class="hd">GEN-A6 · ×1 (2011 P1) · Group A · long · ⚪ ONCE · paper split 1+2+3+4</div>
+<h2>Bioavailability</h2>
+<p><b>Definition:</b> the <b>fraction of an administered dose that reaches the systemic circulation in unchanged form</b>. IV = 100%. <span class="star">★</span></p>
+<h2>Measures / indices</h2>
+<ol>
+<li><b>AUC</b> (area under plasma conc.–time curve): <b>extent</b> of absorption</li>
+<li><b>Cmax</b>: peak plasma concentration</li>
+<li><b>tmax</b>: time to peak: <b>rate</b> of absorption</li>
+</ol>
+<p><b>Absolute</b> F: compared with IV. <b>Relative</b> F: compared with a standard oral form.</p>
+<sketch name="sketch-auc-iv-oral" title="Draw: IV vs oral curves"/>
+</div>
+</div>
+<div class="col">
+<div class="pen">
+<h2>Factors influencing oral bioavailability <span class="star">★</span></h2>
+<p><b>A. Drug factors</b></p>
+<ol>
+<li><b>Lipid solubility</b> and degree of ionisation</li>
+<li><b>Particle size</b> (micronised griseofulvin)</li>
+<li><b>Formulation</b>: disintegration, dissolution, excipients (digoxin)</li>
+<li>Salt / crystal form</li>
+<li><b>Destruction</b> by acid (penicillin G) or enzymes (insulin)</li>
+</ol>
+<p><b>B. Patient factors</b></p>
+<ol>
+<li>Gastric emptying and gut motility</li>
+<li><b>Food</b> (↑ griseofulvin, ↓ ampicillin)</li>
+<li>GI disease (malabsorption, diarrhoea)</li>
+<li><b>First-pass metabolism</b> (propranolol, nitroglycerin)</li>
+<li>P-glycoprotein efflux (digoxin)</li>
+</ol>
+<p><b>C. Drug interactions:</b> tetracycline + Ca, Fe, antacids (chelation).</p>
+</div>
+</div>
+</page>
+
+<page title="✍ Exam answer · page 2 of 2 · lock it in" layout="c2">
+<div class="col">
+<div class="pen">
+<h2>Assessment of oral bioavailability</h2>
+<ol>
+<li>Give the drug <b>IV</b> to volunteers; take <b>serial blood samples</b>.</li>
+<li>After <b>washout</b>, give the same dose <b>orally</b> to the same volunteers (crossover).</li>
+<li>Measure plasma concentration; plot <b>conc. vs time</b> curves.</li>
+<li>Calculate the <b>AUC</b> for both.</li>
+</ol>
+<p><b>F = AUC oral ÷ AUC IV × 100</b> (equal doses) <span class="star">★</span></p>
+<p>Also: urinary excretion of unchanged drug.</p>
+<h2>Importance</h2>
+<p>Brands must be <b>bioequivalent</b>; important for narrow-margin drugs (digoxin, phenytoin, levothyroxine).</p>
+<sketch name="sketch-oral-journey" title="Draw: where oral drug is lost"/>
+<p><b>Hence,</b> bioavailability is the fraction reaching the blood unchanged, measured by AUC, Cmax and tmax, and assessed by comparing oral and IV blood level curves.</p>
+</div>
+</div>
+<div class="col">
+<top3>
+<li>Bioavailability = fraction of the dose reaching the systemic circulation unchanged (IV = 100%)</li>
+<li>Indices: AUC (extent), Cmax (peak), tmax (rate)</li>
+<li>F = AUC oral ÷ AUC IV × 100, from serial blood levels after IV and oral doses</li>
+</top3>
+<div class="lock"><b>🔁 Lock it in</b><br>
+<b>Must-write keywords:</b> fraction · systemic circulation · unchanged · AUC · Cmax · tmax · absolute / relative · first pass · formulation · bioequivalence · crossover · washout<br>
+<b>Common mistake:</b> defining bioavailability as "how fast a drug acts"; forgetting Cmax and tmax as indices; writing F = AUC IV ÷ AUC oral (upside down).<br>
+<b>Related PYQs:</b> GEN-B2 "Bioavailability of a drug is dependent on several factors." · GEN-D3 "Factors modifying drug absorption."</div>
+<div class="box"><b>Check yourself</b><br>1. Two brands have the same AUC but one has a higher Cmax. Are they bioequivalent?<br>2. Why does cirrhosis raise the oral bioavailability of propranolol?<br>3. Why should levothyroxine be taken on an empty stomach?<br>4. What is the bioavailability of an IV drug?</div>
+<div class="self" style="margin-top:auto"><b>Answers:</b> 1. Not necessarily: bioequivalence needs similar rate (Cmax, tmax) as well as extent (AUC). 2. Less first-pass metabolism in the damaged liver. 3. Food, calcium and iron reduce its absorption. 4. 100%.</div>
+</div>
+</page>

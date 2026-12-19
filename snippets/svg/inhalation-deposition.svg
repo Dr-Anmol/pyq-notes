@@ -1,0 +1,14 @@
+<svg viewBox="0 0 470 250"><defs><marker id="id" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text x="235" y="16" text-anchor="middle" font-size="13" font-weight="650">Where inhaled particles land (by size)</text>
+<path d="M90,40 L90,90 C90,110 92,120 92,140" stroke="#9a9a9a" stroke-width="14" fill="none" stroke-linecap="round"/>
+<path d="M92,140 C80,170 60,185 40,205" stroke="#9a9a9a" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M92,140 C104,170 124,185 144,205" stroke="#9a9a9a" stroke-width="9" fill="none" stroke-linecap="round"/>
+<circle cx="34" cy="214" r="10" fill="#e6f2ec" stroke="#2F7D66"/><circle cx="150" cy="214" r="10" fill="#e6f2ec" stroke="#2F7D66"/>
+<circle cx="90" cy="52" r="7" fill="#B5523B"/><circle cx="68" cy="174" r="4" fill="#1f5f8b"/><circle cx="116" cy="174" r="4" fill="#1f5f8b"/><circle cx="150" cy="214" r="2.5" fill="#2F7D66"/><circle cx="34" cy="214" r="2.5" fill="#2F7D66"/>
+<text x="190" y="56" font-size="11" fill="#B5523B" font-weight="650">Over about 10 µm: mouth and throat</text>
+<text x="190" y="70" font-size="10" fill="#555">swallowed; causes thrush, hoarseness (steroids)</text>
+<text x="190" y="164" font-size="11" fill="#1f5f8b" font-weight="650">About 1–5 µm: bronchi and bronchioles</text>
+<text x="190" y="178" font-size="10" fill="#555">where asthma drugs need to act</text>
+<text x="190" y="214" font-size="11" fill="#2F7D66" font-weight="650">Under about 1 µm: alveoli</text>
+<text x="190" y="228" font-size="10" fill="#555">many are breathed out again</text>
+<text x="20" y="246" font-size="9.6" fill="#777">Schematic. A spacer slows the spray, so fewer big particles hit the throat.</text>
+</svg>
