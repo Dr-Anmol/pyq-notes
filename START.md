@@ -11,7 +11,9 @@ curl -L -o pyq-notes.zip https://codeload.github.com/Dr-Anmol/pyq-notes/zip/refs
 ```
 It's public; no sign-in needed.
 
-## 1. Find the subject, then read its folder
+## 1. Read the shared style, then the subject's folder
+subjects/STYLE.md applies to ALL subjects (simple explanations, average-student answers, ★ top 3, detail over time).
+
 | Subject | Profile (PDF recipe) | Teaching instructions | Reference files | Bank |
 |---|---|---|---|---|
 | Pharmacology | subjects/pharma/PROFILE.md | subjects/pharma/TUTOR.md | subjects/pharma/reference/ | banks/text/pharmacology_pyq.md |
@@ -21,7 +23,7 @@ It's public; no sign-in needed.
 Never mix subjects in one PDF. Use another subject's bank only for a one-line cross-link ("🔗 Patho asks this as HAEM-A3"). Codes repeat across subjects, so prefix another bank's ID ("Patho CVS-A3").
 
 ## 2. Where we are
-progress/<subject>.md says what's done and what comes next. Update it after every delivered PDF.
+One progress file per subject: progress/pharma.md, progress/patho.md, progress/micro.md. Each says what's done and what comes next. Update the subject's file after every delivered PDF.
 
 ## 3. Build a PDF
 1. Copy questions/_TEMPLATE-explain-why.html (or the template for the question type) to questions/<subject>/unit<N>/<ID>.html and fill it in, following docs/FORMAT.md and the subject's PROFILE.md.
@@ -33,5 +35,5 @@ Needs: Python 3 + PyYAML; Node + Playwright with Chromium (or Python Playwright:
 ## 4. Rules that always apply
 - Quote PYQs word for word with ID, ×N and years. Never invent a PYQ, year, count, page number, statistic, trial, approval, notification or brand. Items marked ADDED were never asked.
 - Say "I'm not certain" when true. India facts carry ✓ searched / F file / ? not checked.
-- Explanations very simple but complete; exam answers in an average student's style with ★ on the 3 key points; lots of real photos, diagrams and charts.
+- Follow subjects/STYLE.md in every subject.
 - This repo is PUBLIC: never commit textbook PDFs, page scans or personal details.

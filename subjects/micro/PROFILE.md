@@ -10,4 +10,4 @@ Anmol hasn't finalised micro yet. Bank: banks/text/microbiology_pyq.md. Textbook
 | Lab diagnosis (specimen, serology) | ? | unclear whether brief or focus: ask |
 | Vaccines, national programmes | ? | possibly brief: ask |
 
-The shared style rules apply: simple explanations, average-student exam answer with ★ top 3, many photos, skeleton strip, pen sketch, why-ladder, visual summary.
+Follow subjects/STYLE.md (simple explanations, average-student answer with ★ top 3, detail over time, shared blocks).

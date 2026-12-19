@@ -7,11 +7,8 @@ Read this before writing any pharma question file. The shared engine and blocks 
 - Textbook: KDT8 (K.D. Tripathi, 8th ed., 2019). Chapter numbers come from reference/06-kdt8-roadmap.md. Never invent a page number.
 - India facts: reference/07-india-regulatory.md, 10-drugs-of-choice.md, 08-new-drugs.md, or a web search.
 
-## Anmol's style rules (stated 2026-12-19)
-- **Explanations: very simple, but complete.** Leave out nothing KDT8 covers. Start from school biology. Use more photos, diagrams, charts and visual cues.
-- **Exam answer: an average student's answer, NOT a model answer.** Short plain sentences, few points, plain words, while still hitting the keywords. ★ the 3 points that matter most: if only 3 are remembered, they still score.
-- **Detail beats time.** Time targets are only a guide (100 marks / 180 min per paper, about 1.8 min per mark). Never cut content to fit a time.
-- Photos are a top preference: the drug or pack, how it is given, clinical photos of the disease or adverse effect.
+## Style
+Follow subjects/STYLE.md (simple explanations, average-student answer, ★ top 3, detail over time). Pharma extra: photos of the drug or pack, how it is given, and clinical photos of the disease or adverse effect.
 
 ## What every pharma question has
 | Block | Weight | Notes |

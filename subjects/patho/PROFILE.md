@@ -12,4 +12,4 @@ Anmol will add to this later. Bank: banks/text/pathology_pyq.md. Textbook: not y
 | Microscopy | brief | just enough for part marks; Anmol won't be a pathologist |
 | Pharma link | brief | one 💊 line: the drugs used, with the Pharma bank ID if asked there |
 
-The shared style rules apply: simple explanations, average-student exam answer with ★ top 3, many photos, skeleton strip, pen sketch, why-ladder, visual summary.
+Follow subjects/STYLE.md (simple explanations, average-student answer with ★ top 3, detail over time, shared blocks).
