@@ -17,7 +17,7 @@ subjects/STYLE.md applies to ALL subjects (simple explanations, average-student 
 | Subject | Profile (PDF recipe) | Teaching instructions | Reference files | Bank |
 |---|---|---|---|---|
 | Pharmacology | subjects/pharma/PROFILE.md | subjects/pharma/TUTOR.md | subjects/pharma/reference/ | banks/text/pharmacology_pyq.md |
-| Pathology | subjects/patho/PROFILE.md (draft) | (to come) | (to come) | banks/text/pathology_pyq.md |
+| Pathology | subjects/patho/PROFILE.md (draft) | subjects/patho/TUTOR.md | subjects/patho/reference/ | banks/text/pathology_pyq.md |
 | Microbiology | subjects/micro/PROFILE.md (draft) | (to come) | (to come) | banks/text/microbiology_pyq.md |
 
 Never mix subjects in one PDF. Use another subject's bank only for a one-line cross-link ("🔗 Patho asks this as HAEM-A3"). Codes repeat across subjects, so prefix another bank's ID ("Patho CVS-A3").
