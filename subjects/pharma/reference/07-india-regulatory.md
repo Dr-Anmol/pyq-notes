@@ -67,3 +67,15 @@ For any drug not listed, write "brand: not checked" or search.
 
 ## 8. Where to verify
 CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and PvPI · NTEP, NACO, NCVBDC, NLEP and NRCP sites · ICMR guidelines · the NLEM 2022 list on the CDSCO site.
+
+## NLEM 2022 entries: blood, cardiovascular, diuretics [checked: NLEM 2022 PDF on qps.nhsrcindia.org, 20 Dec 2026]
+- 8.1 Antianaemia: erythropoietin; ferrous salts, iron dextran, iron sorbitol citrate; ferrous salt + folic acid; folic acid; hydroxocobalamin; hydroxyurea; iron sucrose.
+- 8.2 Coagulation: enoxaparin, heparin, phytomenadione (vitamin K1), protamine, tranexamic acid, warfarin.
+- 10.1 Angina: diltiazem, glyceryl trinitrate (sublingual 0.5 mg, injection), isosorbide dinitrate (5, 10 mg), metoprolol.
+- 10.2 Antiarrhythmic: adenosine, amiodarone, digoxin, esmolol, lignocaine, verapamil.
+- 10.3 Antihypertensive: amlodipine, enalapril, hydrochlorothiazide, labetalol, ramipril, sodium nitroprusside, telmisartan.
+- 10.4 Shock and heart failure: digoxin, dobutamine, dopamine, noradrenaline, spironolactone.
+- 10.5 Antiplatelet, antithrombotic: aspirin (acetylsalicylic acid), clopidogrel, dabigatran, enoxaparin, heparin, streptokinase, tenecteplase.
+- 10.6 Hypolipidemic: atorvastatin only.
+- 15 Diuretics: furosemide, hydrochlorothiazide, mannitol, spironolactone.
+- Not in these sections: rosuvastatin, losartan, isosorbide mononitrate, alteplase.

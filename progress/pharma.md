@@ -24,7 +24,9 @@ Rule for the PHARMA build thread: **never build a batch on this list.** When a b
 
 Result of the check over every written batch: **no batch passes as a whole.** Only GEN-A1 (not in a batch), GEN-A2, GEN-A3, GEN-B1 to B4, GEN-B7, ANS-B2 to B4 and ANS-B9 pass. C and D bars are provisional until Anmol approves a sample (docs/DEPTH.md).
 
-Already built from thin files, so REBUILD NEEDED after redo:
+Redo order (Anmol, 20 Dec): Unit 2 Long Batch 1 first (night of 19–20 Dec), then Unit 1 Long Batches 1 and 2 (already built), then the rest in plan order.
+
+Already built from thin files (the two PDFs Anmol has), so REBUILD NEEDED after redo:
 - Unit 1 · Long questions · Batch 1 (GEN-A4, A6, A7 below the bar; GEN-A2, A3 pass)
 - Unit 1 · Long questions · Batch 2 (ANS-A1, A2, A3, A4, A7 all below)
 
