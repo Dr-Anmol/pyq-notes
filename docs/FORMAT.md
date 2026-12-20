@@ -64,8 +64,7 @@ Inside, each column is `<div class="col"> ... </div>`.
 
 Anmol rejected text-heavy pages ("use more graphs and more photos… more visuals") and approved the v2 samples: "this is the level that I want". This applies to every subject (pharma, patho, micro) and every question type.
 
-- **A graph or chart on every page.** The exam page counts its pencil `sketch`.
-- **Long questions (Anmol, 20 Dec 2026): charts by judgment, not a fixed rule.** Add a chart wherever it helps understanding (a classification, mechanism, flow, comparison, a patient's case); leave a page as text or a table when a chart would add nothing.
+- **A graph or chart on every page** for explain why, mechanism and short notes. The exam page counts its pencil `sketch`. **Long questions: not a hard and fast rule** (Anmol, 20 Dec 2026: "when you think more charts can help, add them; when they won't help, leave them out"): put a chart where it explains something (a classification, mechanism, flow, comparison, a patient's case), and never add one just to fill a page.
 - **Explain why, mechanism and short note: 4–6 charts and 6–9 photo slots per question.** A long question carries at least as many.
 - **Kinds of chart that worked:**
   - Drug level against time, with a pale therapeutic-window band, numbered callouts instead of crowded labels, and "Schematic, not real data" under it.
