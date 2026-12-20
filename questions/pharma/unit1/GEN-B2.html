@@ -9,7 +9,7 @@ question: Bioavailability of a drug is dependent on several factors.
 pyq: ×1 · 2022 P1
 priority: HIGH
 priority_note: RECENT; topic "Bioavailability and drug absorption" ×3, last 2022
-kdt: KDT8 Ch 2 · Pharmacokinetics: absorption, bioavailability (check on your PDF)
+kdt: KDT8 Ch 2 · Pharmacokinetics: absorption, bioavailability (chapter from my roadmap: check on your PDF)
 note: Explain why, 5–6 marks. Long version: GEN-A6.
 ---
 <page layout="c121">
@@ -30,8 +30,12 @@ note: Explain why, 5–6 marks. Long version: GEN-A6.
 </div>
 </div>
 <div class="col">
-<photo key="nitro_forms" h="30mm" fit="contain"><b>Nitroglycerin forms</b>: sublingual skips first pass.</photo>
+<div class="ph2">
+<photo key="nitro_forms" h="30mm" fit="contain"><b>Nitroglycerin forms</b>: sublingual spray and tablets skip first pass; swallowed, most is lost.</photo>
+<photo key="patch_apply" h="30mm"><b>Skin patch</b>: drug enters the blood through skin, so the liver doesn't see it first.</photo>
+</div>
 <div class="box"><b>Also asked on this topic</b><br><b>GEN-A6</b> ×1: bioavailability (long question)<br><b>GEN-D3</b> ×1 (2022 P2): "Factors modifying drug absorption."</div>
+<div class="warn"><b>Narrow-margin drugs:</b> don't switch brands of phenytoin, digoxin or lithium without checking levels; a small change in F can mean toxicity or failure.</div>
 <div class="xlink"><span class="x">🔗 Cross-subject</span> No patho or micro PYQ asks about this topic.</div>
 </div>
 </page>
@@ -46,10 +50,27 @@ note: Explain why, 5–6 marks. Long version: GEN-A6.
 <rung q="Why can most of a dose vanish before the blood?"><b>First-pass metabolism</b> in the gut wall and liver (propranolol, nitroglycerin, morphine).</rung>
 <rung q="Why do food and other drugs matter?">Food slows emptying or binds drugs; antacids <b>chelate</b> tetracyclines; enzyme inducers raise first pass.</rung>
 </ladder>
+<p><b>Why it matters at the bedside:</b> when you change the route, you change the dose. Propranolol is given as about 1 mg IV but 40 mg or more by mouth, because the liver removes most of an oral dose before it reaches the heart.</p>
 </div>
 <div class="col">
 <h2>🧱 The biology behind it</h2>
+<chart name="first-pass-path"/>
 <p><b>From physiology:</b> everything absorbed from the stomach and intestine goes by the <b>portal vein to the liver</b> before reaching the rest of the body. That is the first-pass route.</p><p><b>Calculating F:</b> F = AUC after oral dose ÷ AUC after the same IV dose × 100.</p><p><b>Bioequivalence:</b> two brands of the same drug are bioequivalent when their AUC and peak level are within accepted limits; otherwise switching brands can change the effect (digoxin, phenytoin).</p>
+</div>
+</page>
+
+<page title="Where F is lost · same dose, different curves" layout="c2">
+<div class="col">
+<chart name="iv-vs-oral-auc"/>
+<p class="note">The area under the oral curve divided by the area under the IV curve is F. Propranolol's oral F is low because the liver removes much of it on the first pass, so the oral dose is far larger than the IV dose.</p>
+<photo key="iv_bags" h="30mm"><b>IV infusion</b>: the only route that puts 100% of the dose into the blood.</photo>
+<!-- PHOTO NEEDED: key=enteric_coated · show: enteric-coated tablets (e.g. pantoprazole or aspirin EC strip) · caption: "Enteric coat: protects an acid-sensitive drug in the stomach so more survives to be absorbed" · size h=30mm -->
+</div>
+<div class="col">
+<chart name="two-tablets-same-auc"/>
+<p class="note">Two brands can deliver the same total amount (AUC) yet reach different peaks. For most drugs this doesn't matter; for drugs with a narrow window it can.</p>
+<!-- PHOTO NEEDED: key=generic_brands · show: two or three strips of the same drug from different makers (e.g. phenytoin or paracetamol) · caption: "Same drug, different makers: bioequivalence tests check that each gives the same AUC and peak" · size h=30mm -->
+<!-- PHOTO NEEDED: key=tetracycline_milk · show: doxycycline or tetracycline capsules next to a glass of milk · caption: "Tetracyclines with milk or antacids: calcium binds them in the gut and F falls" · size h=30mm -->
 </div>
 </page>
 
@@ -74,6 +95,7 @@ note: Explain why, 5–6 marks. Long version: GEN-A6.
 <p>Rahul, 30, from Kalyani, is on doxycycline for acne and takes it with milk and an antacid for acidity. His acne doesn't improve.</p>
 <p><b>What the team does:</b> explains that calcium and aluminium bind the drug in the gut, so little is absorbed; he now takes doxycycline with water, 2 hours away from milk and antacids.</p>
 <p><b>What I tell him:</b> "Same tablet, but most of it was being thrown away in your gut."</p>
+<chart name="ionisation-absorption"/>
 <div class="india"><b>🇮🇳 India status</b><br>
 • Bioequivalence studies for generic approval in India: required; details ? not checked</div>
 </div>
