@@ -3,16 +3,16 @@
 ## Now
 - **Next to write (Claude Duet):** redo, not new batches, unless Anmol says otherwise: next is Unit 1 · Long questions · Batch 3 (ANS-A8 to A15), then the rest of the Needs redo list in plan order. Unit 3 Long Batch 2 waits (CNS-A6, A7 drafts not pushed, written before the depth bar: redo them too).
 - **Next to build (PHARMA project thread):** three batches pass depth_check and are ready: (1) REBUILD Unit 1 · Long questions · Batch 1 (GEN-A2, A3, A4, A6, A7), (2) REBUILD Unit 1 · Long questions · Batch 2 (ANS-A1, A2, A3, A4, A7): both old PDFs are the thin version, so replace them; (3) Unit 2 · Long questions · Batch 1 (CVS-A1 to A5). Fill each batch's PHOTO NEEDED notes (keys in its Status line), build all files of the batch in one PDF and look at every page. Every other written batch is on the Needs redo list below: do not build those. Before any build, run `python3 tools/depth_check.py` on the batch's files: all must PASS.
-- **B/C/D samples v2 (20 Dec 2026, awaiting Anmol's approval):** Anmol rejected v1 ("more graphs, more photos, more visuals"). v2 = GEN-B1, GEN-C1, GEN-D1, 5 pages each plus the night page, 4–6 charts and 6–9 photos per question, a graph or chart on every page (Samples-ExplainWhy-Mechanism-ShortNote-v2.pdf). Once approved these are the models for all B, C and D files; until then don't write B/C/D batches from them. Photos: Wikimedia now refuses originals and odd thumbnail sizes (429/400); tools/photos.py fetches standard thumbnail widths (500/960/1280).
+- **B/C/D models APPROVED (Anmol, 20 Dec 2026: "this is the level that I want"):** GEN-B1 (explain why), GEN-C1 (mechanism) and GEN-D1 (short note), v2, are the models for every B, C and D file. Start each new or redone B/C/D file from its model, never from an older file: 5 pages plus the night page, a graph or chart on every page, 4–6 charts and 6–9 photos (docs/FORMAT.md, "Visual standard"). depth_check now holds B, C and D to these models (docs/DEPTH.md), so every other B/C/D file written so far is below the bar and on the Needs redo list. PDF: Samples-ExplainWhy-Mechanism-ShortNote-v2.pdf. Photos: Wikimedia refuses originals and odd thumbnail sizes (429/400); tools/photos.py fetches standard thumbnail widths.
 - **Depth first (Anmol, 20 Dec 2026):** no time or token limit; depth over batch count. Every file follows docs/DEPTH.md and must PASS `python3 tools/depth_check.py` before it is marked written. Reports list each question's counts next to GEN-A1/GEN-B1 (`--report`).
-- **Depth redo:** on 20 Dec 2026 only 12 of 193 written files passed the bar (GEN-A1 to A3, GEN-B1 to B4, B7, ANS-B2 to B4, B9). Redo in plan order, one batch when Anmol asks. Done so far: Unit 2 Long Batch 1, Unit 1 Long Batches 1 and 2 (20 Dec 2026). Each redone batch's Status line says "redone to depth".
+- **Depth redo:** on 20 Dec 2026 only 12 of 193 written files passed the bar. Later that day the B/C/D bar was raised to the approved models; now 19 of 191 pass (list under Needs redo). Redo in plan order, one batch when Anmol asks. Done so far: Unit 2 Long Batch 1, Unit 1 Long Batches 1 and 2 (20 Dec 2026). Each redone batch's Status line says "redone to depth".
 - Anmol only says "write the next batch" (Duet) or "build the next batch" (PHARMA thread). Each reads this section, does that batch, then moves its marker to the next batch in the plan below and updates the batch's Status line. Tell Anmol the batch by its name and topics, not just the codes.
 - Order: Pharma Unit 1 batches in the order below (long, explain why, mechanism, short notes). Patho and micro are paused until Anmol finalises their profiles (they will get the same kind of plan); until then, after Pharma Unit 1 ask Anmol what comes next.
 
 Update this after every delivered PDF. IDs from banks/text/pharmacology_pyq.md.
 
 ## Plan (2026-12-19)
-Unit by unit (bank blocks; Unit 1 = GEN + ANS + RS). Subject order: Pharma Unit 1 → Patho Unit 1 → Micro Unit 1, then next units. Restart Unit 1 from the beginning: **long questions (A) first**, 5 per PDF; then Explain why (B) from GEN-B1, Mechanism (C), Short notes (D).
+Unit by unit (bank blocks; Unit 1 = GEN + ANS + RS). Subject order: Pharma Unit 1 → Patho Unit 1 → Micro Unit 1, then next units. Restart Unit 1 from the beginning: **long questions (A) first**, 5 per PDF; then Explain why (B) from GEN-B1, Mechanism (C) from GEN-C1, Short notes (D) from GEN-D1 (the three approved models, 20 Dec 2026).
 
 ## Workflow (decided 2026-12-19)
 - Claude Duet (no Chrome, no Wikipedia) WRITES question files, pushes them, and adds a progress row "question file only, PDF to build".
@@ -23,7 +23,7 @@ Unit by unit (bank blocks; Unit 1 = GEN + ANS + RS). Subject order: Pharma Unit 
 ## Needs redo (below the depth bar, checked 20 Dec 2026)
 Rule for the PHARMA build thread: **never build a batch on this list.** When a batch is redone and every file passes `python3 tools/depth_check.py`, the writer removes it from this list and sets its Status to "redone to depth, passes depth_check". If the batch was already built, the Status adds "REBUILD NEEDED: old PDF is the thin version".
 
-Result of the check over every written batch: **no batch passes as a whole.** Only GEN-A1 (not in a batch), GEN-A2, GEN-A3, GEN-B1 to B4, GEN-B7, ANS-B2 to B4 and ANS-B9 pass. C and D bars are provisional until Anmol approves a sample (docs/DEPTH.md).
+Result of the check over every written batch (20 Dec 2026, after the B/C/D bar was raised to the approved models): only these pass: GEN-A1 to A4, A6, A7, ANS-A1 to A4, A7, CVS-A1 to A5, and the three models GEN-B1, GEN-C1, GEN-D1. GEN-B2 to B4, B7, ANS-B2 to B4 and B9 passed the old B bar but are below the new one (too few charts and photos, fewer than 5 pages).
 
 Redo order (Anmol, 20 Dec): Unit 2 Long Batch 1 first (night of 19–20 Dec), then Unit 1 Long Batches 1 and 2 (already built), then the rest in plan order.
 
@@ -33,9 +33,9 @@ Redone on 20 Dec 2026 and now passing, but the PDFs Anmol has are the thin versi
 
 Written, not built, redo before building (plan order):
 - Unit 1 · Long questions · Batches 3 and 4
-- Unit 1 · Explain why · Batches 1, 2, 3 (in Batch 1 only GEN-B5, B6, ANS-B1 are below; in Batch 2 all but ANS-B4, B9)
-- Unit 1 · Mechanism · Batch 1
-- Unit 1 · Short notes · Batches 1 to 5
+- Unit 1 · Explain why · Batches 1, 2, 3 (every file except GEN-B1, the approved model)
+- Unit 1 · Mechanism · Batch 1 (every file except GEN-C1, the approved model)
+- Unit 1 · Short notes · Batches 1 to 5 (every file except GEN-D1, the approved model)
 - Unit 2 · Long questions · Batches 2 to 5 (Batch 1 redone and passing, 20 Dec)
 - Unit 2 · Explain why · Batches 1 to 3
 - Unit 2 · Mechanism · Batches 1 to 3
@@ -64,7 +64,7 @@ Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1
 **Explain why** (30 to prepare, 3 batches)
 1. **Unit 1 · Explain why · Batch 1 of 3**: Pharmacovigilance; Bioavailability; Clinical trials; Routes; Clearance, half-life; Modifying factors; Atropine; Anaphylaxis; Glaucoma  
    Codes: GEN-B1, GEN-B2, GEN-B3, GEN-B4, GEN-B5, GEN-B6, GEN-B7, ANS-B1, ANS-B2 (+B7), ANS-B3  
-   Status: written 2026-12-19, not built (photo-needed notes in GEN-B1, B3, B7 and ANS-B2)
+   Status: GEN-B1 done (approved model, 20 Dec 2026; in Samples-ExplainWhy-Mechanism-ShortNote-v2.pdf). The other 9 are below the new bar: redo from GEN-B1 (photo-needed notes in GEN-B3, B7 and ANS-B2)
 2. **Unit 1 · Explain why · Batch 2 of 3**: Myasthenia gravis; Atropine; Glaucoma; Beta blockers; Dopamine; OP poisoning; Alpha blockers  
    Codes: ANS-B4, ANS-B5, ANS-B6, ANS-B8, ANS-B9 (+B10), ANS-B11, ANS-B12, ANS-B13, ANS-B14, ANS-B15  
    Status: written 2026-12-19 (night run), not built (photo-needed notes in ANS-B4, B8, B11, B12, B13, B14)
@@ -75,12 +75,12 @@ Batches follow the bank order inside each unit: long questions 5 per PDF (Unit 1
 **Mechanism** (8 to prepare, 1 batch)
 1. **Unit 1 · Mechanism · Batch 1 of 1**: Routes; OP poisoning; Glaucoma; Myasthenia gravis; Anaphylaxis; Atropine; Alpha blockers; Dopamine  
    Codes: GEN-C1, ANS-C1 (+C5), ANS-C2, ANS-C3, ANS-C4, ANS-C6, ANS-C7, ANS-C8  
-   Status: written 2026-12-19 (night run), not built (photo-needed notes in ANS-C1, C3, C4, C7)
+   Status: GEN-C1 done (approved model, 20 Dec 2026). The other 7 are below the new bar: redo from GEN-C1 (photo-needed notes in ANS-C1, C3, C4, C7)
 
 **Short notes** (44 to prepare, 5 batches)
 1. **Unit 1 · Short notes · Batch 1 of 5**: Pharmacovigilance; Bioavailability; Antagonism; Distribution; Receptors; Essential drugs; Tolerance; Clearance, half-life  
    Codes: GEN-D1, GEN-D2, GEN-D3, GEN-D4, GEN-D5, GEN-D6, GEN-D7, GEN-D8 (+D36), GEN-D9  
-   Status: written 2026-12-19 (night run), not built. Photo needed: pill_organiser (GEN-D1), adr_form (GEN-D2)
+   Status: GEN-D1 done (approved model, 20 Dec 2026). The other 8 are below the new bar: redo from GEN-D1. Photo needed: adr_form (GEN-D2)
 2. **Unit 1 · Short notes · Batch 2 of 5**: Sources, names; Metabolism; Antagonism; Essential drugs; Clinical trials; Clearance, half-life  
    Codes: GEN-D10, GEN-D11, GEN-D12, GEN-D13, GEN-D14, GEN-D15, GEN-D16, GEN-D17, GEN-D18  
    Status: written 2026-12-19 (night run), not built
@@ -290,6 +290,7 @@ Starting fresh (Anmol, 2026-12-19): nothing counts as done yet. Earlier rounds (
 | Date | Questions | Output | Notes |
 |---|---|---|---|
 | 2026-12-19 | GEN-A1 | /mnt/project-files/pyq-pharma-unit1/GEN-A1-sample.pdf (8 pages) | Approved by Anmol; also the long-question template (docs/FORMAT.md). |
+| 2026-12-20 | GEN-B1, GEN-C1, GEN-D1 (v2) | /mnt/project-files/pyq-pharma-unit1/Samples-ExplainWhy-Mechanism-ShortNote-v2.pdf (18 pages) | Approved by Anmol ("this is the level that I want"); the models for explain why, mechanism and short notes. 5 pages + night page each, 6 charts and 6–9 photos each, a chart on every page. v1 (13 pages, mostly text) was rejected. |
 | 2026-12-19 | GEN-A2 | Question file only (questions/pharma/unit1/GEN-A2.html); PDF to be built where Chromium runs | Test question, written in Claude Duet (no Chromium there). 7 pages + night page; layout checked only with WeasyPrint, so build and check it in Chrome before calling it done. Photos from the library only (Wikipedia not reachable there). New charts: clearance-rate-vs-conc, clearance-organs, css-two-clearances; sketches: sketch-clearance-def, sketch-cl-halflife. Waiting for Anmol's OK. |
 | 2026-12-19 | GEN-A3 (+A5), GEN-A4 (+A8), GEN-A6, GEN-A7 | Question files only; PDF to be built | Rest of Unit 1 · Long · Batch 1, written in Claude Duet; each 7 pages + night page on the backup printer (WeasyPrint), so check fit in Chrome. Library photos only; PHOTO NEEDED notes: nebuliser (GEN-A3, GEN-A7), spacer_mdi and oral_thrush (GEN-A7). New charts: inhaled-vs-oral-dose, biotransformation-phases, lipid-water-excretion, two-tablets-same-auc, inhalation-deposition; sketches: sketch-routes-tree, sketch-first-pass, sketch-biotrans-phases, sketch-prodrug, sketch-auc-iv-oral, sketch-oral-journey, sketch-airway-particles, sketch-inhaler-ics. Unchecked: GINA 2019 lines (memory), NLEM lines, India bioequivalence rule. |
 | 2026-12-19 | ANS-A1 (+A5), ANS-A2 (+A6), ANS-A3, ANS-A4, ANS-A7 | Question files only; PDF to be built | Unit 1 · Long · Batch 2, written in Claude Duet; checked on the backup printer (WeasyPrint) only. ANS-A3 and ANS-A4 have long case titles, so page 1 holds only the key points, photos and cross-link, and the idea moves to page 2 (8 pages + night). PHOTO NEEDED notes: pinpoint_pupils, pesticide_spraying (ANS-A1), adrenaline_autoinjector, urticaria (ANS-A2), ptosis_mg (ANS-A4); ANS-A3 uses library photos glaucoma_disc, eyedrop. New charts: op-ache-ageing, adrenaline-anaphylaxis, aqueous-flow-glaucoma, nmj-myasthenia, mg-treatment-layers, neo-vs-physo, anticholinesterase-classes; sketches: sketch-op-ache, sketch-adrenaline-receptors, sketch-aqueous-flow, sketch-timolol-path, sketch-nmj, sketch-neo-physo, sketch-ache-classes. Unchecked: atropine doubling-dose line, NLEM lines, edrophonium availability and newer MG drugs in India, netarsudil in India. |

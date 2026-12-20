@@ -16,7 +16,10 @@ Shared blocks in every question (see docs/FORMAT.md): visual summary on page 1 (
 8. **Night-before page** right after each question, one question per page (Q1, its night page, Q2, its night page…): skeleton strip, ★ top 3 and the pencil sketches drawn big.
 9. No grading of written answers (not wanted).
 10. Subject order: Pharma Unit 1 → Patho Unit 1 → Micro Unit 1 → then the next units (Anmol decides).
-11. **Marks:** long = 15 marks; explain why, mechanism and short notes = 5-6 marks. Pages: long 6-7, explain why 4-5, mechanism 3, short note 3 (plus the night page).
+11. **Marks:** long = 15 marks; explain why, mechanism and short notes = 5-6 marks. Pages: long 6-7; explain why, mechanism and short note 5 each (plus the night page). Updated 2026-12-20: B, C and D went from 4-5 / 3 / 3 pages to 5, to fit the visuals in item 15.
 12. **Only "to prepare" questions get pages.** Reworded repeats are printed on their lead's page 1 (exact text, ID, year), and any extra part they ask gets its own heading in the lead's answer.
 13. **"Also asked on this topic" box** on page 1 lists same-topic questions from other groups with exact wording. Those still get full pages of their own later (Anmol may study out of order; repeats help revision).
 14. **Explain-the-idea photos are welcome** (e.g. a rabbit for natural tolerance to atropine, the belladonna plant), not only drugs, packs and patients.
+
+## Decided 2026-12-20
+15. **Visual standard (all subjects, every question type).** Anmol rejected text-heavy pages ("use more graphs and more photos… more visuals") and approved the pharma samples GEN-B1, GEN-C1 and GEN-D1: "this is the level that I want". So: a graph or chart on every page; 4-6 charts and 6-9 photos for each explain-why, mechanism and short-note question; the kinds of chart and the photo rules in docs/FORMAT.md, "Visual standard". The three pharma files are the models for layout and visual level in every subject. What goes on the pages still follows each subject's PROFILE.md (patho: gross, clinical and lab findings, light microscopy; micro: life cycles, light stains and cultures), so patho and micro each get one sample per question type for Anmol to approve before their first batch.

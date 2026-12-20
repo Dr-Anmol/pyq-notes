@@ -60,24 +60,43 @@ Inside, each column is `<div class="col"> ... </div>`.
 | `<xlink subj="Micro" id="GM-C18" n="×1 · 2014 P1" why="how it links">exact question text</xlink>` | Cross-subject link: ID + exact question + one line on the link. |
 | (automatic) | 🌙 Night-before page: build.py adds one right after each question (Q1, its night page, Q2, its night page…): skeleton and ★ top 3 on the left, every `sketch` of the question drawn big on the right. |
 
-## Page recipe: Explain why (5–6 marks) = 4–5 pages
+## Visual standard (all subjects; approved by Anmol 20 Dec 2026)
 
-1. **Idea** (`c121`): 🎯 one-line idea · analogy · where it breaks · 🧱 biology bridge | diagram (photo or chart) | 2–4 clinical/drug photos + one warn/rule box.
-2. **Mechanism** (`c32` or `c2`): ⚙ mechanism chart (snippet or new SVG) + note | comparison table + uses.
-3. **KDT8 facts** (`c3`): 📖 classification/table | photo + box | ⚠ adverse effects / precautions.
-4. **Patient + India** (`c23` or `c3`): photos grid | 🩺 Indian patient story · What I tell the patient · What I monitor · Special groups · 🇮🇳 india box · 📌 upd box.
-5. **Exam answer** (`c32`): exam card (≈250–350 words: bold reason line, 5–7 numbered points with drug examples, Draw:, Hence, Current status) | lock box · Check yourself box · self answers.
+Anmol rejected text-heavy pages ("use more graphs and more photos… more visuals") and approved the v2 samples: "this is the level that I want". This applies to every subject (pharma, patho, micro) and every question type.
 
-Merge pages 3–4 when the topic is small (GEN-B6 used 4 pages).
+- **A graph or chart on every page.** The exam page counts its pencil `sketch`.
+- **Explain why, mechanism and short note: 4–6 charts and 6–9 photo slots per question.** A long question carries at least as many.
+- **Kinds of chart that worked:**
+  - Drug level against time, with a pale therapeutic-window band, numbered callouts instead of crowded labels, and "Schematic, not real data" under it.
+  - Organ or body maps: which organ changes which drug.
+  - Problem → fix pairs drawn as a chart, not a list.
+  - The patient's case as a flowchart.
+  - A do's and don'ts chart for counselling.
+  - Comparison bars, for example a drug alone, with an inhibitor and with an inducer.
+- **Photos:** clinical photos first, then the drug or pack, how it is used, and explain-the-idea photos (the thalidomide story, a sea-sickness cartoon). Two or three sit side by side in `ph2` or `ph3`. Check every new photo on a contact sheet.
+- **Chart style:** viewBox width about 560 for a half-page column, about 470 in `vsum`. Colours: green #2F7D66 (therapeutic), coral #B5523B (toxic), blue #1f5f8b, amber #8A6A1F, purple #6b4c8a; pale bands #e6f3ee and #fbe9e5. Marker and gradient ids must be unique across the whole PDF, because charts are inlined.
+- **Wikimedia photos:** fetch standard thumbnail widths only (330, 500, 960). Originals and odd widths are refused (429/400). tools/photos.py already does this.
 
-## Page counts and marks (decided 2026-12-19)
+## Page recipe: Explain why, Mechanism, Short note (5–6 marks) = 5 pages + night page
+
+Models (approved 20 Dec 2026): `questions/pharma/unit1/GEN-B1.html` (explain why), `GEN-C1.html` (mechanism), `GEN-D1.html` (short note). Start every B, C or D file from its model, never from an older file.
+
+1. **Idea** (`c121`): 🎯 one-line idea · analogy · where it breaks · 🧱 biology line | `vsum` chart + 3 `kw` | 2 photos (`ph2`) · rule or warn box · "Also asked on this topic" box (exact wording) · `xlink`.
+2. **Why-ladder + biology** (`c2`): `ladder` (5 rungs) + a rule box or table | the main mechanism chart + 2 photos.
+3. **The core facts, drawn** (`c2`): a drug-level graph or comparison chart · the KDT8 table | a second chart + 2–3 photos + warn box (limits, adverse effects). A topic with more to show takes 2 charts on one side.
+4. **Patient + India + what's new** (`c2`): 🩺 patient box (What I tell the patient / What I monitor) · case flowchart or counselling chart · 🇮🇳 india box (✓ / F / ?) · 📌 Since KDT8 | special-groups or comparison table · photos · the night-page `sketch` if there is a second one.
+5. **Exam answer** (`c32`): `skeleton` · `pen` answer sized to the type (explain why: reason line + 3–5 numbered steps + conclusion; mechanism: drug → target → step → cell → result flow + one use; short note: 6–8 headed points) with a `sketch` | `top3` · lock · Check yourself · self answers.
+
+## Page counts and marks (decided 2026-12-19; B, C, D updated 2026-12-20)
 
 | Type | Marks | Pages (+ night page) |
 |---|---|---|
 | Long (A) | 15 (show the paper's split, e.g. 3+4+3, when the bank gives one) | 6–7 |
-| Explain why (B) | 5–6 | 4–5 |
-| Mechanism (C) | 5–6 | 3 |
-| Short note (D) | 5–6 | 3 |
+| Explain why (B) | 5–6 | 5 |
+| Mechanism (C) | 5–6 | 5 |
+| Short note (D) | 5–6 | 5 |
+
+Mechanism and short notes were 3 pages until 20 Dec 2026; they grew to 5 to hold the charts and photos Anmol asked for.
 
 ## Which questions get pages
 

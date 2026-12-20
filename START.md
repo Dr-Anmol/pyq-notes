@@ -27,14 +27,14 @@ One progress file per subject: progress/pharma.md, progress/patho.md, progress/m
 
 ## 3. Build a PDF
 0. Read docs/DEPTH.md (depth bar and the four rules).
-1. Copy questions/_TEMPLATE-explain-why.html (or the template for the question type) to questions/<subject>/unit<N>/<ID>.html and fill it in, following docs/FORMAT.md and the subject's PROFILE.md.
+1. Start from the approved model for the question type (questions/pharma/unit1/GEN-A1, GEN-B1, GEN-C1 or GEN-D1.html): copy its page plan to questions/<subject>/unit<N>/<ID>.html and write the new question into it, keeping its number of charts and photos (questions/_TEMPLATE-explain-why.html is an older, thinner skeleton: don't start from it), following docs/FORMAT.md and the subject's PROFILE.md.
 2. Photos: `python3 tools/photos.py find WORD` (library first), `article "Topic"`, `get KEY "File:..." WIDTH --tags .. --desc ..`. Check every new photo on a contact sheet (`sheet KEYS -o sheet.png`) before using it.
 3. `python3 build.py questions/<subject>/unit1/A.html ... -o out/NAME.pdf --preview`. Exit code 2 = overflow or missing image (the page is named). Look at out/preview/*.png.
 
 Needs: Python 3 + PyYAML; Node + Playwright with Chromium (or Python Playwright: build.py falls back to render.py); the Inter font if possible; network to commons.wikimedia.org, en.wikipedia.org and upload.wikimedia.org for new photos.
 
 ## 4. Rules that always apply
-- **Depth over count (Anmol, Dec 2026):** no time or token limit. Read docs/DEPTH.md before writing any question: start from GEN-A1 (long) or GEN-B1 (explain why), never from the last file written, and run `python3 tools/depth_check.py` on every file; below the bar means not written and not pushed. Turn on the push guard once per clone: `git config core.hooksPath .githooks`.
+- **Depth over count (Anmol, Dec 2026):** no time or token limit. Read docs/DEPTH.md before writing any question: start from the approved model for the question type: GEN-A1 (long), GEN-B1 (explain why), GEN-C1 (mechanism) or GEN-D1 (short note), never from the last file written, and run `python3 tools/depth_check.py` on every file; below the bar means not written and not pushed. Turn on the push guard once per clone: `git config core.hooksPath .githooks`.
 - Quote PYQs word for word with ID, ×N and years. Never invent a PYQ, year, count, page number, statistic, trial, approval, notification or brand. Items marked ADDED were never asked.
 - Say "I'm not certain" when true. India facts carry ✓ searched / F file / ? not checked.
 - Follow subjects/STYLE.md in every subject.
