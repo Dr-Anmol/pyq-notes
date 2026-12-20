@@ -1,0 +1,24 @@
+<svg viewBox="0 0 560 334" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="tv" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text x="280" y="16" text-anchor="middle" font-size="13.5" font-weight="650">Blood level: tablet twice a day vs one patch</text>
+<rect x="60" y="34" width="364" height="40" fill="#fbe9e5"/>
+<rect x="60" y="74" width="364" height="96" fill="#e6f3ee"/>
+<text x="430" y="52" font-size="11" fill="#B5523B" font-weight="650">TOXIC zone</text><text x="430" y="65" font-size="10.5" fill="#B5523B">side effects</text>
+<text x="430" y="118" font-size="11" fill="#2F7D66" font-weight="650">THERAPEUTIC</text><text x="430" y="131" font-size="11" fill="#2F7D66" font-weight="650">window</text>
+<text x="430" y="196" font-size="11" fill="#777" font-weight="650">too low</text><text x="430" y="209" font-size="10.5" fill="#777">no effect</text>
+<line x1="60" y1="170" x2="424" y2="170" stroke="#2F7D66" stroke-dasharray="5 4"/>
+<g transform="translate(60,0) scale(0.75,1) translate(-60,0)">
+<path vector-effect="non-scaling-stroke" d="M60,240 C66,150 72,70 80,64 C100,80 120,170 140,190 C146,150 152,70 160,64 C180,80 200,170 220,190 C226,150 232,70 240,64 C260,80 280,170 300,190 C306,150 312,70 320,64 C340,80 360,170 380,190 C386,150 392,70 400,64 C420,80 440,170 460,190 C466,150 472,70 480,64 C500,80 520,170 540,190" fill="none" stroke="#1f5f8b" stroke-width="2.2"/>
+<path vector-effect="non-scaling-stroke" d="M60,240 C95,238 115,140 165,122 L420,122 C445,124 470,150 540,214" fill="none" stroke="#2F7D66" stroke-width="4"/>
+</g>
+<line x1="330" y1="34" x2="330" y2="240" stroke="#2F7D66" stroke-dasharray="3 3"/>
+<text x="334" y="232" font-size="10.5" fill="#2F7D66" font-weight="650">patch off</text>
+<g font-size="10" font-weight="700" text-anchor="middle"><circle cx="96" cy="196" r="8" fill="#fff" stroke="#333"/><text x="96" y="199.5">1</text><circle cx="368" cy="150" r="8" fill="#fff" stroke="#333"/><text x="368" y="153.5">2</text><circle cx="135" cy="46" r="8" fill="#fff" stroke="#333"/><text x="135" y="49.5">3</text><circle cx="180" cy="206" r="8" fill="#fff" stroke="#333"/><text x="180" y="209.5">4</text></g>
+<line x1="60" y1="240" x2="432" y2="240" stroke="#555" marker-end="url(#tv)"/><line x1="60" y1="240" x2="60" y2="28" stroke="#555" marker-end="url(#tv)"/>
+<g font-size="10.5" fill="#555" text-anchor="middle"><text x="60" y="254">0</text><text x="180" y="254">24 h</text><text x="300" y="254">48 h</text><text x="420" y="254">72 h</text></g>
+<text x="20" y="140" text-anchor="middle" font-size="11" fill="#555" transform="rotate(-90 20 140)">Drug level in blood</text>
+<rect x="70" y="268" width="16" height="4" fill="#1f5f8b"/><text x="92" y="273" font-size="11.5" fill="#1f5f8b" font-weight="650">Tablet twice a day: up-and-down</text>
+<rect x="310" y="267" width="16" height="6" fill="#2F7D66"/><text x="332" y="273" font-size="11.5" fill="#2F7D66" font-weight="650">Patch: one steady level</text>
+<g font-size="11" fill="#333"><text x="62" y="296"><tspan font-weight="700">1</tspan> lag: hours to reach the window</text><text x="300" y="296"><tspan font-weight="700">2</tspan> patch off: skin depot, falls slowly</text><text x="62" y="312"><tspan font-weight="700">3</tspan> tablet peaks → side effects</text><text x="300" y="312"><tspan font-weight="700">4</tspan> troughs → effect wears off</text></g>
+<text x="280" y="329" text-anchor="middle" font-size="10" fill="#888">Schematic, not real data</text>
+</svg>

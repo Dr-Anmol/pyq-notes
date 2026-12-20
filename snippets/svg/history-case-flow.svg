@@ -1,0 +1,21 @@
+<svg viewBox="0 0 560 330" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="hc" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text x="280" y="16" text-anchor="middle" font-size="13.5" font-weight="650">Mrs Das, 58, urinary infection: how the history changes the prescription</text>
+<rect x="130" y="28" width="300" height="30" rx="6" fill="#f2f2f2" stroke="#999"/><text x="280" y="47" text-anchor="middle" font-size="11.5">First plan: <tspan font-weight="700">nitrofurantoin + ibuprofen</tspan></text>
+<path d="M280,58 L280,74" stroke="#555" marker-end="url(#hc)"/>
+<g font-size="10.5" font-weight="700" fill="#555"><text x="22" y="90">HISTORY FINDS</text><text x="212" y="90">WHY IT MATTERS</text><text x="402" y="90">CHANGE</text></g>
+<g font-size="11">
+<rect x="14" y="98" width="176" height="50" rx="6" fill="#e6f3ee" stroke="#2F7D66"/><text x="24" y="118" font-weight="700" fill="#2F7D66">Kidney function low</text><text x="24" y="134">(creatinine high)</text>
+<rect x="204" y="98" width="176" height="50" rx="6" fill="#fff" stroke="#bbb"/><text x="214" y="118">nitrofurantoin works poorly</text><text x="214" y="134">and harms in low function</text>
+<rect x="394" y="98" width="152" height="50" rx="6" fill="#eef3f7" stroke="#1f5f8b"/><text x="404" y="118" font-weight="700" fill="#1f5f8b">another antibiotic,</text><text x="404" y="134">dose for her kidneys</text>
+<rect x="14" y="158" width="176" height="50" rx="6" fill="#f6efdc" stroke="#8A6A1F"/><text x="24" y="178" font-weight="700" fill="#8A6A1F">Gastric bleed last year</text><text x="24" y="194">(peptic ulcer)</text>
+<rect x="204" y="158" width="176" height="50" rx="6" fill="#fff" stroke="#bbb"/><text x="214" y="178">NSAIDs damage the stomach</text><text x="214" y="194">lining: bleed again</text>
+<rect x="394" y="158" width="152" height="50" rx="6" fill="#eef3f7" stroke="#1f5f8b"/><text x="404" y="178" font-weight="700" fill="#1f5f8b">paracetamol for pain,</text><text x="404" y="194">no ibuprofen</text>
+<rect x="14" y="218" width="176" height="50" rx="6" fill="#fbe9e5" stroke="#B5523B"/><text x="24" y="238" font-weight="700" fill="#B5523B">Takes warfarin</text><text x="24" y="254">(old valve or clot)</text>
+<rect x="204" y="218" width="176" height="50" rx="6" fill="#fff" stroke="#bbb"/><text x="214" y="238">NSAID + warfarin = bleeding;</text><text x="214" y="254">many antibiotics raise INR</text>
+<rect x="394" y="218" width="152" height="50" rx="6" fill="#eef3f7" stroke="#1f5f8b"/><text x="404" y="238" font-weight="700" fill="#1f5f8b">check INR in</text><text x="404" y="254">3–5 days</text>
+</g>
+<g stroke="#555" stroke-width="1.2"><path d="M190,123 L202,123" marker-end="url(#hc)"/><path d="M380,123 L392,123" marker-end="url(#hc)"/><path d="M190,183 L202,183" marker-end="url(#hc)"/><path d="M380,183 L392,183" marker-end="url(#hc)"/><path d="M190,243 L202,243" marker-end="url(#hc)"/><path d="M380,243 L392,243" marker-end="url(#hc)"/></g>
+<path d="M280,270 L280,286" stroke="#555" marker-end="url(#hc)"/>
+<rect x="100" y="290" width="360" height="32" rx="6" fill="#2F7D66"/><text x="280" y="310" text-anchor="middle" font-size="11.5" fill="#fff" font-weight="700">Rational prescription: right drug and dose for THIS patient</text>
+</svg>

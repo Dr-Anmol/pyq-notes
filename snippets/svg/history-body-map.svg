@@ -1,0 +1,31 @@
+<svg viewBox="0 0 560 340" xmlns="http://www.w3.org/2000/svg">
+<text x="280" y="16" text-anchor="middle" font-size="13.5" font-weight="650">Ask about each organ: a disease there changes the drug</text>
+<g fill="#f1ece4" stroke="#b9a98f" stroke-width="1.2">
+<circle cx="280" cy="52" r="22"/>
+<rect x="250" y="78" width="60" height="120" rx="22"/>
+<rect x="222" y="84" width="22" height="100" rx="11"/><rect x="316" y="84" width="22" height="100" rx="11"/>
+<rect x="254" y="190" width="24" height="130" rx="12"/><rect x="282" y="190" width="24" height="130" rx="12"/>
+</g>
+<g fill="none" stroke-width="1.6">
+<circle cx="272" cy="50" r="3" stroke="#1f5f8b"/><circle cx="288" cy="50" r="3" stroke="#1f5f8b"/>
+<path d="M264,96 C258,110 260,124 272,124 M296,96 C302,110 300,124 288,124" stroke="#1f5f8b"/>
+<path d="M276,108 C276,100 290,100 288,112 C286,118 280,120 280,120" stroke="#B5523B"/>
+<path d="M286,132 C300,130 302,142 290,146 C282,148 280,140 286,132" stroke="#8A6A1F"/>
+<path d="M262,132 C270,128 276,134 272,140 C266,146 258,140 262,132" stroke="#6b4c8a"/>
+<ellipse cx="266" cy="152" rx="5" ry="8" stroke="#2F7D66"/><ellipse cx="294" cy="152" rx="5" ry="8" stroke="#2F7D66"/>
+<circle cx="280" cy="180" r="8" stroke="#B5523B"/>
+</g>
+<g stroke="#999" stroke-width=".8"><line x1="268" y1="50" x2="196" y2="40"/><line x1="264" y1="110" x2="196" y2="94"/><line x1="282" y1="112" x2="366" y2="94"/><line x1="290" y1="140" x2="366" y2="146"/><line x1="264" y1="136" x2="196" y2="146"/><line x1="296" y1="152" x2="366" y2="198"/><line x1="276" y1="182" x2="196" y2="198"/><line x1="236" y1="160" x2="196" y2="252"/><line x1="290" y1="44" x2="366" y2="40"/></g>
+<g font-size="11" fill="#333">
+<text x="190" y="36" text-anchor="end"><tspan font-weight="700" fill="#1f5f8b">Eye:</tspan> glaucoma (angle closure)</text><text x="190" y="49" text-anchor="end">→ no atropine-like drugs</text>
+<text x="190" y="90" text-anchor="end"><tspan font-weight="700" fill="#1f5f8b">Lungs:</tspan> asthma</text><text x="190" y="103" text-anchor="end">→ no propranolol (β blocker)</text>
+<text x="190" y="142" text-anchor="end"><tspan font-weight="700" fill="#6b4c8a">Liver:</tspan> cirrhosis, hepatitis</text><text x="190" y="155" text-anchor="end">→ lower dose: morphine, diazepam</text>
+<text x="190" y="194" text-anchor="end"><tspan font-weight="700" fill="#B5523B">Uterus:</tspan> pregnant or planning?</text><text x="190" y="207" text-anchor="end">→ no warfarin, valproate, ACE inhibitor</text>
+<text x="190" y="248" text-anchor="end"><tspan font-weight="700" fill="#555">Skin:</tspan> rash, hives with a drug?</text><text x="190" y="261" text-anchor="end">→ never that drug again</text>
+<text x="372" y="36"><tspan font-weight="700" fill="#555">Brain:</tspan> epilepsy</text><text x="372" y="49">→ care with drugs that lower</text><text x="372" y="62">the seizure threshold</text>
+<text x="372" y="90"><tspan font-weight="700" fill="#B5523B">Heart:</tspan> heart failure</text><text x="372" y="103">→ avoid NSAIDs (salt, water</text><text x="372" y="116">retention)</text>
+<text x="372" y="142"><tspan font-weight="700" fill="#8A6A1F">Stomach:</tspan> peptic ulcer, bleed</text><text x="372" y="155">→ no NSAIDs, aspirin</text>
+<text x="372" y="194"><tspan font-weight="700" fill="#2F7D66">Kidney:</tspan> low function</text><text x="372" y="207">→ lower dose: gentamicin,</text><text x="372" y="220">metformin, digoxin</text>
+</g>
+<text x="280" y="336" text-anchor="middle" font-size="10.5" fill="#555">Plus: other drugs, allergies, age, habits (alcohol, smoking), family (G6PD).</text>
+</svg>

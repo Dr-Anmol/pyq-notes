@@ -1,0 +1,22 @@
+<svg viewBox="0 0 560 290" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text x="280" y="16" text-anchor="middle" font-size="13.5" font-weight="650">How stopping early breeds drug-resistant TB</text>
+<rect x="10" y="30" width="150" height="110" rx="8" fill="#f7f7f7" stroke="#bbb"/>
+<g fill="#1f5f8b"><circle cx="30" cy="50" r="5"/><circle cx="48" cy="58" r="5"/><circle cx="66" cy="48" r="5"/><circle cx="84" cy="60" r="5"/><circle cx="102" cy="50" r="5"/><circle cx="120" cy="58" r="5"/><circle cx="138" cy="48" r="5"/><circle cx="34" cy="74" r="5"/><circle cx="52" cy="82" r="5"/><circle cx="70" cy="72" r="5"/><circle cx="106" cy="74" r="5"/><circle cx="124" cy="84" r="5"/><circle cx="142" cy="72" r="5"/><circle cx="30" cy="98" r="5"/><circle cx="48" cy="106" r="5"/><circle cx="66" cy="96" r="5"/><circle cx="84" cy="106" r="5"/><circle cx="102" cy="96" r="5"/><circle cx="138" cy="100" r="5"/></g>
+<g fill="#B5523B"><circle cx="88" cy="82" r="5"/><circle cx="120" cy="104" r="5"/></g>
+<text x="85" y="122" text-anchor="middle" font-size="10.5">millions of bacilli;</text><text x="85" y="135" text-anchor="middle" font-size="10.5" fill="#B5523B" font-weight="650">a few are resistant</text>
+<text x="85" y="158" text-anchor="middle" font-size="11.5" font-weight="700">START</text>
+<path d="M164,70 L208,44" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/><path d="M164,100 L208,180" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="212" y="26" width="166" height="80" rx="8" fill="#e6f3ee" stroke="#2F7D66"/>
+<text x="295" y="46" text-anchor="middle" font-size="11" font-weight="700" fill="#2F7D66">FULL COURSE, every dose</text><text x="295" y="64" text-anchor="middle" font-size="10.5">several drugs together kill</text><text x="295" y="78" text-anchor="middle" font-size="10.5">sensitive AND resistant</text><text x="295" y="96" text-anchor="middle" font-size="12" font-weight="700" fill="#2F7D66">CURED ✓</text>
+<rect x="212" y="140" width="166" height="110" rx="8" fill="#fbe9e5" stroke="#B5523B"/>
+<text x="295" y="158" text-anchor="middle" font-size="11" font-weight="700" fill="#B5523B">STOPS EARLY / IRREGULAR</text>
+<g fill="#ccc"><circle cx="240" cy="176" r="5"/><circle cx="258" cy="184" r="5"/><circle cx="276" cy="174" r="5"/><circle cx="312" cy="176" r="5"/><circle cx="330" cy="186" r="5"/><circle cx="348" cy="176" r="5"/></g>
+<g fill="#B5523B"><circle cx="294" cy="186" r="5"/><circle cx="350" cy="196" r="5"/></g>
+<text x="295" y="214" text-anchor="middle" font-size="10.5">feels better at 2 months;</text><text x="295" y="228" text-anchor="middle" font-size="10.5">sensitive die, resistant</text><text x="295" y="242" text-anchor="middle" font-size="10.5">survive</text>
+<path d="M382,195 L424,195" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="430" y="140" width="124" height="110" rx="8" fill="#fff" stroke="#B5523B" stroke-width="2"/>
+<g fill="#B5523B"><circle cx="448" cy="160" r="5"/><circle cx="466" cy="168" r="5"/><circle cx="484" cy="158" r="5"/><circle cx="502" cy="168" r="5"/><circle cx="520" cy="158" r="5"/><circle cx="538" cy="168" r="5"/><circle cx="452" cy="182" r="5"/><circle cx="470" cy="190" r="5"/><circle cx="488" cy="180" r="5"/><circle cx="506" cy="190" r="5"/><circle cx="524" cy="180" r="5"/><circle cx="540" cy="190" r="5"/></g>
+<text x="492" y="214" text-anchor="middle" font-size="10.5">resistant ones</text><text x="492" y="228" text-anchor="middle" font-size="10.5">multiply: RELAPSE</text><text x="492" y="243" text-anchor="middle" font-size="11" font-weight="700" fill="#B5523B">MDR-TB</text>
+<g font-size="10.5"><circle cx="20" cy="272" r="5" fill="#1f5f8b"/><text x="30" y="276">sensitive bacillus</text><circle cx="140" cy="272" r="5" fill="#B5523B"/><text x="150" y="276">resistant bacillus</text><circle cx="262" cy="272" r="5" fill="#ccc"/><text x="272" y="276">killed</text><text x="330" y="276" fill="#777">→ why TB needs DOT and FDCs</text></g>
+</svg>

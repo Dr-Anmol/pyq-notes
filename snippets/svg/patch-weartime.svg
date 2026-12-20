@@ -1,0 +1,27 @@
+<svg viewBox="0 0 560 300" xmlns="http://www.w3.org/2000/svg">
+<text x="280" y="16" text-anchor="middle" font-size="13.5" font-weight="650">How long one patch is worn</text>
+<g stroke="#e3e3e3"><line x1="200" y1="28" x2="200" y2="262"/><line x1="250" y1="28" x2="250" y2="262"/><line x1="300" y1="28" x2="300" y2="262"/><line x1="350" y1="28" x2="350" y2="262"/><line x1="400" y1="28" x2="400" y2="262"/><line x1="450" y1="28" x2="450" y2="262"/><line x1="500" y1="28" x2="500" y2="262"/><line x1="550" y1="28" x2="550" y2="262"/></g>
+<line x1="200" y1="262" x2="550" y2="262" stroke="#555"/>
+<g font-size="10.5" fill="#555" text-anchor="middle"><text x="200" y="276">0</text><text x="250" y="276">1 day</text><text x="350" y="276">3 days</text><text x="550" y="276" text-anchor="end">7 days</text></g>
+<g font-size="11.5" fill="#333">
+<text x="194" y="44" text-anchor="end"><tspan font-weight="650">Nitroglycerin</tspan> · angina</text>
+<text x="194" y="70" text-anchor="end"><tspan font-weight="650">Nicotine</tspan> · quit smoking</text>
+<text x="194" y="96" text-anchor="end"><tspan font-weight="650">Rivastigmine</tspan> · dementia</text>
+<text x="194" y="122" text-anchor="end"><tspan font-weight="650">Testosterone</tspan> · hypogonadism</text>
+<text x="194" y="148" text-anchor="end"><tspan font-weight="650">Fentanyl</tspan> · cancer pain</text>
+<text x="194" y="174" text-anchor="end"><tspan font-weight="650">Hyoscine</tspan> · motion sickness</text>
+<text x="194" y="200" text-anchor="end"><tspan font-weight="650">Oestradiol</tspan> · menopause</text>
+<text x="194" y="226" text-anchor="end"><tspan font-weight="650">Buprenorphine</tspan> · pain</text>
+<text x="194" y="252" text-anchor="end"><tspan font-weight="650">Clonidine</tspan> · hypertension</text>
+</g>
+<rect x="200" y="34" width="29" height="14" rx="2" fill="#2F7D66"/><rect x="229" y="34" width="21" height="14" rx="2" fill="#fff" stroke="#B5523B" stroke-dasharray="3 2"/><text x="256" y="45" font-size="10.5" fill="#B5523B">12–14 h on, then OFF overnight (nitrate-free gap)</text>
+<rect x="200" y="60" width="50" height="14" rx="2" fill="#1f5f8b"/><text x="256" y="71" font-size="10.5" fill="#555">16 or 24 h</text>
+<rect x="200" y="86" width="50" height="14" rx="2" fill="#1f5f8b"/><text x="256" y="97" font-size="10.5" fill="#555">24 h</text>
+<rect x="200" y="112" width="50" height="14" rx="2" fill="#1f5f8b"/><text x="256" y="123" font-size="10.5" fill="#555">24 h</text>
+<rect x="200" y="138" width="150" height="14" rx="2" fill="#8A6A1F"/><text x="356" y="149" font-size="10.5" fill="#555">72 h</text>
+<rect x="200" y="164" width="150" height="14" rx="2" fill="#8A6A1F"/><text x="356" y="175" font-size="10.5" fill="#555">up to 72 h, behind the ear</text>
+<rect x="200" y="190" width="175" height="14" rx="2" fill="#8A6A1F"/><rect x="375" y="190" width="175" height="14" rx="2" fill="#8A6A1F" opacity=".45"/><text x="380" y="201" font-size="10.5" fill="#fff">3–4 or 7 days</text>
+<rect x="200" y="216" width="175" height="14" rx="2" fill="#6b4c8a"/><rect x="375" y="216" width="175" height="14" rx="2" fill="#6b4c8a" opacity=".45"/><text x="380" y="227" font-size="10.5" fill="#fff">3–4 or 7 days</text>
+<rect x="200" y="242" width="350" height="14" rx="2" fill="#6b4c8a"/><text x="544" y="253" text-anchor="end" font-size="10.5" fill="#fff">7 days</text>
+<text x="280" y="294" text-anchor="middle" font-size="10" fill="#888">Typical wear times; each brand differs (~). Longer wear = fewer doses to forget.</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 560 316" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ka" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text x="280" y="16" text-anchor="middle" font-size="13.5" font-weight="650">Same dose, weak kidneys: the drug piles up</text>
+<rect x="60" y="30" width="370" height="56" fill="#fbe9e5"/><rect x="60" y="86" width="370" height="104" fill="#e6f3ee"/>
+<line x1="60" y1="190" x2="430" y2="190" stroke="#2F7D66" stroke-dasharray="5 4"/>
+<text x="436" y="54" font-size="11" fill="#B5523B" font-weight="650">TOXIC</text><text x="436" y="67" font-size="10.5" fill="#B5523B">ear, kidney damage</text>
+<text x="436" y="130" font-size="11" fill="#2F7D66" font-weight="650">THERAPEUTIC</text><text x="436" y="143" font-size="11" fill="#2F7D66" font-weight="650">window</text>
+<text x="436" y="206" font-size="10.5" fill="#777">too low</text>
+<path d="M60,240 C64,140 68,112 74,110 C90,140 104,196 120,212 C124,150 128,112 134,110 C150,140 164,196 180,212 C184,150 188,112 194,110 C210,140 224,196 240,212 C244,150 248,112 254,110 C270,140 284,196 300,212 C304,150 308,112 314,110 C330,140 344,196 360,212 C364,150 368,112 374,110 C390,140 404,196 420,212" fill="none" stroke="#2F7D66" stroke-width="2.4"/>
+<path d="M60,240 C64,140 68,112 74,110 C90,118 104,150 120,156 C124,120 128,86 134,84 C150,90 164,118 180,124 C184,94 188,64 194,62 C210,68 224,94 240,100 C244,74 248,50 254,48 C270,54 284,78 300,84 C304,60 308,40 314,38 C330,44 344,66 360,72 C364,50 368,34 374,32 C390,38 404,60 420,66" fill="none" stroke="#B5523B" stroke-width="2.6"/>
+<line x1="60" y1="240" x2="438" y2="240" stroke="#555" marker-end="url(#ka)"/><line x1="60" y1="240" x2="60" y2="24" stroke="#555" marker-end="url(#ka)"/>
+<g font-size="10.5" fill="#555" text-anchor="middle"><text x="60" y="254">dose 1</text><text x="180" y="254">dose 3</text><text x="300" y="254">dose 5</text><text x="420" y="254">dose 7</text></g>
+<text x="20" y="140" text-anchor="middle" font-size="11" fill="#555" transform="rotate(-90 20 140)">Drug level in blood</text>
+<rect x="64" y="266" width="16" height="5" fill="#2F7D66"/><text x="86" y="272" font-size="11.5" fill="#2F7D66" font-weight="650">Normal kidneys: cleared before the next dose</text>
+<rect x="64" y="281" width="16" height="5" fill="#B5523B"/><text x="86" y="287" font-size="11.5" fill="#B5523B" font-weight="650">Kidney failure: each dose adds on top (gentamicin)</text>
+<text x="436" y="232" font-size="10" fill="#888">Schematic</text><text x="86" y="306" font-size="11" fill="#333">Fix: lower the dose or give it less often, and check blood levels.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg viewBox="0 0 560 320" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="sr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#2F7D66"/></marker><marker id="sr2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#B5523B"/></marker></defs>
+<text x="280" y="16" text-anchor="middle" font-size="13.5" font-weight="650">The drug's journey from patch to blood</text>
+<rect x="40" y="28" width="220" height="22" rx="3" fill="#eef3f7" stroke="#1f5f8b"/><text x="150" y="43" text-anchor="middle" font-size="11" fill="#1f5f8b" font-weight="650">PATCH (reservoir + membrane)</text>
+<g fill="#f6e7c8" stroke="#b9975a" stroke-width=".8">
+<rect x="40" y="56" width="56" height="12"/><rect x="100" y="56" width="56" height="12"/><rect x="160" y="56" width="56" height="12"/><rect x="220" y="56" width="56" height="12"/><rect x="280" y="56" width="60" height="12"/>
+<rect x="40" y="72" width="26" height="12"/><rect x="70" y="72" width="56" height="12"/><rect x="130" y="72" width="56" height="12"/><rect x="190" y="72" width="56" height="12"/><rect x="250" y="72" width="56" height="12"/><rect x="310" y="72" width="30" height="12"/>
+<rect x="40" y="88" width="56" height="12"/><rect x="100" y="88" width="56" height="12"/><rect x="160" y="88" width="56" height="12"/><rect x="220" y="88" width="56" height="12"/><rect x="280" y="88" width="60" height="12"/>
+</g>
+<path d="M98,50 L98,70 L68,70 L68,86 L98,86 L98,106" fill="none" stroke="#2F7D66" stroke-width="2.4" marker-end="url(#sr)"/>
+<circle cx="250" cy="44" r="0" />
+<circle cx="292" cy="40" r="9" fill="#fbe9e5" stroke="#B5523B" stroke-width="1.5"/><path d="M286,34 L298,46 M298,34 L286,46" stroke="#B5523B" stroke-width="1.6"/>
+<rect x="40" y="104" width="300" height="44" fill="#fdf3f0" stroke="#d9b6aa" stroke-width=".8"/>
+<g fill="none" stroke="#d9b6aa"><circle cx="70" cy="126" r="9"/><circle cx="100" cy="122" r="9"/><circle cx="130" cy="128" r="9"/><circle cx="160" cy="122" r="9"/><circle cx="190" cy="127" r="9"/><circle cx="220" cy="122" r="9"/><circle cx="250" cy="128" r="9"/><circle cx="280" cy="122" r="9"/><circle cx="310" cy="127" r="9"/></g>
+<path d="M98,106 L98,160" fill="none" stroke="#2F7D66" stroke-width="2.4" marker-end="url(#sr)"/>
+<rect x="40" y="148" width="300" height="110" fill="#fbf6ee" stroke="#d8cbb2" stroke-width=".8"/>
+<path d="M70,258 L70,190 C70,168 130,168 130,190 L130,258" fill="none" stroke="#B5523B" stroke-width="5" opacity=".75"/>
+<path d="M200,258 L200,200 C200,180 250,180 250,200 L250,258" fill="none" stroke="#B5523B" stroke-width="5" opacity=".75"/>
+<path d="M98,166 L100,180" stroke="#2F7D66" stroke-width="2.4" marker-end="url(#sr)"/>
+<path d="M132,240 C220,290 300,290 380,284" fill="none" stroke="#B5523B" stroke-width="2" marker-end="url(#sr2)"/>
+<g font-size="11" fill="#333">
+<text x="350" y="68" font-weight="650">Stratum corneum</text><text x="350" y="81">dead cells (bricks) in fat</text><text x="350" y="94">(mortar): the main barrier</text>
+<text x="350" y="122" font-weight="650">Living epidermis</text><text x="350" y="135">no blood vessels</text>
+<text x="350" y="186" font-weight="650">Dermis</text><text x="350" y="199">capillaries pick up the drug</text>
+<text x="386" y="280" fill="#B5523B" font-weight="650">skin veins → heart →</text><text x="386" y="293" fill="#B5523B" font-weight="650">whole body</text><text x="386" y="306" fill="#777">(not the portal vein: no first pass)</text>
+<text x="306" y="38" fill="#B5523B" font-size="10.5">big or water-soluble</text><text x="306" y="50" fill="#B5523B" font-size="10.5">drug: blocked</text>
+<text x="104" y="118" fill="#2F7D66" font-size="10.5" font-weight="650">small, fat-soluble drug</text><text x="104" y="130" fill="#2F7D66" font-size="10.5">slips through the fat</text>
+</g>
+</svg>

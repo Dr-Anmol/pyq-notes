@@ -1,0 +1,18 @@
+<svg viewBox="0 0 560 330" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="md" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text x="280" y="16" text-anchor="middle" font-size="13.5" font-weight="650">What missed doses do to the blood level</text>
+<text x="66" y="38" font-size="11.5" font-weight="700" fill="#2F7D66">A · Takes it every day</text>
+<rect x="60" y="44" width="400" height="56" fill="#e6f3ee"/><line x1="60" y1="100" x2="460" y2="100" stroke="#2F7D66" stroke-dasharray="5 4"/>
+<path d="M60,132 C66,70 72,54 80,52 C100,62 116,84 124,88 C130,64 136,54 144,52 C164,62 180,84 188,88 C194,64 200,54 208,52 C228,62 244,84 252,88 C258,64 264,54 272,52 C292,62 308,84 316,88 C322,64 328,54 336,52 C356,62 372,84 380,88 C386,64 392,54 400,52 C420,62 436,84 444,88 C448,70 452,56 460,54" fill="none" stroke="#2F7D66" stroke-width="2.6"/>
+<line x1="60" y1="132" x2="466" y2="132" stroke="#555"/>
+<text x="468" y="62" font-size="10.5" fill="#2F7D66" font-weight="650">stays in the</text><text x="468" y="75" font-size="10.5" fill="#2F7D66" font-weight="650">window:</text><text x="468" y="88" font-size="10.5" fill="#2F7D66" font-weight="650">disease</text><text x="468" y="101" font-size="10.5" fill="#2F7D66" font-weight="650">controlled</text>
+<text x="66" y="160" font-size="11.5" font-weight="700" fill="#B5523B">B · Misses days 3, 4 and 5</text>
+<rect x="60" y="166" width="400" height="56" fill="#e6f3ee"/><line x1="60" y1="222" x2="460" y2="222" stroke="#2F7D66" stroke-dasharray="5 4"/>
+<rect x="188" y="166" width="192" height="88" fill="#fbe9e5" opacity=".6"/>
+<path d="M60,254 C66,192 72,176 80,174 C100,184 116,206 124,210 C130,186 136,176 144,174 C164,184 180,206 188,210 C220,226 250,240 300,246 C340,250 360,251 380,252 C386,212 392,178 400,174 C420,184 436,206 444,210 C448,192 452,178 460,176" fill="none" stroke="#B5523B" stroke-width="2.6"/>
+<line x1="60" y1="254" x2="466" y2="254" stroke="#555" marker-end="url(#md)"/>
+<text x="284" y="200" text-anchor="middle" font-size="11" fill="#B5523B" font-weight="650">below the line: BP shoots up,</text><text x="284" y="213" text-anchor="middle" font-size="11" fill="#B5523B" font-weight="650">infection grows, fits return</text>
+<text x="468" y="186" font-size="10.5" fill="#555">restarting</text><text x="468" y="199" font-size="10.5" fill="#555">takes time to</text><text x="468" y="212" font-size="10.5" fill="#555">climb back</text>
+<g font-size="10.5" fill="#555" text-anchor="middle"><text x="60" y="268">day 1</text><text x="188" y="268">day 3</text><text x="380" y="268">day 6</text><text x="460" y="268">day 7</text></g>
+<g font-size="10.5" fill="#777"><text x="66" y="290">Green band = effective level. Dashed line = minimum effective level.</text><text x="66" y="305">Each missed dose = one long gap below the line. Some drugs also rebound</text><text x="66" y="320">when stopped suddenly (clonidine, β blockers). Schematic, not real data.</text></g>
+</svg>

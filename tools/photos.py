@@ -63,13 +63,20 @@ def get(key, title, width=800, tags=None, desc=""):
     if key in db and any(f.startswith(key + ".") for f in os.listdir(PHOTOS)):
         print("have", key)
         return
-    d = api("commons.wikimedia.org", action="query", titles=title, prop="imageinfo", iiprop="url|extmetadata", iiurlwidth=width)
+    d = api("commons.wikimedia.org", action="query", titles=title, prop="imageinfo", iiprop="url|extmetadata|size")
     p = list(d["query"]["pages"].values())[0]
     if "imageinfo" not in p:
         print("MISSING", title)
         return
     ii = p["imageinfo"][0]
-    url = (ii.get("thumburl") or ii["url"]).split("?")[0].replace("https://thumb.wikimedia.org/", "https://upload.wikimedia.org/")
+    # Wikimedia now refuses (429) originals and odd thumbnail sizes: take the largest
+    # standard thumbnail width below both the wanted width and the original width.
+    orig = ii.get("width") or 0
+    std = [w for w in (1280, 960, 500, 330, 250, 120) if w <= max(width, 330) and (w < orig or ii["url"].split("?")[0].lower().endswith(".svg"))]
+    url = ii["url"].split("?")[0]
+    if std:
+        name = url.rsplit("/", 1)[1]
+        url = url.replace("/wikipedia/commons/", "/wikipedia/commons/thumb/", 1) + f"/{std[0]}px-{name}" + (".png" if name.lower().endswith(".svg") else "")
     data = fetch(url, binary=True)
     ext = os.path.splitext(url)[1].lower()
     ext = ".jpg" if ext in (".jpeg", ".tif", ".tiff") and data[:3] == b"\xff\xd8\xff" else (".png" if data[:4] == b"\x89PNG" else ext)
