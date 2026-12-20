@@ -9,7 +9,7 @@ question: Classify bronchodilator agents with examples. State the adverse effect
 pyq: ×1 · 2023 P1
 priority: MUST
 priority_note: RECENT; topic "Bronchodilators, theophylline, leukotriene antagonists, mast-cell stabilisers" ×10, TOP, last 2023
-kdt: KDT8 Ch 16 · Bronchial asthma (check on your PDF)
+kdt: KDT8 Ch 16 · Bronchial asthma (chapter from my roadmap: check on your PDF)
 note: Paper split 5+3+2; sized for 15 marks.
 ---
 <page layout="c121">
@@ -18,6 +18,8 @@ note: Paper split 5+3+2; sized for 15 marks.
 <p>Bronchodilators open the airway three ways: <b>β2 agonists</b> (↑ cAMP), <b>anticholinergics</b> (block vagal M3) and <b>methylxanthines</b> (PDE block). Inhaled steroids are the best <b>controllers</b>; their side effects are mostly <b>local</b> (thrush, hoarse voice). Seasonal asthma: <b>start the controller before the season</b> and keep a reliever handy.</p>
 <h3>Analogy: three ways to open a jammed door</h3>
 <p>Push it open (β2 agonist), stop the person holding it shut (anticholinergic, against the vagus), or oil the hinges so the push lasts (theophylline keeps cAMP from breaking down).</p>
+<h3>Where the analogy breaks</h3>
+<p>None of the three fixes <b>why</b> the door keeps jamming: the swollen, inflamed lining. That needs the inhaled steroid. And the "oil" (theophylline) works only in a narrow range: a little too much gives vomiting, a racing heart and fits.</p>
 </div>
 <div class="col vsum">
 <chart name="bronchodilator-classes"/>
@@ -29,7 +31,7 @@ note: Paper split 5+3+2; sized for 15 marks.
 </div>
 <div class="col">
 <photo key="inhaler_cipla" h="30mm" fit="contain"><b>Salbutamol inhaler</b>.</photo>
-<!-- PHOTO NEEDED: key=oral_thrush · show: oral candidiasis (white patches on tongue or palate), as from inhaled steroids · caption: "<b>Oral thrush</b>: the commonest local side effect of inhaled steroids." · size h=24mm -->
+<photo key="oral_thrush" h="24mm" pos="center 70%"><b>Oral thrush</b>: the commonest local side effect of inhaled steroids.</photo>
 <div class="box"><b>Also asked on this topic</b><br>
 <b>RS-A8</b> ×1 (2010 P1): "Enumerate the drugs for the treatment of Bronchial Asthma. Mention the mode of action of Salbutamol and its common side effects."<br>
 <b>RS-B4, B5, B7, B8, D1, D2</b>: montelukast, cromoglycate, theophylline, leukotriene antagonists<br>
@@ -48,12 +50,15 @@ note: Paper split 5+3+2; sized for 15 marks.
 <rung q="Why are steroids not bronchodilators?">They don't relax muscle directly; they <b>calm the inflammation</b> over days and make β2 receptors work better.</rung>
 <rung q="Why do inhaled steroids give thrush?">Some of the dose lands in the <b>mouth and throat</b>, lowering local immunity so Candida grows.</rung>
 </ladder>
+<div class="box"><b>Why salbutamol's side effects happen:</b> <b>tremor</b> from β2 receptors in skeletal muscle; <b>palpitation</b> from reflex response to β2 vasodilation plus some β1 action at higher doses; <b>low potassium</b> because β2 drives K⁺ into cells; slightly <b>high sugar</b> from liver glucose release. All are far less with the inhaler than with tablets.</div>
 </div>
 <div class="col">
 <h2>🧱 The biology behind it</h2>
 <p><b>From physiology:</b> airway smooth muscle has β2 receptors (no direct sympathetic nerves; adrenaline in blood acts on them) and M3 receptors (vagus). cAMP relaxes the muscle; calcium contracts it.</p>
 <p><b>Relievers vs controllers:</b> relievers act in minutes on the muscle; controllers act over weeks on the inflammation that causes attacks.</p>
+<p><b>Hyper-responsiveness:</b> an inflamed airway narrows to smaller triggers (cold air, smoke, exercise) than a healthy one. Controllers lower this twitchiness; relievers don't.</p>
 <p><b>Seasonal asthma:</b> attacks come with pollen seasons (or monsoon moulds, winter smog); the airway inflames weeks before symptoms peak.</p>
+<chart name="salbutamol-camp"/>
 <p><b>Corticosteroid action:</b> they enter the cell, bind the glucocorticoid receptor and switch off genes for inflammatory mediators (cytokines) while switching on anti-inflammatory ones.</p>
 </div>
 </page>
@@ -73,6 +78,8 @@ note: Paper split 5+3+2; sized for 15 marks.
 <tr><td class="k"></td><td><b>Ipratropium</b> (short), <b>tiotropium</b> (long)</td><td>Inhaled; best in COPD, add-on in asthma</td></tr>
 </table>
 <div class="rule"><b>Older ones:</b> adrenaline, ephedrine, isoprenaline: not used for routine asthma now (heart effects).</div>
+<h3>Routes and forms</h3>
+<p><b>Inhaled</b> (MDI with spacer, dry powder, nebuliser) is the usual route. <b>Oral</b> salbutamol tablets and syrup work but give more tremor and palpitation for less effect. <b>Bambuterol</b> is an oral prodrug of terbutaline taken once at night. <b>IV aminophylline</b> is kept for severe attacks not responding to inhaled drugs, with level monitoring.</p>
 </div>
 <div class="col">
 <h2>⚖ Comparing the three</h2>
@@ -82,6 +89,9 @@ note: Paper split 5+3+2; sized for 15 marks.
 <tr><td class="k">Main use</td><td>Asthma relief</td><td>COPD</td><td>Add-on</td></tr>
 <tr><td class="k">Main side effect</td><td>Tremor, palpitation, ↓K⁺</td><td>Dry mouth</td><td>Nausea, arrhythmia, fits</td></tr>
 </table>
+<chart name="theophylline-actions"/>
+<!-- PHOTO NEEDED: key=theophylline_sr · show: a strip of sustained-release theophylline or doxofylline tablets · caption: "Theophylline SR: cheap, but needs care with dose and interactions" · size h=22mm -->
+<div class="rule"><b>Exam tip:</b> the question asks for <b>bronchodilators</b> only. Write steroids, montelukast and cromoglycate in one separate line as "other asthma drugs", or you lose time and look confused.</div>
 <div class="box"><b>Other asthma drugs (not bronchodilators):</b> corticosteroids (budesonide, fluticasone, beclomethasone; prednisolone), leukotriene antagonists (montelukast), mast cell stabilisers (cromoglycate, ketotifen), anti-IgE (omalizumab).</div>
 </div>
 </page>
@@ -94,6 +104,11 @@ note: Paper split 5+3+2; sized for 15 marks.
 <tr><td class="k">Local (common)</td><td><b>Oropharyngeal candidiasis</b> (thrush), <b>hoarse voice</b> (dysphonia), sore throat, cough on inhaling</td></tr>
 <tr><td class="k">Systemic (high doses, long use)</td><td><b>HPA axis suppression</b>, <b>slower growth in children</b>, osteoporosis, cataract, glaucoma, easy bruising, thin skin; pneumonia risk in COPD</td></tr>
 </table>
+<chart name="inhaled-steroid-fate"/>
+<div class="ph2">
+<photo key="cush_face" h="24mm" pos="center 30%"><b>Cushing's face</b> after high-dose inhaled fluticasone: rare, but real.</photo>
+<photo key="spacer_mdi" h="24mm" fit="contain"><b>Spacer</b>: less steroid lands in the mouth.</photo>
+</div>
 <div class="rule"><b>How to reduce them:</b> use a <b>spacer</b>, <b>rinse mouth and spit</b>, lowest dose that controls, add LABA rather than raising the steroid dose; drugs with high first-pass breakdown (fluticasone, budesonide, ciclesonide) give less systemic effect.</div>
 </div>
 <div class="col">
@@ -104,7 +119,9 @@ note: Paper split 5+3+2; sized for 15 marks.
 <li>If not controlled: <b>ICS + LABA</b> (e.g. budesonide + formoterol).</li>
 <li><b>Montelukast</b> or <b>cromoglycate</b>: options, especially with <b>allergic rhinitis</b> or exercise-induced symptoms.</li>
 <li><b>Avoid the allergen</b>: windows closed in high pollen days, mask; treat rhinitis (nasal steroid, antihistamine).</li>
+<li><b>After the season:</b> step the controller down gradually rather than stopping overnight; review symptoms and inhaler technique.</li>
 </ol>
+<p><b>Why 2–4 weeks early:</b> inhaled steroids take days to weeks to calm the airway fully, so starting when the wheeze begins means a few bad weeks first.</p>
 </div>
 </page>
 
@@ -115,7 +132,16 @@ note: Paper split 5+3+2; sized for 15 marks.
 • Controller: budesonide or fluticasone<br>
 • Combination: budesonide + formoterol, fluticasone + salmeterol<br>
 • COPD: tiotropium</div>
+<h2>👯 Look-alikes</h2>
+<table>
+<tr><th>Pair</th><th>How to tell</th></tr>
+<tr><td class="k">Formoterol vs salmeterol</td><td>Both long-acting; formoterol starts in minutes, so budesonide + formoterol can also be used <b>as needed</b>; salmeterol is slow to start</td></tr>
+<tr><td class="k">Theophylline vs doxofylline</td><td>Doxofylline: similar bronchodilation with fewer heart and brain side effects, little adenosine block</td></tr>
+<tr><td class="k">Inhaled vs oral steroid</td><td>Inhaled: micrograms, mostly local side effects; oral: milligrams, whole-body side effects; oral only in short courses for attacks</td></tr>
+</table>
 <div class="warn"><b>LABA alone in asthma</b> (without a steroid) is not used: it hides worsening inflammation and has been linked to severe attacks.</div>
+<div class="rule"><b>Why this plan:</b> her attacks follow the seasons and come with allergic rhinitis, so a controller started early plus a nasal steroid treats the whole allergic airway.</div>
+<div class="box"><b>Severe asthma not controlled on high-dose inhalers:</b> specialists add biologic injections such as omalizumab (anti-IgE) or mepolizumab (anti-IL-5) after checking the type of inflammation. Not for routine use.</div>
 </div>
 <div class="col">
 <h2>🩺 A patient in India</h2>
@@ -123,9 +149,11 @@ note: Paper split 5+3+2; sized for 15 marks.
 <p><b>What the team does:</b> <b>budesonide</b> inhaler twice daily from a month before spring until the season ends, <b>salbutamol</b> as needed, and a nasal steroid for her rhinitis. Montelukast is an option if needed.</p>
 <p><b>What I tell her:</b> "Start the brown inhaler before the season, not when the wheeze starts. Rinse your mouth afterwards. If you need the blue inhaler more than twice a week, come back."</p>
 <p><b>What I monitor:</b> how often she needs salbutamol, night waking, voice and mouth (thrush), peak flow.</p>
+<chart name="seasonal-asthma-timeline"/>
 <div class="india"><b>🇮🇳 India status</b><br>
-• Salbutamol, budesonide, ipratropium, theophylline in NLEM 2022: ? not checked</div>
-<div class="upd"><b>📌 Since KDT8 (2019):</b> asthma guidelines (GINA, from 2019) advise an inhaled steroid for everyone with asthma, often as a combined steroid + formoterol inhaler used as needed, instead of salbutamol alone. I'm sure of the idea but didn't search it for this page.</div>
+• Salbutamol, budesonide, budesonide + formoterol and ipratropium are in NLEM 2022; beclomethasone is not · ✓ searched (NLEM 2022 PDF, 20 Dec 2026)<br>
+• Theophylline, montelukast in NLEM 2022: ? not checked</div>
+<div class="upd"><b>📌 Since KDT8 (2019):</b> asthma guidelines (GINA, from 2019) advise an inhaled steroid for everyone with asthma, often as a combined steroid + formoterol inhaler used as needed, instead of salbutamol alone, because relying on salbutamol alone is linked to severe attacks and deaths. ✓ searched (Respiratory Research 2019 review of GINA 2019)</div>
 </div>
 </page>
 
@@ -144,8 +172,9 @@ note: Paper split 5+3+2; sized for 15 marks.
 </ul></li>
 <li><b>Methylxanthines:</b> theophylline, aminophylline, doxofylline</li>
 <li><b>Anticholinergics:</b> ipratropium, tiotropium</li>
-<li>(Older: adrenaline, ephedrine)</li>
+<li>(Older: adrenaline, ephedrine, isoprenaline: not used routinely now)</li>
 </ol>
+<p><b>Not bronchodilators:</b> corticosteroids, leukotriene antagonists (montelukast), mast cell stabilisers (cromoglycate), anti-IgE (omalizumab).</p>
 <p><b>Mechanisms:</b> β2 → ↑ cAMP; methylxanthines → PDE inhibition (↑ cAMP), adenosine antagonism; anticholinergics → block M3 vagal constriction.</p>
 <sketch name="sketch-bronchodilators" title="Draw: three groups"/>
 </div>
@@ -167,7 +196,7 @@ note: Paper split 5+3+2; sized for 15 marks.
 <li>Cataract, glaucoma</li>
 <li>Skin thinning, bruising</li>
 </ul>
-<p><b>Prevention:</b> spacer, mouth rinse, lowest effective dose.</p>
+<p><b>Prevention:</b> spacer, mouth rinse and spit, lowest effective dose; add a LABA rather than raising the steroid dose; check height in children on long-term ICS.</p>
 </div>
 </div>
 </page>
@@ -181,8 +210,11 @@ note: Paper split 5+3+2; sized for 15 marks.
 <li><b>Salbutamol inhaler</b> SOS.</li>
 <li>If not controlled: ICS + LABA (budesonide + formoterol).</li>
 <li>Alternatives: <b>montelukast</b>, sodium cromoglycate (prophylactic).</li>
-<li>Allergen avoidance; treat allergic rhinitis.</li>
+<li>Allergen avoidance; treat allergic rhinitis (nasal steroid).</li>
+<li>Step down after the season; review technique and symptoms.</li>
 </ol>
+<p><b>ICS + LABA work together:</b> the steroid increases β2 receptors on airway muscle and the LABA helps the steroid act, so a combination inhaler controls asthma better than a double dose of steroid.</p>
+<p><b>Why ICS is the controller of choice:</b> binds the glucocorticoid receptor → ↓ inflammatory cytokines and mediators → ↓ airway swelling and hyper-responsiveness → fewer attacks and admissions.</p>
 <p><b>Hence,</b> bronchodilators relieve bronchospasm by three mechanisms, inhaled steroids control inflammation with mainly local side effects, and seasonal asthma is prevented by starting a controller before the season.</p>
 </div>
 </div>
