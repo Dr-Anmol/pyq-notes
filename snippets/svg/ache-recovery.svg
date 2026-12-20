@@ -1,0 +1,26 @@
+<svg viewBox="0 0 560 262" xmlns="http://www.w3.org/2000/svg">
+<text x="280" y="16" text-anchor="middle" font-size="13" font-weight="650">Working AChE after poisoning: carbamate vs organophosphate</text>
+<rect x="60" y="34" width="460" height="30" fill="#e6f3ee"/>
+<text x="518" y="30" text-anchor="end" font-size="9.4" fill="#2F7D66">normal enzyme activity</text>
+<path d="M60,200 L520,200" stroke="#555"/><path d="M60,200 L60,30" stroke="#555"/>
+<text x="20" y="120" font-size="10" fill="#555" transform="rotate(-90 20 120)" text-anchor="middle">working AChE</text>
+<line x1="235" y1="30" x2="235" y2="200" stroke="#B5523B" stroke-dasharray="5 4"/>
+<text x="240" y="80" font-size="10" fill="#B5523B" font-weight="650">ageing</text>
+<text x="240" y="93" font-size="9.4" fill="#B5523B">after this the</text>
+<text x="240" y="105" font-size="9.4" fill="#B5523B">oxime can't help</text>
+<path d="M62,42 L78,165 C110,165 140,62 205,48 L518,46" stroke="#8A6A1F" stroke-width="2.4" fill="none"/>
+<path d="M62,42 L78,185 L112,185 C126,130 150,64 190,54 L518,52" stroke="#2F7D66" stroke-width="2.2" fill="none" stroke-dasharray="7 4"/>
+<path d="M62,42 L78,188 L360,188 C430,188 480,140 518,96" stroke="#B5523B" stroke-width="2.4" fill="none"/>
+<circle cx="112" cy="185" r="4" fill="#2F7D66"/>
+<text x="118" y="176" font-size="9.4" fill="#2F7D66">oxime given early</text>
+<text x="262" y="122" font-size="10" fill="#8A6A1F" font-weight="650">1 Carbamate: back by itself in hours</text>
+<text x="262" y="136" font-size="10" fill="#2F7D66" font-weight="650">2 OP + early oxime: enzyme freed</text>
+<text x="262" y="150" font-size="10" fill="#B5523B" font-weight="650">3 OP, no oxime: aged, stays down</text>
+<text x="274" y="163" font-size="9.4" fill="#B5523B">until new enzyme is made (weeks)</text>
+<text x="62" y="214" font-size="9.4" fill="#555">dose</text>
+<text x="150" y="214" font-size="9.4" fill="#555">hours</text>
+<text x="360" y="214" font-size="9.4" fill="#555">days</text>
+<text x="500" y="214" font-size="9.4" fill="#555">weeks</text>
+<text x="280" y="236" text-anchor="middle" font-size="10" fill="#333">Atropine blocks the extra ACh at muscarinic sites in all three; it does not bring the enzyme back.</text>
+<text x="280" y="252" text-anchor="middle" font-size="9.4" fill="#777">Schematic, not real data. Time axis not to scale.</text>
+</svg>
