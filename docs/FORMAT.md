@@ -64,7 +64,7 @@ Inside, each column is `<div class="col"> ... </div>`.
 
 Anmol rejected text-heavy pages ("use more graphs and more photos… more visuals") and approved the v2 samples: "this is the level that I want". This applies to every subject (pharma, patho, micro) and every question type.
 
-- **A graph or chart on every page** for explain why, mechanism and short notes. The exam page counts its pencil `sketch`. **Long questions: not a hard and fast rule** (Anmol, 20 Dec 2026): put a chart where it explains something, and never add one just to fill a page.
+- **A graph or chart on every page** for explain why, mechanism and short notes. The exam page counts its pencil `sketch`. **Long questions: not a hard and fast rule** (Anmol, 20 Dec 2026: "when you think more charts can help, add them; when they won't help, leave them out"): put a chart where it explains something (a classification, mechanism, flow, comparison, a patient's case), and never add one just to fill a page.
 - **Explain why, mechanism and short note: 4–6 charts and 6–9 photo slots per question.** A long question carries at least as many.
 - **Kinds of chart that worked:**
   - Drug level against time, with a pale therapeutic-window band, numbered callouts instead of crowded labels, and "Schematic, not real data" under it.
@@ -74,7 +74,7 @@ Anmol rejected text-heavy pages ("use more graphs and more photos… more visual
   - A do's and don'ts chart for counselling.
   - Comparison bars, for example a drug alone, with an inhibitor and with an inducer.
 - **Photos:** clinical photos first, then the drug or pack, how it is used, and explain-the-idea photos (the thalidomide story, a sea-sickness cartoon). Two or three sit side by side in `ph2` or `ph3`. Check every new photo on a contact sheet.
-- **Chart style:** viewBox width about 560 for a half-page column, about 470 in `vsum`. Colours: green #2F7D66 (therapeutic), coral #B5523B (toxic), blue #1f5f8b, amber #8A6A1F, purple #6b4c8a; pale bands #e6f3ee and #fbe9e5. Marker and gradient ids must be unique across the whole PDF, because charts are inlined.
+- **Chart style:** viewBox width about 560 for a half-page column, about 470 in `vsum`, about 440–460 for the narrow column of `c23`/`c32`, about 340 for a `c3` column (a wider viewBox in a narrow column prints the text too small). `tools/chartkit.py` makes flowcharts, trees and problem→fix charts in this style. Colours: green #2F7D66 (therapeutic), coral #B5523B (toxic), blue #1f5f8b, amber #8A6A1F, purple #6b4c8a; pale bands #e6f3ee and #fbe9e5. Marker and gradient ids must be unique across the whole PDF, because charts are inlined.
 - **Wikimedia photos:** fetch standard thumbnail widths only (330, 500, 960). Originals and odd widths are refused (429/400). tools/photos.py already does this.
 
 ## Page recipe: Explain why, Mechanism, Short note (5–6 marks) = 5 pages + night page
