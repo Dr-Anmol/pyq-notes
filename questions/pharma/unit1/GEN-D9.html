@@ -9,15 +9,19 @@ question: Therapeutic drug monitoring (When required, Significant for which drug
 pyq: ×1 · 2019 P1
 priority: HIGH
 priority_note: topic "Clearance, half-life, loading dose, kinetic orders, drug monitoring" ×8, TOP HOT, last 2024
-kdt: KDT8 Ch 3 · Therapeutic drug monitoring (check on your PDF)
+kdt: KDT8 Ch 3 · Therapeutic drug monitoring (chapter from my roadmap: check on your PDF)
 note: Short note, 5–6 marks. Explain-why version: GEN-B5.
 ---
 <page layout="c121">
 <div class="col">
 <h2>🎯 The idea in one line</h2>
-<p>TDM is <b>measuring plasma drug levels</b> and adjusting the dose to keep them in the therapeutic range. It is needed when the <b>therapeutic index is narrow</b>, the effect <b>can't be easily measured</b>, kinetics vary widely between people, or toxicity or non-adherence is suspected.</p>
+<p><span class="k">Therapeutic drug monitoring (TDM)</span> is <b>measuring plasma drug levels</b> and adjusting the dose to keep them in the therapeutic range. It is needed when the <b>therapeutic index is narrow</b>, the effect <b>can't be easily measured</b>, kinetics vary widely between people, or toxicity or non-adherence is suspected.</p>
 <h3>Analogy: a fuel gauge</h3>
-<p>For most drugs you watch the car's speed (BP, sugar). For some, the speedometer is broken, so you watch the <b>fuel gauge</b> (plasma level) instead.</p>
+<p>For most drugs you watch the car's speed (BP, blood sugar). For some, the speedometer is broken, so you watch the <b>fuel gauge</b> (plasma level) instead.</p>
+<h3>Where the analogy breaks</h3>
+<p>1. A fuel gauge reads the same in every car; the same level can mean <b>different effects</b> in different patients (free vs bound phenytoin when albumin is low). 2. You can glance at a gauge any time; a drug level is useful only at the <b>right moment</b>: at steady state, at the right point in the dose cycle.</p>
+<h3>Biology in one line</h3>
+<p>Effect follows the <b>concentration at the target</b>; for some drugs the plasma level mirrors it closely enough to guide the dose.</p>
 </div>
 <div class="col vsum">
 <chart name="tdm-narrow-window"/>
@@ -28,74 +32,109 @@ note: Short note, 5–6 marks. Explain-why version: GEN-B5.
 </div>
 </div>
 <div class="col">
-<photo key="tdm_graph" h="28mm" fit="contain"><b>Plasma level graph</b>.</photo>
+<photo key="tdm_graph" h="26mm" fit="contain"><b>Plasma level graph</b>: doses keep the level between the lines.</photo>
+<photo key="vacutainer" h="22mm"><b>Blood sample</b>: timed before the next dose for a trough level.</photo>
 <div class="box"><b>Also asked on this topic</b><br><b>GEN-B5</b>: plasma levels need monitoring (explain why) · <b>GEN-D6</b>: therapeutic index<br><b>Other chapters:</b> CNS-C1, CNS-D7 (lithium), AMA-C9 (aminoglycosides)</div>
 <div class="xlink"><span class="x">🔗 Cross-subject</span> No patho or micro PYQ asks about this topic.</div>
 </div>
 </page>
 
-<page title="Key points · KDT8 facts" layout="c2">
+<page title="When it helps · when to sample" layout="c2">
 <div class="col">
 <h2>🪜 Why-ladder: from the exam line down to biology</h2>
 <ladder top="Exam line: therapeutic drug monitoring" bottom="Biology: effect follows concentration at the target">
 <rung q="When is TDM useful?">When <b>plasma level predicts effect</b> better than the dose does.</rung>
-<rung q="When is it not needed?">When effect is <b>easily measured</b> (BP, INR, blood sugar) or the drug is very safe.</rung>
-<rung q="When to sample?">At <b>steady state</b> (4–5 half-lives), usually a trough before the next dose.</rung>
+<rung q="When is it not needed?">When the effect is <b>easily measured</b> (BP, INR, blood sugar) or the drug is very safe.</rung>
+<rung q="When to sample?">At <b>steady state</b> (4–5 half-lives), usually a <b>trough</b> just before the next dose.</rung>
 <rung q="Why special care with phenytoin?"><b>Saturation kinetics</b>: small dose increases cause large level rises.</rung>
+<rung q="Why can a ‘normal’ level mislead?">Low albumin or kidney failure raise the <b>free</b> (active) fraction; the total level looks normal while the patient is toxic.</rung>
 </ladder>
-
-</div>
-<div class="col">
-<h2>📖 When required</h2>
+<p><b>Why a level beats a symptom here:</b> for an antiepileptic, the "effect" is a seizure that does not happen; you can't wait for a fit to know the dose was too low, so the level stands in for the effect.</p>
+<h3>When required</h3>
 <ol>
 <li>Narrow therapeutic index.</li>
 <li>No easily measurable clinical endpoint.</li>
 <li>Large inter-individual variation; saturation kinetics.</li>
-<li>Suspected toxicity or non-compliance; organ failure; interacting drugs.</li>
+<li>Suspected toxicity or non-adherence; organ failure; interacting drugs.</li>
 </ol>
-<h2>📖 Drugs</h2>
-<p>Lithium, digoxin, phenytoin, carbamazepine, valproate, aminoglycosides (gentamicin), vancomycin, theophylline, ciclosporin, tacrolimus.</p>
-<div class="rule"><b>Not needed:</b> antihypertensives, insulin, warfarin (INR instead), hit-and-run drugs (omeprazole).</div>
-<p><b>🩺 At the bedside:</b> A patient on gentamicin for 5 days has a trough level checked; it is high, so the dosing interval is lengthened to protect his kidneys and ears.</p>
-<div class="india"><b>🇮🇳 India status</b><br>
-• Drug-level testing availability at district level: ? not checked</div>
+</div>
+<div class="col">
+<chart name="tdm-indications"/>
+<chart name="trough-peak-timing"/>
+<p><b>Why a level is useless without the clinical picture:</b> TDM guides the dose; it never replaces asking how the patient is. A patient with typical toxicity needs action even if the level looks "in range".</p>
+<photo key="venipuncture" h="22mm"><b>Timed sample</b>: note the time of the last dose on the form.</photo>
+</div>
+</page>
+
+<page title="Drugs that need it · special cases" layout="c2">
+<div class="col">
+<h3>Drugs and their usual ranges (as usually taught)</h3>
+<table>
+<tr><th>Drug</th><th>Why monitored</th></tr>
+<tr><td class="k">Lithium</td><td>Narrow TI; kidney handling; 12 h after the last dose</td></tr>
+<tr><td class="k">Digoxin</td><td>Narrow TI; toxicity mimics heart disease</td></tr>
+<tr><td class="k">Phenytoin</td><td>Saturation kinetics; protein binding</td></tr>
+<tr><td class="k">Carbamazepine, valproate</td><td>Variable kinetics; seizure control hard to measure</td></tr>
+<tr><td class="k">Aminoglycosides, vancomycin</td><td>Kidney and ear toxicity; peaks and troughs</td></tr>
+<tr><td class="k">Ciclosporin, tacrolimus</td><td>Rejection vs toxicity; many interactions</td></tr>
+<tr><td class="k">Theophylline</td><td>Narrow TI; smoking and drugs change levels</td></tr>
+</table>
+<p class="note">Write the exact ranges from your KDT page; they differ slightly between books and labs.</p>
+<chart name="phenytoin-saturation"/>
+</div>
+<div class="col">
+<chart name="vanc-trough-to-auc"/>
+<div class="ph2">
+<photo key="lithium" h="26mm"><b>Lithium</b>: levels checked regularly for life.</photo>
+<photo key="genta" h="26mm"><b>Gentamicin</b>: trough checked to protect kidneys and ears.</photo>
+</div>
+<p><b>Why aminoglycosides need a peak and a trough:</b> the peak shows the dose is high enough to kill bacteria (concentration-dependent killing); the trough shows the drug is clearing, so kidneys and ears are spared.</p>
+<div class="rule"><b>Not needed:</b> antihypertensives, insulin, warfarin (INR instead), hit-and-run drugs (omeprazole), drugs with a wide margin (penicillin).</div>
+<div class="warn"><b>Watch out:</b> a level taken too soon after a dose, or before steady state, can lead to a wrong dose change. Record the <b>time of the last dose</b> on the form.</div>
+</div>
+</page>
+
+<page title="A patient · India · what's new" layout="c2">
+<div class="col">
+<div class="box"><b>🩺 A patient in India</b><br>Mr Hossain, 55, from Park Circus, on gentamicin for 5 days for a kidney infection, now has a rising creatinine.<br><b>What the team does:</b> takes a <b>trough level</b> before the next dose; it is high, so the dosing interval is lengthened and kidney function checked daily; a less toxic antibiotic is considered.<br><b>What I tell him:</b> "This medicine can harm the kidneys and ears if it builds up. The blood test tells us how much to give."<br><b>What I monitor:</b> trough level, creatinine, urine output, hearing and balance.</div>
+<chart name="halflife-steps"/>
+<div class="india"><b>🇮🇳 India status</b><br>• Lithium, phenytoin, carbamazepine, valproate, gentamicin, vancomycin, ciclosporin and tacrolimus are in NLEM 2022; theophylline is not · ✓ searched (NLEM 2022 PDF)<br>• Drug-level testing outside big hospitals: ? not checked</div>
+</div>
+<div class="col">
+<div class="upd"><b>📌 Since KDT8 (2019):</b> the 2020 US consensus guideline (ASHP, IDSA, PIDS, SIDP) moved <b>vancomycin</b> monitoring from trough-only (15–20 mg/L, linked to kidney injury) to an <b>AUC/MIC of 400–600</b> for serious MRSA infection · ✓ searched (Clin Infect Dis 2020 summary).</div>
+<h3>Total vs free level</h3>
+<table>
+<tr><th>Situation</th><th>What happens</th></tr>
+<tr><td class="k">Low albumin (phenytoin)</td><td>More free drug: toxic at a "normal" total level</td></tr>
+<tr><td class="k">Kidney failure</td><td>Less binding and less excretion: levels climb</td></tr>
+<tr><td class="k">Enzyme inducer added</td><td>Level falls: seizures return (carbamazepine with rifampicin)</td></tr>
+</table>
+<photo key="digoxin_tab" h="22mm"><b>Digoxin</b>: level 6+ hours after the dose (as usually taught).</photo>
+<!-- PHOTO NEEDED: key=lab_analyser · show: an automated clinical chemistry or immunoassay analyser in a hospital lab · caption: "Drug levels are measured on lab analysers, mostly in bigger hospitals" · size h=22mm -->
+<!-- PHOTO NEEDED: key=phenytoin_caps · show: phenytoin sodium capsules or tablets (brand not prominent) · caption: "Phenytoin: saturation kinetics make levels essential" · size h=22mm -->
 </div>
 </page>
 
 <page title="✍ Exam answer (5–6 marks) · lock it in" layout="c32">
-<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="5 min">Points with examples</step><step t="2 min">Sketch</step><step t="2 min">Close</step></skeleton>
+<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="3 min">When required</step><step t="2 min">Drugs</step><step t="2 min">Sketch</step><step t="1 min">Sampling</step><step t="1 min">Close</step></skeleton>
 <div class="col">
 <div class="pen">
 <div class="hd">GEN-D9 · ×1 (2019 P1) · Group D · 5–6 marks · 🟠 HIGH</div>
 <h2>Therapeutic drug monitoring (When required, Significant for which drugs).</h2>
-<p><b><u>Definition:</u> measurement of plasma drug concentrations to individualise dosage and keep levels within the therapeutic range.</b></p>
-<p><b>When required</b></p>
-<ul>
-<li><b>Narrow therapeutic index</b>. <span class="star">★</span></li>
-<li>No easily measurable effect.</li>
-<li>Wide pharmacokinetic variability; saturation kinetics.</li>
-<li>Suspected toxicity, non-compliance, renal/hepatic failure, interactions.</li>
-</ul>
-<p><b>Drugs</b></p>
-<ul>
-<li><b>Lithium, digoxin, phenytoin</b>, carbamazepine, valproate, aminoglycosides, vancomycin, theophylline, ciclosporin. <span class="star">★</span></li>
-</ul>
-<p><b>Not required</b></p>
-<ul>
-<li>Effect measurable (BP, sugar, INR); hit-and-run drugs.</li>
-</ul>
-<p><b>Sampling</b></p>
-<ul>
-<li>At steady state; trough (± peak).</li>
-</ul>
+<p><b>Definition:</b> measurement of plasma drug concentrations to <b>individualise dosage</b> and keep levels within the therapeutic range. <span class="star">★</span></p>
+<h3>When required</h3>
+<p>(1) <b>Narrow therapeutic index</b>: toxic level close to effective level. <span class="star">★</span> (2) No easily measurable clinical effect (antiepileptics, lithium). (3) Wide inter-individual variability; saturation kinetics (phenytoin). (4) Suspected toxicity or non-adherence; renal/hepatic failure; interacting drugs; children, elderly, pregnancy.</p>
+<h3>Drugs</h3>
+<p><b>Lithium, digoxin, phenytoin</b>, carbamazepine, valproate, aminoglycosides, vancomycin, theophylline, ciclosporin, tacrolimus. <span class="star">★</span></p>
 <sketch name="sketch-ther-window" title="Draw: narrow window"/>
-<p><b>In short,</b> TDM makes dosing safe for narrow-margin drugs.</p>
+<p><b>Not required</b> when effect is measurable (BP, sugar, INR) or for hit-and-run drugs. Sample at <b>steady state</b> (after 4–5 half-lives), usually a trough before the next dose (± peak for aminoglycosides).</p>
+<p><b>Hence,</b> TDM makes dosing safe for narrow-margin drugs.</p>
 </div>
 </div>
 <div class="col">
 <top3>
 <li>Plasma levels guide dosing for narrow-TI drugs</li>
-<li>When: narrow TI, no measurable effect, variable kinetics, toxicity, non-compliance</li>
+<li>When: narrow TI, no measurable effect, variable kinetics, toxicity, non-adherence</li>
 <li>Lithium, digoxin, phenytoin, aminoglycosides, theophylline, ciclosporin</li>
 </top3>
 <div class="lock"><b>🔁 Lock it in</b><br>
@@ -103,6 +142,6 @@ note: Short note, 5–6 marks. Explain-why version: GEN-B5.
 <b>Common mistake:</b> listing warfarin or insulin as TDM drugs.<br>
 <b>Related PYQs:</b> GEN-B5 · GEN-D6 · CNS-C1 · AMA-C9</div>
 <div class="box"><b>Check yourself</b><br>1. Two indications for TDM?<br>2. Three drugs needing TDM?<br>3. When should the sample be taken?<br>4. Why isn't warfarin monitored by level?</div>
-<div class="self" style="margin-top:auto"><b>Answers:</b> 1. Any two: narrow TI, no measurable effect, variable kinetics, suspected toxicity or non-compliance. 2. Any three: lithium, digoxin, phenytoin, aminoglycosides, theophylline, ciclosporin. 3. At steady state, usually a trough. 4. Its effect is measured directly by the INR.</div>
+<div class="self" style="margin-top:auto"><b>Answers:</b> 1. Any two: narrow TI, no measurable effect, variable kinetics, suspected toxicity or non-adherence. 2. Any three: lithium, digoxin, phenytoin, aminoglycosides, theophylline, ciclosporin. 3. At steady state, usually a trough. 4. Its effect is measured directly by the INR.</div>
 </div>
 </page>

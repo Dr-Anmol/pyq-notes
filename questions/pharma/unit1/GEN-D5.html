@@ -9,18 +9,23 @@ question: Volume of distribution of drugs.
 pyq: ×3 · 2020 P1, 2018 P1, 2010 Supple
 priority: MUST
 priority_note: asked 3 times; topic "Distribution: volume, protein binding, redistribution" ×5, TOP
-kdt: KDT8 Ch 2 · Distribution: apparent volume of distribution (check on your PDF)
+kdt: KDT8 Ch 2 · Distribution: apparent volume of distribution (chapter from my roadmap: check on your PDF)
 note: Short note, 5–6 marks.
 ---
 <page layout="c121">
 <div class="col">
 <h2>🎯 The idea in one line</h2>
-<p>Apparent volume of distribution (Vd) is the <b>volume the drug would need</b> to be in, at its plasma concentration, to account for all of it in the body: <b>Vd = amount in body ÷ plasma concentration</b>. It is not a real space: drugs bound in tissues have huge Vd, plasma-bound drugs small Vd.</p>
+<p><span class="k">Apparent volume of distribution (Vd)</span> is the <b>volume the drug would need</b> to be dissolved in, at its plasma concentration, to account for all of it in the body: <b>Vd = amount in body ÷ plasma concentration</b>. It is not a real space: drugs bound in tissues have a huge Vd, plasma-bound drugs a small one.</p>
 <h3>Analogy: sugar in tea and in a sponge</h3>
-<p>Stir sugar into tea: the taste (plasma level) tells you how much is there. Drop a <b>sponge</b> (tissues) in first and it soaks up sugar; the tea tastes weak, so you'd wrongly think the cup is enormous: a large apparent volume.</p>
+<p>Stir sugar into tea: the taste (plasma level) tells you how much is there. Drop a <b>sponge</b> (tissues) in first and it soaks up sugar; the tea tastes weak, so you'd wrongly think the cup is enormous: a large <b>apparent</b> volume.</p>
+<h3>Where the analogy breaks</h3>
+<p>1. The sponge holds sugar for good; tissues <b>release</b> drug back into plasma as the level falls, which is why large-Vd drugs have long half-lives. 2. A cup has one size; a person's Vd <b>changes</b> with age, fat, oedema, pregnancy and disease.</p>
+<h3>Biology in one line</h3>
+<p>Body water is split into plasma, interstitial fluid and cell water; drugs spread according to their <b>size, charge, fat solubility and binding</b>.</p>
 </div>
 <div class="col vsum">
 <chart name="vd-concept"/>
+<p><b>Why Vd is "apparent":</b> it is the volume that <b>would</b> explain the plasma level if the drug were spread evenly. Real drugs are not spread evenly, so Vd is a description of behaviour, not of anatomy.</p>
 <div class="kws">
 <kw sub="apparent, not real">Vd = amount ÷ plasma conc.</kw>
 <kw sub="tissue binding: digoxin, chloroquine">Large Vd</kw>
@@ -28,65 +33,100 @@ note: Short note, 5–6 marks.
 </div>
 </div>
 <div class="col">
+<photo key="digoxin_tab" h="24mm"><b>Digoxin</b>: large Vd; most of the body's digoxin sits in muscle.</photo>
+<photo key="warfarin_tabs" h="24mm"><b>Warfarin</b>: small Vd; it stays in plasma, bound to albumin.</photo>
 <div class="box"><b>Also asked on this topic</b><br><b>GEN-D19</b>: "Plasma protein binding Drugs." · <b>GEN-D25</b>: "Physical redistribution of drug." · <b>GEN-D18</b>: "Loading dose."</div>
-<div class="rule"><b>Body water reference (70 kg):</b> plasma ~3 L, extracellular ~14 L, total body water ~42 L. A Vd far above 42 L means tissue binding.</div>
 <div class="xlink"><span class="x">🔗 Cross-subject</span> No patho or micro PYQ asks about this topic.</div>
 </div>
 </page>
 
-<page title="Key points · KDT8 facts" layout="c2">
+<page title="Where drugs go · what sets Vd" layout="c2">
 <div class="col">
 <h2>🪜 Why-ladder: from the exam line down to biology</h2>
 <ladder top="Exam line: volume of distribution" bottom="Biology: body water is split into plasma, interstitial and cell water">
-<rung q="Why ‘apparent’?">It is calculated from plasma levels; drug <b>hidden in tissues</b> makes it look bigger than any real space.</rung>
-<rung q="What makes Vd small?">High <b>plasma protein binding</b> or large molecules that stay in vessels (heparin, warfarin).</rung>
-<rung q="What makes it large?"><b>Lipid solubility</b> and binding to tissues (fat, muscle, bone): digoxin, chloroquine.</rung>
-<rung q="Why does it matter clinically?"><b>Loading dose = Vd × target concentration</b>; large-Vd drugs are not removed by dialysis.</rung>
+<rung q="Why ‘apparent’?">It is <b>calculated</b> from plasma levels; drug hidden in tissues makes it look bigger than any real space.</rung>
+<rung q="What makes Vd small?">High <b>plasma protein binding</b> or large, charged molecules that stay in vessels (heparin, warfarin).</rung>
+<rung q="What makes it large?"><b>Lipid solubility</b> and binding to tissues (fat, muscle, bone): digoxin, chloroquine, tricyclics.</rung>
+<rung q="Why does it decide the loading dose?">To reach a target level quickly you must <b>fill the whole volume</b>: loading dose = Vd × target concentration.</rung>
+<rung q="Why does it decide dialysis?">Dialysis cleans only blood; a large-Vd drug is mostly <b>outside the blood</b> and can't be reached.</rung>
 </ladder>
-
+<div class="rule"><b>Body water reference (70 kg):</b> plasma ~3 L, extracellular ~14 L, total body water ~42 L. A Vd far above 42 L means tissue binding.</div>
+<!-- PHOTO NEEDED: key=dialysis_machine · show: a haemodialysis machine at a bedside · caption: "Dialysis removes only what is in the blood: useful for lithium, not for tricyclics" · size h=24mm -->
 </div>
 <div class="col">
-<h2>📖 Key facts</h2>
+<chart name="body-water-spaces"/>
+<chart name="ppb-binding"/>
+<p><b>Why protein binding shrinks Vd:</b> drug bound to albumin is too big to leave the vessels, so more stays in plasma, the plasma level is high and the calculated Vd is small.</p>
+</div>
+</page>
+
+<page title="Reading Vd · factors · uses" layout="c2">
+<div class="col">
+<chart name="vd-small-large"/>
+<p><b>Why it matters at the bedside:</b> if a patient's Vd is larger than usual (oedema, obesity for some drugs), the usual loading dose gives a <b>lower</b> level than expected; if smaller (dehydration, the frail elderly), the same dose can be toxic.</p>
+<h3>What changes Vd</h3>
+<table>
+<tr><th>Factor</th><th>Effect</th></tr>
+<tr><td class="k">Obesity</td><td>Lipid-soluble drugs: Vd ↑ (diazepam)</td></tr>
+<tr><td class="k">Oedema, ascites, pregnancy</td><td>Water-soluble drugs: Vd ↑ (aminoglycosides)</td></tr>
+<tr><td class="k">Low albumin</td><td>Less binding: free drug and Vd ↑ (phenytoin)</td></tr>
+<tr><td class="k">Old age</td><td>Less water, more fat: Vd of lipid-soluble drugs ↑</td></tr>
+<tr><td class="k">Neonates</td><td>More body water: water-soluble drugs Vd ↑</td></tr>
+</table>
+</div>
+<div class="col">
+<chart name="dialysis-and-vd"/>
+<div class="ph2">
+<photo key="lithium" h="26mm"><b>Lithium</b>: small Vd, not protein-bound; dialysis works well in severe poisoning.</photo>
+<!-- PHOTO NEEDED: key=chloroquine_tabs · show: chloroquine phosphate tablets (brand not prominent) · caption: "Chloroquine: enormous Vd; it is stored in tissues and released for weeks" · size h=26mm -->
+</div>
+<p><b>Why chloroquine lasts weeks:</b> its Vd runs to thousands of litres; tissue stores leak back slowly, so the half-life is long and weekly dosing works for prophylaxis.</p>
+<div class="warn"><b>Watch out:</b> a large Vd is a <b>calculation</b>; it never means the patient has hundreds of litres of fluid.</div>
+</div>
+</page>
+
+<page title="A patient · formula · India" layout="c2">
+<div class="col">
+<div class="box"><b>🩺 A patient in India</b><br>Mrs Saha, 72, from Behala, with atrial fibrillation and a fast heart rate, needs digoxin to work within a day.<br><b>What the team does:</b> gives a <b>loading dose</b> in divided doses over 24 hours, then a small daily maintenance dose, adjusted for her reduced kidney function.<br><b>What I tell her:</b> "The first doses fill up your body's store of the drug; the small daily tablet keeps it topped up."<br><b>What I monitor:</b> heart rate, ECG, potassium, creatinine, nausea or yellow vision (toxicity), digoxin level if in doubt.</div>
+<chart name="loading-dose"/>
+<div class="india"><b>🇮🇳 India status</b><br>• Not applicable (a pharmacokinetic concept). Digoxin is in NLEM 2022 (section 10.4) · ✓ searched (NLEM 2022 PDF)</div>
+<div class="upd"><b>📌 Since KDT8 (2019):</b> nothing I know of changes this answer.</div>
+</div>
+<div class="col">
+<h3>Working it out</h3>
 <table>
 <tr><th>Point</th><th>Detail</th></tr>
 <tr><td class="k">Formula</td><td>Vd = dose (IV) ÷ C₀ (plasma concentration at time zero)</td></tr>
-<tr><td class="k">Small Vd</td><td>Heparin, warfarin (mostly in plasma)</td></tr>
-<tr><td class="k">Large Vd</td><td>Digoxin, chloroquine, tricyclics (tissue-bound)</td></tr>
-<tr><td class="k">Changed by</td><td>Age, obesity, oedema, pregnancy, low albumin, disease</td></tr>
-<tr><td class="k">Uses</td><td>Loading dose; predicting dialysis benefit in poisoning; half-life (t½ = 0.693 × Vd ÷ CL)</td></tr>
+<tr><td class="k">Example</td><td>500 mg IV, C₀ 10 mg/L → Vd = 50 L</td></tr>
+<tr><td class="k">Loading dose</td><td>Vd × target concentration (÷ F if oral)</td></tr>
+<tr><td class="k">Half-life</td><td>t½ = 0.693 × Vd ÷ CL</td></tr>
 </table>
-<p><b>🩺 At the bedside:</b> In a tricyclic overdose, dialysis is not used: the drug has a very large Vd and little is left in the blood to remove.</p>
-<div class="india"><b>🇮🇳 India status</b><br>
-• Not applicable (a pharmacokinetic concept).</div>
+<p class="note">The 500 mg example is for practice only; it is not a real drug's figure.</p>
+<!-- PHOTO NEEDED: key=ascites_abdomen · show: a distended abdomen from ascites (no face) · caption: "Ascites: extra body water raises the Vd of water-soluble drugs such as gentamicin" · size h=24mm -->
+<photo key="iv_bags" h="24mm"><b>IV dose</b>: Vd is measured from the level just after an IV dose.</photo>
+<photo key="vacutainer" h="22mm"><b>Blood samples</b>: plasma levels feed every Vd calculation.</photo>
 </div>
 </page>
 
 <page title="✍ Exam answer (5–6 marks) · lock it in" layout="c32">
-<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="5 min">Points with examples</step><step t="2 min">Sketch</step><step t="2 min">Close</step></skeleton>
+<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="1 min">Formula</step><step t="2 min">Factors</step><step t="2 min">Sketch</step><step t="2 min">Significance</step><step t="1 min">Close</step></skeleton>
 <div class="col">
 <div class="pen">
 <div class="hd">GEN-D5 · ×3 (2020, 2018 P1; 2010 Supple) · Group D · 5–6 marks · 🔴 MUST</div>
 <h2>Volume of distribution of drugs.</h2>
-<p><b><u>Definition:</u> the apparent volume of body fluid in which the total amount of drug would have to be dissolved to give its plasma concentration.</b></p>
-<p><b>Formula</b></p>
-<ul>
-<li><b>Vd = amount of drug in body ÷ plasma concentration</b> (dose ÷ C₀ after IV). <span class="star">★</span></li>
-</ul>
-<p><b>Factors</b></p>
-<ul>
-<li>Lipid solubility, ionisation, plasma protein binding, tissue binding, molecular size; disease, age, oedema, obesity.</li>
-</ul>
-<p><b>Interpretation</b></p>
-<ul>
-<li>Small Vd: confined to plasma (heparin, warfarin).</li>
-<li>Large Vd: sequestered in tissues (digoxin, chloroquine).</li>
-</ul>
-<p><b>Significance</b></p>
-<ul>
-<li><b>Loading dose = Vd × target C</b>; t½ = 0.693 Vd/CL; large-Vd drugs not dialysable. <span class="star">★</span></li>
-</ul>
+<p><b>Definition:</b> the <b>apparent</b> volume of body fluid in which the total amount of drug would have to be dissolved to give its plasma concentration. <span class="star">★</span></p>
+<p><b>Formula:</b> <b>Vd = amount of drug in body ÷ plasma concentration</b> (dose ÷ C₀ after IV). <span class="star">★</span></p>
+<h3>Factors</h3>
+<p>Lipid solubility, ionisation, molecular size, plasma protein binding, tissue binding; age, obesity, oedema, pregnancy, low albumin.</p>
+<h3>Interpretation</h3>
+<ol>
+<li><b>Small Vd</b> (≈ plasma, ~3 L): confined to plasma (heparin, warfarin).</li>
+<li><b>Large Vd</b> (&gt; total body water, ~42 L): sequestered in tissues (digoxin, chloroquine).</li>
+</ol>
 <sketch name="sketch-vd" title="Draw: plasma and tissues"/>
-<p><b>In short,</b> Vd tells us where a drug goes and how big a loading dose must be.</p>
+<h3>Significance</h3>
+<p><b>Loading dose = Vd × target C</b>; t½ = 0.693 Vd/CL; large-Vd drugs are not removed by dialysis. <span class="star">★</span></p>
+<p><b>Hence,</b> Vd tells us where a drug goes and how big a loading dose must be.</p>
 </div>
 </div>
 <div class="col">

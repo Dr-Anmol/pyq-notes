@@ -9,18 +9,23 @@ question: Therapeutic index of a drug.
 pyq: ×2 · 2020 P1, 2013 P1
 priority: HIGH
 priority_note: asked twice; topic "Receptors, agonists, dose response and therapeutic index" ×6, TOP
-kdt: KDT8 Ch 4 · Dose-response, therapeutic index (check on your PDF)
+kdt: KDT8 Ch 4 · Dose-response, therapeutic index (chapter from my roadmap: check on your PDF)
 note: Short note, 5–6 marks.
 ---
 <page layout="c121">
 <div class="col">
 <h2>🎯 The idea in one line</h2>
-<p>Therapeutic index (TI) compares the dose that causes <b>toxicity</b> with the dose that gives the <b>wanted effect</b>: <b>TI = median toxic (or lethal) dose ÷ median effective dose</b> (TD50/ED50 or LD50/ED50). A <b>high TI</b> means a wide safety margin; a <b>low TI</b> means small dose errors can harm.</p>
+<p><span class="k">Therapeutic index (TI)</span> compares the dose that causes <b>toxicity</b> with the dose that gives the <b>wanted effect</b>: <b>TI = median toxic (or lethal) dose ÷ median effective dose</b> (TD50/ED50, or LD50/ED50 in animals). A <b>high TI</b> means a wide safety margin; a <b>low TI</b> means small dose errors or interactions can harm.</p>
 <h3>Analogy: the width of a road</h3>
-<p>A high TI is a <b>wide highway</b>: you can drift and stay safe. A low TI is a <b>narrow cliff path</b> (lithium, digoxin).</p>
+<p>A high TI is a <b>wide highway</b>: you can drift and stay safe. A low TI is a <b>narrow cliff path</b> (lithium, digoxin): a small slip, a new drug or dehydration, and you are over the edge.</p>
+<h3>Where the analogy breaks</h3>
+<p>1. A road is the same width for everyone; TI is a <b>population median</b>, and for one frail patient the path may be narrower still. 2. Roads don't change; a drug's safety gap shrinks with <b>kidney failure, low potassium or interacting drugs</b>.</p>
+<h3>Biology in one line</h3>
+<p>Wanted and toxic effects each have their own <b>dose-response curve</b>; the further apart they lie, the safer the drug.</p>
 </div>
 <div class="col vsum">
 <chart name="therapeutic-window"/>
+<p><b>Why TI is a ratio, not a difference:</b> a ratio compares doses on the same scale whatever the units; a TI of 10 means toxicity needs ten times the effective dose.</p>
 <div class="kws">
 <kw sub="or LD50 in animals">TI = TD50 ÷ ED50</kw>
 <kw sub="penicillin, diazepam">High TI: safe</kw>
@@ -28,25 +33,37 @@ note: Short note, 5–6 marks.
 </div>
 </div>
 <div class="col">
+<photo key="lithium" h="24mm"><b>Lithium</b>: the classic low-TI drug; level checked regularly.</photo>
+<photo key="digoxin_tab" h="22mm"><b>Digoxin</b>: toxic level close to the useful one.</photo>
 <div class="box"><b>Also asked on this topic</b><br><b>GEN-D28</b>: "Graded dose response." · <b>GEN-D21</b>: partial and inverse agonist · <b>GEN-B5</b>, <b>GEN-D9</b>: drug monitoring</div>
-<div class="rule"><b>Therapeutic window:</b> the range of plasma levels between the minimum effective and the minimum toxic level (used clinically, e.g. lithium 0.6–1.2 mEq/L as usually taught).</div>
 <div class="xlink"><span class="x">🔗 Cross-subject</span> No patho or micro PYQ asks about this topic.</div>
 </div>
 </page>
 
-<page title="Key points · KDT8 facts" layout="c2">
+<page title="Where TI comes from · low-TI drugs" layout="c2">
 <div class="col">
 <h2>🪜 Why-ladder: from the exam line down to biology</h2>
 <ladder top="Exam line: therapeutic index" bottom="Biology: quantal dose-response curves for effect and for toxicity">
 <rung q="How is it measured?">From <b>quantal dose-response curves</b>: the dose producing an effect (or toxicity, death) in 50% of subjects.</rung>
 <rung q="Why ED50 and TD50 rather than single doses?">People vary; <b>medians</b> describe the population.</rung>
-<rung q="Why can TI mislead?">Curves may have <b>different slopes</b>; the margin at the extremes (ED99 vs TD1) matters more for safety.</rung>
-<rung q="What follows from a low TI?">Careful dosing, <b>drug-level monitoring</b>, watching interactions.</rung>
+<rung q="Why can TI mislead?">The curves may have <b>different slopes</b>; at the tails (ED99 vs TD1) they may overlap even if the medians are far apart.</rung>
+<rung q="What follows from a low TI?">Careful dosing, <b>drug-level monitoring</b>, watching interactions and organ function.</rung>
+<rung q="Why is LD50 used only in animals?">Death can't be an end point in people; in humans <b>toxic dose</b> (TD50) is used.</rung>
 </ladder>
-
+<photo key="genta" h="24mm"><b>Gentamicin</b>: kidney and ear damage near the useful level.</photo>
+<div class="rule"><b>Therapeutic window:</b> the range of plasma levels between the minimum effective and the minimum toxic level (e.g. lithium about 0.6–1.2 mEq/L as usually taught).</div>
 </div>
 <div class="col">
-<h2>📖 Key facts</h2>
+<chart name="quantal-ed50-td50"/>
+<chart name="low-ti-drugs"/>
+<photo key="dig_ecg" h="24mm"><b>Digoxin toxicity ECG</b>: a narrow margin crossed.</photo>
+</div>
+</page>
+
+<page title="Safety numbers · what narrows the gap" layout="c2">
+<div class="col">
+<chart name="margin-of-safety"/>
+<h3>Key facts</h3>
 <table>
 <tr><th>Point</th><th>Detail</th></tr>
 <tr><td class="k">Formula</td><td>TI = TD50 ÷ ED50 (LD50 ÷ ED50 in animals)</td></tr>
@@ -55,38 +72,56 @@ note: Short note, 5–6 marks.
 <tr><td class="k">High TI drugs</td><td>Penicillin, benzodiazepines (alone)</td></tr>
 <tr><td class="k">Clinical use</td><td>Decide need for TDM; caution with interactions</td></tr>
 </table>
-<p><b>🩺 At the bedside:</b> An elderly woman on digoxin develops vomiting and yellow vision after starting a diuretic that lowered her potassium; with digoxin's low TI, a small change caused toxicity.</p>
-<div class="india"><b>🇮🇳 India status</b><br>
-• Not applicable (a pharmacology concept).</div>
+<p><b>Why TI comes from animals first:</b> LD50 is measured in animal studies before a drug reaches people; in humans the safety picture is built from toxic effects seen in trials and later from pharmacovigilance.</p>
+<p><b>Why benzodiazepines are "safe" only alone:</b> their TI is high, but with alcohol or opioids the breathing depression adds up and the margin vanishes.</p>
+</div>
+<div class="col">
+<chart name="lithium-level-raisers"/>
+<p class="note">The drug's TI doesn't change; the patient's level drifts into the toxic zone.</p>
+<photo key="john_cade" h="26mm"><b>John Cade</b> (1949) introduced lithium for mania; its narrow margin has needed blood levels ever since.</photo>
+<p><b>Why kidney function matters so much:</b> lithium, digoxin and aminoglycosides leave mainly through the kidney; as creatinine rises the level climbs on the same dose, so the dose must fall with kidney function.</p>
+<div class="warn"><b>Watch out:</b> with a low-TI drug, ask about every new medicine, vomiting, diarrhoea or fever before the next dose.</div>
+</div>
+</page>
+
+<page title="A patient · India · in practice" layout="c2">
+<div class="col">
+<div class="box"><b>🩺 A patient in India</b><br>Mrs Banerjee, 76, from Kasba, on digoxin for heart failure, starts a diuretic; two weeks later she has vomiting and sees yellow halos.<br><b>What the team does:</b> holds digoxin, checks <b>potassium</b> (low) and the digoxin level (high), corrects potassium, monitors the ECG; restarts at a lower dose.<br><b>What I tell her:</b> "This medicine has a narrow safe range. The water tablet lowered your potassium, which made the same dose toxic."<br><b>What I monitor:</b> ECG, potassium, creatinine, digoxin level, appetite and vision.</div>
+<chart name="digoxin-toxicity"/>
+<div class="india"><b>🇮🇳 India status</b><br>• Lithium tablet 300 mg (23.2.2.1), digoxin (10.4), phenytoin (5.1.9) and gentamicin (6.2.2.8) are in NLEM 2022 · ✓ searched (NLEM 2022 PDF)</div>
+<div class="upd"><b>📌 Since KDT8 (2019):</b> nothing I know of changes this answer.</div>
+</div>
+<div class="col">
+<h3>High vs low TI in practice</h3>
+<table>
+<tr><th>Feature</th><th>High TI</th><th>Low TI</th></tr>
+<tr><td class="k">Example</td><td>Penicillin, diazepam (alone)</td><td>Digoxin, lithium, warfarin</td></tr>
+<tr><td class="k">Dose</td><td>Fixed, generous</td><td>Individual, titrated</td></tr>
+<tr><td class="k">Monitoring</td><td>Clinical only</td><td>Levels or a lab marker (INR)</td></tr>
+<tr><td class="k">Interactions</td><td>Rarely dangerous</td><td>Often dangerous</td></tr>
+</table>
+<p><b>Why some low-TI drugs are still first choice:</b> nothing else may work as well (lithium in bipolar disorder, warfarin in a metal heart valve); a narrow margin means careful use, not avoidance.</p>
+<!-- PHOTO NEEDED: key=pharmacy_label_lithium · show: a pharmacy label or lithium monitoring booklet (no personal details) · caption: "Patients on lithium carry a record of their levels" · size h=22mm -->
+<photo key="warfarin_tabs" h="22mm"><b>Warfarin</b>: low TI, so the INR is checked instead of a level.</photo>
+<photo key="inr_selftest" h="22mm"><b>INR meter</b>: a lab marker stands in for the drug level.</photo>
 </div>
 </page>
 
 <page title="✍ Exam answer (5–6 marks) · lock it in" layout="c32">
-<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="5 min">Points with examples</step><step t="2 min">Sketch</step><step t="2 min">Close</step></skeleton>
+<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="1 min">Meaning</step><step t="2 min">Examples</step><step t="2 min">Sketch</step><step t="2 min">Limits, use</step><step t="1 min">Close</step></skeleton>
 <div class="col">
 <div class="pen">
 <div class="hd">GEN-D6 · ×2 (2020, 2013 P1) · Group D · 5–6 marks · 🟠 HIGH</div>
 <h2>Therapeutic index of a drug.</h2>
-<p><b><u>Definition:</u> ratio of the median toxic (or lethal) dose to the median effective dose: TI = TD50/ED50 (LD50/ED50 in animals).</b></p>
-<p><b>Meaning</b></p>
-<ul>
-<li>High TI → wide safety margin; low TI → toxicity close to therapeutic dose. <span class="star">★</span></li>
-</ul>
-<p><b>Examples</b></p>
-<ul>
-<li>Low TI: digoxin, lithium, warfarin, phenytoin, aminoglycosides, theophylline.</li>
-<li>High TI: penicillin, diazepam.</li>
-</ul>
-<p><b>Limitations</b></p>
-<ul>
-<li>Ignores slopes of curves; better: margin of safety TD1/ED99.</li>
-</ul>
-<p><b>Significance</b></p>
-<ul>
-<li>Low TI drugs need <b>TDM</b>, careful dosing, attention to interactions. <span class="star">★</span></li>
-</ul>
+<p><b>Definition:</b> ratio of the median toxic (or lethal) dose to the median effective dose: <b>TI = TD50/ED50</b> (LD50/ED50 in animals), read from quantal dose-response curves. <span class="star">★</span></p>
+<h3>Meaning</h3>
+<p>High TI → wide safety margin; low TI → toxic dose close to therapeutic dose, so small errors or interactions cause toxicity.</p>
+<h3>Examples</h3>
+<p><b>Low TI:</b> digoxin, lithium, warfarin, phenytoin, theophylline, aminoglycosides, anticancer drugs. <span class="star">★</span> <b>High TI:</b> penicillin, diazepam (alone).</p>
 <sketch name="sketch-ti-curves" title="Draw: effect and toxicity curves"/>
-<p><b>In short,</b> therapeutic index measures a drug's safety margin.</p>
+<h3>Limitations, significance</h3>
+<p>TI ignores the slopes of the curves; better: <b>margin of safety = TD1/ED99</b>. Low-TI drugs need individual dosing, <b>TDM</b>, and care with interactions and kidney function. <span class="star">★</span></p>
+<p><b>Hence,</b> therapeutic index measures a drug's safety margin: the lower it is, the closer the watch.</p>
 </div>
 </div>
 <div class="col">
