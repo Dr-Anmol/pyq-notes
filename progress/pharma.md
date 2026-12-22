@@ -14,7 +14,7 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (search its files for PHOTO NEEDED), build, look at every page, send the PDF.
 - **Next to write:** nothing in pharma until Patho Unit 1 and Micro Unit 1 are written (Anmol, 22 Dec 2026). Then the REDO rows of Unit 2, in order.
-- **New blocks, 22 Dec 2026:** all 108 full-depth files got a viva box, look-alikes, a fuller night-before page and a "Since KDT8" line; 69 got a report or prescription to read. Every page was test-built with `--placeholders`: nothing overflows once the photos are in. PDFs built before this date (Long Batch 1 on 20 Dec, the samples, the thin Long Batch 2) don't have them.
+- **New blocks, 22 Dec 2026:** all 108 full-depth files got a viva box, look-alikes, a fuller night-before page and a "Since KDT8" line; 69 got a report or prescription to read. Every page was test-built with `--placeholders`: nothing overflows once the photos are in. PDFs built before this date (Long Batch 1 on 20 Dec, Long Batch 2 on 21 Dec, the samples) don't have them.
 - Who does what, and how to claim a batch: START.md, "How the work is split".
 
 ## Batch plan
@@ -27,7 +27,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 1 · Long questions 1/4 | Tolerance; Clearance, half-life; Routes; Metabolism; Bioavailability | GEN-A1, GEN-A2, GEN-A3 (+A5), GEN-A4 (+A8), GEN-A6, GEN-A7 | REBUILD: Anmol has the 20 Dec PDF without the 22 Dec blocks (viva, report…); all photos are in |
-| 1 · Long questions 2/4 | OP poisoning; Anaphylaxis; Glaucoma; Myasthenia gravis | ANS-A1 (+A5), ANS-A2 (+A6), ANS-A3, ANS-A4, ANS-A7 | REBUILD (replaces the thin 20 Dec PDF); most photos are in |
+| 1 · Long questions 2/4 | OP poisoning; Anaphylaxis; Glaucoma; Myasthenia gravis | ANS-A1 (+A5), ANS-A2 (+A6), ANS-A3, ANS-A4, ANS-A7 | REBUILD: Anmol has the 21 Dec full-depth PDF (44 pages) without the 22 Dec blocks (viva, report…); most photos are in (no free photo yet: punctal_occlusion, ice_pack_test, pyridostigmine_strip, neostigmine_amp) |
 | 1 · Long questions 3/4 | Glaucoma; Receptors, Alzheimer's; OP poisoning; Atropine; Beta blockers | ANS-A8 (+A11, A13), ANS-A9, ANS-A10, ANS-A12, ANS-A14, ANS-A15 | READY TO BUILD (full depth, new blocks in) |
 | 1 · Long questions 4/4 | Acute asthma; Asthma drugs | RS-A1 (+A3, A7), RS-A2, RS-A4 (+A5, A6), RS-A8 | READY TO BUILD (full depth, new blocks in) |
 
