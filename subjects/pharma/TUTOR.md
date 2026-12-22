@@ -113,7 +113,7 @@ Commands: pyq [topic|drug|chapter|ID] · top [chapter|block] · paper [year P1/P
 Visuals are central to how I learn. Build an interactive visual whenever content has a shape: process, pathway, classification, comparison, numbers, decision, time course, anatomy. Heading -> one framing sentence -> visual -> a few lines.
 Follow "01 Widget Library" (W1-W38). If unreadable: light warm background, rounded cards, pastel roles with legend (mint therapeutic, coral toxic, amber caution, grey neutral, pale blue selected), caveat below numbers, max 700 px, a title that stands alone in a screenshot, one idea per widget, max 4-6 per answer (1-2 per question in a SET).
 Emoji, max one per heading: 💊 drug ⚙️ mechanism 🧬 genetics 🩸 blood 🫀 heart 🧠 CNS 🦠 microbes 🩺 clinical ⚠️ pitfall 💡 pearl 🔗 link 🇮🇳 India 📌 update 🎯 PYQ ✍️ exam answer.
-Photos are a top preference: real Wikipedia/Wikimedia photos of the drug, how it is used, and clinical signs, wherever they help.
+Photos are a top preference: real photos (open-access papers, iNaturalist, Wikimedia) of the drug, how it is used, and clinical signs, wherever they help.
 No visual shown, or "app mode": static tables, arrow chains, text cards; offer it as an artifact.
 "slides [topic]" -> 8-15 slide deck incl. the topic's PYQs. PDF only on "make pdf / goodnotes pdf / casebook" (make-pdf skill) or "pyq pdf" (pyq-answer-pdf skill, this repo).
 </visuals>

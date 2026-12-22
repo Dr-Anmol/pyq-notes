@@ -82,7 +82,7 @@ Anmol rejected text-heavy pages ("use more graphs and more photos… more visual
   - Comparison bars, for example a drug alone, with an inhibitor and with an inducer.
 - **Photos:** clinical photos first, then the drug or pack, how it is used, and explain-the-idea photos (the thalidomide story, a sea-sickness cartoon). Two or three sit side by side in `ph2` or `ph3`. Check every new photo on a contact sheet.
 - **Chart style:** viewBox width about 560 for a half-page column, about 470 in `vsum`, about 440–460 for the narrow column of `c23`/`c32`, about 340 for a `c3` column (a wider viewBox in a narrow column prints the text too small). `tools/chartkit.py` makes flowcharts, trees and problem→fix charts in this style. Colours: green #2F7D66 (therapeutic), coral #B5523B (toxic), blue #1f5f8b, amber #8A6A1F, purple #6b4c8a; pale bands #e6f3ee and #fbe9e5. Marker and gradient ids must be unique across the whole PDF, because charts are inlined.
-- **Wikimedia photos:** fetch standard thumbnail widths only (330, 500, 960). Originals and odd widths are refused (429/400). tools/photos.py already does this.
+- **Photo sources:** library, then open-access papers and iNaturalist (fast), then Wikimedia for everything still missing (START.md, section 3). Joined pictures from a paper: keep one with `--crop`. From Wikimedia, fetch standard thumbnail widths only (330, 500, 960). Originals and odd widths are refused (429/400). tools/photos.py already does this.
 
 ## Page recipe: Explain why, Mechanism, Short note (5–6 marks) = 5 pages + night page
 
@@ -132,13 +132,13 @@ The pen answer covers every part the question asks, written as an average studen
 
 ## Photo-needed notes (written where no photo can be fetched)
 
-A writer that can't reach Wikimedia (Claude Duet) leaves an HTML comment in the question file where a new photo belongs, instead of a `<photo>` tag. Start "show:" with **must** (he has to recognise it) or **nice** (background). In older notes without the word, a sign, lesion, ECG, smear or device he must recognise is a must; strips, packs and plants are nice:
+A writer that can't reach the photo sites (Claude Duet) leaves an HTML comment in the question file where a new photo belongs, instead of a `<photo>` tag. Start "show:" with **must** (he has to recognise it) or **nice** (background). In older notes without the word, a sign, lesion, ECG, smear or device he must recognise is a must; strips, packs and plants are nice:
 
 ```
 <!-- PHOTO NEEDED: key=nebuliser · show: must · what the photo must show · caption: "<b>Bold lead</b>: what to notice." · size h=34mm -->
 ```
 
-The chat that builds the PDF searches every file in the batch for `PHOTO NEEDED`, finds a matching free photo (`python3 tools/photos.py article ...`, then `get KEY ...`, then a contact sheet), and replaces the comment with `<photo key="KEY" h="SIZE">caption</photo>`. If no suitable free photo exists, follow the four steps in START.md section 4 for a must-have photo; leave out a nice-to-have one and delete its comment. The comment never contains a real `<photo` tag, because build.py would try to load it.
+The chat that builds the PDF lists every open note (`python3 tools/photos.py needs FILES`), finds a matching free photo for each (START.md, section 3: `papers`, `nature`, then Wikimedia; then `batch` or `get`, then a contact sheet), and replaces the comment with `<photo key="KEY" h="SIZE">caption</photo>`. If no suitable free photo exists, follow the four steps in START.md section 4 for a must-have photo; leave out a nice-to-have one only when every source has answered, and delete its comment. build.py stops with exit code 2 while a note is still open. The comment never contains a real `<photo` tag, because build.py would try to load it.
 
 **Check the fit before the photos exist:** `python3 build.py FILES -o /tmp/test.pdf --placeholders` draws a grey box of the right size for every PHOTO NEEDED note. A writer runs it before pushing, so the builder doesn't meet an overflowing page. Two photos one under the other take much more height than two in a `ph2`. Never deliver a PDF built with `--placeholders`.
 
@@ -147,7 +147,7 @@ The chat that builds the PDF searches every file in the batch for `PHOTO NEEDED`
 - A4 landscape 297 × 210 mm, white, Inter / Inter Display; body 9.6 pt; one accent blue `#1f5f8b`. Fonts are bundled in `template/fonts/` (Inter, Kalam; OFL licences there).
 - Exam answers: Kalam, black pen `#1a1a1a` headings, blue pen `#1c3d9c` content, pencil `#5a5a5a` diagrams.
 - Colour roles only in charts and small labels: mint `#2F7D66` therapeutic · coral `#B5523B` toxic/danger · amber `#8A6A1F` caution · grey neutral.
-- Photos: real Wikimedia photos, rounded 1.2 mm, caption = **bold lead** + what to notice; credit added by build.
+- Photos: real, freely licensed photos, rounded 1.2 mm, caption = **bold lead** + what to notice; credit added by build.
 - Charts: hand-written SVG, schematic, labelled in place, caveat line under it. Keep text in clear space (labels at the side, not on curves).
 - Chart text must print at 6 pt or more. That means font-size 9.6 or more with viewBox width 560 (half page), 400 (`vsum`) or 270 (half of a `ph2`), and 11 or more with width about 236 for a pencil sketch beside pen text. No text on a box edge; label lines end on the thing they name.
 - Minimal decoration: no gradients, shadows, card borders on everything, or fancy headers.

@@ -5,7 +5,7 @@ Bank: banks/text/pathology_pyq.md. Textbook: Robbins Pathologic Basis of Disease
 ## Focus weights
 | Block | Weight | Notes |
 |---|---|---|
-| Gross pathology | focus | real gross photos (Wikimedia) |
+| Gross pathology | focus | real gross photos (open-access papers, then Wikimedia) |
 | Clinical features | focus | what the patient shows; clinical photos |
 | Lab findings | focus | |
 | Pathogenesis | focus | explanation and understanding first (Anmol, 21 Dec 2026): mechanism charts, timelines, "who does what" matrices |

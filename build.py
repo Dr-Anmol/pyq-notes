@@ -5,6 +5,7 @@
 
 --placeholders draws a grey box of the right size for every PHOTO NEEDED note, so a writer can check that the
 pages still fit once the photos are in. Never deliver a PDF built with it.
+Without it, a PHOTO NEEDED note that nobody filled ends the build with exit code 2 and its name, so no photo is lost silently.
 
 A question file = YAML front matter + <page title="..."> blocks (see docs/FORMAT.md).
 The build adds: running header with ID and "Page i of n", the title block on the first page,
@@ -187,7 +188,10 @@ def main(a):
     if r is None or r.returncode not in (0, 2):  # no Node or no Node Playwright: try Python Playwright
         print("render.js unavailable; trying render.py (Python Playwright)")
         r = subprocess.run([sys.executable, os.path.join(ROOT, "render.py")] + args[2:])
-    sys.exit(r.returncode)
+    left = [] if PLACEHOLDERS else [(os.path.basename(f)[:-5], k) for f in files for k in re.findall(r"<!--\s*PHOTO NEEDED: key=([\w-]+)", open(f).read())]
+    if left:
+        print(f"PHOTOS STILL MISSING: {len(left)}. " + ", ".join(f"{k} ({q})" for q, k in left) + "\nFind them (tools/photos.py: papers, nature, article, category, search) before sending this PDF.")
+    sys.exit(r.returncode or (2 if left else 0))
 
 
 if __name__ == "__main__":
