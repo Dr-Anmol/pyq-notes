@@ -17,7 +17,7 @@ subjects/STYLE.md applies to ALL subjects (simple explanations, average-student 
 | Subject | Profile (PDF recipe) | Teaching instructions | Reference files | Bank |
 |---|---|---|---|---|
 | Pharmacology | subjects/pharma/PROFILE.md | subjects/pharma/TUTOR.md | subjects/pharma/reference/ | banks/text/pharmacology_pyq.md |
-| Pathology | subjects/patho/PROFILE.md (draft) | subjects/patho/TUTOR.md | subjects/patho/reference/ | banks/text/pathology_pyq.md |
+| Pathology | subjects/patho/PROFILE.md | subjects/patho/TUTOR.md | subjects/patho/reference/ | banks/text/pathology_pyq.md |
 | Microbiology | subjects/micro/PROFILE.md (draft) | (to come) | (to come) | banks/text/microbiology_pyq.md |
 
 Never mix subjects in one PDF. Use another subject's bank only for a one-line cross-link ("🔗 Patho asks this as HAEM-A3"). Codes repeat across subjects, so prefix another bank's ID ("Patho CVS-A3").
@@ -27,14 +27,14 @@ One progress file per subject: progress/pharma.md, progress/patho.md, progress/m
 
 ## 3. Build a PDF
 0. Read docs/DEPTH.md (depth bar and the four rules).
-1. Start from the approved model for the question type (questions/pharma/unit1/GEN-A1, GEN-B1, GEN-C1 or GEN-D1.html): copy its page plan to questions/<subject>/unit<N>/<ID>.html and write the new question into it, keeping its number of charts and photos (questions/_TEMPLATE-explain-why.html is an older, thinner skeleton: don't start from it), following docs/FORMAT.md and the subject's PROFILE.md.
+1. **Pathology:** start from the patho models listed in subjects/patho/PROFILE.md. **Other subjects:** start from the approved model for the question type (questions/pharma/unit1/GEN-A1, GEN-B1, GEN-C1 or GEN-D1.html): copy its page plan to questions/<subject>/unit<N>/<ID>.html and write the new question into it, keeping its number of charts and photos (questions/_TEMPLATE-explain-why.html is an older, thinner skeleton: don't start from it), following docs/FORMAT.md and the subject's PROFILE.md.
 2. Photos come FIRST, before writing (see "Photos are never dropped for speed" in section 4): `python3 tools/photos.py find WORD` (library first), `article "Topic"`, `category "Topic"` (best for specimens), `search "words"`, `batch FILE.tsv`, `get KEY "File:..." WIDTH --tags .. --desc ..`. Check every new photo on a contact sheet (`sheet KEYS -o sheet.png`) before using it.
 3. `python3 build.py questions/<subject>/unit1/A.html ... -o out/NAME.pdf --preview`. Exit code 2 = overflow or missing image (the page is named). Look at out/preview/*.png.
 
 Needs: Python 3 + PyYAML; Node + Playwright with Chromium (or Python Playwright: build.py falls back to render.py); the Inter font if possible; network to commons.wikimedia.org, en.wikipedia.org and upload.wikimedia.org for new photos.
 
 ## 4. Rules that always apply
-- **Depth over count (Anmol, Dec 2026):** no time or token limit. Read docs/DEPTH.md before writing any question: start from the approved model for the question type: GEN-A1 (long), GEN-B1 (explain why), GEN-C1 (mechanism) or GEN-D1 (short note), never from the last file written, and run `python3 tools/depth_check.py` on every file; below the bar means not written and not pushed. Turn on the push guard once per clone: `git config core.hooksPath .githooks`.
+- **Depth over count (Anmol, Dec 2026):** no time or token limit. Read docs/DEPTH.md before writing any question: start from the approved model for the question type (patho: subjects/patho/PROFILE.md; others: GEN-A1 long, GEN-B1 explain why, GEN-C1 mechanism, GEN-D1 short note), never from the last file written, and run `python3 tools/depth_check.py` on every file; below the bar means not written and not pushed. Turn on the push guard once per clone: `git config core.hooksPath .githooks`.
 - **Photos are never dropped for speed (Anmol, 22 Dec 2026).** Each PDF is the only one Anmol studies for that question (its night-before page is his last look before the exam), so it must be complete when he gets it. There is no second version to fix gaps in.
   1. **Photos first.** Before writing, list every photo the PDF needs and mark each one *must-have* (he has to recognise it: a lesion, a sign, a slide, a specimen) or *nice-to-have* (background, e.g. gutka packets). Fetch them all as one batch.
   2. **Let the tool finish.** Wikimedia makes us wait, often a minute or two per photo. Give each command about 10 minutes and run it again if it stops. "NOT CHECKED" means Wikimedia did not answer. Only say "no free photo exists" after `article`, `category` and `search` have all really answered.

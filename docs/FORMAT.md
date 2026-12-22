@@ -126,7 +126,7 @@ Model file: `questions/pharma/unit1/GEN-A1.html`. Style rules: `subjects/STYLE.m
 
 The pen answer covers every part the question asks, written as an average student would: plain words, numbered points, examples, a diagram. About 3–4 handwritten pages.
 
-**Pathology long question** (sample `questions/patho/unit1/GP-A3.html`, 21 Dec 2026, 11 pages + night page; Anmol lifted the page limit for this sample): 1 idea (`c121`) · 2 why-ladder + normal first · 3 part (a) · 4–6 part (b) (vascular; cellular I; cellular II) · 7–8 part (c) · 9 patient + report + look-alikes + India + since Robbins · 10–11 exam answer (one heading per part, marks split from the bank in the skeleton). One page per marked part, more for the biggest part. Microscopy brief; mechanism charts and clinical photos first.
+**Pathology long question** (approved model `questions/patho/unit1/GP-A3.html`, 22 Dec 2026, 11 pages + night page): 1 idea (`c121`) · 2 why-ladder + normal first · 3 part (a) · 4–6 part (b) (vascular; cellular I; cellular II) · 7–8 part (c) · 9 patient + report + look-alikes + India + since Robbins · 10–11 exam answer (one heading per part, marks split from the bank in the skeleton). One page per marked part, more for the biggest part. Microscopy brief; mechanism charts and clinical photos first.
 
 ## Photo-needed notes (written where no photo can be fetched)
 
