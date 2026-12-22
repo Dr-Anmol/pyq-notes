@@ -9,90 +9,139 @@ question: Loading dose.
 pyq: ×1 · 2016 P1
 priority: HIGH
 priority_note: topic "Clearance, half-life, loading dose, kinetic orders, drug monitoring" ×8, TOP HOT, last 2024
-kdt: KDT8 Ch 3 · Loading dose (check on your PDF)
+kdt: KDT8 Ch 3 · Loading dose (chapter from my roadmap: check on your PDF)
 note: Short note, 5–6 marks.
 ---
 <page layout="c121">
 <div class="col">
 <h2>🎯 The idea in one line</h2>
-<p>A loading dose is a <b>large initial dose</b> given to reach the target plasma level <b>quickly</b>, followed by smaller <b>maintenance doses</b>. It is used when a drug has a <b>long half-life</b> (steady state would take too long) and the situation is urgent. <b>Loading dose = Vd × target concentration ÷ F</b>.</p>
-<h3>Analogy: filling a tank, then topping up</h3>
-<p>To fill a big water tank you open the tap fully first (loading dose); then a trickle replaces what leaks out (maintenance dose).</p>
+<p>A <span class="k">loading dose</span> is a <b>larger initial dose</b> given to reach the target plasma concentration <b>quickly</b>, followed by smaller <b>maintenance doses</b> that keep it there. It is needed for drugs with a <b>long half-life</b> (or large Vd) when the effect is wanted at once: <b>loading dose = Vd × target concentration ÷ F</b>.</p>
+<h3>Analogy: filling a tank</h3>
+<p>A big tank with a slow leak: you can fill it with a bucket in one go (loading dose), then top it up with a mug each hour (maintenance). Using only the mug, it would take days to fill.</p>
+<h3>Where the analogy breaks</h3>
+<p>1. Pouring a bucket into a tank is harmless; a big first drug dose can cause <b>toxicity</b> before it spreads to tissues, so loading doses are often given <b>slowly or in parts</b>. 2. The tank's size is fixed; a patient's Vd changes with weight, oedema and age.</p>
+<h3>Biology in one line</h3>
+<p>Without a loading dose, a drug reaches steady state only after <b>4–5 half-lives</b>: days for digoxin, weeks for amiodarone.</p>
 </div>
 <div class="col vsum">
 <chart name="loading-dose"/>
+<p><b>Why F matters:</b> for an oral loading dose, only the fraction absorbed (F) counts, so the oral dose is larger than the IV dose for the same target; for IV, F = 1.</p>
+<p class="note">Loading answers "how fast"; maintenance answers "how much each day".</p>
 <div class="kws">
-<kw sub="target level at once">Big first dose</kw>
-<kw sub="digoxin, amiodarone, chloroquine">Long t½ drugs</kw>
-<kw sub="depends on Vd">LD = Vd × C ÷ F</kw>
+<kw sub="Vd × target C ÷ F">Formula</kw>
+<kw sub="long t½, urgent effect">When</kw>
+<kw sub="digoxin, amiodarone, MgSO₄">Examples</kw>
 </div>
 </div>
 <div class="col">
-<div class="box"><b>Also asked on this topic</b><br><b>GEN-D17</b>: plasma half-life · <b>GEN-A2</b> (long) · <b>GEN-D9</b>: TDM<br><b>Linked:</b> AMA-B20 (chloroquine loading dose)</div>
-<div class="rule"><b>Loading depends on Vd; maintenance depends on clearance.</b> Kidney failure lowers the maintenance dose, not usually the loading dose.</div>
+<photo key="digoxin_tab" h="24mm"><b>Digoxin</b>: loaded in divided doses when rate control is urgent.</photo>
+<!-- PHOTO NEEDED: key=magnesium_sulphate · show: magnesium sulphate 50% injection ampoules · caption: "Magnesium sulphate: loading dose then maintenance in eclampsia" · size h=24mm -->
+<p><b>Why not just give the maintenance dose more often?</b> The time to steady state depends only on the half-life, not on how often or how much you give; only a loading dose shortcuts it.</p>
+<!-- PHOTO NEEDED: key=af_ecg · show: an ECG strip of atrial fibrillation with a fast ventricular rate · caption: "Fast AF: digoxin loading gives rate control within a day" · size h=22mm -->
+<div class="box"><b>Also asked on this topic</b><br><b>GEN-D17</b>: plasma half-life · <b>GEN-D5</b> ×3: volume of distribution · <b>GEN-A2</b>: half-life and clearance (long)</div>
 <div class="xlink"><span class="x">🔗 Cross-subject</span> No patho or micro PYQ asks about this topic.</div>
 </div>
 </page>
 
-<page title="Key points · KDT8 facts" layout="c2">
+<page title="Why and how" layout="c2">
 <div class="col">
 <h2>🪜 Why-ladder: from the exam line down to biology</h2>
-<ladder top="Exam line: loading dose" bottom="Biology: tissues must be filled before plasma stays up">
-<rung q="Why needed?">Without it, steady state takes <b>4–5 half-lives</b>: days for digoxin, weeks for amiodarone.</rung>
-<rung q="Why does Vd decide it?">Drug must fill the whole <b>apparent volume</b> before plasma level reaches target.</rung>
-<rung q="Why not for every drug?">Short-t½ drugs reach steady state quickly anyway; a big dose adds <b>toxicity risk</b>.</rung>
-<rung q="Why given in divided doses sometimes?">To lower the risk of toxicity from one large dose (digitalisation).</rung>
+<ladder top="Exam line: loading dose" bottom="Biology: steady state needs 4–5 half-lives">
+<rung q="Why is it needed?">With a long t½, maintenance doses alone take <b>days to weeks</b> to reach the effective level.</rung>
+<rung q="What decides its size?"><b>Vd</b>: the volume to be filled; loading dose = Vd × target C ÷ F (bioavailability).</rung>
+<rung q="What decides the maintenance dose?"><b>Clearance</b>: maintenance = CL × target C × interval ÷ F; it replaces what is lost.</rung>
+<rung q="Why isn't it reduced in kidney failure?">It depends on Vd, which is little changed; the <b>maintenance</b> dose is the one reduced.</rung>
+<rung q="Why give it in parts?">Before the drug spreads into tissues, plasma levels spike; dividing the dose avoids <b>early toxicity</b> (digoxin).</rung>
 </ladder>
-
+<h3>Loading vs maintenance</h3>
+<table>
+<tr><th>Point</th><th>Loading</th><th>Maintenance</th></tr>
+<tr><td class="k">Purpose</td><td>Reach target fast</td><td>Keep it there</td></tr>
+<tr><td class="k">Depends on</td><td>Vd</td><td>Clearance</td></tr>
+<tr><td class="k">Kidney failure</td><td>Usually same</td><td>Reduced</td></tr>
+<tr><td class="k">Given</td><td>Once (often divided)</td><td>Regularly</td></tr>
+</table>
 </div>
 <div class="col">
-<h2>📖 Formulae</h2>
-<p><b>Loading dose</b> = Vd × target Cp ÷ F<br><b>Maintenance dose rate</b> = CL × target Cp ÷ F</p>
-<h2>📖 Drugs given with a loading dose</h2>
-<p>Digoxin, amiodarone, chloroquine, lignocaine (IV), phenytoin, aminophylline (as usually taught).</p>
-<div class="rule"><b>Risk:</b> toxicity if Vd is overestimated or given too fast; use with care in the elderly.</div>
-<p><b>🩺 At the bedside:</b> A woman with atrial fibrillation and heart failure is started on digoxin with a loading dose so her heart rate comes down within a day, not after a week.</p>
-<div class="india"><b>🇮🇳 India status</b><br>
-• Not applicable (a pharmacology concept).</div>
+<chart name="loading-vs-maintenance"/>
+<chart name="steady-state-climb"/>
+<p><b>Why the large Vd matters:</b> a drug that hides in tissues must fill those tissues before plasma reaches the target; the loading dose is sized for the whole Vd, not just plasma.</p>
+<div class="ph2">
+<!-- PHOTO NEEDED: key=syringe_pump · show: an IV syringe pump at a bedside · caption: "Slow IV loading: phenytoin and amiodarone are run in over time" · size h=24mm -->
+</div>
+</div>
+</page>
+
+<page title="Examples · risks" layout="c2">
+<div class="col">
+<chart name="loading-dose-drugs"/>
+<p><b>Why amiodarone needs loading:</b> its half-life runs into weeks and its Vd is huge; without loading, the full effect on the rhythm would take months.</p>
+<chart name="body-water-spaces"/>
+</div>
+<div class="col">
+<div class="ph2">
+<photo key="drip" h="26mm"><b>Infusion</b>: loading doses are often given IV and slowly.</photo>
+<!-- PHOTO NEEDED: key=ecg_monitor · show: a bedside cardiac monitor showing an ECG trace · caption: "ECG watched during IV phenytoin or digoxin loading" · size h=26mm -->
+</div>
+<p><b>Why phenytoin is loaded slowly:</b> fast IV phenytoin can cause hypotension and arrhythmia; it is given at a limited rate with ECG and BP monitoring (as usually taught; check your KDT page for rates).</p>
+<p><b>Why antibiotics in sepsis get a loading dose:</b> in septic shock the Vd of water-soluble antibiotics (aminoglycosides, vancomycin) rises with fluids and leaky vessels; a full first dose reaches an effective level fast, while kidney function decides the later doses.</p>
+<!-- PHOTO NEEDED: key=chloroquine_tabs · show: chloroquine phosphate tablets (brand not prominent) · caption: "Chloroquine: large Vd, so treatment starts with a bigger first dose" · size h=24mm -->
+<div class="warn"><b>Watch out:</b> the biggest dose of the course is the first one. Check weight, kidney function, potassium (digoxin) and the drug history before loading; ask whether the patient already took the drug.</div>
+</div>
+</page>
+
+<page title="A patient · India · in numbers" layout="c2">
+<div class="col">
+<div class="box"><b>🩺 A patient in India</b><br>Mrs Mallick, 24, from Diamond Harbour, 36 weeks pregnant, has a fit at home; BP 170/110, protein in urine: <b>eclampsia</b>.<br><b>What the team does:</b> gives a <b>loading dose of magnesium sulphate</b> to stop fits at once, then maintenance doses; monitors and plans delivery.<br><b>What I tell her husband:</b> "The first large dose brings the medicine to a protective level quickly; the smaller doses keep it there."<br><b>What I monitor:</b> knee jerks, breathing rate, urine output (magnesium toxicity), BP, fits; calcium gluconate kept ready.</div>
+<chart name="halflife-examples"/>
+<div class="india"><b>🇮🇳 India status</b><br>• Digoxin (10.4) and phenytoin injection (5.1.9) are in NLEM 2022 · ✓ searched (NLEM 2022 PDF)<br>• Magnesium sulphate in NLEM 2022: ? not checked</div>
+<div class="upd"><b>📌 Since KDT8 (2019):</b> nothing I know of changes this answer.</div>
+</div>
+<div class="col">
+<h3>Working it out</h3>
+<table>
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td class="k">Loading dose</td><td>Vd × target C ÷ F</td></tr>
+<tr><td class="k">Example</td><td>Vd 400 L, target 1 µg/L, F 1 → 400 µg</td></tr>
+<tr><td class="k">Maintenance</td><td>CL × target C × interval ÷ F</td></tr>
+<tr><td class="k">Without loading</td><td>Steady state after 4–5 t½</td></tr>
+</table>
+<p class="note">The example numbers are for practice only, not a real dosing guide.</p>
+<photo key="iv_bags" h="22mm"><b>IV loading</b>: bioavailability (F) is 1.</photo>
+<photo key="vacutainer" h="20mm"><b>Level check</b>: after loading, confirm with a level if in doubt.</photo>
+<sketch name="sketch-loading" title="Draw: with and without a loading dose"/>
 </div>
 </page>
 
 <page title="✍ Exam answer (5–6 marks) · lock it in" layout="c32">
-<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="5 min">Points with examples</step><step t="2 min">Sketch</step><step t="2 min">Close</step></skeleton>
+<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="1 min">Formula</step><step t="2 min">When used</step><step t="2 min">Sketch</step><step t="3 min">Examples, cautions</step><step t="1 min">Close</step></skeleton>
 <div class="col">
 <div class="pen">
 <div class="hd">GEN-D18 · ×1 (2016 P1) · Group D · 5–6 marks · 🟠 HIGH</div>
 <h2>Loading dose.</h2>
-<p><b><u>Definition:</u> a single large initial dose (or a few doses) given to rapidly attain the target plasma concentration.</b></p>
-<p><b>Formula</b></p>
-<ul>
-<li><b>Loading dose = Vd × target Cp ÷ F</b>; maintenance = CL × Cp ÷ F. <span class="star">★</span></li>
-</ul>
-<p><b>Indications</b></p>
-<ul>
-<li>Drugs with <b>long t½</b> in urgent situations: digoxin, amiodarone, chloroquine, lignocaine. <span class="star">★</span></li>
-</ul>
-<p><b>Points</b></p>
-<ul>
-<li>Depends on Vd, not clearance.</li>
-<li>Risk of toxicity; may be split into divided doses.</li>
-<li>Followed by maintenance dose.</li>
-</ul>
-<sketch name="sketch-loading" title="Draw: level with vs without loading dose"/>
-<p><b>In short,</b> a loading dose reaches the target level at once.</p>
+<p><b>Definition:</b> a <b>large initial dose</b> given to rapidly attain the target plasma concentration, followed by maintenance doses. <span class="star">★</span></p>
+<p><b>Formula:</b> <b>loading dose = Vd × target C ÷ F</b>; maintenance dose = CL × target C × interval ÷ F. <span class="star">★</span></p>
+<h3>When used</h3>
+<p>Drugs with a long t½ or large Vd when a quick effect is needed (otherwise steady state takes 4–5 t½).</p>
+<sketch name="sketch-loading" title="Draw: with and without a loading dose"/>
+<h3>Examples</h3>
+<p>Digoxin (divided over 24 h), amiodarone, magnesium sulphate (eclampsia), phenytoin (status epilepticus), chloroquine. <span class="star">★</span></p>
+<h3>Cautions</h3>
+<p>Risk of early toxicity: give slowly or divided; maintenance (not loading) dose reduced in renal failure.</p>
+<p><b>Hence,</b> a loading dose fills the body quickly; maintenance keeps it full.</p>
 </div>
 </div>
 <div class="col">
 <top3>
-<li>Large initial dose to reach target level quickly</li>
-<li>Long-t½ drugs: digoxin, amiodarone, chloroquine</li>
-<li>LD = Vd × Cp ÷ F; maintenance = CL × Cp ÷ F</li>
+<li>Large first dose to reach target fast; then maintenance</li>
+<li>Loading = Vd × C ÷ F; maintenance depends on clearance</li>
+<li>Digoxin, amiodarone, MgSO₄, phenytoin; give slowly or divided</li>
 </top3>
 <div class="lock"><b>🔁 Lock it in</b><br>
-<b>Must-write keywords:</b> loading dose · maintenance dose · volume of distribution · clearance · bioavailability · steady state · digoxin · amiodarone<br>
-<b>Common mistake:</b> saying loading dose depends on clearance.<br>
-<b>Related PYQs:</b> GEN-D17 · GEN-A2 · AMA-B20</div>
-<div class="box"><b>Check yourself</b><br>1. Define loading dose.<br>2. Formula?<br>3. Two drugs needing it?<br>4. Which parameter decides maintenance dose?</div>
-<div class="self" style="margin-top:auto"><b>Answers:</b> 1. A large initial dose to reach target plasma level quickly. 2. Vd × target Cp ÷ F. 3. Any two: digoxin, amiodarone, chloroquine, lignocaine. 4. Clearance.</div>
+<b>Must-write keywords:</b> loading dose · maintenance dose · volume of distribution · target concentration · bioavailability · long half-life · steady state · divided dose<br>
+<b>Common mistake:</b> reducing the loading dose in kidney failure instead of the maintenance dose.<br>
+<b>Related PYQs:</b> GEN-D17 · GEN-D5 · GEN-A2</div>
+<div class="box"><b>Check yourself</b><br>1. Formula for loading dose?<br>2. What decides the maintenance dose?<br>3. Two drugs given with a loading dose?<br>4. Which dose is reduced in kidney failure?</div>
+<div class="self" style="margin-top:auto"><b>Answers:</b> 1. Vd × target concentration ÷ F. 2. Clearance. 3. Any two: digoxin, amiodarone, magnesium sulphate, phenytoin. 4. The maintenance dose.</div>
 </div>
 </page>

@@ -9,91 +9,139 @@ question: Clinical trial.
 pyq: ×1 · 2017 P1
 priority: ONCE
 priority_note: topic "Clinical trials" ×2, last 2022
-kdt: KDT8 Ch 5 · Clinical evaluation of new drugs (check on your PDF)
+kdt: KDT8 Ch 5 · Clinical evaluation of new drugs (chapter from my roadmap: check on your PDF)
 note: Short note, 5–6 marks. Explain-why version: GEN-B3.
 ---
 <page layout="c121">
 <div class="col">
 <h2>🎯 The idea in one line</h2>
-<p>A clinical trial is a <b>planned study in humans</b> to test a new drug's safety and efficacy, done in <b>phases</b>: Phase I (healthy volunteers: safety, kinetics), Phase II (a few hundred patients: efficacy, dose), Phase III (thousands: <b>randomised controlled</b> comparison) and Phase IV (after marketing: rare adverse effects). Every phase needs <b>ethics approval and informed consent</b>.</p>
+<p>A <span class="k">clinical trial</span> is a <b>systematic study of a drug in human volunteers or patients</b> to find its pharmacokinetics, efficacy and safety, done in <b>phases (I to IV)</b> after preclinical animal tests, under <b>ethics committee approval, informed consent</b> and the regulator's permission (in India, CDSCO under the NDCT Rules 2019).</p>
 <h3>Analogy: testing a new bridge</h3>
-<p>First a few engineers walk on it (Phase I), then a few cars (II), then full traffic in a trial period against the old bridge (III), and inspections continue for years after opening (IV).</p>
+<p>First engineers test models (preclinical), then a few careful walkers (Phase I), then light traffic (Phase II), then full traffic compared with the old bridge (Phase III), and they keep inspecting it for years after opening (Phase IV).</p>
+<h3>Where the analogy breaks</h3>
+<p>1. A bridge either holds or doesn't; a drug's benefit is a <b>probability</b>, so trials need statistics, comparison groups and randomisation. 2. Bridge walkers can see the risk; trial volunteers must be <b>told</b> it in plain words and free to leave at any time.</p>
+<h3>Biology in one line</h3>
+<p>People vary, and the disease often improves by itself; only a <b>fair comparison</b> shows what the drug adds.</p>
 </div>
 <div class="col vsum">
 <chart name="trial-phases"/>
+<p><b>Why each phase answers one question:</b> is it safe and how is it handled (I), does it work and at what dose (II), is it better than what we have (III), what happens in real life (IV).</p>
 <div class="kws">
-<kw sub="volunteers → patients → market">Phases I to IV</kw>
-<kw sub="Phase III">RCT, blinding</kw>
-<kw sub="every phase">Ethics, consent</kw>
+<kw sub="safety, PK, dose">Phase I: healthy volunteers</kw>
+<kw sub="efficacy, dose range">Phase II–III: patients</kw>
+<kw sub="post-marketing">Phase IV: surveillance</kw>
 </div>
 </div>
 <div class="col">
-<div class="box"><b>Also asked on this topic</b><br><b>GEN-B3</b>: explain why (clinical trials) · added topic: placebo</div>
-<div class="rule"><b>Phase 0:</b> optional micro-dosing study in a few people to check kinetics early.</div>
+<!-- PHOTO NEEDED: key=consent_form · show: a blank informed consent form (no personal data) · caption: "Informed consent: in the volunteer's language, before any trial step" · size h=24mm -->
+<!-- PHOTO NEEDED: key=placebo_tablets · show: two identical-looking blister packs labelled A and B · caption: "Blinding: drug and placebo look the same" · size h=24mm -->
+<p><b>Why it takes so long:</b> from molecule to market usually takes about a decade; most candidate drugs fail along the way, mostly in Phase II and III, for lack of benefit or for harm.</p>
+<div class="box"><b>Also asked on this topic</b><br><b>GEN-B3</b>: explain why trials are done in phases · <b>GEN-D2</b> ×5: pharmacovigilance · <b>GEN-D14</b>: orphan drugs</div>
 <div class="xlink"><span class="x">🔗 Cross-subject</span> No patho or micro PYQ asks about this topic.</div>
 </div>
 </page>
 
-<page title="Key points · KDT8 facts" layout="c2">
+<page title="The phases · a fair test" layout="c2">
 <div class="col">
 <h2>🪜 Why-ladder: from the exam line down to biology</h2>
-<ladder top="Exam line: clinical trial" bottom="Biology: animals don't predict humans fully">
-<rung q="Why healthy volunteers first?">To find a <b>safe dose</b> and kinetics without disease confusing the picture.</rung>
-<rung q="Why randomise?">To make groups <b>alike</b>, so differences come from the drug.</rung>
-<rung q="Why blind?">So expectations of patient and doctor (placebo effect, bias) don't change results.</rung>
-<rung q="Why Phase IV?">Rare ADRs (1 in 10 000) appear only after <b>many people</b> use the drug.</rung>
+<ladder top="Exam line: clinical trial" bottom="Biology: people vary, and many illnesses improve by themselves">
+<rung q="Why test in animals first?">To find <b>toxicity</b> and a safe starting dose before any human is exposed.</rung>
+<rung q="Why healthy volunteers in Phase I?">To study <b>safety, kinetics and tolerated dose</b> without disease confusing the picture (anticancer drugs are the exception).</rung>
+<rung q="Why compare with placebo or standard drug?">Without a control, natural recovery and the <b>placebo effect</b> look like drug benefit.</rung>
+<rung q="Why randomise and blind?">Randomisation balances groups by chance; <b>blinding</b> stops expectations biasing the results.</rung>
+<rung q="Why Phase IV?">Phase III trials are too small and short to catch <b>rare, delayed</b> harms.</rung>
 </ladder>
-
+<h3>The phases</h3>
+<table>
+<tr><th>Phase</th><th>Who, how many</th><th>Aim</th></tr>
+<tr><td class="k">I</td><td>Healthy volunteers, tens</td><td>Safety, PK, tolerated dose</td></tr>
+<tr><td class="k">II</td><td>Patients, hundreds</td><td>Efficacy, dose range</td></tr>
+<tr><td class="k">III</td><td>Patients, thousands; multicentre</td><td>Confirm efficacy and safety vs standard</td></tr>
+<tr><td class="k">IV</td><td>Everyone after marketing</td><td>Rare ADRs, long-term use, new uses</td></tr>
+</table>
 </div>
 <div class="col">
-<h2>📖 Phases</h2>
+<chart name="rct-design"/>
+<chart name="blinding-levels"/>
+<p><b>Why a placebo works at all:</b> expecting relief changes how pain and symptoms are felt; that real but non-drug effect must be subtracted to see what the drug itself does.</p>
+<div class="ph2">
+<photo key="vacutainer" h="24mm"><b>Phase I sampling</b>: many timed blood samples map the drug's kinetics.</photo>
+</div>
+</div>
+</page>
+
+<page title="Ethics · limits of trials" layout="c2">
+<div class="col">
+<chart name="trial-ethics"/>
+<p><b>Why ethics rules are strict:</b> trial volunteers take risks for future patients; history (thalidomide, unethical trials) showed that without consent and review, the weak are exploited.</p>
+<chart name="rule-of-three"/>
+</div>
+<div class="col">
+<photo key="thalidomide_feet" h="26mm"><b>Thalidomide</b>: led to stricter testing laws worldwide.</photo>
+<!-- PHOTO NEEDED: key=lab_rats · show: laboratory rats in a clean animal house cage · caption: "Preclinical tests in animals come before any human dose" · size h=24mm -->
+<p><b>Why trials exclude many people:</b> children, pregnant women and the very old are often left out for safety, so the evidence for them is thin and post-marketing watch matters more.</p>
+<h3>Key terms</h3>
 <table>
-<tr><th>Phase</th><th>Who</th><th>Aim</th></tr>
-<tr><td class="k">I</td><td>Healthy volunteers (tens)</td><td>Safety, tolerability, PK, dose</td></tr>
-<tr><td class="k">II</td><td>Patients (hundreds)</td><td>Efficacy, dose range</td></tr>
-<tr><td class="k">III</td><td>Patients (thousands), multicentre RCT</td><td>Confirm efficacy, ADRs vs standard</td></tr>
-<tr><td class="k">IV</td><td>Post-marketing</td><td>Rare ADRs, new uses</td></tr>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td class="k">Placebo</td><td>Inert dummy that looks identical</td></tr>
+<tr><td class="k">Double-blind</td><td>Neither patient nor assessor knows the group</td></tr>
+<tr><td class="k">Crossover</td><td>Each patient gets both treatments in turn</td></tr>
+<tr><td class="k">Multicentre</td><td>Many hospitals, to enrol enough patients</td></tr>
 </table>
-<p>Numbers are as usually taught (tens, hundreds, thousands). Anticancer drugs: Phase I in patients, not healthy volunteers.</p>
-<p><b>🩺 At the bedside:</b> A new antihypertensive passes Phase III and is approved; two years later, Phase IV reports reveal rare liver injury, and the label is changed.</p>
-<div class="india"><b>🇮🇳 India status</b><br>
-• New Drugs and Clinical Trials Rules, 2019 (CDSCO): details ? not checked</div>
+<div class="warn"><b>Watch out:</b> a placebo is unethical when a proven treatment exists for a serious illness; then the new drug is compared with the standard.</div>
+</div>
+</page>
+
+<page title="A volunteer · India · what's new" layout="c2">
+<div class="col">
+<div class="box"><b>🩺 A patient in India</b><br>Mr Pal, 45, from Behala, with high BP not controlled on two drugs, is invited into a Phase III trial of a new antihypertensive at a Kolkata teaching hospital.<br><b>What the team does:</b> explains the trial in Bengali, gives time to decide, takes <b>written informed consent</b>; the ethics committee has approved it; he is randomised, double-blind, to the new drug or the standard drug.<br><b>What I tell him:</b> "You can leave any time without losing your usual care. If you are harmed, treatment is free."<br><b>What I monitor:</b> BP, side effects, labs, every adverse event reported.</div>
+<chart name="drug-dev-timeline"/>
+<div class="india"><b>🇮🇳 India status</b><br>• <b>New Drugs and Clinical Trials Rules 2019</b> (notified 19 March 2019): compensation for trial injury decided by DCGI; faster approval for drugs developed in India (30 working days) · ✓ searched (Legal500 summary)<br>• Trial registration in CTRI: ? not checked</div>
+</div>
+<div class="col">
+<div class="upd"><b>📌 Since KDT8 (2019):</b> India's NDCT Rules 2019 brought set timelines, compensation rules and waivers of local trials for some drugs approved abroad · ✓ searched (Legal500).</div>
+<p><b>Why Phase III is the basis of approval:</b> it is the first time the drug is tested in enough patients, against the current best treatment, to show a real benefit and a fair picture of common side effects.</p>
+<h3>Preclinical before human</h3>
+<table>
+<tr><th>Study</th><th>Purpose</th></tr>
+<tr><td class="k">Acute, chronic toxicity</td><td>Safe dose, target organs</td></tr>
+<tr><td class="k">Reproductive</td><td>Effects on fertility, fetus</td></tr>
+<tr><td class="k">Mutagenicity, carcinogenicity</td><td>Gene damage, cancer</td></tr>
+</table>
+<!-- PHOTO NEEDED: key=ethics_committee · show: a meeting room with a committee around a table reviewing papers (no faces) · caption: "Ethics committee: approves and monitors each trial" · size h=22mm -->
+<!-- PHOTO NEEDED: key=adr_form · show: a blank suspected adverse drug reaction reporting form (no personal data) · caption: "Phase IV: reports from everyday use" · size h=22mm -->
+<photo key="medical_alert" h="20mm"><b>Long-term safety</b>: Phase IV finds what trials missed.</photo>
 </div>
 </page>
 
 <page title="✍ Exam answer (5–6 marks) · lock it in" layout="c32">
-<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="5 min">Points with examples</step><step t="2 min">Sketch</step><step t="2 min">Close</step></skeleton>
+<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="4 min">Phases</step><step t="2 min">Sketch</step><step t="2 min">Design, ethics</step><step t="1 min">Close</step></skeleton>
 <div class="col">
 <div class="pen">
 <div class="hd">GEN-D16 · ×1 (2017 P1) · Group D · 5–6 marks · ⚪ ONCE</div>
 <h2>Clinical trial.</h2>
-<p><b><u>Definition:</u> a systematic study of a new drug in human subjects to establish its safety and efficacy.</b></p>
-<p><b>Phases</b></p>
-<ul>
-<li><b>Phase I:</b> healthy volunteers; safety, PK, dose. <span class="star">★</span></li>
-<li><b>Phase II:</b> few hundred patients; efficacy, dose range.</li>
-<li><b>Phase III:</b> thousands; multicentre randomised controlled, double-blind. <span class="star">★</span></li>
-<li><b>Phase IV:</b> post-marketing surveillance; rare ADRs.</li>
-</ul>
-<p><b>Requirements</b></p>
-<ul>
-<li>Ethics committee approval, informed consent, regulatory approval, GCP.</li>
-</ul>
-<sketch name="sketch-trial-phases" title="Draw: Phase I → IV"/>
-<p><b>In short,</b> clinical trials prove a drug safe and effective in humans.</p>
+<p><b>Definition:</b> a systematic study of a new drug in human subjects to evaluate its <b>pharmacokinetics, efficacy and safety</b>, done after preclinical studies, in phases. <span class="star">★</span></p>
+<h3>Phases</h3>
+<p><b>I:</b> healthy volunteers (tens): safety, PK, tolerated dose. <b>II:</b> patients (hundreds): efficacy, dose range. <b>III:</b> large multicentre RCTs (thousands): confirm efficacy vs standard; basis of approval. <b>IV:</b> post-marketing surveillance: rare ADRs, new uses. <span class="star">★</span></p>
+<sketch name="sketch-trial-phases" title="Draw: preclinical → I → II → III → IV"/>
+<h3>Design</h3>
+<p>Randomised, controlled (placebo or standard drug), double-blind; parallel or crossover; multicentre.</p>
+<h3>Ethics</h3>
+<p><b>Informed consent</b>, ethics committee approval, GCP; in India CDSCO permission under NDCT Rules 2019, compensation for injury. <span class="star">★</span></p>
+<p><b>Hence,</b> clinical trials prove a drug works and is safe before and after approval.</p>
 </div>
 </div>
 <div class="col">
 <top3>
-<li>Systematic study of a new drug in humans</li>
-<li>Phase I volunteers; II patients (efficacy); III RCT; IV post-marketing</li>
-<li>Ethics approval, informed consent, randomisation, blinding</li>
+<li>Phases I (healthy, safety) → II (efficacy) → III (large RCT) → IV (post-marketing)</li>
+<li>Randomised, controlled, double-blind design</li>
+<li>Consent, ethics committee, GCP; India: NDCT Rules 2019</li>
 </top3>
 <div class="lock"><b>🔁 Lock it in</b><br>
-<b>Must-write keywords:</b> clinical trial · Phase I · Phase II · Phase III · Phase IV · randomised controlled trial · double-blind · informed consent · ethics committee · GCP<br>
-<b>Common mistake:</b> saying Phase IV happens before approval.<br>
-<b>Related PYQs:</b> GEN-B3</div>
-<div class="box"><b>Check yourself</b><br>1. Who are subjects in Phase I?<br>2. Aim of Phase II?<br>3. Design of Phase III?<br>4. Purpose of Phase IV?</div>
-<div class="self" style="margin-top:auto"><b>Answers:</b> 1. Healthy volunteers (patients for anticancer drugs). 2. Efficacy and dose range in patients. 3. Multicentre randomised, double-blind, controlled. 4. Post-marketing surveillance for rare ADRs.</div>
+<b>Must-write keywords:</b> clinical trial · preclinical · Phase I–IV · healthy volunteers · randomised · double-blind · placebo · informed consent · ethics committee · GCP · NDCT Rules 2019<br>
+<b>Common mistake:</b> mixing up the aims of Phase I and Phase II.<br>
+<b>Related PYQs:</b> GEN-B3 · GEN-D2 · GEN-D14</div>
+<div class="box"><b>Check yourself</b><br>1. Who takes part in Phase I?<br>2. Aim of Phase III?<br>3. What is double-blind?<br>4. India's 2019 rules?</div>
+<div class="self" style="margin-top:auto"><b>Answers:</b> 1. Healthy volunteers (patients for anticancer drugs). 2. Confirm efficacy and safety in large numbers vs standard. 3. Neither patient nor assessor knows the group. 4. New Drugs and Clinical Trials Rules 2019.</div>
 </div>
 </page>
