@@ -18,7 +18,7 @@ In bank order inside each unit: long questions up to 5 per PDF, the other groups
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 1 · Long questions 1/2 | Oedema; Thrombosis; Acute inflammation; Retinoblastoma; Hypersensitivity | GP-A1, GP-A2, GP-A3 ✔, GP-A4, GP-A5 | to write |
+| 1 · Long questions 1/2 | Oedema; Thrombosis; Acute inflammation; Retinoblastoma; Hypersensitivity | GP-A1, GP-A2, GP-A3 ✔, GP-A4, GP-A5 | IN PROGRESS (write, 23 Dec 2026) |
 | 1 · Long questions 2/2 | Acute inflammation; Shock; Wound healing; Oedema | GP-A6, GP-A7 (+A9), GP-A8, GP-A10 | to write |
 | 1 · Comment on 1/5 | Hallmarks, multistep; Oedema; Granuloma, chronic; Wound healing; Amyloidosis; Spread, metastasis; Shock; Infarction | GP-B1, GP-B2, GP-B3, GP-B4 (+B22), GP-B5 (+B41), GP-B6, GP-B7, GP-B8 (+B44), GP-B9 (+B36) | to write |
 | 1 · Comment on 2/5 | Apoptosis vs necrosis; Calcification; Giant cells; Irreversible injury; Adaptations; Granuloma, chronic; Spread, metastasis | GP-B10 (+B11, B30), GP-B12 (+B24, B35), GP-B13, GP-B14, GP-B15, GP-B16, GP-B17, GP-B18 | to write |
