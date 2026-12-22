@@ -9,6 +9,7 @@ Visual level and page plan: the pharma models (GEN-A1, GEN-B1, GEN-C1, GEN-D1) a
 ## Done
 | Date | Questions | Output | Notes |
 |---|---|---|---|
+| 2026-12-21 | GP-A3 (long, 15 = 2+7+6), GP-B32, GP-B33, GP-D37, GP-D38 | out/Patho-Sample-GP-A3-B32-B33-D37-D38.pdf | SAMPLE for Anmol's patho skill, not yet approved. Changes he asked for: less microscopy, more explanation, more charts and photos; average-student exam answers; why-ladder, lab reports and look-alikes kept. New blocks: viva, report, alike (FORMAT.md). Polished 22 Dec 2026: 4 fact fixes (giant-cell viva, giant cell tumour of bone, Robbins quote, Gleason now starts at 3+3), all chart labels at least 6 pt, 4 new charts, colon TNM example, fuller night-before pages. Same day: photo tool repaired, khaini, Buerger, breast specimen and PET-CT photos added. |
 
 ## Next
-Wait for Anmol to finalise the profile and upload the patho reference files.
+Anmol reviews the sample (long + comment on + short note). After approval: write the patho page recipes into PROFILE.md and start GP in bank order.

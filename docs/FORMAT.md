@@ -17,6 +17,8 @@ pyq: ×1 · 2011 P1
 priority: MUST | HIGH | ONCE | DUE
 priority_note: topic "Modifying factors" ×2
 kdt: KDT8 Ch 4 (factors modifying drug action)
+ref: Robbins 11e Ch 3 · Inflammation and Repair           # patho/micro textbook line (shown like kdt; use either or both)
+night: keywords viva                                      # optional: repeat the Lock-it-in keywords and the viva box on the night-before page (for a long answer with 3 sketches use `night: viva`)
 note: Paper prints "..." = ...                             # optional
 ---
 ```
@@ -58,7 +60,12 @@ Inside, each column is `<div class="col"> ... </div>`.
 | `<sketch name="sketch-…" title="Draw: …" time="60 s"/>` | Pencil diagram the student can copy in about 60 s (SVG in `snippets/svg/`, grey strokes, Kalam labels). |
 | `<top3><li>…</li>×3</top3>` | ★ Top 3: if you remember only these. |
 | `<xlink subj="Micro" id="GM-C18" n="×1 · 2014 P1" why="how it links">exact question text</xlink>` | Cross-subject link: ID + exact question + one line on the link. |
-| (automatic) | 🌙 Night-before page: build.py adds one right after each question (Q1, its night page, Q2, its night page…): skeleton and ★ top 3 on the left, every `sketch` of the question drawn big on the right. |
+| (automatic) | 🌙 Night-before page: build.py adds one right after each question (Q1, its night page, Q2, its night page…): skeleton and ★ top 3 on the left, the first two `sketch`es drawn big on the right (a third one goes under the top 3 on the left). |
+| `<div class="viva"><div class="t">🩺 Viva: the examiner's next three questions</div><ol><li><b>Question?</b> <span class="a">answer</span></li>×3</ol></div>` | Viva follow-ups on the exam page (added 2026-12-21, patho sample). |
+| `<div class="report"><div class="rh">🧪 Report to read · who</div><table>…<td class="hi">high ↑</td>…</table><p class="read"><b>Read it:</b> abnormal → pattern → mechanism → diagnosis → next test</p></div>` | A lab, FNAC or biopsy report to read in order (patho; added 2026-12-21). `td.hi` coral, `td.lo` blue. |
+| `<div class="alike"><div class="t">⚖ Look-alikes and the decider</div><p><b>A vs B:</b> decider</p>×2–4</div>` | Look-alikes with the one fact that separates them (added 2026-12-21). |
+| `<div class="ph2"><chart name="narrow-chart"/><div class="col"><photo…><photo…></div></div>` | A narrow chart (viewBox width ~270) beside two stacked photos in a half-page column. A 340-wide chart on its own would be drawn at full column width, too big. |
+| `<div class="ph2"><sketch …/><div>pen text</div></div>` (inside `pen`) | Sketch beside its text, to save height on a crowded exam page. |
 
 ## Visual standard (all subjects; approved by Anmol 20 Dec 2026)
 
@@ -119,6 +126,8 @@ Model file: `questions/pharma/unit1/GEN-A1.html`. Style rules: `subjects/STYLE.m
 
 The pen answer covers every part the question asks, written as an average student would: plain words, numbered points, examples, a diagram. About 3–4 handwritten pages.
 
+**Pathology long question** (sample `questions/patho/unit1/GP-A3.html`, 21 Dec 2026, 11 pages + night page; Anmol lifted the page limit for this sample): 1 idea (`c121`) · 2 why-ladder + normal first · 3 part (a) · 4–6 part (b) (vascular; cellular I; cellular II) · 7–8 part (c) · 9 patient + report + look-alikes + India + since Robbins · 10–11 exam answer (one heading per part, marks split from the bank in the skeleton). One page per marked part, more for the biggest part. Microscopy brief; mechanism charts and clinical photos first.
+
 ## Photo-needed notes (written where no photo can be fetched)
 
 Claude Duet can't reach Wikipedia, so where a new photo belongs it leaves an HTML comment in the question file instead of a `<photo>` tag:
@@ -136,4 +145,5 @@ The chat that builds the PDF searches every file in the batch for `PHOTO NEEDED`
 - Colour roles only in charts and small labels: mint `#2F7D66` therapeutic · coral `#B5523B` toxic/danger · amber `#8A6A1F` caution · grey neutral.
 - Photos: real Wikimedia photos, rounded 1.2 mm, caption = **bold lead** + what to notice; credit added by build.
 - Charts: hand-written SVG, schematic, labelled in place, caveat line under it. Keep text in clear space (labels at the side, not on curves).
+- Chart text must print at 6 pt or more. That means font-size 9.6 or more with viewBox width 560 (half page), 400 (`vsum`) or 270 (half of a `ph2`), and 11 or more with width about 236 for a pencil sketch beside pen text. No text on a box edge; label lines end on the thing they name.
 - Minimal decoration: no gradients, shadows, card borders on everything, or fancy headers.
