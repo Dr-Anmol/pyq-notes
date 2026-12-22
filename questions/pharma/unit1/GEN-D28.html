@@ -9,101 +9,139 @@ question: Graded dose response.
 pyq: ×1 · 2011 P1
 priority: HIGH
 priority_note: topic "Receptors, agonists, dose response and therapeutic index" ×6, TOP, last 2020
-kdt: KDT8 Ch 4 · Dose–response relationship (check on your PDF)
+kdt: KDT8 Ch 4 · Dose–response relationship (chapter from my roadmap: check on your PDF)
 note: Short note, 5–6 marks.
 ---
 <page layout="c121">
 <div class="col">
 <h2>🎯 The idea in one line</h2>
-<p>A graded dose–response curve plots the <b>size of the response</b> against the dose. On a linear scale it is a <b>hyperbola</b>; on a <b>log dose</b> scale it is <b>sigmoid</b>. From it we read <b>potency</b> (position, EC50), <b>efficacy</b> (maximum height) and <b>slope</b>. It differs from a quantal curve, which counts how many people respond (all-or-none).</p>
-<h3>Analogy: turning up a tap</h3>
-<p>Open a tap a little and water trickles; open more and flow rises steeply; past a point, flow hardly increases however much you turn. That levelling off is the maximum (efficacy).</p>
+<p>A <b>graded dose-response</b> is the way the <b>size of an effect</b> in one person or one tissue rises as the dose rises, until it reaches a <b>maximum</b>. Plotted against <b>log dose</b>, the curve is <b>S-shaped (sigmoid)</b>. Its position shows <b>potency</b> (ED50), its height shows <b>efficacy</b> (Emax), and its slope shows how sharply effect changes with dose.</p>
+<h3>Analogy: a volume knob</h3>
+<p>Turning the knob slowly does little at first, then the sound rises steadily, and at the end the speaker can't go louder. A better speaker goes louder (efficacy); a more sensitive one gets loud with a smaller turn (potency).</p>
+<h3>Where the analogy breaks</h3>
+<p>1. A knob is linear; drug effect follows the share of <b>receptors occupied</b>, so it flattens near the top. 2. A speaker gives the same sound each time; people <b>vary</b>, which is why a separate quantal curve is used for populations.</p>
+<h3>Biology in one line</h3>
+<p>Effect rises with the number of <b>receptors occupied</b>, and stops rising once the response machinery is fully used.</p>
 </div>
 <div class="col vsum">
 <chart name="graded-drc"/>
 <div class="kws">
-<kw sub="hyperbola on linear">Log dose → sigmoid</kw>
-<kw sub="position: EC50">Potency</kw>
-<kw sub="maximal effect">Efficacy</kw>
+<kw sub="dose for half max">ED50: potency</kw>
+<kw sub="the ceiling">Emax: efficacy</kw>
+<kw sub="steep or flat">Slope</kw>
 </div>
 </div>
 <div class="col">
-<div class="box"><b>Also asked on this topic</b><br><b>GEN-D6</b> ×2: therapeutic index · <b>GEN-D21</b>: partial and inverse agonist · <b>GEN-D26</b>: antagonist · <b>GEN-D37</b>: GPCR</div>
-<div class="rule"><b>Efficacy matters more than potency clinically:</b> furosemide is less potent but more efficacious than thiazides.</div>
+<photo key="bp_measure" h="24mm"><b>BP fall with dose</b>: a graded response in one patient.</photo>
+<!-- PHOTO NEEDED: key=organ_bath · show: a laboratory organ bath with an isolated tissue strip and transducer · caption: "Organ bath: graded responses of a tissue to rising doses" · size h=24mm -->
+<p><b>Why "graded":</b> the effect can take <b>any size</b> between none and maximum, unlike an all-or-none (quantal) effect.</p>
+<p><b>Why it is studied in one tissue:</b> in a single organ bath, the same tissue can be given rising doses and every effect measured.</p>
+<div class="box"><b>Also asked on this topic</b><br><b>GEN-D21</b>: partial and inverse agonist · <b>GEN-D26</b>: receptor antagonist · <b>GEN-D6</b>: therapeutic index</div>
 <div class="xlink"><span class="x">🔗 Cross-subject</span> No patho or micro PYQ asks about this topic.</div>
 </div>
 </page>
 
-<page title="Key points · KDT8 facts" layout="c2">
+<page title="Shape of the curve · potency and efficacy" layout="c2">
 <div class="col">
 <h2>🪜 Why-ladder: from the exam line down to biology</h2>
-<ladder top="Exam line: graded dose–response curve" bottom="Biology: more drug occupies more receptors, up to all">
-<rung q="Why does the curve flatten?">When most <b>receptors are occupied</b>, more drug can't raise the effect.</rung>
-<rung q="Why use log dose?">It spreads out low doses and makes the middle <b>almost straight</b>, easy to compare drugs.</rung>
-<rung q="What is potency?">Dose needed for a given effect (EC50); a <b>left-shifted</b> curve is more potent.</rung>
-<rung q="What is efficacy?">The <b>maximal effect</b> a drug can produce, whatever the dose.</rung>
+<ladder top="Exam line: graded dose response" bottom="Biology: effect follows receptor occupancy">
+<rung q="Why does the curve flatten at the top?">All receptors, or the cell's response machinery, are <b>fully used</b>; more drug adds nothing.</rung>
+<rung q="Why use a log dose axis?">It turns the hyperbola into an <b>S-curve</b> whose middle is straight and easy to compare.</rung>
+<rung q="Why is a left-shifted curve more potent?">It reaches the same effect at a <b>smaller dose</b>, usually from higher affinity.</rung>
+<rung q="Why can two drugs reach different maxima?">They differ in <b>intrinsic activity</b> or act by different mechanisms.</rung>
+<rung q="Why does slope matter?">A steep curve means a small dose change gives a <b>big</b> change in effect: little room for error.</rung>
 </ladder>
-
+<h3>Graded vs quantal</h3>
+<table>
+<tr><th>Point</th><th>Graded</th><th>Quantal</th></tr>
+<tr><td class="k">Studied in</td><td>One person or tissue</td><td>A population</td></tr>
+<tr><td class="k">Effect</td><td>Any size</td><td>All or none</td></tr>
+<tr><td class="k">Gives</td><td>Potency, efficacy</td><td>ED50, LD50, TI</td></tr>
+</table>
+<p><b>Why both curves are needed:</b> the graded curve shows how strong a drug is; the quantal one shows how safe it is across people.</p>
 </div>
 <div class="col">
-<h2>📖 Parameters</h2>
-<ol>
-<li><b>Potency:</b> amount of drug needed; position on X-axis.</li>
-<li><b>Efficacy:</b> maximal response; height (Emax).</li>
-<li><b>Slope:</b> steep slope = narrow dose range between little and full effect.</li>
-<li><b>Variability:</b> response differs between individuals.</li>
-</ol>
-<h2>📖 Graded vs quantal</h2>
+<chart name="potency-vs-efficacy"/>
+<chart name="drc-log-vs-linear"/>
+<p><b>Why bumetanide and furosemide are a classic pair:</b> bumetanide is far more potent (smaller dose), but both reach about the same maximum diuresis.</p>
+<div class="ph2">
+<!-- PHOTO NEEDED: key=furosemide_inj · show: an ampoule of furosemide injection, label not readable · caption: "Furosemide: high efficacy, a high-ceiling diuretic" · size h=22mm -->
+</div>
+</div>
+</page>
+
+<page title="Reading the curve · antagonists" layout="c2">
+<div class="col">
+<chart name="drc-uses"/>
+<p><b>Why efficacy matters more than potency in practice:</b> a less potent drug just needs a bigger tablet, but a drug with low efficacy can never reach the effect needed. Furosemide removes more fluid than a thiazide at any dose because its ceiling is higher.</p>
+<chart name="competitive-shift"/>
+</div>
+<div class="col">
+<div class="ph2">
+<photo key="pitting_oedema" h="22mm"><b>Oedema</b>: a high-efficacy diuretic is needed when severe.</photo>
+<photo key="digoxin_tab" h="22mm"><b>Steep curve</b>: drugs like digoxin need careful dosing.</photo>
+</div>
+<p><b>Why the curve is a teaching tool for antagonists:</b> a competitive antagonist moves it right in parallel; a non-competitive one lowers the top. One glance tells which.</p>
+<p><b>Why partial agonists show a lower top:</b> even at full occupancy they activate the receptor only part of the way, so Emax is less than a full agonist's.</p>
+<p><b>Why the bottom flat part exists:</b> below a threshold too few receptors are occupied to produce a measurable effect.</p>
+<!-- PHOTO NEEDED: key=insulin_pen · show: an insulin pen with a dose dial · caption: "Insulin: dose adjusted along a steep part of its curve" · size h=22mm -->
+<p><b>Why insulin doses are changed in small steps:</b> blood glucose falls steeply with dose in some patients, so a small rise can cause hypoglycaemia.</p>
+<div class="rule"><b>Exam rule:</b> draw the S-curve on log dose, mark ED50 and Emax, then compare two drugs for potency and efficacy.</div>
+<div class="warn"><b>Watch out:</b> "more potent" does not mean "better"; it only means a smaller dose is needed.</div>
+</div>
+</page>
+
+<page title="A patient · India · in practice" layout="c2">
+<div class="col">
+<div class="box"><b>🩺 A patient in India</b><br>Mrs Paul, 70, from Behala, with heart failure, is breathless with swollen legs despite hydrochlorothiazide 25 mg; a higher thiazide dose barely helped.<br><b>What the team does:</b> recognises she is at the <b>ceiling</b> of the thiazide's dose-response curve and switches to furosemide, a drug with <b>higher efficacy</b>, then adjusts its dose to her response.<br><b>What I tell her:</b> "Your old water tablet had reached its limit; this one can remove more fluid."<br><b>What I monitor:</b> weight, urine output, breathlessness, BP, potassium, creatinine.</div>
+<chart name="therapeutic-window"/>
+<div class="india"><b>🇮🇳 India status</b><br>• Not an India-specific topic.<br>• Hydrochlorothiazide is on NLEM 2022 · ✓ searched (NLEM 2022, section 10.3); furosemide on NLEM 2022: ? not checked</div>
+<div class="upd"><b>📌 Since KDT8 (2019):</b> nothing I know of changes this answer.</div>
+</div>
+<div class="col">
+<h3>Terms on the curve</h3>
 <table>
-<tr><th>Graded</th><th>Quantal</th></tr>
-<tr><td>Size of response in one subject/tissue</td><td>% of a population responding (all-or-none)</td></tr>
-<tr><td>Gives potency, efficacy</td><td>Gives ED50, LD50, therapeutic index</td></tr>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td class="k">ED50</td><td>Dose for 50% of maximum effect</td></tr>
+<tr><td class="k">Emax</td><td>Maximum effect (efficacy)</td></tr>
+<tr><td class="k">Threshold dose</td><td>Smallest dose with a visible effect</td></tr>
+<tr><td class="k">Slope</td><td>Rise in effect per rise in log dose</td></tr>
 </table>
-<p><b>🩺 At the bedside:</b> A patient with severe oedema doesn't respond to the highest dose of hydrochlorothiazide; furosemide, a more efficacious diuretic, clears the fluid.</p>
-<div class="india"><b>🇮🇳 India status</b><br>
-• Not applicable (a pharmacology concept).</div>
+<photo key="genta" h="22mm"><b>Narrow-margin drugs</b>: a steep curve needs level checks.</photo>
+<!-- PHOTO NEEDED: key=hydrochlorothiazide_strip · show: a strip of hydrochlorothiazide tablets, label not readable · caption: "Thiazide: lower ceiling than furosemide" · size h=22mm -->
+<p><b>Why a threshold matters:</b> doses below it waste the drug and delay treatment.</p>
+<sketch name="sketch-graded-drc" title="Draw: graded DRC with ED50 and Emax"/>
 </div>
 </page>
 
 <page title="✍ Exam answer (5–6 marks) · lock it in" layout="c32">
-<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="5 min">Points with examples</step><step t="2 min">Sketch</step><step t="2 min">Close</step></skeleton>
+<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="3 min">Draw curve</step><step t="3 min">Potency, efficacy</step><step t="2 min">Uses</step><step t="1 min">Close</step></skeleton>
 <div class="col">
 <div class="pen">
 <div class="hd">GEN-D28 · ×1 (2011 P1) · Group D · 5–6 marks · 🟠 HIGH</div>
 <h2>Graded dose response.</h2>
-<p><b><u>Definition:</u> the relationship between the dose of a drug and the magnitude of response, plotted as a curve.</b></p>
-<p><b>Shape</b></p>
-<ul>
-<li>Linear dose: rectangular hyperbola; <b>log dose: sigmoid</b>. <span class="star">★</span></li>
-</ul>
-<p><b>Parameters</b></p>
-<ul>
-<li><b>Potency</b> (position, EC50) and <b>efficacy</b> (maximal response). <span class="star">★</span></li>
-<li>Slope; individual variability.</li>
-</ul>
-<p><b>Graded vs quantal</b></p>
-<ul>
-<li>Graded: magnitude in one system; quantal: % responding (ED50, LD50).</li>
-</ul>
-<p><b>Example</b></p>
-<ul>
-<li>Furosemide more efficacious than thiazide; thiazide more potent per mg.</li>
-</ul>
-<sketch name="sketch-graded-drc" title="Draw: two log DRCs differing in potency and efficacy"/>
-<p><b>In short,</b> the graded DRC shows potency and efficacy.</p>
+<p><b>Definition:</b> the relationship between the dose of a drug and the <b>magnitude of effect</b> in a single individual or tissue; effect increases with dose up to a maximum. <span class="star">★</span></p>
+<h3>Curve</h3>
+<p>Dose (linear) vs effect: hyperbola. <b>Log dose</b> vs effect: <b>sigmoid (S-shaped)</b>, linear in the middle <span class="star">★</span>.</p>
+<sketch name="sketch-graded-drc" title="Draw: graded DRC with ED50 and Emax"/>
+<h3>Parameters</h3>
+<p><b>Potency:</b> dose needed for a given effect (ED50); curve to the left = more potent. <b>Efficacy:</b> maximum effect (Emax); higher curve = more efficacious, e.g. furosemide over thiazide <span class="star">★</span>. <b>Slope:</b> steep = narrow dose range.</p>
+<h3>Uses</h3>
+<p>Compare drugs; identify competitive (parallel right shift) and non-competitive (lower maximum) antagonism; choose doses.</p>
+<p><b>Hence,</b> the graded curve shows how much drug gives how much effect in one person.</p>
 </div>
 </div>
 <div class="col">
 <top3>
-<li>Response size vs dose; sigmoid on log dose</li>
-<li>Potency = position (EC50); efficacy = maximal effect</li>
-<li>Graded (one subject) vs quantal (% population)</li>
+<li>Log dose vs effect: sigmoid curve</li>
+<li>Potency = position (ED50); efficacy = height (Emax)</li>
+<li>Efficacy matters more clinically than potency</li>
 </top3>
 <div class="lock"><b>🔁 Lock it in</b><br>
-<b>Must-write keywords:</b> graded dose–response · log dose · sigmoid · potency · efficacy · EC50 · Emax · slope · quantal<br>
-<b>Common mistake:</b> confusing potency with efficacy.<br>
-<b>Related PYQs:</b> GEN-D6 · GEN-D21 · GEN-D26</div>
-<div class="box"><b>Check yourself</b><br>1. Shape on log dose?<br>2. What does position show?<br>3. What does height show?<br>4. Graded vs quantal?</div>
-<div class="self" style="margin-top:auto"><b>Answers:</b> 1. Sigmoid. 2. Potency. 3. Efficacy (maximal response). 4. Graded: size of response; quantal: % responding.</div>
+<b>Must-write keywords:</b> graded response · log dose · sigmoid · ED50 · Emax · potency · efficacy · slope · threshold dose<br>
+<b>Common mistake:</b> mixing up potency (position) and efficacy (height).<br>
+<b>Related PYQs:</b> GEN-D21 · GEN-D26 · GEN-D6</div>
+<div class="box"><b>Check yourself</b><br>1. Shape of the curve on log dose?<br>2. What does a left shift mean?<br>3. What does a higher curve mean?<br>4. Graded vs quantal?</div>
+<div class="self" style="margin-top:auto"><b>Answers:</b> 1. Sigmoid. 2. More potent. 3. More efficacious. 4. Graded: one person, any size of effect; quantal: population, all-or-none.</div>
 </div>
 </page>
