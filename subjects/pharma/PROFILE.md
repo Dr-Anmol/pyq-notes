@@ -19,7 +19,11 @@ Follow subjects/STYLE.md (simple explanations, average-student answer, ★ top 3
 | Mechanism | focus | molecule → receptor/enzyme → cell → organ → patient |
 | KDT8 facts | focus | classification as KDT8 gives it, uses, adverse effects with their mechanism |
 | Patient + India | focus | 🇮🇳 line with marks: ✓ searched (source, date) · F file 07 (as-of date) · ? not checked. Brands, NLEM, schedule and price only from file 07 or a search |
-| KDT pearls / Since KDT8 | brief | "KDT8 says → Now (source, year)" |
+| Since KDT8 | brief, in every question | "KDT8 says → Now (source, year)", or "no change known" |
+| Viva | focus | 3 questions an examiner would ask next, with short answers |
+| Look-alikes | focus | 2 drug or disease pairs, each with the one fact that separates them |
+| Report or prescription to read | where it fits | a drug level, INR, potassium, ICU chart, or a wrong prescription to correct |
+| Night-before page | focus | `night:` line in the front matter: skeleton, top 3, keywords, viva, sketches |
 | Patho link | brief | one 🔗 line (e.g. steroids → Cushing syndrome; lithium → nephrogenic DI); give the Patho bank ID if it is asked there |
 | Skeleton strip | focus | at the top of the exam answer; parts and minutes |
 | Pen sketch | focus | the diagram you can draw in 60 s |
@@ -28,7 +32,8 @@ Follow subjects/STYLE.md (simple explanations, average-student answer, ★ top 3
 | Self-check | focus | answers at the bottom of the question's last page |
 
 ## Priorities and groups
-🔴 MUST = asked 3+ times, or a TOP topic asked since 2022 · 🟠 HIGH = asked twice, RECENT, or TOP topic · ⚪ ONCE = the rest · DUE = gone quiet.
+🔴 MUST = the question itself was asked 3+ times, or it was asked since 2022 and its topic is TOP · 🟠 HIGH = asked twice, RECENT, or TOP topic · ⚪ ONCE = the rest · DUE = gone quiet.
+Approved models: GEN-A1 (long), GEN-B1 (explain why), GEN-C1 (mechanism), GEN-D1 (short note), all in questions/pharma/unit1/.
 A long (10-15 marks, often a case) · B explain why · C mechanism · D short notes (B-D mostly 5-6 marks). Papers: P1 = GEN, ANS, RS, CVS, KID, BLD · P2 = HOR, CNS, PNS, AUT, GIT, AMA.
 Units follow the bank's 5 blocks; Unit 1 = GEN + ANS + RS.
 

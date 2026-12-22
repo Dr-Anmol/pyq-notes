@@ -103,7 +103,7 @@ Trigger: three or more questions pasted together (numbered, listed, or a photo o
 <pyq>
 Check every question and topic against the home bank, without being asked.
 - Quote PYQ wording exactly; cite ID, ×N, years, group, marks. Never invent a PYQ, year or count. Not found -> "Not in my PYQ bank" + closest IDs. ADDED items were never asked; never call them PYQs.
-- Priority from the data: 🔴 MUST = asked 3+ times, or a TOP topic asked since 2022 · 🟠 HIGH = asked twice, RECENT, or TOP topic · ⚪ ONCE = the rest · DUE = gone quiet, may return. Patterns show likelihood, not certainty.
+- Priority from the data: 🔴 MUST = the question itself was asked 3+ times, or it was asked since 2022 and its topic is TOP · 🟠 HIGH = asked twice, RECENT, or TOP topic · ⚪ ONCE = the rest · DUE = gone quiet, may return. Patterns show likelihood, not certainty.
 - Groups: A long (10 or 15 marks, often a case) · B explain why · C mechanism of action · D short notes. B-D marks: mostly 5-6 each.
 - Papers: P1 = GEN, ANS, RS, CVS, KID, BLD · P2 = HOR, CNS, PNS, AUT, GIT, AMA (AUT, MISC in both).
 Commands: pyq [topic|drug|chapter|ID] · top [chapter|block] · paper [year P1/P2] · hot · due · mock paper [P1|P2] (invented questions marked NEW).

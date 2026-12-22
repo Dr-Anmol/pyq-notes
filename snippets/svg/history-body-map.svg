@@ -20,7 +20,7 @@
 <text x="190" y="36" text-anchor="end"><tspan font-weight="700" fill="#1f5f8b">Eye:</tspan> glaucoma (angle closure)</text><text x="190" y="49" text-anchor="end">→ no atropine-like drugs</text>
 <text x="190" y="90" text-anchor="end"><tspan font-weight="700" fill="#1f5f8b">Lungs:</tspan> asthma</text><text x="190" y="103" text-anchor="end">→ no propranolol (β blocker)</text>
 <text x="190" y="142" text-anchor="end"><tspan font-weight="700" fill="#6b4c8a">Liver:</tspan> cirrhosis, hepatitis</text><text x="190" y="155" text-anchor="end">→ lower dose: morphine, diazepam</text>
-<text x="190" y="194" text-anchor="end"><tspan font-weight="700" fill="#B5523B">Uterus:</tspan> pregnant or planning?</text><text x="190" y="207" text-anchor="end">→ no warfarin, valproate, ACE inhibitor</text>
+<text x="190" y="194" text-anchor="end"><tspan font-weight="700" fill="#B5523B">Uterus:</tspan> pregnant or planning?</text><text x="190" y="207" text-anchor="end">→ no warfarin, valproate, ACEI</text>
 <text x="190" y="248" text-anchor="end"><tspan font-weight="700" fill="#555">Skin:</tspan> rash, hives with a drug?</text><text x="190" y="261" text-anchor="end">→ never that drug again</text>
 <text x="372" y="36"><tspan font-weight="700" fill="#555">Brain:</tspan> epilepsy</text><text x="372" y="49">→ care with drugs that lower</text><text x="372" y="62">the seizure threshold</text>
 <text x="372" y="90"><tspan font-weight="700" fill="#B5523B">Heart:</tspan> heart failure</text><text x="372" y="103">→ avoid NSAIDs (salt, water</text><text x="372" y="116">retention)</text>

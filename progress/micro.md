@@ -1,14 +1,22 @@
 # Microbiology progress
 
-Update this after every delivered PDF. IDs from banks/text/microbiology_pyq.md.
+IDs are from banks/text/microbiology_pyq.md.
 
-## Plan
-Not started. Profile still a draft (subjects/micro/PROFILE.md). Default order, as in pharma: unit by unit, long questions first (5 per PDF), then explain why, mechanism and short notes.
-Visual level and page plan: the pharma models (GEN-A1, GEN-B1, GEN-C1, GEN-D1) and subjects/STYLE.md item 15 apply here too (a chart on every page; 4-6 charts and 6-9 photos per explain-why, mechanism or short-note question; 5 pages + night page). Before the first batch, build one sample of each question type for Anmol to approve, because the content focus differs (PROFILE.md).
+## Now (22 Dec 2026)
+353 to prepare. Nothing written. Anmol wants Micro Unit 1 written after Patho Unit 1.
+
+| Unit | Chapters | To prepare |
+|---|---|---|
+| 1 General microbiology, immunology, hospital infection control | GM 56 + IMM 49 + HIC 22 | 127 |
+| 2 Bloodstream, miscellaneous, annexures | BSI 54 + MISC 8 + ANX 5 | 67 |
+| 3 Gut, liver, urogenital | GIT 31 + HEP 13 + UGT 22 | 66 |
+| 4 Respiratory, CNS, skin and soft tissue | RS 31 + CNS 35 + SST 27 | 93 |
+
+**Don't write any batch yet.** First, in this order:
+1. Anmol names his micro textbook and confirms the focus points in subjects/micro/PROFILE.md (life cycles, stains and cultures, lab diagnosis, vaccines and national programmes).
+2. One sample for each group of the bank (A, B, C, D), for him to approve, with every shared block in subjects/STYLE.md.
+3. Then the batch plan is made from the bank, as in progress/patho.md.
 
 ## Done
 | Date | Questions | Output | Notes |
 |---|---|---|---|
-
-## Next
-Wait for Anmol to finalise the profile and upload the micro reference files.

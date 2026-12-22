@@ -14,21 +14,23 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Bars measured from Anmol-approved references (docs/DEPTH.md). About 90% of the reference.
 # B, C and D share one bar (all 5-6 marks, same page plan): about 90% of the leanest of the three
 # models Anmol approved on 20 Dec 2026 (GEN-B1, GEN-C1, GEN-D1, "this is the level that I want").
+# viva, look-alikes, the night: line and "Since KDT8/Robbins" in every group: added 22 Dec 2026 (Anmol: "add all these changes").
 # pages = at least this many teaching + exam pages (the night page is added by build.py);
 # bare = most pages allowed with no <chart> and no <sketch> (None = not checked).
 BARS = {
     'A': dict(ref='questions/pharma/unit1/GEN-A1.html', words=1700, penwords=260, charts=3, photos=5,
-              tables=3, rungs=5, breaks=1, since=1, pages=0, bare=None),
+              tables=3, rungs=5, breaks=1, since=1, viva=3, alike=1, night=1, pages=0, bare=None),
     'B': dict(ref='questions/pharma/unit1/GEN-B1.html', words=880, penwords=120, charts=5, photos=6,
-              tables=1, rungs=5, breaks=1, since=0, pages=5, bare=0),
+              tables=1, rungs=5, breaks=1, since=1, viva=3, alike=1, night=1, pages=5, bare=0),
     'C': dict(ref='questions/pharma/unit1/GEN-C1.html', words=880, penwords=120, charts=5, photos=6,
-              tables=1, rungs=5, breaks=1, since=1, pages=5, bare=0),
+              tables=1, rungs=5, breaks=1, since=1, viva=3, alike=1, night=1, pages=5, bare=0),
     'D': dict(ref='questions/pharma/unit1/GEN-D1.html', words=880, penwords=120, charts=5, photos=6,
-              tables=1, rungs=5, breaks=1, since=1, pages=5, bare=0),
+              tables=1, rungs=5, breaks=1, since=1, viva=3, alike=1, night=1, pages=5, bare=0),
 }
-KEYS = ['words', 'penwords', 'charts', 'photos', 'tables', 'rungs', 'breaks', 'since', 'pages']
+KEYS = ['words', 'penwords', 'charts', 'photos', 'tables', 'rungs', 'breaks', 'since', 'viva', 'alike', 'night', 'pages']
 NAMES = dict(words='words', penwords='exam-answer words', charts='charts', photos='photo slots',
              tables='tables', rungs='why-ladder rungs', breaks='"where the analogy breaks"', since='"Since KDT8/Robbins" line',
+             viva='viva questions', alike='look-alikes box', night='night: line in the front matter',
              pages='pages', bare='pages with no chart')
 
 def measure(path):
@@ -49,6 +51,9 @@ def measure(path):
                 rungs=body.count('<rung '),
                 breaks=int('Where the analogy breaks' in body or 'where the analogy breaks' in body),
                 since=int('Since KDT8' in body or 'Since Robbins' in body),
+                viva=len(re.findall('<li>', (re.search(r'<div class="viva">.*?</ol></div>', body, re.S) or [''])[0])),
+                alike=int('class="alike"' in body or 'ook-alike' in body),
+                night=int(bool(fm and re.search(r'^night: \S', fm.group(1), re.M))),
                 pages=len(pages),
                 bare=sum(1 for p in pages if '<chart ' not in p and '<sketch ' not in p))
 

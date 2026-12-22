@@ -9,7 +9,7 @@ One file per PYQ: `questions/<subject>/unit<N>/<ID>.html` (subject = pharma, pat
 id: GEN-B7
 label: Q7                      # right side of the running header
 unit: 1
-group: B                       # A long · B explain why · C mechanism · D short note
+group: B                       # pharma: A long · B explain why · C mechanism · D short note. patho: A long · B comment on · C answer the following · D short note
 type: Explain why
 marks: 5–6
 question: In pharmacotherapeutics, children are not viewed as miniature adults.   # verbatim from the bank (typos kept; note them below)
@@ -18,7 +18,7 @@ priority: MUST | HIGH | ONCE | DUE
 priority_note: topic "Modifying factors" ×2
 kdt: KDT8 Ch 4 (factors modifying drug action)
 ref: Robbins 11e Ch 3 · Inflammation and Repair           # patho/micro textbook line (shown like kdt; use either or both)
-night: keywords viva                                      # optional: repeat the Lock-it-in keywords and the viva box on the night-before page (for a long answer with 3 sketches use `night: viva`)
+night: keywords viva                                      # needed in every question: repeats the Lock-it-in keywords and the viva box on the night-before page. Add the word `right` (night: keywords viva right) when there is only one sketch, so the viva fills the right side. Use `night: viva` when the left side would overflow (long questions)
 note: Paper prints "..." = ...                             # optional
 ---
 ```
@@ -61,9 +61,9 @@ Inside, each column is `<div class="col"> ... </div>`.
 | `<top3><li>…</li>×3</top3>` | ★ Top 3: if you remember only these. |
 | `<xlink subj="Micro" id="GM-C18" n="×1 · 2014 P1" why="how it links">exact question text</xlink>` | Cross-subject link: ID + exact question + one line on the link. |
 | (automatic) | 🌙 Night-before page: build.py adds one right after each question (Q1, its night page, Q2, its night page…): skeleton and ★ top 3 on the left, the first two `sketch`es drawn big on the right (a third one goes under the top 3 on the left). |
-| `<div class="viva"><div class="t">🩺 Viva: the examiner's next three questions</div><ol><li><b>Question?</b> <span class="a">answer</span></li>×3</ol></div>` | Viva follow-ups on the exam page (added 2026-12-21, patho sample). |
-| `<div class="report"><div class="rh">🧪 Report to read · who</div><table>…<td class="hi">high ↑</td>…</table><p class="read"><b>Read it:</b> abnormal → pattern → mechanism → diagnosis → next test</p></div>` | A lab, FNAC or biopsy report to read in order (patho; added 2026-12-21). `td.hi` coral, `td.lo` blue. |
-| `<div class="alike"><div class="t">⚖ Look-alikes and the decider</div><p><b>A vs B:</b> decider</p>×2–4</div>` | Look-alikes with the one fact that separates them (added 2026-12-21). |
+| `<div class="viva"><div class="t">🩺 Viva: the examiner's next three questions</div><ol><li><b>Question?</b> <span class="a">answer</span></li>×3</ol></div>` | 3 viva follow-ups, in EVERY question of every subject. Best place: the exam page, after Lock it in; if there is no room, a teaching page. Don't repeat the Check yourself questions. |
+| `<div class="report"><div class="rh">🧪 Report to read · who</div><table>…<td class="hi">high ↑</td>…</table><p class="read"><b>Read it:</b> abnormal → pattern → mechanism → diagnosis → next test</p></div>` | A report to read in order: lab, FNAC or biopsy (patho); drug level, INR, potassium, ICU chart or numbers to work out (pharma). `td.hi` coral, `td.lo` blue. Give the reference range in the row. For a **prescription to read** (pharma) use the heading `💊 Prescription to read · who`, one row per line of the prescription with the wrong line in `td.hi`, and start the last line with `<b>What is wrong:</b>`. Use it wherever it fits, on a teaching page, never on an exam page. |
+| `<div class="alike"><div class="t">⚖ Look-alikes and the decider</div><p><b>A vs B:</b> decider</p>×2–4</div>` | Look-alikes with the one fact that separates them, in EVERY question (drug pairs or disease pairs in pharma). A look-alikes table in a long question counts too. |
 | `<div class="ph2"><chart name="narrow-chart"/><div class="col"><photo…><photo…></div></div>` | A narrow chart (viewBox width ~270) beside two stacked photos in a half-page column. A 340-wide chart on its own would be drawn at full column width, too big. |
 | `<div class="ph2"><sketch …/><div>pen text</div></div>` (inside `pen`) | Sketch beside its text, to save height on a crowded exam page. |
 
@@ -86,13 +86,15 @@ Anmol rejected text-heavy pages ("use more graphs and more photos… more visual
 
 ## Page recipe: Explain why, Mechanism, Short note (5–6 marks) = 5 pages + night page
 
-Models (approved 20 Dec 2026): `questions/pharma/unit1/GEN-B1.html` (explain why), `GEN-C1.html` (mechanism), `GEN-D1.html` (short note). Start every B, C or D file from its model, never from an older file.
+Pharma models (approved 20 Dec 2026; patho has its own, listed in subjects/patho/PROFILE.md): `questions/pharma/unit1/GEN-B1.html` (explain why), `GEN-C1.html` (mechanism), `GEN-D1.html` (short note). Start every B, C or D file from its model, never from an older file.
 
 1. **Idea** (`c121`): 🎯 one-line idea · analogy · where it breaks · 🧱 biology line | `vsum` chart + 3 `kw` | 2 photos (`ph2`) · rule or warn box · "Also asked on this topic" box (exact wording) · `xlink`.
 2. **Why-ladder + biology** (`c2`): `ladder` (5 rungs) + a rule box or table | the main mechanism chart + 2 photos.
 3. **The core facts, drawn** (`c2`): a drug-level graph or comparison chart · the KDT8 table | a second chart + 2–3 photos + warn box (limits, adverse effects). A topic with more to show takes 2 charts on one side.
 4. **Patient + India + what's new** (`c2`): 🩺 patient box (What I tell the patient / What I monitor) · case flowchart or counselling chart · 🇮🇳 india box (✓ / F / ?) · 📌 Since KDT8 | special-groups or comparison table · photos · the night-page `sketch` if there is a second one.
-5. **Exam answer** (`c32`): `skeleton` · `pen` answer sized to the type (explain why: reason line + 3–5 numbered steps + conclusion; mechanism: drug → target → step → cell → result flow + one use; short note: 6–8 headed points) with a `sketch` | `top3` · lock · Check yourself · self answers.
+5. **Exam answer** (`c32`): `skeleton` · `pen` answer sized to the type (explain why: reason line + 3–5 numbered steps + conclusion; mechanism: drug → target → step → cell → result flow + one use; short note: 6–8 headed points) with a `sketch` | `top3` · lock · viva · Check yourself · self answers.
+
+Look-alikes and a report or prescription to read go on pages 2–4, wherever there is room.
 
 ## Page counts and marks (decided 2026-12-19; B, C, D updated 2026-12-20)
 
@@ -122,7 +124,7 @@ Model file: `questions/pharma/unit1/GEN-A1.html`. Style rules: `subjects/STYLE.m
 4. **Second part of the question** (`c32`): its chart, analogy, photo | table + upd box + comparison chart.
 5. **Patient + India** (`c23`): photos + box | 🩺 patient · tell · monitor · special groups · 🇮🇳 india · 📌 since KDT8.
 6. **Exam answer 1** (`c2`): `skeleton` (full width) + `pen` columns, a `sketch` in each.
-7. **Exam answer 2** (`c2`): `pen` (importance, difference table, Hence) | `top3` · lock · Check yourself · self answers.
+7. **Exam answer 2** (`c2`): `pen` (importance, difference table, Hence) | `top3` · lock · viva · Check yourself · self answers.
 
 The pen answer covers every part the question asks, written as an average student would: plain words, numbered points, examples, a diagram. About 3–4 handwritten pages.
 
@@ -130,13 +132,15 @@ The pen answer covers every part the question asks, written as an average studen
 
 ## Photo-needed notes (written where no photo can be fetched)
 
-Claude Duet can't reach Wikipedia, so where a new photo belongs it leaves an HTML comment in the question file instead of a `<photo>` tag:
+A writer that can't reach Wikimedia (Claude Duet) leaves an HTML comment in the question file where a new photo belongs, instead of a `<photo>` tag. Start "show:" with **must** (he has to recognise it) or **nice** (background). In older notes without the word, a sign, lesion, ECG, smear or device he must recognise is a must; strips, packs and plants are nice:
 
 ```
-<!-- PHOTO NEEDED: key=nebuliser · show: what the photo must show · caption: "<b>Bold lead</b>: what to notice." · size h=34mm -->
+<!-- PHOTO NEEDED: key=nebuliser · show: must · what the photo must show · caption: "<b>Bold lead</b>: what to notice." · size h=34mm -->
 ```
 
-The chat that builds the PDF searches every file in the batch for `PHOTO NEEDED`, finds a matching free photo (`python3 tools/photos.py article ...`, then `get KEY ...`, then a contact sheet), and replaces the comment with `<photo key="KEY" h="SIZE">caption</photo>`. If no suitable free photo exists, delete the comment and say so. The comment never contains a real `<photo` tag, because build.py would try to load it.
+The chat that builds the PDF searches every file in the batch for `PHOTO NEEDED`, finds a matching free photo (`python3 tools/photos.py article ...`, then `get KEY ...`, then a contact sheet), and replaces the comment with `<photo key="KEY" h="SIZE">caption</photo>`. If no suitable free photo exists, follow the four steps in START.md section 4 for a must-have photo; leave out a nice-to-have one and delete its comment. The comment never contains a real `<photo` tag, because build.py would try to load it.
+
+**Check the fit before the photos exist:** `python3 build.py FILES -o /tmp/test.pdf --placeholders` draws a grey box of the right size for every PHOTO NEEDED note. A writer runs it before pushing, so the builder doesn't meet an overflowing page. Two photos one under the other take much more height than two in a `ph2`. Never deliver a PDF built with `--placeholders`.
 
 ## Design language (do not restyle per round)
 
