@@ -28,7 +28,7 @@ BARS = {
 }
 KEYS = ['words', 'penwords', 'charts', 'photos', 'tables', 'rungs', 'breaks', 'since', 'pages']
 NAMES = dict(words='words', penwords='exam-answer words', charts='charts', photos='photo slots',
-             tables='tables', rungs='why-ladder rungs', breaks='"where the analogy breaks"', since='"Since KDT8" line',
+             tables='tables', rungs='why-ladder rungs', breaks='"where the analogy breaks"', since='"Since KDT8/Robbins" line',
              pages='pages', bare='pages with no chart')
 
 def measure(path):
@@ -48,7 +48,7 @@ def measure(path):
                 tables=body.count('<table'),
                 rungs=body.count('<rung '),
                 breaks=int('Where the analogy breaks' in body or 'where the analogy breaks' in body),
-                since=int('Since KDT8' in body),
+                since=int('Since KDT8' in body or 'Since Robbins' in body),
                 pages=len(pages),
                 bare=sum(1 for p in pages if '<chart ' not in p and '<sketch ' not in p))
 

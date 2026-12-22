@@ -128,7 +128,8 @@ def build_question(path):
             lab, cls = PRI.get(q.get("priority", ""), (q.get("priority", ""), "pri h"))
             meta = [f'<span>PYQ <b>{esc(q["id"])}</b> {esc(q.get("pyq",""))}</span>',
                     f'<span class="{cls}">{lab}{(" (" + esc(q["priority_note"]) + ")") if q.get("priority_note") else ""}</span>']
-            if q.get("kdt"): meta.append(f'<span>{esc(q["kdt"])}</span>')
+            for key in ("ref", "kdt"):  # ref = textbook line for patho/micro (Robbins…); kdt = pharma
+                if q.get(key): meta.append(f'<span>{esc(q[key])}</span>')
             if q.get("note"): meta.append(f'<span>{esc(q["note"])}</span>')
             tb = f'<h1><q>{esc(q["question"])}</q></h1><div class="meta">{"".join(meta)}</div>'
         out.append(f'<section class="page">{head}{tb}<div class="body {layout or "c3"}">{inner}</div></section>')
@@ -139,15 +140,22 @@ def build_question(path):
     for m in re.finditer(r'<sketch\s+([^>]*?)/?>', body):
         a = attrs_of(m.group(1)); a["title"] = a.get("title", "Draw this")
         sks.append(sketch(re.match(r"(.*)", " ".join(f'{k}="{v}"' for k, v in a.items()))))
-    out.append(night_page(q["id"], q["question"], sk.group(0) if sk else "", t3.group(0) if t3 else "", sks))
+    # optional front matter "night: keywords viva" reuses those blocks to fill the night-before page
+    extra = q.get("night", "")
+    lk = re.search(r'<div class="lock">.*?</div>', whole, re.S) if "keywords" in extra else None
+    lk = re.sub(r'<br>\s*<b>Related PYQs:</b>.*?(?=</div>)', "", lk.group(0), flags=re.S) if lk else ""
+    vv = re.search(r'<div class="viva">.*?</ol></div>', whole, re.S) if "viva" in extra else None
+    out.append(night_page(q["id"], q["question"], sk.group(0) if sk else "", t3.group(0) if t3 else "", sks, lk, vv.group(0) if vv else ""))
     return "\n".join(out)
 
 
-def night_page(qid, qq, sk, t3, sks):
-    """One night-before page, placed right after its question: skeleton + top 3 left, big sketches right."""
+def night_page(qid, qq, sk, t3, sks, lock="", viva=""):
+    """One night-before page, placed right after its question: skeleton + top 3 left, big sketches right.
+    lock / viva (front matter `night: keywords viva`) go on the left; viva moves right when a third sketch is on the left."""
     head = f'<div class="run"><span><b>🌙 Night-before</b> · {esc(qid)}</span><span>skeleton · ★ top 3 · sketches</span></div>'
-    left = f'<div class="nb"><div class="nq"><small>{esc(qid)}</small>{esc(qq)}</div>{sk}{t3}</div>'
-    right = f'<div class="nb nbsk">{"".join(sks) or "<p class=note>No sketch for this question.</p>"}</div>'
+    # two sketches fit the right column; a third (long answers) goes under the top 3 on the left
+    left = f'<div class="nb"><div class="nq"><small>{esc(qid)}</small>{esc(qq)}</div>{sk}{t3}{"".join(sks[2:])}{lock}{"" if sks[2:] else viva}</div>'
+    right = f'<div class="nb nbsk">{"".join(sks[:2]) or "<p class=note>No sketch for this question.</p>"}{viva if sks[2:] else ""}</div>'
     return f'<section class="page night">{head}<div class="body c2">{left}{right}</div></section>'
 
 

@@ -145,3 +145,19 @@ figure .credit{color:#8a8a8a}
 .nb .skel .tot{flex-basis:100%;flex-direction:row;gap:2mm;justify-content:center;align-items:baseline;padding:.8mm 2mm;border-radius:0 0 1.5mm 1.5mm}
 .nbsk{justify-content:space-around}
 .nbsk .sketch svg{max-height:78mm;width:100%}
+
+/* Added 2026-12-21 for the patho sample (documented in docs/FORMAT.md): viva follow-ups, a lab/biopsy report card, look-alikes */
+.viva{background:#f5f3ee;border-radius:1.5mm;padding:2.4mm 3.5mm}
+.viva .t{font:700 8pt "Inter";letter-spacing:.06em;color:#6b5a3a;text-transform:uppercase;margin-bottom:1mm}
+.viva ol{padding-left:4.6mm}.viva li{margin:.8mm 0}
+.viva .a{color:#4a4a4a}
+.report{border:.5pt solid #c9d6e2;border-radius:1.5mm;padding:2mm 3mm;background:#fbfcfd}
+.report .rh{font:650 8.6pt "Inter";color:#1f5f8b;margin-bottom:1mm}
+.report table{font-size:8.4pt}
+.report td{padding:.5mm 1.5mm}
+.report td.hi{color:#B5523B;font-weight:650}
+.report td.lo{color:#1f5f8b;font-weight:650}
+.report .read{font-size:8.4pt;margin-top:1.2mm}
+.alike{border-left:.8mm solid #8A6A1F;padding:1mm 0 1mm 3mm}
+.alike .t{font:700 8pt "Inter";letter-spacing:.06em;color:#8A6A1F;text-transform:uppercase;margin-bottom:.8mm}
+.alike p{margin:.6mm 0}
