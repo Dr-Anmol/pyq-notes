@@ -1,9 +1,9 @@
 <svg viewBox="0 0 470 214">
-<text x="235" y="16" text-anchor="middle" font-size="13" font-weight="650">Adrenaline vs noradrenaline in anaphylaxis</text>
-<g font-size="10.5" font-weight="650"><text x="120" y="44" fill="#333">Receptor: action needed</text><text x="330" y="44" text-anchor="middle" fill="#2F7D66">Adrenaline</text><text x="420" y="44" text-anchor="middle" fill="#B5523B">Noradrenaline</text></g>
-<g font-size="10" fill="#333"><text x="20" y="70">α1: tighten vessels, ↑ BP, ↓ swelling</text><text x="20" y="96">β1: stronger heartbeat</text><text x="20" y="122">β2: open the bronchi</text><text x="20" y="148">β2: stop mast cell release</text></g>
-<g font-size="12" text-anchor="middle"><text x="330" y="70" fill="#2F7D66">✓</text><text x="330" y="96" fill="#2F7D66">✓</text><text x="330" y="122" fill="#2F7D66">✓</text><text x="330" y="148" fill="#2F7D66">✓</text><text x="420" y="70" fill="#2F7D66">✓✓</text><text x="420" y="96" fill="#2F7D66">✓</text><text x="420" y="122" fill="#B5523B">✗</text><text x="420" y="148" fill="#B5523B">✗</text></g>
+<text x="235" y="16" text-anchor="middle" font-size="13.0" font-weight="650">Adrenaline vs noradrenaline in anaphylaxis</text>
+<g font-size="10.6" font-weight="650"><text x="120" y="44" fill="#333">Receptor: action needed</text><text x="330" y="44" text-anchor="middle" fill="#2F7D66">Adrenaline</text><text x="420" y="44" text-anchor="middle" fill="#B5523B">Noradrenaline</text></g>
+<g font-size="10.6" fill="#333"><text x="20" y="70">α1: tighten vessels, ↑ BP, ↓ swelling</text><text x="20" y="96">β1: stronger heartbeat</text><text x="20" y="122">β2: open the bronchi</text><text x="20" y="148">β2: stop mast cell release</text></g>
+<g font-size="12.0" text-anchor="middle"><text x="330" y="70" fill="#2F7D66">✓</text><text x="330" y="96" fill="#2F7D66">✓</text><text x="330" y="122" fill="#2F7D66">✓</text><text x="330" y="148" fill="#2F7D66">✓</text><text x="420" y="70" fill="#2F7D66">✓✓</text><text x="420" y="96" fill="#2F7D66">✓</text><text x="420" y="122" fill="#B5523B">✗</text><text x="420" y="148" fill="#B5523B">✗</text></g>
 <path d="M10,56 L460,56" stroke="#ddd"/><path d="M10,160 L460,160" stroke="#ddd"/>
-<text x="235" y="184" text-anchor="middle" font-size="10" fill="#B5523B" font-weight="650">Noradrenaline raises BP but leaves the airway shut and the mast cells firing</text>
-<text x="235" y="202" text-anchor="middle" font-size="9.6" fill="#777">It is also given only by IV infusion; adrenaline works IM.</text>
+<text x="235" y="184" text-anchor="middle" font-size="10.6" fill="#B5523B" font-weight="650">Noradrenaline raises BP but leaves the airway shut and the mast cells firing</text>
+<text x="235" y="202" text-anchor="middle" font-size="10.6" fill="#777">It is also given only by IV infusion; adrenaline works IM.</text>
 </svg>

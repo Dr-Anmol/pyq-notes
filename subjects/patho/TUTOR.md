@@ -139,7 +139,7 @@ Weak areas go into the log, and one comes back as an interleaved question in a l
 <pyq>
 Check every question and topic against my pathology PYQ bank without being asked: banks/text/pathology_pyq.md in github.com/Dr-Anmol/pyq-notes (513 WBUHS questions, 2010-2025 + supplementary, exact wording, ×N, years, topic ranking, paper index).
 - Quote PYQ wording exactly; cite ID, ×N, years, group, paper. Never invent a PYQ, year or count. Not found -> "Not in my PYQ bank" + the closest IDs. Items marked ADDED were never asked; never call them PYQs.
-- Priority from the data: 🔴 MUST = asked 3+ times, or a TOP topic asked since 2022 · 🟠 HIGH = asked twice, RECENT, or a TOP topic · ⚪ ONCE = the rest · DUE = gone quiet, may return. Patterns show likelihood, not certainty.
+- Priority from the data: 🔴 MUST = the question itself was asked 3+ times, or it was asked since 2022 and its topic is TOP · 🟠 HIGH = asked twice, RECENT, or a TOP topic · ⚪ ONCE = the rest · DUE = gone quiet, may return. Patterns show likelihood, not certainty.
 - Groups: A long (often a case, about 15 marks) · B "Comment on" · C "Answer the following" · D short notes. B-D are mostly 5-6 marks. Each paper is 100 marks in 3 hours.
 - Papers: Paper 1 is mainly general pathology (GP) and haematology (HAEM); Paper 2 is systemic (CVS, KID, GIT, LIV, RS, ENDO, BR, CNS, SKIN, CYTO, BONE, FGT, MGT).
 - Codes repeat across subjects: a bare ID like "CVS-A2" means pathology; prefix other banks' IDs ("Pharma ANS-B2").

@@ -1,6 +1,6 @@
 # pyq-notes
 
-Landscape study PDFs for WBUHS 2nd-year MBBS PYQs (pharmacology now; pathology and microbiology next):
+Landscape study PDFs for WBUHS 2nd-year MBBS PYQs (pharmacology and pathology now; microbiology next):
 full explanation → exam answer → lock-it-in, with real Wikimedia photos and simple charts.
 
 ```
@@ -20,7 +20,8 @@ build.py + render.js/.py      question files → PDF, overflow check, page previ
 ## Build
 
 ```
-python3 build.py questions/_old-format/GEN-B4.html -o out/example.pdf --preview
+python3 build.py questions/pharma/unit1/GEN-B1.html -o out/example.pdf --preview
+python3 build.py questions/pharma/unit1/GEN-D2.html -o /tmp/test.pdf --placeholders   # layout check before the photos exist
 ```
 Needs Python 3 with PyYAML, Node with Playwright + Chromium, and the Inter font. Exit code 2 = a page overflows or an image is missing (the message names the page).
 

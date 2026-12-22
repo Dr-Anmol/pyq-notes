@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Build a landscape PYQ PDF from question files.
 
-  python build.py questions/unit1/GEN-B4.html questions/unit1/GEN-B5.html -o out/Unit1-ExplainWhy-04-05.pdf [--preview]
+  python3 build.py questions/pharma/unit1/GEN-B1.html questions/pharma/unit1/GEN-B2.html -o out/NAME.pdf [--preview] [--placeholders]
+
+--placeholders draws a grey box of the right size for every PHOTO NEEDED note, so a writer can check that the
+pages still fit once the photos are in. Never deliver a PDF built with it.
 
 A question file = YAML front matter + <page title="..."> blocks (see docs/FORMAT.md).
 The build adds: running header with ID and "Page i of n", the title block on the first page,
@@ -18,6 +21,7 @@ DB = yaml.safe_load(open(os.path.join(ROOT, "library", "photos.yaml"))) or {}
 CSS = open(os.path.join(ROOT, "template", "style.css")).read().replace("url(fonts/", "url(file://" + os.path.join(ROOT, "template", "fonts") + "/")
 PRI = {"MUST": ("🔴 MUST", "pri"), "HIGH": ("🟠 HIGH", "pri h"), "ONCE": ("⚪ ONCE", "pri h"), "DUE": ("DUE", "pri h")}
 esc = html.escape
+PLACEHOLDERS = "--placeholders" in sys.argv
 
 
 def photo_file(key):
@@ -44,6 +48,14 @@ def photo(m):
     cred = "" if attrs.get("credit") == "no" else f' <span class="credit">({esc(credit(key))})</span>'
     return (f'<figure><img src="file://{photo_file(key)}" style="{";".join(style)}">'
             f'<figcaption>{cap}{cred}</figcaption></figure>')
+
+
+def placeholder(m):
+    """PHOTO NEEDED note -> grey box of the photo's size, with its caption (layout check only)."""
+    t = m.group(1)
+    key = re.search(r"key=([\w-]+)", t); h = re.search(r"h=(\d+)mm", t); cap = re.search(r'caption: "(.*?)"\s*(?:·|$)', t, re.S)
+    return (f'<figure><div style="height:{h.group(1) if h else 28}mm;background:#e8e8e8;border-radius:1.2mm;padding:2mm;color:#777;font-size:7.5pt">'
+            f'photo needed: {key.group(1) if key else "?"}</div><figcaption>{cap.group(1) if cap else ""} <span class="credit">(Author name, CC BY-SA 4.0)</span></figcaption></figure>')
 
 
 def chart(m):
@@ -118,6 +130,7 @@ def build_question(path):
     n = len(pages)
     for i, (title, layout, inner) in enumerate(pages, 1):
         inner = re.sub(r"<photo\s+([^>]*?)>(.*?)</photo>", photo, inner, flags=re.S)
+        if PLACEHOLDERS: inner = re.sub(r"<!-- PHOTO NEEDED:(.*?)-->", placeholder, inner, flags=re.S)
         inner = re.sub(r"<chart\s+([^>]*?)/?>", chart, inner)
         inner = blocks(inner)
         left = (f'<b>{esc(q["id"])}</b> · Unit {q.get("unit","")} · Group {q.get("group","")} · {esc(q.get("type",""))} · {esc(str(q.get("marks","")))} marks'
@@ -145,18 +158,19 @@ def build_question(path):
     lk = re.search(r'<div class="lock">.*?</div>', whole, re.S) if "keywords" in extra else None
     lk = re.sub(r'<br>\s*<b>Related PYQs:</b>.*?(?=</div>)', "", lk.group(0), flags=re.S) if lk else ""
     vv = re.search(r'<div class="viva">.*?</ol></div>', whole, re.S) if "viva" in extra else None
-    out.append(night_page(q["id"], q["question"], sk.group(0) if sk else "", t3.group(0) if t3 else "", sks, lk, vv.group(0) if vv else ""))
+    out.append(night_page(q["id"], q["question"], sk.group(0) if sk else "", t3.group(0) if t3 else "", sks, lk, vv.group(0) if vv else "", "right" in extra))
     return "\n".join(out)
 
 
-def night_page(qid, qq, sk, t3, sks, lock="", viva=""):
+def night_page(qid, qq, sk, t3, sks, lock="", viva="", right=False):
     """One night-before page, placed right after its question: skeleton + top 3 left, big sketches right.
-    lock / viva (front matter `night: keywords viva`) go on the left; viva moves right when a third sketch is on the left."""
+    lock / viva (front matter `night: keywords viva`) go on the left; viva moves right when a third sketch is on the left, or with `night: keywords viva right`."""
+    right = right or bool(sks[2:])
     head = f'<div class="run"><span><b>🌙 Night-before</b> · {esc(qid)}</span><span>skeleton · ★ top 3 · sketches</span></div>'
     # two sketches fit the right column; a third (long answers) goes under the top 3 on the left
-    left = f'<div class="nb"><div class="nq"><small>{esc(qid)}</small>{esc(qq)}</div>{sk}{t3}{"".join(sks[2:])}{lock}{"" if sks[2:] else viva}</div>'
-    right = f'<div class="nb nbsk">{"".join(sks[:2]) or "<p class=note>No sketch for this question.</p>"}{viva if sks[2:] else ""}</div>'
-    return f'<section class="page night">{head}<div class="body c2">{left}{right}</div></section>'
+    left = f'<div class="nb"><div class="nq"><small>{esc(qid)}</small>{esc(qq)}</div>{sk}{t3}{"".join(sks[2:])}{lock}{"" if right else viva}</div>'
+    side = f'<div class="nb nbsk">{"".join(sks[:2]) or "<p class=note>No sketch for this question.</p>"}{viva if right else ""}</div>'
+    return f'<section class="page night">{head}<div class="body c2">{left}{side}</div></section>'
 
 
 def main(a):

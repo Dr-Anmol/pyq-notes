@@ -1,16 +1,16 @@
 <svg viewBox="0 0 560 284" xmlns="http://www.w3.org/2000/svg">
 <text x="280" y="16" text-anchor="middle" font-size="13.5" font-weight="650">Why ask "what else do you take?": warfarin's effect (INR)</text>
-<rect x="40" y="96" width="490" height="54" fill="#e6f3ee"/><text x="526" y="112" text-anchor="end" font-size="11" fill="#2F7D66" font-weight="650">target INR window</text>
-<rect x="40" y="30" width="490" height="66" fill="#fbe9e5"/><text x="526" y="46" text-anchor="end" font-size="11" fill="#B5523B" font-weight="650">too high: BLEEDING</text>
-<rect x="40" y="150" width="490" height="56" fill="#f2f2f2"/><text x="526" y="166" text-anchor="end" font-size="11" fill="#777" font-weight="650">too low: CLOT</text>
+<rect x="40" y="96" width="490" height="54" fill="#e6f3ee"/><text x="526" y="112" text-anchor="end" font-size="11.0" fill="#2F7D66" font-weight="650">target INR window</text>
+<rect x="40" y="30" width="490" height="66" fill="#fbe9e5"/><text x="526" y="46" text-anchor="end" font-size="11.0" fill="#B5523B" font-weight="650">too high: BLEEDING</text>
+<rect x="40" y="150" width="490" height="56" fill="#f2f2f2"/><text x="526" y="166" text-anchor="end" font-size="11.0" fill="#777" font-weight="650">too low: CLOT</text>
 <line x1="40" y1="206" x2="530" y2="206" stroke="#555"/>
 <rect x="85" y="124" width="70" height="82" rx="3" fill="#1f5f8b"/>
 <rect x="245" y="52" width="70" height="154" rx="3" fill="#B5523B"/>
 <rect x="405" y="172" width="70" height="34" rx="3" fill="#8A6A1F"/>
-<g font-size="11" text-anchor="middle">
+<g font-size="11.0" text-anchor="middle">
 <text x="120" y="222" font-weight="700">Warfarin alone</text><text x="120" y="236">dose set, INR on target</text>
 <text x="280" y="222" font-weight="700" fill="#B5523B">+ enzyme INHIBITOR</text><text x="280" y="236">metronidazole, cotrimoxazole</text><text x="280" y="250">→ slower breakdown</text>
 <text x="440" y="222" font-weight="700" fill="#8A6A1F">+ enzyme INDUCER</text><text x="440" y="236">rifampicin, phenytoin</text><text x="440" y="250">→ faster breakdown</text>
 </g>
-<text x="280" y="279" text-anchor="middle" font-size="10" fill="#888">Schematic. Same tablet, same dose: the other drug decides the effect.</text>
+<text x="280" y="279" text-anchor="middle" font-size="10.3" fill="#888">Schematic. Same tablet, same dose: the other drug decides the effect.</text>
 </svg>
