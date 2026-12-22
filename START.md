@@ -21,6 +21,7 @@ It's public; no sign-in needed.
 - **Two chats must not do the same batch.** Before starting, pull, change the row's status to `IN PROGRESS (write or build, date)`, and push that one line. If a row already says IN PROGRESS with today's or yesterday's date, take the next one.
 - When finished, set the status (`READY TO BUILD`, or `BUILT date, PDF name, pages`) and push. This file, the profiles and the progress files are the only record: if a chat's memory says something else, the repo is right.
 - **Pushing:** a chat can always download the repo. To push, it needs GitHub access to Dr-Anmol/pyq-notes with write permission (in Claude: add the repository with push access). If it can't push, give Anmol the PDF plus the changed files, and say so.
+- **Merging a checked build (Anmol, 22 Dec 2026):** once a build is checked (the batch passes depth_check, the PDF builds with no overflow or missing image, and every page has been looked at), the chat that built it merges its own work into main itself: push to main, or open a pull request and merge it. Don't ask Anmol to approve or merge it. This covers checked build work only (the batch's files, photos, charts and its progress line). If main has moved on, merge main in first and keep the other chat's changes.
 
 ## 1. Read the shared style, then the subject's folder
 subjects/STYLE.md applies to ALL subjects (simple explanations, average-student answers, ★ top 3, detail over time).
