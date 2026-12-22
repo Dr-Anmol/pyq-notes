@@ -9,95 +9,142 @@ question: Plasma half-life.
 pyq: ×1 · 2016 P1
 priority: HIGH
 priority_note: topic "Clearance, half-life, loading dose, kinetic orders, drug monitoring" ×8, TOP HOT, last 2024
-kdt: KDT8 Ch 3 · Plasma half-life (check on your PDF)
+kdt: KDT8 Ch 3 · Plasma half-life (chapter from my roadmap: check on your PDF)
 note: Short note, 5–6 marks. Long version: GEN-A2.
 ---
 <page layout="c121">
 <div class="col">
 <h2>🎯 The idea in one line</h2>
-<p>Plasma half-life (t½) is the <b>time taken for the plasma concentration to fall to half</b>. For first-order drugs it is constant: t½ = <b>0.693 × Vd ÷ CL</b>. It decides <b>dose interval</b> and that a drug reaches <b>steady state (or is eliminated) in about 4–5 half-lives</b>.</p>
+<p><span class="k">Plasma half-life (t½)</span> is the <b>time taken for the plasma concentration of a drug to fall to half</b>. For most drugs (first-order kinetics) it is constant: <b>t½ = 0.693 × Vd ÷ CL</b>. It decides the <b>dosing interval</b>, the <b>time to steady state</b> (4–5 t½) and the time for a drug to leave the body after stopping (4–5 t½).</p>
 <h3>Analogy: a leaking bucket</h3>
-<p>A bucket with a hole loses half its water in the same time, whether full or half full (the flow slows as the level drops). After 4–5 such periods it is nearly empty.</p>
+<p>A bucket with a hole loses half its water every so many minutes; when it is full it pours fast, when nearly empty it drips. The time to lose half stays the same: that is the half-life.</p>
+<h3>Where the analogy breaks</h3>
+<p>1. A bucket's hole is fixed; a drug's "hole" (clearance) shrinks in <b>kidney or liver failure</b>, so the half-life lengthens. 2. Some drugs plug their own hole at high levels (<b>saturation</b>: phenytoin, alcohol), so the half-life grows with the dose.</p>
+<h3>Biology in one line</h3>
+<p>The body removes a <b>constant fraction</b> of most drugs per unit time, because enzymes and kidneys work in proportion to the amount present.</p>
 </div>
 <div class="col vsum">
 <chart name="halflife-steps"/>
 <div class="kws">
-<kw sub="first-order: constant">Time to fall by half</kw>
-<kw sub="bigger Vd, longer t½">0.693 × Vd ÷ CL</kw>
-<kw sub="steady state or elimination">4–5 t½</kw>
+<kw sub="time for level to halve">Definition</kw>
+<kw sub="0.693 × Vd ÷ CL">Formula</kw>
+<kw sub="interval, steady state, washout">Uses</kw>
 </div>
 </div>
 <div class="col">
-<div class="box"><b>Also asked on this topic</b><br><b>GEN-A2</b> (long) · <b>GEN-D18</b>: loading dose · <b>GEN-D9</b>: TDM · <b>GEN-D31</b>, <b>GEN-D34</b><br><b>Linked:</b> AMA-B1 (long-t½ partner for artemisinin)</div>
+<photo key="tdm_graph" h="26mm" fit="contain"><b>Plasma level graph</b>: half-life read from the falling curve.</photo>
+<photo key="digoxin_tab" h="22mm"><b>Digoxin</b>: long half-life, once-daily dosing.</photo>
+<p><b>Why exams love it:</b> one number explains how often to dose, when the effect settles and how long a drug lingers.</p>
+<!-- PHOTO NEEDED: key=pill_timer · show: a pill box with morning and night compartments · caption: "Dosing interval follows the half-life" · size h=22mm -->
+<div class="box"><b>Also asked on this topic</b><br><b>GEN-A2</b>: half-life and clearance (long) · <b>GEN-D18</b>: loading dose · <b>GEN-D9</b>: drug monitoring</div>
 <div class="xlink"><span class="x">🔗 Cross-subject</span> No patho or micro PYQ asks about this topic.</div>
 </div>
 </page>
 
-<page title="Key points · KDT8 facts" layout="c2">
+<page title="What sets it · kinetic order" layout="c2">
 <div class="col">
 <h2>🪜 Why-ladder: from the exam line down to biology</h2>
-<ladder top="Exam line: plasma half-life" bottom="Biology: elimination is proportional to level">
-<rung q="Why is t½ constant?">In first-order kinetics a <b>fixed fraction</b> is removed per unit time.</rung>
-<rung q="Why does Vd lengthen it?">More drug hidden in tissues means <b>less in plasma</b> for the kidney and liver to clear.</rung>
-<rung q="When is it not constant?">Zero-order (saturation) drugs: phenytoin, alcohol, high-dose aspirin.</rung>
-<rung q="Why 4–5 t½?">After 4 t½ about 94% is gone; steady state is reached in the same time.</rung>
+<ladder top="Exam line: plasma half-life" bottom="Biology: most drugs are removed at a rate proportional to their level">
+<rung q="Why is t½ constant for most drugs?"><b>First-order</b> kinetics: a constant fraction is removed per unit time, so halving always takes the same time.</rung>
+<rung q="What makes it long?">A large <b>Vd</b> (drug hidden in tissues) or a low <b>clearance</b> (kidney, liver failure).</rung>
+<rung q="Why 4–5 half-lives to steady state?">Each t½ closes half the remaining gap: 50, 75, 87.5, 94, 97%.</rung>
+<rung q="Why does it change with dose for some drugs?">In <b>zero-order</b> (saturation) kinetics a fixed amount is removed; t½ rises as the level rises.</rung>
+<rung q="Why biological half-life may differ?">Some drugs act long after plasma levels fall (<b>hit-and-run</b>: omeprazole, aspirin on platelets).</rung>
 </ladder>
-
+<p><b>Why hit-and-run drugs break the rule:</b> omeprazole blocks the proton pump irreversibly, so once-daily dosing works although its plasma t½ is only about an hour (as usually taught).</p>
+<h3>Types</h3>
+<table>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td class="k">Plasma t½</td><td>Time for plasma level to halve</td></tr>
+<tr><td class="k">Biological t½</td><td>Time for the body's total drug to halve</td></tr>
+<tr><td class="k">Effect duration</td><td>May outlast plasma t½ (irreversible action)</td></tr>
+</table>
 </div>
 <div class="col">
-<h2>📖 Significance</h2>
+<chart name="kinetics-orders"/>
+<chart name="steady-state-climb"/>
+<p><b>Why "4–5 half-lives" works both ways:</b> filling up to steady state and emptying out after the last dose follow the same halving steps, so both take the same time.</p>
+<div class="ph2">
+<!-- PHOTO NEEDED: key=kidney_function_report · show: a lab report showing serum creatinine and eGFR (no personal details) · caption: "Low kidney function lengthens the half-life of renally cleared drugs" · size h=24mm -->
+</div>
+</div>
+</page>
+
+<page title="Using half-life · examples" layout="c2">
+<div class="col">
+<chart name="halflife-examples"/>
+<p><b>Why "about one half-life" as the interval:</b> the level then swings between full and half; a much longer gap lets it fall below the effective range, a much shorter one needs many doses a day. Slow-release forms stretch the interval for short-t½ drugs.</p>
+<h3>Uses of half-life</h3>
 <ol>
-<li>Sets dosing interval (often ≈ t½).</li>
-<li>Time to steady state ≈ 4–5 t½; need for a loading dose if t½ is long.</li>
-<li>Time for complete elimination ≈ 4–5 t½.</li>
-<li>Prolonged in renal or hepatic failure, old age.</li>
+<li>Choosing the <b>dosing interval</b> (often about one t½).</li>
+<li>Time to <b>steady state</b> (4–5 t½): when to judge the effect or check levels.</li>
+<li>Need for a <b>loading dose</b> (long t½ drugs).</li>
+<li>Time for the drug to <b>wash out</b> (4–5 t½) before switching or surgery.</li>
+<li>Adjusting dose in kidney or liver failure.</li>
 </ol>
-<h2>📖 Examples (as usually taught)</h2>
-<p>Short: penicillin G, adrenaline. Long: digoxin (~40 h), amiodarone (weeks), chloroquine (weeks).</p>
-<div class="rule"><b>Biological effect half-life</b> can differ: "hit-and-run" drugs (omeprazole, aspirin on platelets) act long after plasma levels fall.</div>
-<p><b>🩺 At the bedside:</b> A patient on digoxin with kidney failure develops toxicity, because the drug's half-life lengthens when renal clearance falls.</p>
-<div class="india"><b>🇮🇳 India status</b><br>
-• Not applicable (a pharmacology concept).</div>
+</div>
+<div class="col">
+<chart name="css-two-clearances"/>
+<p><b>Why kidney failure doubles the trouble:</b> with clearance halved, the half-life doubles, steady state takes twice as long and the final level is twice as high on the same dose.</p>
+<div class="ph2">
+<photo key="genta" h="24mm"><b>Gentamicin</b>: half-life lengthens sharply in kidney failure.</photo>
+<photo key="lithium" h="24mm"><b>Lithium</b>: kidney-cleared; level rises as function falls.</photo>
+</div>
+<p><b>Why drugs with very long half-lives are tricky:</b> amiodarone or chloroquine side effects can last weeks after stopping, and interactions continue long after the last dose.</p>
+<div class="warn"><b>Watch out:</b> after a dose change, wait <b>4–5 half-lives</b> before judging the new effect or rechecking a level.</div>
+</div>
+</page>
+
+<page title="A patient · India · in numbers" layout="c2">
+<div class="col">
+<div class="box"><b>🩺 A patient in India</b><br>Mrs Kar, 70, from Jadavpur, on digoxin for heart failure, develops kidney impairment; a week later she is nauseated and her pulse is slow.<br><b>What the team does:</b> stops digoxin; checks potassium, creatinine and the digoxin level (high); explains that her weaker kidneys have <b>lengthened the half-life</b>, so the drug piled up; restarts later at a lower dose.<br><b>What I tell her:</b> "Your kidneys now clear this medicine slowly, so the same dose built up. A smaller dose will keep the right level."<br><b>What I monitor:</b> pulse, ECG, potassium, creatinine, digoxin level after 4–5 half-lives.</div>
+<chart name="kidney-accumulation"/>
+<div class="india"><b>🇮🇳 India status</b><br>• Not applicable (a pharmacokinetic concept). Digoxin and gentamicin are in NLEM 2022 · ✓ searched (NLEM 2022 PDF)</div>
+<div class="upd"><b>📌 Since KDT8 (2019):</b> nothing I know of changes this answer.</div>
+</div>
+<div class="col">
+<h3>Working it out</h3>
+<table>
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td class="k">Formula</td><td>t½ = 0.693 × Vd ÷ CL</td></tr>
+<tr><td class="k">Example</td><td>Vd 50 L, CL 5 L/h → t½ ≈ 7 h</td></tr>
+<tr><td class="k">After 1, 2, 3 t½</td><td>50%, 25%, 12.5% left</td></tr>
+<tr><td class="k">Steady state</td><td>~94–97% after 4–5 t½</td></tr>
+</table>
+<p class="note">The example numbers are for practice only, not a real drug.</p>
+<photo key="vacutainer" h="22mm"><b>Timed samples</b>: two levels after a dose give the half-life.</photo>
+<!-- PHOTO NEEDED: key=dialysis_machine · show: a haemodialysis machine at a bedside · caption: "Dialysis can shorten the half-life of small, water-soluble drugs" · size h=22mm -->
+<sketch name="sketch-halflife" title="Draw: halving steps"/>
 </div>
 </page>
 
 <page title="✍ Exam answer (5–6 marks) · lock it in" layout="c32">
-<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="5 min">Points with examples</step><step t="2 min">Sketch</step><step t="2 min">Close</step></skeleton>
+<skeleton total="≈10 min" label="for 5–6 marks"><step t="1 min">Define</step><step t="1 min">Formula</step><step t="2 min">Factors</step><step t="2 min">Sketch</step><step t="3 min">Significance</step><step t="1 min">Close</step></skeleton>
 <div class="col">
 <div class="pen">
 <div class="hd">GEN-D17 · ×1 (2016 P1) · Group D · 5–6 marks · 🟠 HIGH</div>
 <h2>Plasma half-life.</h2>
-<p><b><u>Definition:</u> the time taken for the plasma concentration of a drug to be reduced to half its value.</b></p>
-<p><b>Formula</b></p>
-<ul>
-<li><b>t½ = 0.693 × Vd ÷ CL</b> (first-order). <span class="star">★</span></li>
-</ul>
-<p><b>Significance</b></p>
-<ul>
-<li>Dosing interval; steady state and elimination in <b>4–5 t½</b>. <span class="star">★</span></li>
-<li>Long t½ → loading dose needed (digoxin, amiodarone, chloroquine).</li>
-<li>Prolonged in renal/hepatic failure, elderly.</li>
-</ul>
-<p><b>Note</b></p>
-<ul>
-<li>Zero-order drugs (phenytoin, alcohol): t½ varies with dose.</li>
-<li>Hit-and-run drugs act beyond their plasma t½.</li>
-</ul>
-<sketch name="sketch-halflife" title="Draw: exponential fall, C0 → C0/2 → C0/4"/>
-<p><b>In short,</b> half-life guides how often and how long to dose.</p>
+<p><b>Definition:</b> the time taken for the <b>plasma concentration</b> of a drug to fall to <b>half</b> of its value (during elimination). <span class="star">★</span></p>
+<p><b>Formula:</b> <b>t½ = 0.693 × Vd ÷ CL</b>; constant in first-order kinetics; increases with dose in zero-order (phenytoin, alcohol). <span class="star">★</span></p>
+<h3>Factors</h3>
+<p>↑ t½ with large Vd, low clearance (renal, hepatic failure, old age), enzyme inhibitors; ↓ with enzyme inducers.</p>
+<sketch name="sketch-halflife" title="Draw: halving steps"/>
+<h3>Significance</h3>
+<p>Decides <b>dosing interval</b>; <b>steady state</b> reached in 4–5 t½; drug eliminated in 4–5 t½ after stopping; need for a <b>loading dose</b> with long t½ (digoxin, amiodarone); dose adjustment in kidney disease. <span class="star">★</span></p>
+<p><b>Hence,</b> half-life guides how often, how long and how much to dose.</p>
 </div>
 </div>
 <div class="col">
 <top3>
-<li>Time for plasma level to fall by half</li>
-<li>t½ = 0.693 × Vd ÷ CL</li>
-<li>Steady state and elimination in 4–5 t½</li>
+<li>Time for plasma level to halve; t½ = 0.693 Vd/CL</li>
+<li>Steady state and washout both take 4–5 t½</li>
+<li>Long t½ → loading dose; kidney failure → longer t½</li>
 </top3>
 <div class="lock"><b>🔁 Lock it in</b><br>
-<b>Must-write keywords:</b> plasma half-life · first-order kinetics · elimination · clearance · volume of distribution · steady state · zero-order · hit-and-run<br>
-<b>Common mistake:</b> saying a drug is eliminated in one half-life.<br>
-<b>Related PYQs:</b> GEN-A2 · GEN-D18 · GEN-D9 · AMA-B1</div>
-<div class="box"><b>Check yourself</b><br>1. Define plasma half-life.<br>2. Formula?<br>3. After how many t½ is steady state reached?<br>4. Name a zero-order drug.</div>
-<div class="self" style="margin-top:auto"><b>Answers:</b> 1. Time for plasma concentration to fall to half. 2. t½ = 0.693 × Vd ÷ CL. 3. About 4–5. 4. Phenytoin, alcohol or high-dose aspirin.</div>
+<b>Must-write keywords:</b> plasma half-life · first-order · zero-order · volume of distribution · clearance · steady state · dosing interval · loading dose<br>
+<b>Common mistake:</b> saying t½ is constant for every drug at every dose.<br>
+<b>Related PYQs:</b> GEN-A2 · GEN-D18 · GEN-D9</div>
+<div class="box"><b>Check yourself</b><br>1. Formula for t½?<br>2. How many t½ to steady state?<br>3. What happens to t½ in kidney failure?<br>4. Drug whose t½ rises with dose?</div>
+<div class="self" style="margin-top:auto"><b>Answers:</b> 1. 0.693 × Vd ÷ CL. 2. 4–5. 3. It lengthens (for kidney-cleared drugs). 4. Phenytoin (or alcohol).</div>
 </div>
 </page>
