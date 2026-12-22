@@ -1,0 +1,2 @@
+# Two chats adding photos at the same time: keep both lines (the photo tool removes a double entry the next time it saves).
+library/photos.yaml merge=union
