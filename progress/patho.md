@@ -8,7 +8,7 @@ IDs are from banks/text/pathology_pyq.md. Page plans and models: subjects/patho/
 - **Next to write:** 1 · Long questions 2/2 (acute inflammation, shock, wound healing, oedema case). Anmol opened this on 22 Dec 2026: Claude Duet writes, one batch at a time, when he says "patho: write the next batch".
 - **Next to build:** 1 · Long questions 1/2: GP-A1 to GP-A5 in order, GP-A3 ✔ included. A batch becomes READY TO BUILD when all its files pass depth_check.
   - It needs 48 new photos (36 marked must); `dvt_leg` is used in both GP-A1 and GP-A2.
-  - The writing chat had no Chromium, so `build.py --placeholders` was NOT run. Page fit was only estimated with another renderer: watch for overflow, first on GP-A1 page 11.
+  - Page fit checked on 23 Dec 2026 with `build.py --placeholders`: 63 pages with night pages, no overflow.
   - GP-A3's header now reads "Long 3", so the set is numbered 1 to 5.
 - A question marked ✔ is already written and approved. Don't write it again: build it in its place in its batch, so the set Anmol saves is complete and in order. He doesn't save the sample PDFs.
 - **Before writing:** read START.md, subjects/STYLE.md, docs/DEPTH.md, docs/FORMAT.md, subjects/patho/PROFILE.md and the model for the group. Put files in questions/patho/unit<N>/. Robbins chapter numbers come from reference/04-robbins-roadmap.md; India facts from reference/07 or a search.
