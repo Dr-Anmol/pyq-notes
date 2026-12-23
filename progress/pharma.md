@@ -27,7 +27,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 1 · Long questions 1/4 | Tolerance; Clearance, half-life; Routes; Metabolism; Bioavailability | GEN-A1, GEN-A2, GEN-A3 (+A5), GEN-A4 (+A8), GEN-A6, GEN-A7 | BUILT (23 Dec 2026, Pharma-U1-Long-Batch1-v2.pdf, 51 pages) |
-| 1 · Long questions 2/4 | OP poisoning; Anaphylaxis; Glaucoma; Myasthenia gravis | ANS-A1 (+A5), ANS-A2 (+A6), ANS-A3, ANS-A4, ANS-A7 | REBUILD: Anmol has the 21 Dec full-depth PDF (44 pages) without the 22 Dec blocks (viva, report…); most photos are in (still to find: punctal_occlusion, pyridostigmine_strip, neostigmine_amp; ice_pack_test found 23 Dec 2026) |
+| 1 · Long questions 2/4 | OP poisoning; Anaphylaxis; Glaucoma; Myasthenia gravis | ANS-A1 (+A5), ANS-A2 (+A6), ANS-A3, ANS-A4, ANS-A7 | IN PROGRESS (build, 23 Dec 2026) |
 | 1 · Long questions 3/4 | Glaucoma; Receptors, Alzheimer's; OP poisoning; Atropine; Beta blockers | ANS-A8 (+A11, A13), ANS-A9, ANS-A10, ANS-A12, ANS-A14, ANS-A15 | READY TO BUILD (full depth, new blocks in) |
 | 1 · Long questions 4/4 | Acute asthma; Asthma drugs | RS-A1 (+A3, A7), RS-A2, RS-A4 (+A5, A6), RS-A8 | READY TO BUILD (full depth, new blocks in) |
 
