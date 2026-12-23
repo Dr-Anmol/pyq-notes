@@ -34,9 +34,13 @@ library/photo-wishlist.tsv so it is not forgotten.
 Hosts needed: commons.wikimedia.org, en.wikipedia.org, upload.wikimedia.org (Wikimedia); www.ebi.ac.uk and
 pmc-oa-opendata.s3.amazonaws.com (papers); api.inaturalist.org and inaturalist-open-data.s3.amazonaws.com (nature).
 """
-import gzip, html, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import contextlib, gzip, html, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import yaml
+try:
+    import fcntl
+except ImportError:  # Windows has no such lock
+    fcntl = None
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIB = os.path.join(ROOT, "library")
@@ -283,19 +287,86 @@ def get_fast(key, ident, width, tags, desc, crop):
                                         "desc": desc or f["cap"][:120], "tags": tags or []})
 
 
+SAVED = {}  # what this run has saved, so that a line lost to a git pull can be put back
+
+
 def store(key, ext, data, entry):
     """Save the picture and its credit."""
-    db = load()
-    for f in os.listdir(PHOTOS):
-        if f.startswith(key + "."):
-            os.remove(os.path.join(PHOTOS, f))
-    open(os.path.join(PHOTOS, key + ext), "wb").write(data)
-    db[key] = entry
-    with open(DB, "w") as fh:
-        fh.write("# Photo library. key -> source file (File: = Wikimedia Commons, PMC = open-access paper, INAT: = iNaturalist), credit and what it shows.\n")
-        for k in sorted(db):
-            fh.write(f"{k}: {json.dumps(db[k], ensure_ascii=False)}\n")
+    with one_at_a_time():
+        for f in os.listdir(PHOTOS):
+            if f.startswith(key + "."):
+                os.remove(os.path.join(PHOTOS, f))
+        with open(os.path.join(PHOTOS, key + ext), "wb") as fh:
+            fh.write(data)
+        write_credits({key: entry})
+    SAVED[key] = entry
     print("ok", key, len(data) // 1024, "KB |", entry["author"], "|", entry["license"], flush=True)
+
+
+@contextlib.contextmanager
+def one_at_a_time():
+    """Two copies of this tool in one folder take turns to save. The lock goes by itself if a copy is stopped."""
+    fd = os.open(PHOTOS, os.O_RDONLY) if fcntl else None
+    try:
+        if fcntl:
+            fcntl.flock(fd, fcntl.LOCK_EX)
+        yield
+    finally:
+        if fcntl:
+            os.close(fd)
+
+
+def raw():
+    try:
+        with open(DB, "rb") as fh:
+            return fh.read()
+    except FileNotFoundError:  # git takes the file away for a moment while it pulls
+        return b""
+
+
+def parse(data):
+    """The list as a dict. Our own lines are "key: {JSON}", read in a moment; a list edited by hand goes to the slow YAML reader."""
+    db = {}
+    for line in data.decode("utf8").split("\n"):
+        if line.strip() and not line.startswith("#"):
+            k, _, v = line.partition(": ")
+            try:
+                db[k] = json.loads(v)
+            except ValueError:
+                return yaml.safe_load(data) or {}
+            if not re.fullmatch(r"[A-Za-z_][\w-]*", k):
+                return yaml.safe_load(data) or {}
+    return db
+
+
+def write_credits(new):
+    """Put these lines into photos.yaml as it is at this moment, and leave every other line alone.
+    A git pull can change the file while we work it out: then start again from the new file."""
+    tmp = os.path.join(LIB, ".photos.yaml.tmp")
+    while True:
+        before = raw()
+        time.sleep(0.05)  # never build on a file that git is still writing
+        if raw() != before:
+            continue
+        db = parse(before)
+        db.update(new)
+        with open(tmp, "w", encoding="utf8") as fh:
+            fh.write("# Photo library. key -> source file (File: = Wikimedia Commons, PMC = open-access paper, INAT: = iNaturalist), credit and what it shows.\n")
+            for k in sorted(db):
+                fh.write(f"{k}: {json.dumps(db[k], ensure_ascii=False)}\n")
+        if raw() == before:
+            os.replace(tmp, DB)  # in one step: nobody ever reads a half-written list
+            return
+
+
+def put_back():
+    """At the end of a run: a pull may have written its own list over a line we had just saved."""
+    with one_at_a_time():
+        db, pics = load(), {os.path.splitext(f)[0] for f in os.listdir(PHOTOS)}
+        lost = {k: e for k, e in SAVED.items() if k not in db and k in pics}  # no picture = removed on purpose
+        if lost:
+            write_credits(lost)
+            print("credit lines put back after a pull:", ", ".join(lost))
 
 
 def needs(files):
@@ -311,7 +382,7 @@ def needs(files):
 
 
 def load():
-    return yaml.safe_load(open(DB)) or {} if os.path.exists(DB) else {}
+    return parse(raw())
 
 
 INFO = {}  # Wikimedia title -> its record, filled 40 titles at a time so that a batch needs few requests
@@ -418,6 +489,7 @@ def main(a):
     elif cmd == "get":
         r, o = options(a[1:], ("--tags", "--desc", "--crop"))
         get(r[0], r[1], int(r[2]) if len(r) > 2 else 800, [t for t in o.get("--tags", "").split(",") if t], o.get("--desc", ""), o.get("--crop", ""))
+        put_back()
     elif cmd == "batch":
         failed = []
         rows = [(x.rstrip("\n").split("\t") + [""] * 5)[:6] for x in open(a[1]) if x.strip() and not x.startswith("#")]
@@ -431,6 +503,7 @@ def main(a):
                 get(f[0], f[1], int(f[2] or 800), [t for t in f[3].split(",") if t], f[4], f[5])
             except (NotChecked, RuntimeError, OSError, ValueError) as e:
                 failed.append(f[0]); print("FAILED", f[0], f[1], "|", e)
+        put_back()
         if failed:
             sys.exit(f"STILL MISSING {len(failed)}: {', '.join(failed)}. Run the same batch again, try another source, or add them to library/photo-wishlist.tsv")
     elif cmd == "sheet":
