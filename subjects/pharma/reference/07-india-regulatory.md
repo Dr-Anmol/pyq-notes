@@ -127,3 +127,6 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - Datura is used to drug and rob travellers: a 2015 Indian case report describes a man given "prasad" on a train; tests found datura.
 - Hypertension: the ICMR workflow of May 2026 goes amlodipine, then telmisartan, then chlorthalidone; no beta blocker in the routine steps.
 - Donanemab: CDSCO approval November 2025, launched May 2026, early Alzheimer disease only. Lecanemab: not certain.
+
+## Vitamin B12 lack in India [checked: search extracts, 23 Dec 2026]
+- Urban South India, 630 adults: 35% deficient; vegetarians 54%, mixed diet 31%.
