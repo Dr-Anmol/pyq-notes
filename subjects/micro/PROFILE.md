@@ -1,6 +1,6 @@
 # Microbiology profile (decided with Anmol, 23 Dec 2026)
 
-Bank: banks/text/microbiology_pyq.md. PDF list and status: progress/micro.md. **Status: the plan is agreed; the sample (M1) is not made or approved yet, so don't write other PDFs.**
+Bank: banks/text/microbiology_pyq.md. PDF list and status: progress/micro.md. **Status: the plan is agreed; the sample (M1) is not made or approved yet, so make M1 when Anmol asks, and don't write any other micro PDF until he approves it.**
 
 ## What Anmol wants from micro
 Good pass marks, and a proper understanding of the diseases every doctor meets. Not topper level. His pharma and patho PDFs take long to read; micro must be **short, simple and easy to learn**. Where this file differs from subjects/STYLE.md or docs/DEPTH.md, **this file wins for micro**: the depth bar, the 5-page plan per question, the photo and chart counts and the night page after every question do NOT apply.
