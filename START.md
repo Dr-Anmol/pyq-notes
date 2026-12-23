@@ -17,6 +17,7 @@ It's public; no sign-in needed.
 | **Write** question files (text, charts, sketches) and push them | Claude Duet, or any chat | "patho: write the next batch" |
 | **Build**: collect the photos, make the PDF, check every page, send it | any Claude chat that can run code and reach the photo sites (section 3, "Needs"); no project needed | "pharma: build the next batch" |
 
+- **Micro writing (23 Dec 2026):** done with the Gemini app, then brought in with tools/gemini_import.py. Steps: docs/GEMINI.md.
 - "Next batch" = the first row in that subject's progress file with the right status: `to write` or `REDO` for writing, `READY TO BUILD` or `REBUILD` for building. If Anmol names a subject only, tell him the batch you are taking by its name and topics.
 - **Two chats must not do the same batch.** Before starting, pull, change the row's status to `IN PROGRESS (write or build, date)`, and push that one line. If a row already says IN PROGRESS with today's or yesterday's date, take the next one.
 - When finished, set the status (`READY TO BUILD`, or `BUILT date, PDF name, pages`) and push. This file, the profiles and the progress files are the only record: if a chat's memory says something else, the repo is right.
