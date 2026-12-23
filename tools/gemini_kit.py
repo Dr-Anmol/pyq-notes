@@ -65,6 +65,8 @@ def steps(sets):
 def question(q):
     f = lambda x: x["text"] + "".join("\n    " + p for p in x["parts"])
     kind = {"A": "long question", "B": "short note", "C": "comment on", "D": "difference"}[q["group"]]
+    if q["group"] == "D" and not re.search(r"differ|&| and | vs|versus|compare|between", q["text"], re.I):  # e.g. BSI-D1: a short note filed under D
+        kind = "short note, though its ID has a D: write it as a short note, and still put one small table in it"
     t = f'- **{q["id"]}** ({kind}{", marks " + q["marks"] if q["marks"] else ""}): {f(q)}'
     for x in q["also"]: t += f'\n  - same question, other wording: **{x["id"]}**{" (marks " + x["marks"] + ")" if x["marks"] else ""}: {f(x)}'
     return t

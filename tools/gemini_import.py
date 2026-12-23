@@ -32,12 +32,15 @@ def main(a):
     pdf, files = a[0], [x for x in a[1:] if not x.startswith("--")]
     sets, bank, bad, note = {s["file"]: s for s in plan()[pdf]}, load_bank("micro"), [], []
     text = clean("\n".join(open(f, encoding="utf-8").read() for f in files))
-    parts, order = {}, []
-    for name, n, body in re.findall(r"@@FILE ([\w-]+) PART (\d+)@@(.*?)(?=@@END@@|@@FILE |\Z)", text, re.S):
+    parts, cut = {}, set()
+    for name, n, body, end in re.findall(r"@@FILE ([\w-]+) PART (\d+)@@(.*?)(@@END@@|(?=@@FILE )|\Z)", text, re.S):
+        at = (name, int(n))
         if name not in sets: bad.append(f"unknown file name {name}"); continue
-        if (name, int(n)) in parts: note.append(f"{name} part {n} came twice: the later one is used")
-        parts[name, int(n)] = body
-    if text.count("@@FILE ") != text.count("@@END@@"): bad.append("a part has no @@END@@ (the reply was probably cut off)")
+        if at in cut: body = parts[at] + body; note.append(f"{name} part {n}: a cut-off reply was joined to its continuation, look at the join")
+        elif at in parts: note.append(f"{name} part {n} came twice: the later one is used")
+        parts[at] = body
+        cut.discard(at) if end else cut.add(at)
+    for name, n in sorted(cut): bad.append(f"{name} part {n} has no @@END@@ (the reply was probably cut off)")
     if not parts: sys.exit("no @@FILE ... PART n@@ block found")
     for name in sorted({n for n, _ in parts}):
         s = sets[name]; nums = sorted(p for n, p in parts if n == name)
