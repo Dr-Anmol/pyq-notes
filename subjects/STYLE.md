@@ -29,3 +29,6 @@ Shared blocks in every question (see docs/FORMAT.md): visual summary on page 1 (
 17. **One PDF, no second version.** Anmol studies only this PDF for a question, and its night-before page is the last look before the exam. Never plan a short revision version.
 18. **Not wanted:** quizzes, interactive or clickable things, "write it yourself" add-ons, short versions, a new design, or photos dropped to save time.
 19. **Patho only:** light microscopy, more explanation, specimen and clinical photos, and longer long answers (11 pages in the model). Don't copy these to pharma.
+
+## Decided 2026-12-23
+20. **Microbiology is different: short, by disease, pass-focused.** subjects/micro/PROFILE.md wins over items 4, 8, 11, 13, 15, 16, 17 and 18 for micro (one explanation per disease, then all its questions; one last-look page per PDF; no depth bar). Items 1-3 and 5 (simple words, average-student answer, ★ top 3, pen colours) still apply. Pharma and patho don't change.
