@@ -83,7 +83,7 @@ In bank order inside each unit: long questions up to 5 per PDF, the other groups
 | 3 · Short notes 1/4 | Other heart, vessels; Atherosclerosis; Rheumatic heart; Myocardial infarction; Other kidney; Glomerular disease | CVS-D1, CVS-D2, CVS-D3, CVS-D4, CVS-D5, CVS-D6, KID-D1 (+D4), KID-D2 | IN PROGRESS (write, 23 Dec 2026, 22:44 IST) |
 | 3 · Short notes 2/4 | Renal cell carcinoma; Other kidney; Acute nephritis; Salivary adenoma; Peptic ulcer | KID-D3 (+D6), KID-D5, KID-D7, KID-D8, KID-D9, KID-D10, GIT-D1 (+D2, D4, D7), GIT-D3 | IN PROGRESS (write, 23 Dec 2026, 22:49 IST) |
 | 3 · Short notes 3/4 | Barrett's oesophagus; Appendicitis; Inflammatory bowel; Peptic ulcer; Intestinal ulcers; PSA; Gallstones | GIT-D5 (+D10), GIT-D6, GIT-D8, GIT-D9, GIT-D11, GIT-D12, GIT-D13, LIV-D1 (+D2) | IN PROGRESS (write, 23 Dec 2026, 22:53 IST) |
-| 3 · Short notes 4/4 | Viral hepatitis; Other liver; Emphysema; Lung cancer; Pneumonia | LIV-D3, LIV-D4, LIV-D5, RS-D1, RS-D2, RS-D3, RS-D4 | IN PROGRESS (write, 23 Dec 2026, 22:49 IST) |
+| 3 · Short notes 4/4 | Viral hepatitis; Other liver; Emphysema; Lung cancer; Pneumonia | LIV-D3, LIV-D4, LIV-D5, RS-D1, RS-D2, RS-D3, RS-D4 | IN PROGRESS (write, 23 Dec 2026, 22:53 IST) |
 
 ### Patho Unit 4: Systemic 2 (ENDO + BR + CNS + SKIN + CYTO + BONE + FGT + MGT), 65 to prepare
 
