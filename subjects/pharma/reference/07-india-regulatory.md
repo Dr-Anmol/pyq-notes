@@ -109,4 +109,11 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - Netarsudil 0.02% eye drops: used in India (39-centre Indian study, 2023, PMC10418014; an Indian brand is listed online). Latanoprostene bunod: not certain.
 - Eculizumab: approved January 2025 for PNH and aHUS, not for myasthenia gravis. Efgartigimod, rozanolixizumab: no India approval found.
 - Anti-AChR antibody test: offered by private lab chains, about Rs 2,700-4,700 by city (Metropolis price pages).
+- Nicotine replacement therapy: added to the essential list for the first time in NLEM 2022.
+- Tiotropium: sold by several Indian companies, under a government price ceiling since 2017. Whether it is in NLEM 2022: not certain. Same for dicyclomine and trihexyphenidyl (the list itself did not open).
+- Propranolol 10 mg tablet: seen on the 2023 government price list in a search extract only, not in the list itself.
+- Xanomeline-trospium: a CDSCO expert panel allowed an Indian trial in October 2024; no approval found.
+- Physostigmine: not in NLEM 2022; no source found on whether Indian hospitals stock it.
+- Datura is used to drug and rob travellers: a 2015 Indian case report describes a man given "prasad" on a train; tests found datura.
+- Hypertension: the ICMR workflow of May 2026 goes amlodipine, then telmisartan, then chlorthalidone; no beta blocker in the routine steps.
 - Donanemab: CDSCO approval November 2025, launched May 2026, early Alzheimer disease only. Lecanemab: not certain.

@@ -21,7 +21,7 @@ AS OF: 15 Nov 2026. Rows marked [checked] were confirmed on that date. All other
 | lenacapavir | capsid inhibitor; twice-yearly HIV prevention | Approved 2025 | Approved | verify |
 | gepotidacin | new-class antibiotic; uncomplicated UTI, gonorrhoea | Approved 2025 | verify | - |
 | lecanemab, donanemab | anti-amyloid antibodies; early Alzheimer disease | Approved 2023, 2024 | Approved with restrictions | donanemab launched May 2026 [checked 23 Dec 2026]; lecanemab verify |
-| xanomeline-trospium (Cobenfy) | muscarinic agonist; schizophrenia | Approved 2024 | - | - |
+| xanomeline-trospium (Cobenfy) | muscarinic agonist; schizophrenia | Approved 2024 | - | Trial allowed Oct 2024; no approval found (23 Dec 2026) |
 | resmetirom | thyroid-receptor-beta agonist; steatohepatitis | Approved 2024 | Approved 2025 | - |
 | sotatercept | activin-signalling inhibitor; pulmonary arterial hypertension | Approved 2024 | Approved | - |
 | adrenaline nasal spray (neffy 2 mg) | anaphylaxis | Approved Aug 2024 [checked 23 Dec 2026] | verify | verify |
