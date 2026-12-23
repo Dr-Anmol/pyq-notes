@@ -21,7 +21,7 @@ This one file has everything: the rules, the page format, two finished examples,
 ```
 
 3. After the code block, write two short lists: **Facts I searched** (fact, value, link) and **Not sure** (every place where you wrote [CHECK]).
-4. If you run out of space, stop at the end of a `</page>` or `</drawing>`. When the student types "continue", go on from that exact point without repeating anything.
+4. If you run out of space, stop at the end of a `</page>` or `</drawing>`. When the student types "continue", go on from that exact point without repeating anything, not even the `@@FILE` line.
 
 # Rules that matter most
 
