@@ -46,16 +46,16 @@ In bank order inside each unit: long questions up to 5 per PDF, the other groups
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 2 · Long questions 1/3 | Acute leukaemia; Hodgkin lymphoma; Megaloblastic; Thalassaemia | HAEM-A1 (+A9, A12, A17), HAEM-A2, HAEM-A3 (+A11), HAEM-A4 (+A6, A13) | IN PROGRESS (write, 23 Dec 2026, 20:25 IST) |
-| 2 · Long questions 2/3 | Iron deficiency; Haemophilia; ITP; Multiple myeloma | HAEM-A5 (+A18, A23), HAEM-A7 (+A20), HAEM-A8 (+A21), HAEM-A10 (+A15) | to write |
+| 2 · Long questions 1/3 | Acute leukaemia; Hodgkin lymphoma; Megaloblastic; Thalassaemia | HAEM-A1 (+A9, A12, A17), HAEM-A2, HAEM-A3 (+A11), HAEM-A4 (+A6, A13) | IN PROGRESS (write, 23 Dec 2026, 21:40 IST) |
+| 2 · Long questions 2/3 | Iron deficiency; Haemophilia; ITP; Multiple myeloma | HAEM-A5 (+A18, A23), HAEM-A7 (+A20), HAEM-A8 (+A21), HAEM-A10 (+A15) | IN PROGRESS (write, 23 Dec 2026, 21:40 IST) |
 | 2 · Long questions 3/3 | ITP; Haemolytic anaemia; Aplastic anaemia | HAEM-A14 (+A22), HAEM-A16, HAEM-A19 | IN PROGRESS (adding the missing photos, 23 Dec 2026, 21:28 IST) |
-| 2 · Comment on 1/2 | Thalassaemia; Megaloblastic; Cross-matching; Components; Reticulocyte count | HAEM-B1 (+B3), HAEM-B2, HAEM-B4, HAEM-B5, HAEM-B6, HAEM-B7 | to write |
-| 2 · Comment on 2/2 | Spherocytosis; Leukemoid reaction; Blood smear; Transfusion disease; Acute leukaemia; Hodgkin lymphoma | HAEM-B8 (+B13), HAEM-B9, HAEM-B10 (+B12), HAEM-B11, HAEM-B14, HAEM-B15 | to write |
-| 2 · Answer the following 1/2 | PT and INR; DIC; Transfusion disease; Thalassaemia; Reticulocyte count; Components; Leukemoid reaction; Sickle cell; Multiple myeloma | HAEM-C1, HAEM-C2, HAEM-C3 (+C10), HAEM-C4 (+C20), HAEM-C5, HAEM-C6 (+C9), HAEM-C7, HAEM-C8, HAEM-C11, HAEM-C12 (+C19) | to write |
-| 2 · Answer the following 2/2 | Thrombocytopenia; Phlebothrombosis; Blood grouping; Thalassaemia; Iron deficiency; Coombs test; CML; Haemolytic anaemia; Megaloblastic; DIC | HAEM-C13, HAEM-C14, HAEM-C15, HAEM-C16, HAEM-C17, HAEM-C18, HAEM-C21, HAEM-C22, HAEM-C23, HAEM-C24 | to write |
-| 2 · Short notes 1/3 | Plasma cell dyscrasias; Sickle cell; ITP; CLL; CML; PCV; Hodgkin lymphoma; Blood grouping | HAEM-D1, HAEM-D2, HAEM-D3 (+D8), HAEM-D4, HAEM-D5 (+D9), HAEM-D6, HAEM-D7, HAEM-D10 (+D20) | to write |
-| 2 · Short notes 2/3 | Hodgkin lymphoma; Transfusion reaction; TB lymphadenitis; Coombs test; Leukemoid reaction; Haemophilia; Rh incompatibility; Components | HAEM-D11 (+D16, D31), HAEM-D12 (+D23), HAEM-D13, HAEM-D14 (+D25), HAEM-D15, HAEM-D17, HAEM-D18, HAEM-D19 | to write |
-| 2 · Short notes 3/3 | Reticulocyte count; Caisson disease; Clotting inhibitors; Blood grouping; Transfusion disease; Multiple myeloma; Reactive node; FNAC of a node | HAEM-D21, HAEM-D22, HAEM-D24, HAEM-D26, HAEM-D27, HAEM-D28, HAEM-D29, HAEM-D30 | to write |
+| 2 · Comment on 1/2 | Thalassaemia; Megaloblastic; Cross-matching; Components; Reticulocyte count | HAEM-B1 (+B3), HAEM-B2, HAEM-B4, HAEM-B5, HAEM-B6, HAEM-B7 | IN PROGRESS (write, 23 Dec 2026, 21:41 IST) |
+| 2 · Comment on 2/2 | Spherocytosis; Leukemoid reaction; Blood smear; Transfusion disease; Acute leukaemia; Hodgkin lymphoma | HAEM-B8 (+B13), HAEM-B9, HAEM-B10 (+B12), HAEM-B11, HAEM-B14, HAEM-B15 | IN PROGRESS (write, 23 Dec 2026, 21:41 IST) |
+| 2 · Answer the following 1/2 | PT and INR; DIC; Transfusion disease; Thalassaemia; Reticulocyte count; Components; Leukemoid reaction; Sickle cell; Multiple myeloma | HAEM-C1, HAEM-C2, HAEM-C3 (+C10), HAEM-C4 (+C20), HAEM-C5, HAEM-C6 (+C9), HAEM-C7, HAEM-C8, HAEM-C11, HAEM-C12 (+C19) | IN PROGRESS (write, 23 Dec 2026, 21:41 IST) |
+| 2 · Answer the following 2/2 | Thrombocytopenia; Phlebothrombosis; Blood grouping; Thalassaemia; Iron deficiency; Coombs test; CML; Haemolytic anaemia; Megaloblastic; DIC | HAEM-C13, HAEM-C14, HAEM-C15, HAEM-C16, HAEM-C17, HAEM-C18, HAEM-C21, HAEM-C22, HAEM-C23, HAEM-C24 | IN PROGRESS (write, 23 Dec 2026, 21:41 IST) |
+| 2 · Short notes 1/3 | Plasma cell dyscrasias; Sickle cell; ITP; CLL; CML; PCV; Hodgkin lymphoma; Blood grouping | HAEM-D1, HAEM-D2, HAEM-D3 (+D8), HAEM-D4, HAEM-D5 (+D9), HAEM-D6, HAEM-D7, HAEM-D10 (+D20) | IN PROGRESS (write, 23 Dec 2026, 21:42 IST) |
+| 2 · Short notes 2/3 | Hodgkin lymphoma; Transfusion reaction; TB lymphadenitis; Coombs test; Leukemoid reaction; Haemophilia; Rh incompatibility; Components | HAEM-D11 (+D16, D31), HAEM-D12 (+D23), HAEM-D13, HAEM-D14 (+D25), HAEM-D15, HAEM-D17, HAEM-D18, HAEM-D19 | IN PROGRESS (write, 23 Dec 2026, 21:41 IST) |
+| 2 · Short notes 3/3 | Reticulocyte count; Caisson disease; Clotting inhibitors; Blood grouping; Transfusion disease; Multiple myeloma; Reactive node; FNAC of a node | HAEM-D21, HAEM-D22, HAEM-D24, HAEM-D26, HAEM-D27, HAEM-D28, HAEM-D29, HAEM-D30 | IN PROGRESS (write, 23 Dec 2026, 21:42 IST) |
 
 ### Patho Unit 3: Systemic 1 (CVS + KID + GIT + LIV + RS), 108 to prepare
 
