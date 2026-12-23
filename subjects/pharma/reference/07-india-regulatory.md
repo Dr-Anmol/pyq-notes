@@ -43,6 +43,10 @@ AS OF: 15 Nov 2026. Lines marked [checked] were verified against a primary or ne
 - Rabies (NRCP): wound washing; vaccine by the intradermal (days 0, 3, 7, 28; two sites) or intramuscular (days 0, 3, 7, 14, 28) schedule; rabies immunoglobulin or monoclonal antibody into Category III wounds. [Oct file]
 - Snakebite: polyvalent antivenom, 10 vials to start for systemic envenomation; 20-minute whole-blood clotting test; neostigmine with atropine for neurotoxic bites. [Oct file]
 - Hypertension (India Hypertension Control Initiative): stepwise protocols built on amlodipine, then telmisartan, then chlorthalidone; details vary by state. [Oct file]
+- Hypertension in adults, ICMR Standard Treatment Workflow (May 2026): diagnose at 140/90; target below 140/90, below 130/80 with diabetes, CKD or heart disease, below 150/90 from age 80. Steps: amlodipine 5 mg, + telmisartan 40 mg, telmisartan 80 mg, amlodipine 10 mg, + chlorthalidone 12.5 mg, then consider spironolactone; review every 4 weeks; a two-drug tablet can be the start for most; never two RAAS blockers. Very high BP without organ damage: tablets, no IV drug, lowered over 24-48 hours, seen within a week. [checked: ICMR workflow, 23 Dec 2026]
+- How common: hypertension 35.5% and diabetes 11.4% of adults (ICMR-INDIAB, 2023). [checked: 23 Dec 2026]
+- Finerenone: in India since 2022 for CKD with type 2 diabetes; approved in 2025 for heart failure with EF 40% or more. [checked: BioSpectrum, 6 Nov 2025]
+- Empagliflozin generics from March 2025: about Rs 5.5-10 a tablet against about Rs 60 before. [checked: Business Today, 13 Mar 2025]
 - Diabetes: metformin first; SGLT2 inhibitor or GLP-1 agonist added for heart or kidney disease (RSSDI). [Oct file]
 - Anaemia Mukt Bharat: iron-folic acid by age group, deworming, IV iron for moderate to severe anaemia in pregnancy. [Oct file]
 - Immunisation: BCG, polio (oral and injectable), pentavalent, rotavirus, pneumococcal, measles-rubella, JE in endemic districts, Td. HPV: national campaign launched 28 Feb 2026, one free dose (quadrivalent vaccine) for girls aged 14. [checked for HPV]
@@ -98,3 +102,11 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 ## Bioequivalence rule [checked: 23 Dec 2026]
 - G.S.R. 327(E), 3 April 2017 (Drugs and Cosmetics Ninth Amendment Rules): bioequivalence results go with the licence application for oral dosage forms of BCS class II and IV drugs (CDSCO notice 27 June 2017).
 - CDSCO bioavailability and bioequivalence guideline (March 2005): 90% confidence interval of AUC and Cmax usually within 80-125%.
+
+## Autonomic drugs in India [checked: web search, 23 Dec 2026]
+- Poisoning: NCRB 2023 lists 25,770 suicide deaths by insecticide, 15% of 1,71,418 (NCRB 2023 table).
+- Adrenaline auto-injector: the CDSCO expert committee cleared Mylan's 0.3 mg and 0.15 mg pens in October 2024 (news report). Whether shops stock it: not certain.
+- Netarsudil 0.02% eye drops: used in India (39-centre Indian study, 2023, PMC10418014; an Indian brand is listed online). Latanoprostene bunod: not certain.
+- Eculizumab: approved January 2025 for PNH and aHUS, not for myasthenia gravis. Efgartigimod, rozanolixizumab: no India approval found.
+- Anti-AChR antibody test: offered by private lab chains, about Rs 2,700-4,700 by city (Metropolis price pages).
+- Donanemab: CDSCO approval November 2025, launched May 2026, early Alzheimer disease only. Lecanemab: not certain.

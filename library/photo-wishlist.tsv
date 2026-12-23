@@ -7,3 +7,6 @@
 #gp_vein_thrombus_gross		500	thrombus,vein,gross	A leg vein opened to show a thrombus; for GP-C22, GP-C30 (GP-B25 uses thrombus_leg_removed: pieces taken out of leg veins; 23 Dec 2026: papers tried with 12 wordings: none; the Wikimedia venous thrombosis categories did not answer, NOT CHECKED)
 #frothy_urine		500	urine,proteinuria,frothy	Frothy urine of heavy proteinuria (23 Dec 2026: none free on PMC or Commons; GP-A10 uses the drawing kd-frothy)
 #adrenal_haemorrhage_gross		500	adrenal,haemorrhage,waterhouse-friderichsen,gross	Fresh gross bilateral adrenal haemorrhage (23 Dec 2026: Commons has only small faded museum specimens)
+#pyridostigmine_strip		700	pyridostigmine,tablet,myasthenia	Pyridostigmine 60 mg strip or bottle; for ANS-A4, ANS-C3 (23 Dec 2026: papers and the Wikipedia article: none; the Commons search did not answer, NOT CHECKED)
+#neostigmine_amp		700	neostigmine,ampoule	Neostigmine ampoule; for ANS-A7, ANS-D2 (23 Dec 2026: papers and the Wikipedia article: none; Commons search NOT CHECKED; ANS-A4 and A7 use neostigmine_before and neostigmine_after)
+#punctal_occlusion		700	eye-drops,nasolacrimal,technique	Finger pressing the inner corner of the eye after a drop; for ANS-A3, ANS-A8 (23 Dec 2026: papers: none; Commons search NOT CHECKED; ANS-A3 uses the drawing punctal-occlusion)

@@ -20,10 +20,12 @@ AS OF: 15 Nov 2026. Rows marked [checked] were confirmed on that date. All other
 | suzetrigine (Journavx) | NaV1.8 blocker; non-opioid analgesic | Approved Jan 2025 | verify | - |
 | lenacapavir | capsid inhibitor; twice-yearly HIV prevention | Approved 2025 | Approved | verify |
 | gepotidacin | new-class antibiotic; uncomplicated UTI, gonorrhoea | Approved 2025 | verify | - |
-| lecanemab, donanemab | anti-amyloid antibodies; early Alzheimer disease | Approved 2023, 2024 | Approved with restrictions | verify |
+| lecanemab, donanemab | anti-amyloid antibodies; early Alzheimer disease | Approved 2023, 2024 | Approved with restrictions | donanemab launched May 2026 [checked 23 Dec 2026]; lecanemab verify |
 | xanomeline-trospium (Cobenfy) | muscarinic agonist; schizophrenia | Approved 2024 | - | - |
 | resmetirom | thyroid-receptor-beta agonist; steatohepatitis | Approved 2024 | Approved 2025 | - |
 | sotatercept | activin-signalling inhibitor; pulmonary arterial hypertension | Approved 2024 | Approved | - |
+| adrenaline nasal spray (neffy 2 mg) | anaphylaxis | Approved Aug 2024 [checked 23 Dec 2026] | verify | verify |
+| efgartigimod, rozanolixizumab | FcRn blockers; myasthenia gravis | Approved Dec 2021, Jun 2023 [checked 23 Dec 2026] | verify | no approval found 23 Dec 2026 |
 | NexCAR19 | CD19 CAR-T cell therapy | - | - | CDSCO 2023 |
 
 Live sources: FDA "Novel Drug Approvals" page and press announcements; EMA monthly CHMP highlights; CDSCO approved new drugs list and expert-committee minutes.

@@ -5,15 +5,15 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 ## Now (23 Dec 2026)
 | | Total | Written at full depth | Thin, to redo | To write | Final PDF with the new blocks |
 |---|---|---|---|---|---|
-| Unit 1 (GEN, ANS, RS) | 103 | 103 | 0 | 0 | 6 |
-| Unit 2 (CVS, KID, BLD) | 83 | 5 | 78 | 0 | 0 |
+| Unit 1 (GEN, ANS, RS) | 103 | 103 | 0 | 0 | 11 |
+| Unit 2 (CVS, KID, BLD) | 83 | 10 | 73 | 0 | 0 |
 | Unit 3 (CNS, PNS, AUT) | 89 | 0 | 5 | 84 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 0 | 0 | 84 | 0 |
 | Unit 5 (AMA) | 76 | 0 | 0 | 76 | 0 |
-| **All** | **435** | **108** | **83** | **244** | **6** |
+| **All** | **435** | **113** | **78** | **244** | **11** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
-- **Next to write:** the REDO rows of Unit 2, in order. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
+- **Next to write:** the REDO rows of Unit 2, in order (next: Long questions 3/5). Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
 - **New blocks, 22 Dec 2026:** all 108 full-depth files got a viva box, look-alikes, a fuller night-before page and a "Since KDT8" line; 69 got a report or prescription to read. Every page was test-built with `--placeholders`: nothing overflows once the photos are in. PDFs built before this date (Long Batch 1 on 20 Dec, Long Batch 2 on 21 Dec, the samples) don't have them.
 - Who does what, and how to claim a batch: START.md, "How the work is split".
 
@@ -27,7 +27,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 1 · Long questions 1/4 | Tolerance; Clearance, half-life; Routes; Metabolism; Bioavailability | GEN-A1, GEN-A2, GEN-A3 (+A5), GEN-A4 (+A8), GEN-A6, GEN-A7 | BUILT (23 Dec 2026, Pharma-U1-Long-Batch1-v2.pdf, 51 pages) |
-| 1 · Long questions 2/4 | OP poisoning; Anaphylaxis; Glaucoma; Myasthenia gravis | ANS-A1 (+A5), ANS-A2 (+A6), ANS-A3, ANS-A4, ANS-A7 | REBUILD: Anmol has the 21 Dec full-depth PDF (44 pages) without the 22 Dec blocks (viva, report…); most photos are in (still to find: punctal_occlusion, pyridostigmine_strip, neostigmine_amp; ice_pack_test found 23 Dec 2026) |
+| 1 · Long questions 2/4 | OP poisoning; Anaphylaxis; Glaucoma; Myasthenia gravis | ANS-A1 (+A5), ANS-A2 (+A6), ANS-A3, ANS-A4, ANS-A7 | BUILT (23 Dec 2026, Pharma-U1-Long-Batch2-v2.pdf, 44 pages) |
 | 1 · Long questions 3/4 | Glaucoma; Receptors, Alzheimer's; OP poisoning; Atropine; Beta blockers | ANS-A8 (+A11, A13), ANS-A9, ANS-A10, ANS-A12, ANS-A14, ANS-A15 | READY TO BUILD (full depth, new blocks in) |
 | 1 · Long questions 4/4 | Acute asthma; Asthma drugs | RS-A1 (+A3, A7), RS-A2, RS-A4 (+A5, A6), RS-A8 | READY TO BUILD (full depth, new blocks in) |
 
@@ -62,7 +62,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 2 · Long questions 1/5 | Statins; Heart failure; ACE inhibitors, ARBs; Myocardial infarction | CVS-A1, CVS-A2, CVS-A3, CVS-A4, CVS-A5 | READY TO BUILD (full depth, new blocks in) |
-| 2 · Long questions 2/5 | Heart failure; Nitrates; Antihypertensives | CVS-A6, CVS-A7 (+A10, A15), CVS-A8, CVS-A9, CVS-A11 | IN PROGRESS (write, 23 Dec 2026) |
+| 2 · Long questions 2/5 | Heart failure; Nitrates; Antihypertensives | CVS-A6, CVS-A7 (+A10, A15), CVS-A8, CVS-A9, CVS-A11 | READY TO BUILD (full depth, new blocks in; written 23 Dec 2026 without a browser: page fit was only checked approximately, so look for overflow) |
 | 2 · Long questions 3/5 | Heart failure; Myocardial infarction; Iron; Antihypertensives; Furosemide | CVS-A12 (+A13), CVS-A14, CVS-A16, CVS-A17, KID-A1 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
 | 2 · Long questions 4/5 | Spironolactone; ACE inhibitors, ARBs; Furosemide; Iron; Heparin | KID-A2, KID-A3, KID-A4, BLD-A1, BLD-A2 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
 | 2 · Long questions 5/5 | Iron; Iron chelation; B12, folate | BLD-A3, BLD-A4, BLD-A5, BLD-A6 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
@@ -199,3 +199,4 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | 2026-12-19 and 20 | Models GEN-A1, GEN-B1, GEN-C1, GEN-D1 | samples | approved by Anmol; without the 22 Dec blocks |
 | 2026-12-20 | Unit 1 · Long questions 1/4 | Pharma-U1-Long-Batch1.pdf, 43 pages | full depth; without the 22 Dec blocks, so REBUILD |
 | 2026-12-23 | Unit 1 · Long questions 1/4: GEN-A1, A2, A3 (+A5), A4 (+A8), A6, A7 | Pharma-U1-Long-Batch1-v2.pdf, 51 pages | Replaces the 20 Dec PDF; has the 22 Dec blocks. No new photos needed. Wrong graphs corrected: IV vs oral (the oral area is now really smaller; chart and sketch), blood level by route (every route now reaches the effective level), clearance sketch, low-clearance sketch labels. Labels that ran out of boxes fixed in 8 shared charts; the 17 unbuilt questions that share charts were test-built and still fit. "Not checked" lines searched: NLEM 2022, GINA 2019, CKD-EPI 2021, India's bioequivalence rule (added to reference file 07). |
+| 2026-12-23 | Unit 1 · Long questions 2/4: ANS-A1 (+A5), A2 (+A6), A3, A4, A7 | Pharma-U1-Long-Batch2-v2.pdf, 44 pages | Replaces the 21 Dec PDF; has the 22 Dec blocks. New photos: neostigmine test before and after, latanoprost pack, Indian hornet. New drawings: front of the eye with drug sites, pressing the tear duct. Corrected: anaphylaxis cascade (mediators hit vessels and airways side by side), atropine and the closed angle (now drawn), OPs are uncharged, not "tertiary". Text that ran out of boxes fixed in shared charts; the 18 other questions that share them were test-built and still fit. "Not checked" lines searched (reference files 07 and 08). Photos still wanted: see library/photo-wishlist.tsv (pyridostigmine strip, neostigmine ampoule, punctal occlusion). |
