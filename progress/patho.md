@@ -33,7 +33,7 @@ In bank order inside each unit: long questions up to 5 per PDF, the other groups
 | 1 · Short notes 2/5 | Hyperaemia; Philadelphia chromosome; Infarction; Acute inflammation; Carcinogens; Tobacco; Giant cells; Turner; Shock | GP-D10, GP-D11 (+D18, D55), GP-D12, GP-D13, GP-D14, GP-D16, GP-D17, GP-D19 (+D30, D47), GP-D20 (+D45) | IN PROGRESS (write, 23 Dec 2026, 20:31 IST) |
 | 1 · Short notes 3/5 | Radiation; Shock; Spread, metastasis; Lab diagnosis; Hyperbilirubinaemia; Embolism; Single-gene disorders; Adaptations | GP-D21 (+D28), GP-D22, GP-D23, GP-D24, GP-D25, GP-D27, GP-D29, GP-D32 | IN PROGRESS (write, 23 Dec 2026, 20:30 IST) |
 | 1 · Short notes 4/5 | Necrosis, gangrene; Carcinoma in situ; Down syndrome; Giant cells; Calcification; Apoptosis; Single-gene disorders; Amyloidosis | GP-D33, GP-D34 (+D36), GP-D35 (+D43, D57), GP-D37 ✔ (+D46), GP-D38 ✔, GP-D39 (+D49), GP-D40, GP-D42 | IN PROGRESS (write, 23 Dec 2026, 20:28 IST) |
-| 1 · Short notes 5/5 | Hypersensitivity; Leprosy; Mediators, complement; Karyotype, Barr body; Embolism; Adaptations; Benign vs malignant; Paraneoplastic | GP-D48, GP-D50, GP-D51, GP-D52, GP-D53, GP-D54, GP-D61, GP-D62 | IN PROGRESS (write, 23 Dec 2026, 20:28 IST) |
+| 1 · Short notes 5/5 | Hypersensitivity; Leprosy; Mediators, complement; Karyotype, Barr body; Embolism; Adaptations; Benign vs malignant; Paraneoplastic | GP-D48, GP-D50, GP-D51, GP-D52, GP-D53, GP-D54, GP-D61, GP-D62 | IN PROGRESS (write, 23 Dec 2026, 20:31 IST) |
 
 ### Patho Unit 2: Haematology (HAEM), 67 to prepare
 
