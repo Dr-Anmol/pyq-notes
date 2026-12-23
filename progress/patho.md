@@ -3,10 +3,13 @@
 IDs are from banks/text/pathology_pyq.md. Page plans and models: subjects/patho/PROFILE.md (approved 22 Dec 2026).
 
 ## Now (23 Dec 2026)
-367 to prepare: Unit 1 General pathology 127 · Unit 2 Haematology 67 · Unit 3 Systemic 1 108 · Unit 4 Systemic 2 65. Written: the 7 sample questions (✔ in the plan) plus GP-A1, GP-A2, GP-A4 and GP-A5. 356 to write.
+367 to prepare: Unit 1 General pathology 127 · Unit 2 Haematology 67 · Unit 3 Systemic 1 108 · Unit 4 Systemic 2 65. Written: the 7 sample questions (✔ in the plan) plus GP-A1, GP-A2, GP-A4, GP-A5, GP-A6, GP-A7, GP-A8 and GP-A10. 352 to write.
 
-- **Next to write:** 1 · Long questions 2/2 (acute inflammation, shock, wound healing, oedema case). Anmol opened this on 22 Dec 2026: Claude Duet writes, one batch at a time, when he says "patho: write the next batch".
-- **Next to build:** nothing yet. A batch becomes READY TO BUILD when all its files pass depth_check.
+- **Next to write:** 1 · Comment on 1/5 (GP-B1 to GP-B9). Anmol opened this on 22 Dec 2026: Claude Duet writes, one batch at a time, when he says "patho: write the next batch".
+- **Next to build:** 1 · Long questions 2/2: GP-A6, GP-A7, GP-A8, GP-A10. A batch becomes READY TO BUILD when all its files pass depth_check.
+  - It needs 38 new photos (30 marked must, 8 nice). `dvt_leg`, `malar_rash_sle` and `nephrotic_periorbital` are reused from batch 1.
+  - The writer had no Chromium: page fit was only estimated (46 pages), so run `build.py --placeholders` first. The tightest are GP-A7 page 1 and GP-A8 page 1.
+  - Two lines on GP-A6 page 9 say "? not checked" (meningococcal vaccine in the Indian schedule; where C3, C4 and CH50 are available).
 - A question marked ✔ is already written and approved. Don't write it again: build it in its place in its batch, so the set Anmol saves is complete and in order. He doesn't save the sample PDFs.
 - **Before writing:** read START.md, subjects/STYLE.md, docs/DEPTH.md, docs/FORMAT.md, subjects/patho/PROFILE.md and the model for the group. Put files in questions/patho/unit<N>/. Robbins chapter numbers come from reference/04-robbins-roadmap.md; India facts from reference/07 or a search.
 - Who does what, and how to claim a batch: START.md, "How the work is split".
@@ -19,7 +22,7 @@ In bank order inside each unit: long questions up to 5 per PDF, the other groups
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 1 · Long questions 1/2 | Oedema; Thrombosis; Acute inflammation; Retinoblastoma; Hypersensitivity | GP-A1, GP-A2, GP-A3 ✔, GP-A4, GP-A5 | BUILT (23 Dec 2026, Patho-U1-Long-Batch1.pdf, 63 pages) |
-| 1 · Long questions 2/2 | Acute inflammation; Shock; Wound healing; Oedema | GP-A6, GP-A7 (+A9), GP-A8, GP-A10 | IN PROGRESS (write, 23 Dec 2026) |
+| 1 · Long questions 2/2 | Acute inflammation; Shock; Wound healing; Oedema | GP-A6, GP-A7 (+A9), GP-A8, GP-A10 | READY TO BUILD (written 23 Dec 2026) |
 | 1 · Comment on 1/5 | Hallmarks, multistep; Oedema; Granuloma, chronic; Wound healing; Amyloidosis; Spread, metastasis; Shock; Infarction | GP-B1, GP-B2, GP-B3, GP-B4 (+B22), GP-B5 (+B41), GP-B6, GP-B7, GP-B8 (+B44), GP-B9 (+B36) | to write |
 | 1 · Comment on 2/5 | Apoptosis vs necrosis; Calcification; Giant cells; Irreversible injury; Adaptations; Granuloma, chronic; Spread, metastasis | GP-B10 (+B11, B30), GP-B12 (+B24, B35), GP-B13, GP-B14, GP-B15, GP-B16, GP-B17, GP-B18 | to write |
 | 1 · Comment on 3/5 | Mediators, complement; Thrombosis; Inflammation is useful; Benign vs malignant; Paraneoplastic; Transudate vs exudate; Granuloma, chronic | GP-B19, GP-B20, GP-B21, GP-B23, GP-B25, GP-B26, GP-B27, GP-B28 | to write |
