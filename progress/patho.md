@@ -6,10 +6,7 @@ IDs are from banks/text/pathology_pyq.md. Page plans and models: subjects/patho/
 367 to prepare: Unit 1 General pathology 127 · Unit 2 Haematology 67 · Unit 3 Systemic 1 108 · Unit 4 Systemic 2 65. Written: the 7 sample questions (✔ in the plan) plus GP-A1, GP-A2, GP-A4 and GP-A5. 356 to write.
 
 - **Next to write:** 1 · Long questions 2/2 (acute inflammation, shock, wound healing, oedema case). Anmol opened this on 22 Dec 2026: Claude Duet writes, one batch at a time, when he says "patho: write the next batch".
-- **Next to build:** 1 · Long questions 1/2: GP-A1 to GP-A5 in order, GP-A3 ✔ included. A batch becomes READY TO BUILD when all its files pass depth_check.
-  - It needs 48 new photos (36 marked must); `dvt_leg` is used in both GP-A1 and GP-A2.
-  - Page fit checked on 23 Dec 2026 with `build.py --placeholders`: 63 pages with night pages, no overflow.
-  - GP-A3's header now reads "Long 3", so the set is numbered 1 to 5.
+- **Next to build:** nothing yet. A batch becomes READY TO BUILD when all its files pass depth_check.
 - A question marked ✔ is already written and approved. Don't write it again: build it in its place in its batch, so the set Anmol saves is complete and in order. He doesn't save the sample PDFs.
 - **Before writing:** read START.md, subjects/STYLE.md, docs/DEPTH.md, docs/FORMAT.md, subjects/patho/PROFILE.md and the model for the group. Put files in questions/patho/unit<N>/. Robbins chapter numbers come from reference/04-robbins-roadmap.md; India facts from reference/07 or a search.
 - Who does what, and how to claim a batch: START.md, "How the work is split".
@@ -21,7 +18,7 @@ In bank order inside each unit: long questions up to 5 per PDF, the other groups
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 1 · Long questions 1/2 | Oedema; Thrombosis; Acute inflammation; Retinoblastoma; Hypersensitivity | GP-A1, GP-A2, GP-A3 ✔, GP-A4, GP-A5 | IN PROGRESS (build, 23 Dec 2026) |
+| 1 · Long questions 1/2 | Oedema; Thrombosis; Acute inflammation; Retinoblastoma; Hypersensitivity | GP-A1, GP-A2, GP-A3 ✔, GP-A4, GP-A5 | BUILT (23 Dec 2026, Patho-U1-Long-Batch1.pdf, 63 pages) |
 | 1 · Long questions 2/2 | Acute inflammation; Shock; Wound healing; Oedema | GP-A6, GP-A7 (+A9), GP-A8, GP-A10 | IN PROGRESS (write, 23 Dec 2026) |
 | 1 · Comment on 1/5 | Hallmarks, multistep; Oedema; Granuloma, chronic; Wound healing; Amyloidosis; Spread, metastasis; Shock; Infarction | GP-B1, GP-B2, GP-B3, GP-B4 (+B22), GP-B5 (+B41), GP-B6, GP-B7, GP-B8 (+B44), GP-B9 (+B36) | to write |
 | 1 · Comment on 2/5 | Apoptosis vs necrosis; Calcification; Giant cells; Irreversible injury; Adaptations; Granuloma, chronic; Spread, metastasis | GP-B10 (+B11, B30), GP-B12 (+B24, B35), GP-B13, GP-B14, GP-B15, GP-B16, GP-B17, GP-B18 | to write |
@@ -91,3 +88,4 @@ In bank order inside each unit: long questions up to 5 per PDF, the other groups
 |---|---|---|---|
 | 2026-12-22 | GP-A3 (long, 15 = 2+7+6), GP-B32, GP-B33, GP-D37, GP-D38 | Patho sample, 36 pages | APPROVED by Anmol: models for groups A, B and D. Less microscopy, more explanation, charts and photos; average-student exam answers |
 | 2026-12-22 | GP-C5 (statement), GP-C18 (difference) | Group C sample, 13 pages | APPROVED by Anmol: models for Answer the following. Mechanisms, infarct timeline and carcinogen table are from textbook knowledge, not looked up |
+| 2026-12-23 | 1 · Long questions 1/2: GP-A1 to GP-A5 | Patho-U1-Long-Batch1.pdf, 63 pages | Built with the 22 and 23 Dec changes; all 48 photos in. Closest match used, and said in the caption: puffy eyelids (low albumin, probable lupus; not nephrotic), red thrombus in an umbilical cord vessel (not a leg vein), torch test (CSF in the scrotum; not a hydrocele) |
