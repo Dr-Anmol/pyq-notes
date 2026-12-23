@@ -234,7 +234,11 @@ def set_blocks(inner, bank):
         if i not in bank: sys.exit(f"question {i} is not a lead in the bank")
         return bank[i]
     allx = {x["id"]: x for q in bank.values() for x in q["also"]}
-    inner = re.sub(r'<ask id="([^"]+)">(.*?)</ask>', lambda m: f'<div class="ask">{q_head(need(m.group(1)))}<div class="pen">{m.group(2)}</div></div>', inner, flags=re.S)
+    def ask(m):
+        a = attrs_of(m.group(1))
+        keys = f'<div class="keys"><b>🔑 Must-write</b> {a["keys"]}</div>' if a.get("keys") else ""
+        return f'<div class="ask">{q_head(need(a["id"]))}<div class="pen">{m.group(2)}{keys}</div></div>'
+    inner = re.sub(r"<ask\s([^>]*)>(.*?)</ask>", ask, inner, flags=re.S)
     inner = re.sub(r'<askhead id="([^"]+)"\s*/>', lambda m: q_head(need(m.group(1))), inner)
 
     def rew(m):
@@ -250,6 +254,7 @@ def set_blocks(inner, bank):
         a = attrs_of(m.group(1))
         cells = "".join(f'<div class="lb"><i>{n}</i><b>{t}</b><span>{a.get(k, "")}</span></div>' for n, (k, t) in enumerate((("sample", "Sample"), ("see", "See it"), ("grow", "Grow it"), ("test", "Test it")), 1))
         return f'<div class="labf">{cells}</div>'
+    inner = re.sub(r'\s+(<span class="star">)', r"&nbsp;\1", inner)  # a star never sits alone on a line
     return re.sub(r"<lab\b(.*?)/>", lab, inner, flags=re.S)
 
 
@@ -306,6 +311,20 @@ def build_sets(paths):
     return "\n".join(out)
 
 
+def thin_answers(files):
+    """Short answers in a disease set that miss the agreed minimum (subjects/micro/PROFILE.md, "Exam answers")."""
+    out = []
+    for f in files:
+        for at, x in re.findall(r"<ask\s([^>]*)>(.*?)</ask>", open(f).read(), re.S):
+            i = attrs_of(at)["id"]; g = i.split("-")[1][0]; why = []
+            if x.count("<li") + max(0, x.count("<tr") - x.count("<table")) < 5: why.append("fewer than 5 points")
+            if "<sketch" not in x and "<table" not in x: why.append("no sketch or table")
+            if g == "C" and "Hence" not in x: why.append('no "Hence, ..." line')
+            if g == "D" and "<table" not in x: why.append("a difference needs a table")
+            if why: out.append(f"{i}: " + ", ".join(why))
+    return out
+
+
 def main(a):
     files = [x for x in a if x.endswith(".html")]
     outpdf = a[a.index("-o") + 1] if "-o" in a else "out/out.pdf"
@@ -325,7 +344,9 @@ def main(a):
     left = [] if PLACEHOLDERS else [(os.path.basename(f)[:-5], k) for f in files for k in re.findall(r"<!--\s*PHOTO NEEDED: key=([\w-]+)", open(f).read())]
     if left:
         print(f"PHOTOS STILL MISSING: {len(left)}. " + ", ".join(f"{k} ({q})" for q, k in left) + "\nFind them (tools/photos.py: papers, nature, article, category, search) before sending this PDF.")
-    sys.exit(r.returncode or (2 if left else 0))
+    thin = thin_answers(sets)
+    if thin: print("SHORT ANSWERS BELOW THE MINIMUM:\n" + "\n".join(thin))
+    sys.exit(r.returncode or (2 if left or thin else 0))
 
 
 if __name__ == "__main__":

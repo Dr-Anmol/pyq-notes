@@ -130,6 +130,41 @@ The pen answer covers every part the question asks, written as an average studen
 
 **Pathology long question** (approved model `questions/patho/unit1/GP-A3.html`, 22 Dec 2026, 11 pages + night page): 1 idea (`c121`) · 2 why-ladder + normal first · 3 part (a) · 4–6 part (b) (vascular; cellular I; cellular II) · 7–8 part (c) · 9 patient + report + look-alikes + India + since Robbins · 10–11 exam answer (one heading per part, marks split from the bank in the skeleton). One page per marked part, more for the biggest part. Microscopy brief; mechanism charts and clinical photos first.
 
+## Disease sets (microbiology; added 23 Dec 2026 with sample M1)
+
+Micro teaches one disease, then answers all its questions, so its files are different. Rules on what goes in: subjects/micro/PROFILE.md. Model: `questions/micro/M1/`. One file per disease or topic, `questions/micro/M<n>/<k>-<name>.html`; all files of a PDF are built together, in order:
+
+`python3 build.py questions/micro/M1/*.html -o out/Micro-M1.pdf --preview`
+
+A file with a `set:` line in its front matter is a disease set. Pharma and patho files have none and build exactly as before; don't mix the two kinds in one PDF.
+
+```
+---
+set: Malaria            # name printed on every page
+subject: micro
+pdf: M1
+size: must              # must (🔴) · less (🟡) · exam (⚪)
+ids: BSI-A1 BSI-A7 …    # its lead questions, in the order of the PDF plan
+---
+```
+
+**Never type a question, year, ×N, mark or priority.** The builder copies them from banks/text by ID (spelling mistakes included), and stops with an error if a lead, or a reworded long question, has no answer in the file. It also refuses (exit code 2) a short answer with fewer than 5 points, no sketch or table, a "Comment on" without "Hence, …", or a difference without a table.
+
+| Tag | What it makes |
+|---|---|
+| `<spot>…</spot>` | Goes on page 1, left side ("Spot the disease": clue table, look-alikes). The right side, "What is inside" with page numbers, makes itself. Use `<table class="clue">`. |
+| `<page title="…" layout="c2">…</page>` | One page. `c2` two columns, `c3` three (short answers), `c32` wide + narrow. Put each column in `<div class="col">`. |
+| `<ask id="GM-B7" keys="word · word">…</ask>` | One short answer: header, exact question (short rewordings listed under it), the pen answer, and a "Must-write" line of key words at the bottom. Three fit on a `c3` page. |
+| `<askhead id="BSI-A1"/>` | Header and exact question only, for a long question. Follow it with `<div class="pen">`. |
+| `<bk n="4">Laboratory diagnosis</bk>` | Numbered building-block heading inside the pen answer. |
+| `<reworded id="BSI-A8" write="1 2 3 4 6">note</reworded>` | A long question's rewording: its exact text, then "Write ①②③④⑥" and a short note (diagnosis, what to end with). |
+| `<lab sample="…" see="…" grow="…" test="…"/>` | The four lab boxes: Sample → See it → Grow it → Test it. Simple tags such as `<b>` work inside; no double quotes. |
+| `<lastlook><div class="col">…</div></lastlook>` | Columns for the PDF's one "Last look" page (three columns in all, shared by the sets). |
+
+Every other block works inside (`<photo>`, `<chart>`, `<sketch>`, `<ladder>`, `<skeleton>`, `<top3>`, `.rule`, `.warn`, `.box`, `.alike`, `.india`, `.note`, `.self`).
+
+**Page plan of the model (19 pages, 20 questions):** 1 spot + contents · 2-6 malaria explained (idea and why-ladder; life cycle and fever graph; why it kills; look-alike parasites, relapse; doctor's page: test, treat, prevent) · 7-8 long question 1 in blocks 1-8 · 9 its six rewordings · 10-11 long questions 2 and 3 · 12-14 eight short answers, three to a page, then the close · 15 culture media in half a page + first answer · 16-18 eight answers + close · 19 last look.
+
 ## Photo-needed notes (written where no photo can be fetched)
 
 A writer that can't reach the photo sites (Claude Duet) leaves an HTML comment in the question file where a new photo belongs, instead of a `<photo>` tag. Start "show:" with **must** (he has to recognise it) or **nice** (background). In older notes without the word, a sign, lesion, ECG, smear or device he must recognise is a must; strips, packs and plants are nice:

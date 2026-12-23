@@ -1,6 +1,6 @@
 # Microbiology profile (decided with Anmol, 23 Dec 2026)
 
-Bank: banks/text/microbiology_pyq.md. PDF list and status: progress/micro.md. **Status: the plan is agreed; the sample (M1) is not made or approved yet, so make M1 when Anmol asks, and don't write any other micro PDF until he approves it.**
+Bank: banks/text/microbiology_pyq.md. PDF list and status: progress/micro.md. **Status: the plan is agreed and the sample M1 (malaria + culture media, questions/micro/M1/, 19 pages) is built, 23 Dec 2026. Don't write any other micro PDF until Anmol approves it.** File format: docs/FORMAT.md, "Disease sets".
 
 ## What Anmol wants from micro
 Good pass marks, and a proper understanding of the diseases every doctor meets. Not topper level. His pharma and patho PDFs take long to read; micro must be **short, simple and easy to learn**. Where this file differs from subjects/STYLE.md or docs/DEPTH.md, **this file wins for micro**: the depth bar, the 5-page plan per question, the photo and chart counts and the night page after every question do NOT apply.
@@ -20,7 +20,7 @@ Each disease (or topic) is one set:
 ## Exam answers
 Same look as questions/pharma/unit1/GEN-A1.html, pages 6-7: skeleton strip, average student's answer (black-pen headings, blue-pen content), pencil "Draw" sketch.
 - **Long question:** about 1½ pages, one heading per marked part, with the paper's marks.
-- **Short note, comment on, difference:** about ½ page, **at least 5 points** (they carry 5-6 marks) and a small sketch or table. "Comment on" ends with "Hence, …". A difference is a table.
+- **Short note, comment on, difference:** about ½ page (in the sample: one column of a three-column page), **at least 5 points** (they carry 5-6 marks) and a small sketch or table. "Comment on" ends with "Hence, …". A difference is a table.
 - **Building blocks.** Long questions ask the same parts again and again. Write each block once per disease in the same words, and let each question say which blocks it needs: Diagnosis (with the clues) · Organism · Spread · Pathogenesis · Lab diagnosis · Complications · Treatment · Prevention.
 - Question wording, ID, ×N and years exactly as in the bank. Rewordings are listed under their lead; any extra part they ask gets its own heading.
 

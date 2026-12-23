@@ -168,7 +168,7 @@ figure .credit{color:#8a8a8a}
 .set .idx .k{white-space:nowrap}.set .idx .k small{font-weight:500;color:#777;white-space:normal}
 .set .idx .pg{white-space:nowrap;color:#1c3d9c;font-weight:650;text-align:right}
 .bn{display:inline-flex;align-items:center;justify-content:center;width:4.6mm;height:4.6mm;border-radius:50%;background:#1a1a1a;color:#fff;font:700 7.6pt "Inter";vertical-align:.4mm;margin-right:.6mm;text-decoration:none}
-.pen h2 .bn{text-decoration:none}
+.set .pen h2 .bn{text-decoration:none}
 .ask{display:flex;flex-direction:column;min-height:0}
 .askq{border-left:1mm solid #1f5f8b;background:#f4f7fa;border-radius:0 1.5mm 0 0;padding:2mm 3mm}
 .askq .hd,.rew .hd{font-size:7.6pt;color:#666}.askq .hd b,.rew .hd b{color:#1f5f8b}
@@ -180,10 +180,10 @@ figure .credit{color:#8a8a8a}
 .set .c3 .pen table{font-size:9.6pt}.set .c3 .pen th{font-size:9.6pt}.set .c3 .pen th,.set .c3 .pen td{padding:.8mm 1.2mm}
 .set .c3 .pen ol,.set .c3 .pen ul{padding-left:4.8mm}
 .set .c3 .sketch{padding:1.4mm 2mm 1.6mm}
-.pen p+ol,.pen p+ul{margin-top:.6mm}
+.set .pen p+ol,.set .pen p+ul{margin-top:.6mm}
 .rew{border-left:.8mm solid #c9c9c9;padding:.4mm 0 .4mm 2.6mm}
-.rew .qr,.rew .qq{font-size:8pt;line-height:1.32;color:#222}
-.rew .wr{font-size:8pt;color:#1c3d9c;margin-top:.6mm;line-height:1.35}
+.rew .qr,.rew .qq{font-size:8.9pt;line-height:1.38;color:#222}
+.rew .wr{font-size:8.9pt;color:#1c3d9c;margin-top:1mm;line-height:1.42}
 .rew .bn{width:3.9mm;height:3.9mm;font-size:6.6pt;background:#1c3d9c;vertical-align:.1mm}
 /* lab diagnosis formula: Sample, See it, Grow it, Test it */
 .labf{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:2mm}
@@ -193,5 +193,9 @@ figure .credit{color:#8a8a8a}
 .lb span b{display:inline;font:650 8.2pt "Inter";color:#111;margin:0}
 .lb:not(:last-child)::after{content:"";position:absolute;right:-1.9mm;top:50%;border:1.1mm solid transparent;border-left-color:#1f5f8b;border-right:none;transform:translateY(-50%)}
 .look .body{gap:5mm}.look .sketch svg{max-height:34mm}
-.look h2{font-size:11.4pt}.look p,.look li,.look td{font-size:8.8pt}
-.clue{font-size:8.7pt}.clue td{padding:1mm 1.4mm}
+.look h2{font-size:11.4pt}.look td{padding:.7mm 1.4mm}.look p,.look li,.look td{font-size:8.8pt}
+.clue{font-size:8.3pt;line-height:1.32}.clue td{padding:.8mm 1.4mm}.clue th{padding:.8mm 1.4mm}
+.set .col>h2{margin-bottom:-1.4mm}.set .col>p+p{margin-top:-1.4mm}
+.ask .pen{display:flex;flex-direction:column}
+.keys{margin-top:auto;border-top:.4pt solid #e2dcc6;padding-top:1.4mm;font:500 8pt/1.35 "Inter";color:#444}.keys b{color:#1a1a1a;margin-right:.6mm}
+.set .pen .note{font-family:"Inter";color:#6b6b6b}

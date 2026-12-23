@@ -10,9 +10,8 @@ ids: GM-B6 GM-B7 GM-B8 GM-B14 GM-C3 GM-C8 GM-C25 IMM-C22 GM-D12
 <h2>🧫 Culture media: the clue, then the medium</h2>
 <table class="clue">
 <tr><th>Clue in the question</th><th>Medium</th><th>Kind</th></tr>
-<tr><td>Cough for 3 weeks, tubercle bacilli to be grown</td><td class="k">Löwenstein-Jensen (LJ)</td><td>selective, solid</td></tr>
-<tr><td>Rice-water stool, sample must travel to the lab</td><td class="k">Cary-Blair or VR</td><td>transport</td></tr>
-<tr><td>Same stool, few vibrios among many germs</td><td class="k">Alkaline peptone water, then TCBS</td><td>enrichment, then selective</td></tr>
+<tr><td>Cough for 3 weeks, tubercle bacilli</td><td class="k">Löwenstein-Jensen (LJ)</td><td>selective, solid</td></tr>
+<tr><td>Rice-water stool</td><td class="k">Cary-Blair or VR → alkaline peptone water → TCBS</td><td>carry → enrich → select</td></tr>
 <tr><td>Ringworm, thrush, any fungus</td><td class="k">Sabouraud dextrose agar (SDA)</td><td>selective</td></tr>
 <tr><td>Child with meningitis, <i>H. influenzae</i></td><td class="k">Chocolate agar</td><td>enriched</td></tr>
 </table>
@@ -25,10 +24,6 @@ ids: GM-B6 GM-B7 GM-B8 GM-B14 GM-C3 GM-C8 GM-C25 IMM-C22 GM-D12
 <chart name="cm-family"/>
 <div class="rule"><b>Think of a wedding buffet.</b> Enriched = extra dishes for fussy guests. Enrichment = the crowd is held at the gate for some hours, so our guest eats more. Selective = a guard lets only our guest in. Indicator = a coloured badge. Transport = a packed lunch box for the road.<br><b>Where the analogy breaks:</b> transport medium has almost <b>no food</b>, so nobody multiplies on the way.</div>
 <div class="warn"><b>Most common mistake:</b> enrich<b>ED</b> and enrich<b>MENT</b> are not the same. EnrichED = extra blood or serum, <b>solid</b>, blocks nobody. EnrichMENT = <b>liquid</b>, holds back the unwanted germs.</div>
-<div class="ph2">
-<photo key="agar_blood_choc" h="33mm"><b>Blood agar and chocolate agar.</b> No chocolate in it, only heated blood.</photo>
-<photo key="agar_mac_lf_nlf" h="33mm"><b>MacConkey agar:</b> pink colonies ferment lactose, pale ones do not.</photo>
-</div>
 </div>
 <div class="col">
 <ask id="GM-B6">
@@ -44,11 +39,15 @@ ids: GM-B6 GM-B7 GM-B8 GM-B14 GM-C3 GM-C8 GM-C25 IMM-C22 GM-D12
 </ol>
 <sketch name="sketch-cm-lj" title="Draw: LJ slope" time="40 s"/>
 </ask>
+<div class="ph2">
+<photo key="agar_blood_choc" h="24mm"><b>Blood agar and chocolate agar.</b> No chocolate in it, only heated blood.</photo>
+<photo key="agar_mac_lf_nlf" h="24mm"><b>MacConkey agar:</b> pink colonies ferment lactose, pale ones do not.</photo>
+</div>
 </div>
 </page>
 
 <page title="✍ Short notes" layout="c3">
-<ask id="GM-B7">
+<ask id="GM-B7" keys="alive, not multiplying · Stuart · Cary-Blair · VR · VTM">
 <p><b>Definition:</b> a medium that keeps the germ <b>alive</b> from patient to laboratory <b>without letting it multiply</b>. <span class="star">★</span></p>
 <ol>
 <li><b>Why needed:</b> delicate germs die by drying, and hardy ones overgrow.</li>
@@ -70,7 +69,7 @@ ids: GM-B6 GM-B7 GM-B8 GM-B14 GM-C3 GM-C8 GM-C25 IMM-C22 GM-D12
 </ol>
 <sketch name="sketch-cm-transport" title="Draw: swab in medium" time="30 s"/>
 </ask>
-<ask id="GM-B8">
+<ask id="GM-B8" keys="liquid · selenite F · tetrathionate · alkaline peptone water · subculture">
 <p><b>Definition:</b> a <b>liquid</b> medium that <b>holds back the unwanted germs</b>, so that the wanted germ increases in number. <span class="star">★</span></p>
 <ol>
 <li><b>Why needed:</b> stool has few pathogens among millions of normal germs.</li>
@@ -89,7 +88,7 @@ ids: GM-B6 GM-B7 GM-B8 GM-B14 GM-C3 GM-C8 GM-C25 IMM-C22 GM-D12
 </ol>
 <sketch name="sketch-cm-enrich" title="Draw: before and after" time="45 s"/>
 </ask>
-<ask id="GM-B14">
+<ask id="GM-B14" keys="solid · inhibitor · LJ, TCBS, XLD, SDA">
 <p><b>Definition:</b> a <b>solid</b> medium with a substance that <b>stops unwanted germs</b> and lets the wanted germ form colonies. <span class="star">★</span></p>
 <table>
 <tr><th>Medium</th><th>What blocks</th><th>Grows</th></tr>
@@ -111,7 +110,7 @@ ids: GM-B6 GM-B7 GM-B8 GM-B14 GM-C3 GM-C8 GM-C25 IMM-C22 GM-D12
 </page>
 
 <page title="✍ Comment on" layout="c3">
-<ask id="GM-C3">
+<ask id="GM-C3" keys="lactose is heat-sensitive · tyndallisation, 100 °C, 20 min, 3 days">
 <p><b>True.</b> MacConkey agar has <b>lactose</b>, and sugar is spoiled by too much heat. <span class="star">★</span></p>
 <ol>
 <li>Usual media are autoclaved at <b>121 °C, 15 min, 15 lb pressure</b>.</li>
@@ -123,9 +122,9 @@ ids: GM-B6 GM-B7 GM-B8 GM-B14 GM-C3 GM-C8 GM-C25 IMM-C22 GM-D12
 </ol>
 <sketch name="sketch-cm-tyndall" title="Draw: tyndallisation" time="45 s"/>
 <p><b>Hence,</b> MacConkey medium needs gentle heating to protect lactose.</p>
-<p class="note" style="font-family:Inter;color:var(--dim)">Practice today: many ready-made powders are autoclaved at 121 °C for only 15 min, never longer. I'm not certain which method the examiner wanted, so write the reason (lactose) first.</p>
+<p class="note">Practice today: many ready-made powders are autoclaved at 121 °C for only 15 min, never longer. I'm not certain which method the examiner wanted, so write the reason (lactose) first.</p>
 </ask>
-<ask id="GM-C8">
+<ask id="GM-C8" keys="bile salt = selective · lactose + neutral red = indicator · pink vs pale">
 <p><b>True.</b> One plate does two jobs.</p>
 <p><b>Contents:</b> peptone, <b>lactose</b>, <b>bile salt</b>, <b>neutral red</b>, agar (some also have crystal violet).</p>
 <ol>
@@ -139,7 +138,7 @@ ids: GM-B6 GM-B7 GM-B8 GM-B14 GM-C3 GM-C8 GM-C25 IMM-C22 GM-D12
 <sketch name="sketch-cm-mac" title="Draw: MacConkey plate" time="45 s"/>
 <p><b>Hence,</b> bile salt makes it selective, and lactose with neutral red makes it an indicator medium.</p>
 </ask>
-<ask id="GM-C25">
+<ask id="GM-C25" keys="pH 5.6 · 4% dextrose · chloramphenicol · cycloheximide">
 <p><b>True.</b> Sabouraud dextrose agar (SDA) suits fungi and does not suit bacteria.</p>
 <ol>
 <li><b>Contents:</b> peptone, <b>4% dextrose</b>, agar.</li>
@@ -156,7 +155,7 @@ ids: GM-B6 GM-B7 GM-B8 GM-B14 GM-C3 GM-C8 GM-C25 IMM-C22 GM-D12
 </page>
 
 <page title="✍ Comment on · difference · close" layout="c3">
-<ask id="IMM-C22">
+<ask id="IMM-C22" keys="factor X (hemin) · factor V (NAD) · NADase destroyed · satellitism">
 <p><b>True.</b> H. influenzae needs two blood factors: <b>X (hemin)</b> and <b>V (NAD)</b>. <span class="star">★</span></p>
 <ol>
 <li><b>Blood agar:</b> X is present, but V stays <b>inside red cells</b>.</li>
@@ -169,7 +168,7 @@ ids: GM-B6 GM-B7 GM-B8 GM-B14 GM-C3 GM-C8 GM-C25 IMM-C22 GM-D12
 <sketch name="sketch-cm-satellite" title="Draw: satellitism" time="60 s"/>
 <p><b>Hence,</b> chocolate agar gives both factors freely and is preferred.</p>
 </ask>
-<ask id="GM-D12">
+<ask id="GM-D12" keys="solid vs liquid · colonies vs numbers · second step vs first step">
 <table>
 <tr><th></th><th>Selective</th><th>Enrichment</th></tr>
 <tr><td><b>State</b></td><td><b>solid</b></td><td><b>liquid</b></td></tr>
@@ -208,7 +207,7 @@ ids: GM-B6 GM-B7 GM-B8 GM-B14 GM-C3 GM-C8 GM-C25 IMM-C22 GM-D12
 <tr><th>Medium</th><th>Kind</th><th>Remember</th></tr>
 <tr><td class="k">Blood agar</td><td>enriched</td><td>extra food</td></tr>
 <tr><td class="k">Chocolate agar</td><td>enriched</td><td>heated blood, X + V, H. influenzae</td></tr>
-<tr><td class="k">Selenite F</td><td>enrichment</td><td>liquid, Salmonella, Shigella</td></tr>
+<tr><td class="k">Selenite F</td><td>enrichment</td><td>liquid, Salmonella</td></tr>
 <tr><td class="k">Alk. peptone water</td><td>enrichment</td><td>pH 8.6, Vibrio</td></tr>
 <tr><td class="k">MacConkey</td><td>selective + indicator</td><td>bile salt; lactose → pink</td></tr>
 <tr><td class="k">TCBS</td><td>selective + indicator</td><td>cholera = yellow</td></tr>
@@ -218,6 +217,5 @@ ids: GM-B6 GM-B7 GM-B8 GM-B14 GM-C3 GM-C8 GM-C25 IMM-C22 GM-D12
 </table>
 <sketch name="sketch-cm-mac" title="MacConkey" time="45 s"/>
 <sketch name="sketch-cm-lj" title="LJ" time="40 s"/>
-<sketch name="sketch-cm-satellite" title="Satellitism" time="60 s"/>
 </div>
 </lastlook>
