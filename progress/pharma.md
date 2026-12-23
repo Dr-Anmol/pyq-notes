@@ -62,7 +62,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 2 · Long questions 1/5 | Statins; Heart failure; ACE inhibitors, ARBs; Myocardial infarction | CVS-A1, CVS-A2, CVS-A3, CVS-A4, CVS-A5 | READY TO BUILD (full depth, new blocks in) |
-| 2 · Long questions 2/5 | Heart failure; Nitrates; Antihypertensives | CVS-A6, CVS-A7 (+A10, A15), CVS-A8, CVS-A9, CVS-A11 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
+| 2 · Long questions 2/5 | Heart failure; Nitrates; Antihypertensives | CVS-A6, CVS-A7 (+A10, A15), CVS-A8, CVS-A9, CVS-A11 | IN PROGRESS (write, 23 Dec 2026) |
 | 2 · Long questions 3/5 | Heart failure; Myocardial infarction; Iron; Antihypertensives; Furosemide | CVS-A12 (+A13), CVS-A14, CVS-A16, CVS-A17, KID-A1 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
 | 2 · Long questions 4/5 | Spironolactone; ACE inhibitors, ARBs; Furosemide; Iron; Heparin | KID-A2, KID-A3, KID-A4, BLD-A1, BLD-A2 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
 | 2 · Long questions 5/5 | Iron; Iron chelation; B12, folate | BLD-A3, BLD-A4, BLD-A5, BLD-A6 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
