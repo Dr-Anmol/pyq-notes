@@ -6,7 +6,7 @@ IDs are from banks/text/microbiology_pyq.md. Rules, sizes and answer style: subj
 353 to prepare; 20 done in the sample. They are grouped by disease into 23 PDFs, about 420 pages in all (an estimate: about 160 of explanation, 240 of exam answers, 23 last-look pages).
 
 - **M1 (malaria + culture media) is APPROVED by Anmol, 23 Dec 2026 ("this is good work, approved"), and is the official sample for every micro PDF.** 19 pages, files in questions/micro/M1/. Copy its structure, page plan, length and level.
-- **ON HOLD: don't start M2 yet (Anmol, 23 Dec 2026).** Write or build M2 to M23 only after he asks for micro himself (for example "micro write"). Then M2 comes first and the usual split applies (START.md, "How the work is split").
+- **M2 is off hold: micro was asked for on 23 Dec 2026 ("micro write").** M3 to M23 stay on hold until he asks for micro again; then the next one in the table comes first and the usual split applies (START.md, "How the work is split").
 - Order: must-know diseases first, exam-only topics last. If Anmol names a disease, that comes first.
 - The builder makes disease sets (added with M1): docs/FORMAT.md, "Disease sets (microbiology)". Copy the structure of questions/micro/M1/. Build: `python3 build.py questions/micro/M<n>/*.html -o out/Micro-M<n>.pdf --preview`.
 
@@ -16,7 +16,7 @@ IDs are from banks/text/microbiology_pyq.md. Rules, sizes and answer style: subj
 | PDF | Diseases and questions | Questions | Pages (about) | Status |
 |---|---|---|---|---|
 | M1 | 🔴 **Malaria**: BSI-A1 (+A8, A19, A20, A21, A22, A30), BSI-A7, BSI-A23, BSI-C4, BSI-C5, BSI-C10, BSI-C18, BSI-C19 (+C20, C21), BSI-C22, BSI-D2 (+D4), BSI-D3<br>⚪ **Culture media**: GM-B6, GM-B7, GM-B8, GM-B14, GM-C3, GM-C8, GM-C25, GM-D12, IMM-C22 | 20 | 19 | BUILT (23 Dec 2026, Micro-M1.pdf, 19 pages): **APPROVED SAMPLE** |
-| M2 | 🔴 **Dengue, arboviruses, Zika**: BSI-A16 (+A17, A18), BSI-B4, BSI-C9, BSI-C16, BSI-C17 (+C31), MISC-B3<br>🔴 **Enteric fever (typhoid)**: BSI-A5 (+A11, A12, A13, A27, A28, A29), BSI-C8 (+C14, C15), BSI-C11, BSI-D1, BSI-D9<br>🟡 **Scrub typhus**: BSI-B3 | 12 | 19 | WAIT: on hold until Anmol asks |
+| M2 | 🔴 **Dengue, arboviruses, Zika**: BSI-A16 (+A17, A18), BSI-B4, BSI-C9, BSI-C16, BSI-C17 (+C31), MISC-B3<br>🔴 **Enteric fever (typhoid)**: BSI-A5 (+A11, A12, A13, A27, A28, A29), BSI-C8 (+C14, C15), BSI-C11, BSI-D1, BSI-D9<br>🟡 **Scrub typhus**: BSI-B3 | 12 | 19 | IN PROGRESS (write, 23 Dec 2026) |
 | M3 | 🔴 **HIV/AIDS, opportunistic infections**: BSI-A9 (+A14, A15, A31), BSI-B2, BSI-B5, BSI-C1, BSI-C3, BSI-C30, HEP-A2, ANX-C3<br>🟡 **TORCH, toxoplasmosis**: MISC-B1, MISC-C1 | 10 | 14 | WAIT: on hold until Anmol asks |
 | M4 | 🔴 **Tuberculosis**: RS-A4, RS-A6 (+A7, A8, A11, A12, A15), RS-B7, RS-C8, RS-C12<br>🟡 **Atypical mycobacteria**: RS-B1 (+B2), RS-C4, RS-D2<br>🟡 **Leprosy**: SST-A2, SST-A5 (+A6) | 10 | 18 | WAIT: on hold until Anmol asks |
 | M5 | 🔴 **Viral hepatitis, blood safety**: HEP-A3 (+A4, A5, A7), HEP-A6, HEP-B1, HEP-B5, HEP-C1, HEP-C3, BSI-A10, ANX-C5<br>🟡 **Hydatid cyst**: HEP-A1 (+A8), HEP-B2, HEP-C2 | 11 | 16 | WAIT: on hold until Anmol asks |
