@@ -12,7 +12,7 @@ IDs are from banks/text/microbiology_pyq.md. Rules, sizes and answer style: subj
 - The builder makes disease sets (added with M1): docs/FORMAT.md, "Disease sets (microbiology)". Copy the structure of questions/micro/M1/. Build: `python3 build.py questions/micro/M<n>/*.html -o out/Micro-M<n>.pdf --preview`.
 
 ## PDF plan
-🔴 must-know · 🟡 less common · ⚪ exam-only. Codes are lead questions; rewordings in brackets are answered with the lead. Every one of the 353 lead questions is here exactly once. Status: WAIT · to write · READY TO BUILD · IN PROGRESS (write or build, date) · BUILT (date, PDF, pages).
+🔴 must-know · 🟡 less common · ⚪ exam-only. Codes are lead questions; rewordings in brackets are answered with the lead. Every one of the 353 lead questions is here exactly once. Status: WAIT · to write · READY TO BUILD · IN PROGRESS (write or build, date, time) · BUILT (date, PDF, pages).
 
 | PDF | Diseases and questions | Questions | Pages (about) | Status |
 |---|---|---|---|---|

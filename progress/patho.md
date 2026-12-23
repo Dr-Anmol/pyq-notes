@@ -12,7 +12,7 @@ IDs are from banks/text/pathology_pyq.md. Page plans and models: subjects/patho/
 - Who does what, and how to claim a batch: START.md, "How the work is split".
 
 ## Batch plan
-In bank order inside each unit: long questions up to 5 per PDF, the other groups up to 10. Codes are lead questions; rewordings in brackets are answered on the lead's pages. Status: to write · READY TO BUILD · IN PROGRESS (write or build, date) · BUILT (date, PDF, pages).
+In bank order inside each unit: long questions up to 5 per PDF, the other groups up to 10. Codes are lead questions; rewordings in brackets are answered on the lead's pages. Status: to write · READY TO BUILD · IN PROGRESS (write or build, date, time) · BUILT (date, PDF, pages).
 
 ### Patho Unit 1: General pathology (GP), 127 to prepare
 
@@ -26,7 +26,7 @@ In bank order inside each unit: long questions up to 5 per PDF, the other groups
 | 1 · Comment on 4/5 | Spread, metastasis; Amyloidosis; Tobacco; Grade and stage; Necrosis, gangrene; Oedema; Benign vs malignant | GP-B29 (+B37, B47), GP-B31, GP-B32 ✔, GP-B33 ✔, GP-B34, GP-B38 (+B43), GP-B39, GP-B40 | READY TO BUILD (written 23 Dec 2026) |
 | 1 · Comment on 5/5 | Hypersensitivity; Necrosis, gangrene; Shock; Viral immunity; Angiogenesis; Apoptosis; Wound healing; Thrombosis | GP-B42, GP-B45, GP-B46, GP-B48, GP-B49, GP-B50, GP-B51, GP-B52 | READY TO BUILD (written 23 Dec 2026) |
 | 1 · Answer the following 1/4 | Granuloma, chronic; Cell cycle, p53; Cytokine storm; Lab diagnosis; Single-gene disorders; Down syndrome | GP-C1, GP-C2, GP-C3, GP-C4, GP-C5 ✔, GP-C6, GP-C7, GP-C8, GP-C9 | READY TO BUILD (written 23 Dec 2026) |
-| 1 · Answer the following 2/4 | Wound healing; Adaptations; Oedema; Carcinogens; Tobacco; Philadelphia chromosome; Amyloidosis; Calcification; Apoptosis vs necrosis | GP-C10 (+C19), GP-C11, GP-C12, GP-C13, GP-C14, GP-C15, GP-C16, GP-C17, GP-C18 ✔ (+C33) | to write |
+| 1 · Answer the following 2/4 | Wound healing; Adaptations; Oedema; Carcinogens; Tobacco; Philadelphia chromosome; Amyloidosis; Calcification; Apoptosis vs necrosis | GP-C10 (+C19), GP-C11, GP-C12, GP-C13, GP-C14, GP-C15, GP-C16, GP-C17, GP-C18 ✔ (+C33) | IN PROGRESS (write, 23 Dec 2026) |
 | 1 · Answer the following 3/4 | Oedema; Necrosis, gangrene; Thrombosis; Hallmarks, multistep; Benign vs malignant; Amyloidosis; Hyperbilirubinaemia; ADCC | GP-C20, GP-C21, GP-C22, GP-C23, GP-C24 (+C29), GP-C25, GP-C26, GP-C27, GP-C28 | to write |
 | 1 · Answer the following 4/4 | Thrombosis; Transudate vs exudate; Hypersensitivity; Adaptations; Embolism; Necrosis, gangrene; Lab diagnosis | GP-C30, GP-C31 (+C37), GP-C32, GP-C34, GP-C35, GP-C36, GP-C38, GP-C39 | to write |
 | 1 · Short notes 1/5 | Klinefelter; Retinoblastoma; Free radicals; Granuloma, chronic; Lab diagnosis; Hypersensitivity; Karyotype, Barr body; Thrombosis | GP-D1 (+D15, D26, D59), GP-D2, GP-D3 (+D44, D58), GP-D4 (+D41), GP-D5 (+D60), GP-D6, GP-D7 (+D31), GP-D8, GP-D9 (+D56) | to write |
