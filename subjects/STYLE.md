@@ -15,7 +15,7 @@ Shared blocks in every question (see docs/FORMAT.md): visual summary on page 1 (
 7. **Cross-subject links** give the ID AND the exact question wording, e.g. "🔗 Patho RS-B1 ×4: 'Discuss the pathogenesis of primary tuberculosis.'" Never a bare ID.
 8. **Night-before page** right after each question, one question per page (Q1, its night page, Q2, its night page…): skeleton strip, ★ top 3 and the pencil sketches drawn big.
 9. No grading of written answers (not wanted).
-10. Subject order for writing: Pharma Unit 1 (written, 22 Dec 2026) → Patho Unit 1 (now) → Micro Unit 1 → then the next units (Anmol decides).
+10. Subject order is NOT a fixed rule (Anmol, 23 Dec 2026). His usual plan is Pharma Unit 1 (written, 22 Dec 2026) → Patho Unit 1 → Micro Unit 1 → then the next units, but it can change with what he wants to do first: whatever subject or unit he names comes first. When he doesn't name one, follow the usual plan.
 11. **Marks:** long = 15 marks; explain why, mechanism and short notes = 5-6 marks. Pages: long 6-7; explain why, mechanism and short note 5 each (plus the night page). Updated 2026-12-20: B, C and D went from 4-5 / 3 / 3 pages to 5, to fit the visuals in item 15.
 12. **Only "to prepare" questions get pages.** Reworded repeats are printed on their lead's page 1 (exact text, ID, year), and any extra part they ask gets its own heading in the lead's answer.
 13. **"Also asked on this topic" box** on page 1 lists same-topic questions from other groups with exact wording. Those still get full pages of their own later (Anmol may study out of order; repeats help revision).

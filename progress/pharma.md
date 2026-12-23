@@ -13,7 +13,7 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 | **All** | **435** | **108** | **83** | **244** | **0** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
-- **Next to write:** nothing in pharma until Patho Unit 1 and Micro Unit 1 are written (Anmol, 22 Dec 2026). Then the REDO rows of Unit 2, in order.
+- **Next to write:** the REDO rows of Unit 2, in order. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
 - **New blocks, 22 Dec 2026:** all 108 full-depth files got a viva box, look-alikes, a fuller night-before page and a "Since KDT8" line; 69 got a report or prescription to read. Every page was test-built with `--placeholders`: nothing overflows once the photos are in. PDFs built before this date (Long Batch 1 on 20 Dec, Long Batch 2 on 21 Dec, the samples) don't have them.
 - Who does what, and how to claim a batch: START.md, "How the work is split".
 
