@@ -4,151 +4,298 @@ label: Unit 2 · Long 19
 unit: 2
 group: A
 type: Long question
-marks: 15
+marks: 3+3+2+4+3
 question: A 50-year-old male patient attended medicine OPD having cirrhosis of liver with oedema. Thiazide and loop diuretics failed to control oedema. (a) Explain why these two diuretics failed to respond. (b) Which diuretic is effective in this case and why? (c) Why are loop diuretics called high ceiling diuretics? (d) Describe blood electrolyte profile following thiazide therapy. (e) Can osmotic diuretics be effective in this patient?
 pyq: ×1 · 2022 P1
 priority: HIGH
 priority_note: asked since 2022; topic "Spironolactone and diuretics in cirrhosis" ×4, last 2022
-kdt: KDT8 Ch 41 · Diuretics; aldosterone antagonists (check on your PDF; I'm not certain of the chapter)
-note: Marks: 3 + 3 + 2 + 4 + 3.
+kdt: KDT8 Ch 42 · Diuretics (chapter from my roadmap: check on your PDF)
+night: viva
+note: Marks 3 + 3 + 2 + 4 + 3. Redone to GEN-A1 depth on 23 Dec 2026.
 ---
-<page layout="c2">
-<div class="col vsum">
-<div class="kws">
-<kw sub="loop and thiazide fail">Secondary hyperaldosteronism</kw>
-<kw sub="blocks aldosterone">Spironolactone</kw>
-<kw sub="↓ K⁺, Na⁺, Mg²⁺; ↑ Ca²⁺, uric acid">Thiazide electrolytes</kw>
-</div>
-</div>
-<div class="col">
-<!-- PHOTO NEEDED: key=ascites_abdomen · show: a distended abdomen with ascites in liver cirrhosis · caption: "<b>Ascites</b> in cirrhosis." · size h=28mm -->
-<div class="box"><b>Also asked on this topic</b><br><b>KID-B3</b>, <b>KID-B4</b> (explain why) · <b>KID-C6</b>: spironolactone · <b>KID-A1</b>, <b>KID-A4</b>: diuretics</div>
-<div class="xlink"><span class="x">🔗 Cross-subject</span> Patho <b>GP-A1</b> (oedema and effusions: mechanisms) and other oedema questions (<b>GP-A10</b>, <b>GP-B2</b>, <b>GP-B38</b>).</div>
-</div>
-</page>
-
-<page title="The idea" layout="c32">
+<page layout="c121">
 <div class="col">
 <h2>🎯 The idea in one line</h2>
-<p>In cirrhosis, low effective blood volume switches on <b>RAAS</b>: <b>high aldosterone</b> makes the collecting duct reabsorb the Na⁺ that loop and thiazide diuretics leave behind, so they fail. <b>Spironolactone</b> blocks aldosterone, so it works (± furosemide). Loops are "high ceiling" because effect keeps rising with dose. Thiazides cause <b>↓ K⁺, ↓ Na⁺, ↓ Mg²⁺, ↑ Ca²⁺, ↑ uric acid, metabolic alkalosis</b>. Osmotic diuretics don't help: they draw fluid into blood and can worsen problems.</p>
-<h3>Analogy: a leaking bucket with a sponge at the bottom</h3>
-<p>Loop and thiazide drugs tip water out of the upper bucket, but a thirsty sponge at the bottom (aldosterone in the collecting duct) soaks it back up. Spironolactone squeezes the sponge dry.</p>
+<p>In cirrhosis the kidney is under orders from <span class="k">aldosterone</span>: "keep every grain of salt". Furosemide and thiazides work early in the tubule, but aldosterone <b>takes the salt back at the end</b>. <b>Spironolactone</b> blocks aldosterone, so it works.</p>
+<h3>Analogy: the ticket checker at the last gate</h3>
+<p>Salt is trying to leave the station. Furosemide and thiazide open the first two gates. But at the last gate stands a very strict checker, <b>aldosterone</b>, who sends everyone back in. Opening the first gates wider won't help. You must <b>remove the last checker</b>.</p>
+<h3>Where the analogy breaks</h3>
+<p>1. The checker charges a fee: for each Na⁺ sent back, a <b>K⁺ is thrown out</b>. So the failed drugs also cause low K⁺. 2. He does not leave at once. His work goes on for <b>2–4 days</b> after spironolactone starts.</p>
+</div>
+<div class="col vsum">
+<chart name="asc-last-worker"/>
+<div class="kws">
+<kw sub="secondary hyperaldosteronism takes the Na⁺ back">Why two drugs failed</kw>
+<kw sub="blocks aldosterone, saves K⁺; add furosemide 100 : 40">Spironolactone works</kw>
+<kw sub="thiazide: K⁺ Na⁺ Cl⁻ Mg²⁺ fall, Ca²⁺ rises">Know the report</kw>
+</div>
 </div>
 <div class="col">
-<chart name="cirrhosis-oedema"/>
+<photo key="ascites_abdomen" h="40mm" fit="contain"><b>Tense ascites.</b> A tight, shiny belly: the man in this question.</photo>
+<div class="box"><b>Also asked on this topic</b><br>
+<b>KID-B3</b>: "Spironolactone in cirrhosis of liver."<br>
+<b>KID-B4</b>: "Furosemide is combined with spironolactone as diuretics."<br>
+<b>KID-C6</b>: "Potassium sparing diuretics are use in hepatic edema."</div>
+<xlink subj="Patho" id="LIV-B15" n="×1 · Supple" why="The same belly, from the disease side.">Ascites in cirrhosis of liver has varied reason</xlink>
 </div>
 </page>
 
 <page title="Why-ladder · the biology underneath" layout="c2">
 <div class="col">
 <h2>🪜 Why-ladder: from the exam line down to biology</h2>
-<ladder top="Exam line: diuretics in cirrhotic oedema" bottom="Biology: aldosterone acts at the end of the nephron">
-<rung q="Why is RAAS on in cirrhosis?">Splanchnic vasodilation and <b>low albumin</b> reduce effective arterial volume; kidney senses "low volume".</rung>
-<rung q="Why do loop/thiazide fail?">More Na⁺ reaches the collecting duct, where <b>aldosterone</b> reabsorbs it.</rung>
-<rung q="Why spironolactone?">It <b>competes with aldosterone</b> for its receptor: Na⁺ lost, K⁺ kept.</rung>
-<rung q="Why ‘high ceiling’?">The loop handles about <b>25%</b> of filtered Na⁺ and the dose–response keeps rising to a very high maximum (as usually taught).</rung>
-<rung q="Why avoid osmotic diuretics?">Mannitol first <b>expands plasma volume</b>; with low albumin, fluid shifts and electrolyte shifts are risky; it doesn't fix aldosterone.</rung>
+<ladder top="Exam line: spironolactone is the diuretic of choice in cirrhotic oedema" bottom="Biology: the kidney guards blood flow, not body water">
+<rung q="Why does he swell at all?">The scarred liver blocks portal blood, so fluid is <b>pushed out</b>. It also makes less <b>albumin</b>, so fluid is not held in.</rung>
+<rung q="Why does the kidney keep more salt, when he is already full of water?">The water is in the belly, not in the arteries. The gut arteries have opened wide, so the kidney <b>feels low blood flow</b>.</rung>
+<rung q="What does the kidney do about it?">It sends out <b>renin</b>. That makes angiotensin II, and then <b>aldosterone</b>. The sick liver is also slow to destroy aldosterone.</rung>
+<rung q="Why can't furosemide win against this?">It drops more Na⁺ into the collecting duct, and aldosterone <b>picks it all up again</b>, paying with K⁺.</rung>
+<rung q="Why does spironolactone win?">It sits on <b>aldosterone's own receptor</b>. No order, no salt doors: Na⁺ leaves, and K⁺ stays.</rung>
 </ladder>
+<div class="rule"><b>One word for the exam:</b> <b>secondary hyperaldosteronism</b>. "Secondary" means the adrenal gland is healthy; it is only obeying renin.</div>
 </div>
 <div class="col">
 <h2>🧱 The biology behind it</h2>
-<p><b>Starling forces:</b> low albumin lowers oncotic pressure; portal hypertension raises hydrostatic pressure in the splanchnic bed → ascites.</p>
-<p><b>Aldosterone:</b> made in adrenal cortex; normally cleared by the liver, so cirrhosis also slows its breakdown.</p>
-<p><b>Collecting duct:</b> aldosterone opens ENaC and Na⁺/K⁺ ATPase: Na⁺ in, K⁺ and H⁺ out.</p>
+<chart name="asc-liver-chain"/>
+<div class="ph3">
+<photo key="cirrhosis_gross" h="30mm"><b>The cause.</b> Cut liver: tiny nodules with scar between them.</photo>
+<photo key="caput_medusae" h="30mm" pos="center 35%"><b>Caput medusae.</b> Portal blood finds a way round.</photo>
+<photo key="pitting_oedema" h="30mm" pos="center 70%"><b>Wet legs.</b> The thumb leaves a pit.</photo>
+</div>
 </div>
 </page>
 
-<page title="(a) to (c)" layout="c32">
+<page title="Part (a) · Why the two diuretics failed" layout="c32">
 <div class="col">
-<h2>❓ (a) Why loop and thiazide failed</h2>
-<ul>
-<li>Cirrhosis → ↓ effective arterial volume → <b>RAAS activation</b> → <b>secondary hyperaldosteronism</b></li>
-<li>Aldosterone also less metabolised by the damaged liver</li>
-<li>Na⁺ blocked upstream by loop/thiazide is <b>reabsorbed in the collecting duct</b></li>
-<li>Low albumin also reduces delivery of loop diuretics to the tubule (they are protein-bound)</li>
-</ul>
-<h2>✅ (b) Effective diuretic</h2>
-<ul>
-<li><b>Spironolactone</b> (aldosterone antagonist): blocks the cause; first choice for cirrhotic ascites</li>
-<li>Often combined with <b>furosemide</b> (as usually taught, about 100:40 mg ratio) for faster effect and balanced K⁺</li>
-<li>Watch K⁺, kidney function, gynaecomastia (eplerenone if gynaecomastia)</li>
-</ul>
-</div>
-<div class="col">
-<h2>⛰ (c) Why loop diuretics are "high ceiling"</h2>
-<ul>
-<li>Act on the <b>thick ascending limb</b>, where a large fraction of filtered Na⁺ is reabsorbed</li>
-<li>Dose–response curve keeps rising: <b>maximal diuresis much higher</b> than thiazides</li>
-<li>Downstream segments can't compensate fully</li>
-<li>Effective even at low GFR</li>
-</ul>
-<div class="rule"><b>Thiazides</b> are "low ceiling": raising the dose beyond a point adds little diuresis, only side effects.</div>
-</div>
-</page>
-
-<page title="(d) Thiazide electrolytes · (e) Osmotic diuretics" layout="c32">
-<div class="col">
-<h2>🧪 (d) Blood electrolyte profile after thiazides</h2>
+<h2>❓ Four reasons, the first is the main one</h2>
 <table>
-<tr><th>Electrolyte</th><th>Change</th></tr>
-<tr><td class="k">Potassium</td><td><b>↓ Hypokalaemia</b></td></tr>
-<tr><td class="k">Sodium</td><td>↓ Hyponatraemia</td></tr>
-<tr><td class="k">Magnesium</td><td>↓ Hypomagnesaemia</td></tr>
-<tr><td class="k">Calcium</td><td><b>↑</b> (less excretion)</td></tr>
-<tr><td class="k">Uric acid</td><td>↑ Hyperuricaemia</td></tr>
-<tr><td class="k">Chloride, bicarbonate</td><td>↓ Cl⁻, ↑ HCO₃⁻: hypochloraemic metabolic alkalosis</td></tr>
-<tr><td class="k">Glucose, lipids</td><td>↑ (metabolic, not electrolytes)</td></tr>
+<tr><th>Reason</th><th>What happens</th></tr>
+<tr><td class="k">1. High aldosterone ★</td><td>Na⁺ that the loop and distal tubule missed is <b>taken back in the collecting duct</b></td></tr>
+<tr><td class="k">2. Less drug reaches the tubule</td><td>Kidney blood flow is low, and bile acids and other waste <b>compete for the pump</b> that puts furosemide and thiazides into the urine</td></tr>
+<tr><td class="k">3. The drugs feed the disease</td><td>They dry the arteries more → <b>more renin, more aldosterone</b></td></tr>
+<tr><td class="k">4. Thiazide is weak anyway</td><td>It acts on only 5–8% of the salt, and hardly at all when kidney blood flow is poor</td></tr>
 </table>
+<chart name="asc-trial-bars"/>
+<div class="rule"><b>What this old trial proves:</b> furosemide is the stronger drug in a healthy man, but in cirrhosis the "weak" spironolactone wins. The hormone decides, not the strength on paper.</div>
 </div>
 <div class="col">
-<h2>🚫 (e) Osmotic diuretics?</h2>
-<ul>
-<li><b>Not effective/appropriate</b></li>
-<li>Mannitol acts by drawing water into the tubule and blood; it does not block aldosterone</li>
-<li>It first <b>expands plasma volume</b> and may shift fluid and electrolytes dangerously</li>
-<li>Used for raised ICP, eye pressure, not for oedema</li>
-</ul>
-<div class="rule"><b>Other ascites care:</b> salt restriction, paracentesis with albumin for large ascites (as usually taught).</div>
+<h2>🔎 Before you blame the drug</h2>
+<p>"Not responding" can also be false. Ask:</p>
+<ol>
+<li><b>Salt:</b> papad, pickle, packet snacks, salt in rice?</li>
+<li><b>Painkillers:</b> NSAIDs shut the kidney's prostaglandins. The diuretic stops working and the kidney may fail.</li>
+<li><b>Swallowed?</b> Vomiting, forgotten doses.</li>
+<li><b>Something new:</b> infected fluid, liver cancer, a clot in the portal vein.</li>
+</ol>
+<div class="ph2">
+<photo key="spider_naevus" h="31mm" fit="contain"><b>Spider naevus.</b> A red dot with legs on the chest.</photo>
+<photo key="palmar_erythema" h="31mm" pos="center 65%"><b>Red palms.</b> Two skin signs of a sick liver.</photo>
+</div>
+<div class="warn"><b>Danger of going on with them:</b> each failed dose still loses K⁺. Low K⁺ and alkaline blood make the kidney produce more <b>ammonia</b>, and ammonia crosses into the brain: <b>hepatic encephalopathy</b>.</div>
+</div>
+</page>
+
+<page title="Part (b) · Spironolactone: how it works" layout="c2">
+<div class="col">
+<h2>⚙ Mechanism, step by step</h2>
+<chart name="asc-duct-cell"/>
+<ol>
+<li>Spironolactone is a steroid that <b>looks like aldosterone</b>. It enters the cell from the <b>blood side</b>.</li>
+<li>It sits on the <b>mineralocorticoid receptor</b> in the cytoplasm: competitive block.</li>
+<li>The receptor can't switch on the genes. No new <b>aldosterone-induced proteins</b>.</li>
+<li>Fewer Na⁺ doors (ENaC) and Na⁺/K⁺ pumps.</li>
+<li><b>Na⁺ and water leave. K⁺ and H⁺ stay.</b></li>
+</ol>
+</div>
+<div class="col">
+<h2>📖 Spironolactone facts (KDT8)</h2>
+<table>
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td class="k">Class</td><td>K⁺-sparing diuretic: <b>aldosterone antagonist</b>. Eplerenone is its cleaner cousin</td></tr>
+<tr><td class="k">Kinetics</td><td>oral, about 75% absorbed; the liver makes <b>canrenone</b>, an active product with a long life (about 18 hours). Full effect in 2–4 days</td></tr>
+<tr><td class="k">Power</td><td>weak alone; only 2–3% of Na⁺. Depends on how much aldosterone there is</td></tr>
+<tr><td class="k">Uses</td><td><b>Cirrhosis</b>, nephrotic oedema · with a loop drug or thiazide, to <b>save K⁺</b> · heart failure (longer life) · BP that resists three drugs · <b>Conn's syndrome</b></td></tr>
+<tr><td class="k">Adverse effects</td><td><b>High K⁺</b>, acidosis · breast swelling, poor erection, irregular periods · drowsy, confused · loose motions, stomach upset, ulcer</td></tr>
+<tr><td class="k">Do not mix with</td><td><b>K⁺ tablets</b>, ACE inhibitors or ARBs without checking K⁺; NSAIDs; it raises digoxin level</td></tr>
+</table>
+<div class="ph2">
+<photo key="gynaecomastia_man" h="33mm"><b>Gynaecomastia.</b> It also blocks the testosterone receptor. Change to amiloride or eplerenone.</photo>
+<photo key="spironolactone_pack" h="33mm"><b>Spironolactone 25 mg.</b> In cirrhosis he needs four of these to start.</photo>
+</div>
+</div>
+</page>
+
+<page title="Part (b) continued · Using it in this patient" layout="c2">
+<div class="col">
+<h2>💊 How to give it</h2>
+<chart name="asc-ladder"/>
+<table>
+<tr><th>Watch</th><th>Limit</th></tr>
+<tr><td class="k">Weight loss, belly only</td><td>not more than <b>0.5 kg a day</b></td></tr>
+<tr><td class="k">Weight loss, legs swollen too</td><td>up to <b>1 kg a day</b></td></tr>
+<tr><td class="k">K⁺, Na⁺, creatinine</td><td>in the first week, then at each dose change</td></tr>
+</table>
+<p class="note">Why 0.5 kg: the belly can return only about half a litre of fluid a day to the blood. Take more, and it comes out of the arteries. Limits quoted by AASLD 2021 (searched 23 Dec 2026).</p>
+</div>
+<div class="col">
+<h2>🤝 Why add furosemide now?</h2>
+<table>
+<tr><th></th><th>Spironolactone alone</th><th>With furosemide</th></tr>
+<tr><td class="k">Speed</td><td>slow, days</td><td>faster</td></tr>
+<tr><td class="k">K⁺</td><td>goes up</td><td><b>stays level</b>: one saves, one loses</td></tr>
+<tr><td class="k">Na⁺ lost</td><td>small</td><td>loop is opened <b>and</b> the last gate is unguarded</td></tr>
+</table>
+<div class="rule"><b>Ratio 100 mg : 40 mg.</b> Both go up together, up to 400 : 160. Furosemide failed because it was <b>alone</b>. As a partner it is useful.</div>
+<div class="ph2">
+<photo key="lasix_box" h="30mm"><b>Furosemide</b> comes second, not first.</photo>
+<photo key="ascitic_straw" h="30mm" fit="contain"><b>Straw-coloured fluid.</b> Always test the first tap: cells, albumin.</photo>
+</div>
+<div class="warn"><b>High K⁺ is the drug's own danger.</b> The kidney is weak and the drug holds K⁺. Tall pointed T waves on ECG = stop it, give IV calcium gluconate, then insulin with glucose.</div>
+</div>
+</page>
+
+<page title="Part (c) · Why “high ceiling”" layout="c2">
+<div class="col">
+<h2>⛰ The picture to understand</h2>
+<chart name="asc-two-ceilings"/>
+<p><b>Ceiling</b> means the greatest effect a drug can ever give. Beyond it, a bigger dose brings only more harm. The loop drugs' ceiling is about <b>three to four times higher</b> than any other diuretic's.</p>
+<h2>🧱 Four reasons</h2>
+<ol>
+<li><b>Big site:</b> the thick ascending limb takes back about <b>25%</b> of all filtered Na⁺.</li>
+<li><b>Nobody after it can catch up:</b> the distal tubule and duct are small.</li>
+<li><b>It spoils the salty medulla</b>, so the kidney can't concentrate urine. Water runs out.</li>
+<li><b>Works at low GFR</b>, where thiazides fail: just raise the dose.</li>
+</ol>
+</div>
+<div class="col">
+<h2>⚖ Compare</h2>
+<table>
+<tr><th></th><th>Loop (high ceiling)</th><th>Thiazide (low ceiling)</th></tr>
+<tr><td class="k">Target</td><td>Na⁺-K⁺-2Cl⁻ carrier</td><td>Na⁺-Cl⁻ carrier</td></tr>
+<tr><td class="k">Most Na⁺ lost</td><td><b>20–25%</b></td><td>5–8%</td></tr>
+<tr><td class="k">Raise the dose</td><td>urine keeps rising, over a wide range</td><td>stops early</td></tr>
+<tr><td class="k">GFR below 30</td><td>works</td><td>mostly fails</td></tr>
+<tr><td class="k">Drugs</td><td>furosemide, bumetanide, torsemide</td><td>hydrochlorothiazide, chlorthalidone</td></tr>
+</table>
+<div class="box"><b>Then why did a "high ceiling" drug fail here?</b><br>
+The ceiling is measured in people with <b>normal aldosterone</b>. In cirrhosis the whole curve is pushed <b>down and to the right</b>: less drug reaches the urine, and the last gate takes the salt back. Part (a) and part (c) don't disagree.</div>
+<div class="alike"><div class="t">⚖ Look-alikes and the decider</div>
+<p><b>High ceiling vs high potency:</b> ceiling = the greatest effect · potency = how few mg are needed. Bumetanide 1 mg equals furosemide 40 mg: more <b>potent</b>, the <b>same ceiling</b>.</p>
+<p><b>Spironolactone vs amiloride:</b> blocks the hormone's receptor, slow · plugs the Na⁺ channel, quick, needs no aldosterone.</p>
+<p><b>Cirrhosis vs heart failure:</b> neck veins flat, belly first · neck veins <b>full</b>, legs and lungs first.</p></div>
+</div>
+</page>
+
+<page title="Part (d) · Blood electrolytes after a thiazide" layout="c2">
+<div class="col">
+<h2>🧪 The report, drawn</h2>
+<chart name="asc-thiazide-ions"/>
+<div class="report"><div class="rh">🧪 Report to read · our patient after 6 weeks of hydrochlorothiazide 50 mg</div>
+<table>
+<tr><td>K⁺</td><td class="lo">2.9 mEq/L (3.5–5.0)</td><td>Na⁺</td><td class="lo">128 mEq/L (135–145)</td></tr>
+<tr><td>Cl⁻</td><td class="lo">88 mEq/L (98–107)</td><td>HCO₃⁻</td><td class="hi">34 mEq/L (22–26)</td></tr>
+<tr><td>Mg²⁺</td><td class="lo">1.4 mg/dL (1.7–2.2)</td><td>Ca²⁺</td><td class="hi">10.8 mg/dL (8.5–10.5)</td></tr>
+<tr><td>Uric acid</td><td class="hi">8.8 mg/dL (3.5–7.2)</td><td>Sugar, fasting</td><td class="hi">118 mg/dL (70–99)</td></tr>
+</table>
+<p class="read"><b>Read it:</b> four things down, four things up. Low K⁺, low Cl⁻ and high HCO₃⁻ = <b>hypokalaemic, hypochloraemic alkalosis</b>. Stop the thiazide, correct K⁺ and Mg²⁺, restrict water for the low Na⁺, start spironolactone.</p></div>
+</div>
+<div class="col">
+<h2>⚙ Why each one moves</h2>
+<table>
+<tr><th>Ion</th><th>Why</th><th>What you see</th></tr>
+<tr><td class="k">K⁺ ↓</td><td>more Na⁺ reaches the duct and is swapped for K⁺; aldosterone doubles it</td><td>weak legs, cramps, extra beats, digoxin turns toxic</td></tr>
+<tr><td class="k">Na⁺ ↓</td><td>salt is lost, but the salty medulla is intact, so ADH <b>still saves water</b></td><td>confusion, falls, fits</td></tr>
+<tr><td class="k">Cl⁻ ↓, HCO₃⁻ ↑</td><td>Cl⁻ leaves with Na⁺; H⁺ is lost with K⁺</td><td>alkalosis</td></tr>
+<tr><td class="k">Mg²⁺ ↓</td><td>less is taken back</td><td>K⁺ won't rise until Mg²⁺ is given</td></tr>
+<tr><td class="k">Ca²⁺ ↑</td><td>less Na⁺ inside the cell, so more Ca²⁺ is pulled in</td><td>good for stones and bones</td></tr>
+<tr><td class="k">Uric acid ↑</td><td>uses the same exit pump</td><td>gout</td></tr>
+</table>
+<div class="ph2">
+<photo key="ecg_hypokalaemia" h="29mm" fit="contain"><b>Low K⁺ (thiazide, loop):</b> flat T, big U wave.</photo>
+<photo key="hyperk_ecg" h="29mm" fit="contain"><b>High K⁺ (spironolactone):</b> tall, pointed T (red box, V2).</photo>
+</div>
+<div class="rule"><b>Furosemide differs in one line:</b> it <b>loses</b> Ca²⁺. The rest falls and rises the same way.</div>
+</div>
+</page>
+
+<page title="Part (e) · Osmotic diuretics: no" layout="c32">
+<div class="col">
+<h2>🚫 Can mannitol help him? No.</h2>
+<chart name="asc-mannitol"/>
+<ol>
+<li>Oedema is <b>salt with water</b>. Mannitol drags out mostly <b>water</b> and little salt.</li>
+<li>It does nothing to <b>aldosterone</b>, the real cause.</li>
+<li>Before it reaches the urine it <b>swells the blood volume</b>: wet lungs, higher portal pressure.</li>
+<li>With a poor GFR it is not filtered. It stays in the blood and pulls more water out of the cells: Na⁺ falls further.</li>
+<li>It works only as an IV drip. Nobody can take it at home for months.</li>
+</ol>
+</div>
+<div class="col">
+<h2>💧 Where osmotic diuretics do help</h2>
+<table>
+<tr><th>Use</th><th>Why it works there</th></tr>
+<tr><td class="k">Swollen brain</td><td>pulls water out through the blood-brain barrier</td></tr>
+<tr><td class="k">Acute glaucoma, before eye surgery</td><td>pulls water out of the eye</td></tr>
+<tr><td class="k">To keep urine running</td><td>some poisonings, big operations; proof is weak</td></tr>
+</table>
+<div class="warn"><b>Never give mannitol in:</b> heart failure or wet lungs · no urine (acute tubular necrosis) · bleeding inside the skull (except during surgery).</div>
+<photo key="mannitol_bottle" h="44mm" fit="contain"><b>Mannitol.</b> For a brain or an eye, never for a belly.</photo>
+<div class="box"><b>Others in the osmotic group:</b> glycerol and isosorbide, by mouth, for the eye and brain.</div>
 </div>
 </page>
 
 <page title="Patient · India" layout="c23">
 <div class="col">
-<div class="box"><b>Cirrhotic ascites at the bedside</b><br>
-• <b>Weight loss target</b>: about 0.5 kg/day without leg oedema (as usually taught)<br>• <b>Check K⁺ and creatinine</b> on spironolactone<br>• <b>Confusion</b>: think encephalopathy (low K⁺, over-diuresis)<br>• <b>Salt</b>, not fluid, restriction</div>
+<photo key="hb_icteric_eyes" h="25mm"><b>Yellow eyes.</b> Look for them in every swollen patient (this picture: G6PD deficiency; the colour is the same).</photo>
+<div class="box"><b>What he must know</b><br>
+• Take it in the <b>morning, with food</b><br>• Weigh every day; write it on the calendar<br>• <b>No painkiller</b> except a little paracetamol (up to 2 g a day)<br>• <b>No salt substitute</b> and no K⁺ syrup: these are K⁺, and spironolactone holds it<br>• Loose motions, vomiting, fever or sleepy in the daytime: <b>stop the tablets and come</b></div>
+<div class="box"><b>Special groups</b><br>
+Kidney disease or diabetes: K⁺ rises faster, start with 50 mg. Pregnancy: avoid (it may feminise a male baby). Painful breasts: change to amiloride 10–40 mg, though it is weaker here. Old age: half dose.</div>
+<div class="box"><b>Refractory ascites</b> = no response to 400 : 160 with low salt, or the drugs harm him. Then: regular taps with albumin, TIPS, <b>liver transplant</b>.</div>
 </div>
 <div class="col">
 <h2>🩺 A patient in India</h2>
-<p>Sanjay, 50, a cook in Howrah with alcohol-related cirrhosis, has a tense abdomen and swollen legs despite furosemide and hydrochlorothiazide.</p>
-<p><b>What the team does:</b> stops the thiazide, starts spironolactone with a lower furosemide dose, salt restriction, alcohol cessation; paracentesis with albumin if ascites is tense.</p>
-<p><b>What I tell him:</b> "Your body is holding salt because of a hormone; this tablet blocks it. Don't add salt, and stop alcohol completely."</p>
-<p><b>What I monitor:</b> weight, K⁺, Na⁺, creatinine, confusion.</p>
+<p>Sanjay Das, 50, a cook in Howrah, drank country liquor for 20 years. For two months his belly has grown and his slippers don't fit. A shop gave him hydrochlorothiazide; then a clinic added furosemide 80 mg. He passes more urine for a day or two, then nothing changes. Now his legs cramp and he sleeps all day. K⁺ <b>2.9</b>, Na⁺ 128, albumin 2.4.</p>
+<p><b>What the team does:</b> The thiazide and furosemide are <b>stopped</b>. K⁺ and Mg²⁺ are corrected, and lactulose wakes him up. A tap shows clean fluid. Then <b>spironolactone 100 mg</b> each morning. On day 5, with K⁺ 4.1, <b>furosemide 40 mg</b> is added. He loses 0.5–1 kg a day. After three weeks he is 9 kg lighter.</p>
+<p><b>What I tell him:</b> "Your body is saving salt because of a hormone. The new tablet stops that hormone. It is slow, so give it four days. Less salt, and not one more drink: that is what saves the liver."</p>
+<p><b>What I monitor:</b> weight daily; K⁺, Na⁺, creatinine in the first week and at each dose change; sleep and hand flapping; breast pain.</p>
 <div class="india"><b>🇮🇳 India status</b><br>
-• Spironolactone in NLEM: ? not checked</div>
+• NLEM 2022: <b>spironolactone</b>, <b>furosemide</b>, hydrochlorothiazide and mannitol are all listed · F file 07 (checked 20 Dec 2026)<br>
+• Brands: Aldactone (spironolactone), Lasix (furosemide) · F file 07<br>
+• In a one-year hospital study from Himachal, cirrhosis caused 61% of ascites, and alcohol was the main cause of the cirrhosis · ✓ searched 23 Dec 2026</div>
+<div class="upd"><b>📌 Since KDT8 (2019):</b> spironolactone is still first (AASLD 2021). New around it: the <b>ANSWER</b> trial (Lancet 2018, 431 patients) added weekly <b>albumin</b> to the two diuretics, and 18-month survival was 77% against 66%. It was open-label and costly, so it is not routine everywhere · ✓ searched 23 Dec 2026</div>
 </div>
 </page>
 
 <page title="✍ Exam answer · page 1 of 2" layout="c2">
-<skeleton total="≈27 min" label="for 15 marks"><step t="5 min">(a)</step><step t="2 min">Sketch</step><step t="5 min">(b)</step><step t="4 min">(c)</step><step t="6 min">(d)</step><step t="3 min">(e)</step><step t="2 min">Hence</step></skeleton>
+<skeleton total="≈27 min" label="for 3+3+2+4+3 marks"><step t="5 min">(a) Why failed</step><step t="2 min">Sketch</step><step t="6 min">(b) Right drug</step><step t="4 min">(c) High ceiling</step><step t="6 min">(d) Electrolytes</step><step t="3 min">(e) Osmotic</step><step t="1 min">Hence</step></skeleton>
 <div class="col">
 <div class="pen">
-<div class="hd">KID-A2 · ×1 (2022 P1) · Group A · long · 🟠 HIGH</div>
-<h2>(a) Why loop and thiazide failed <span class="star">★</span></h2>
-<ul>
-<li>Cirrhosis → ↓ effective arterial volume → RAAS ↑ → <b>secondary hyperaldosteronism</b>.</li>
-<li>Aldosterone metabolism ↓ in liver failure.</li>
-<li>Na⁺ escaping loop/DCT is reabsorbed in collecting duct.</li>
-<li>Hypoalbuminaemia ↓ delivery of protein-bound diuretics.</li>
-</ul>
-<sketch name="sketch-cirrhosis-oedema" title="Draw: cirrhosis → ↑ RAAS → ↑ aldosterone → spironolactone blocks"/>
+<div class="hd">KID-A2 · ×1 (2022 P1) · Group A · 3+3+2+4+3 · 🟠 HIGH</div>
+<h2>(a) Why thiazide and loop diuretics failed <span class="star">★</span></h2>
+<ol>
+<li>Cirrhosis → portal hypertension, splanchnic vasodilatation, ↓ albumin → ↓ effective arterial volume.</li>
+<li>→ <b>RAAS activated</b> → <b>secondary hyperaldosteronism</b>. The liver also inactivates less aldosterone.</li>
+<li>Na⁺ blocked in the loop and distal tubule is <b>reabsorbed in the collecting duct</b> by aldosterone. So no net loss of Na⁺, only K⁺ loss.</li>
+<li>Poor renal blood flow → less drug reaches the tubule.</li>
+</ol>
+<sketch name="sketch-asc-grab" title="Draw: why they fail" time="60 s"/>
 </div>
 </div>
 <div class="col">
 <div class="pen">
-<h2>(b) Effective diuretic <span class="star">★</span></h2>
-<ul><li><b>Spironolactone</b>: aldosterone receptor antagonist; blocks Na⁺ reabsorption and K⁺ loss in collecting duct; corrects the cause. Combine with furosemide.</li></ul>
-<h2>(c) High ceiling <span class="star">★</span></h2>
-<ul><li>Act on thick ascending limb (large Na⁺ load); steep, high dose–response; effective at low GFR.</li></ul>
+<h2>(b) Effective diuretic: spironolactone <span class="star">★</span></h2>
+<ol>
+<li>K⁺-sparing diuretic, <b>aldosterone antagonist</b>.</li>
+<li>Binds the <b>mineralocorticoid receptor</b> in the late distal tubule and collecting duct → no aldosterone-induced proteins → ↓ Na⁺ channels → <b>Na⁺ and water lost, K⁺ retained</b>.</li>
+<li>So it acts on the <b>cause</b> of the oedema, and it corrects the low K⁺ (low K⁺ can cause hepatic coma).</li>
+<li><b>Dose:</b> 100 mg/day, up to 400 mg. Onset 2–4 days. Add furosemide 40 mg (ratio 100 : 40).</li>
+<li><b>Watch:</b> hyperkalaemia, gynaecomastia.</li>
+</ol>
+<h2>(c) Why “high ceiling”</h2>
+<ol>
+<li>Act on the thick ascending limb, which reabsorbs <b>25% of filtered Na⁺</b>; inhibit Na⁺-K⁺-2Cl⁻ cotransport.</li>
+<li>Diuresis <b>goes on increasing with dose</b>; maximum effect is much greater than with any other diuretic.</li>
+<li>Later segments cannot compensate; act even at low GFR.</li>
+</ol>
 </div>
 </div>
 </page>
@@ -156,27 +303,40 @@ note: Marks: 3 + 3 + 2 + 4 + 3.
 <page title="✍ Exam answer · page 2 of 2 · lock it in" layout="c2">
 <div class="col">
 <div class="pen">
-<h2>(d) Electrolytes after thiazides <span class="star">★</span></h2>
+<sketch name="sketch-asc-ceiling" title="Draw: high and low ceiling" time="40 s"/>
+<h2>(d) Blood electrolytes after thiazide <span class="star">★</span></h2>
+<table>
+<tr><th>Falls</th><th>Rises</th></tr>
+<tr><td><b>K⁺</b> (exchanged for Na⁺ in the collecting duct)</td><td><b>HCO₃⁻</b> (metabolic alkalosis)</td></tr>
+<tr><td><b>Na⁺</b> (dilutional)</td><td><b>Ca²⁺</b> (↑ reabsorption)</td></tr>
+<tr><td>Cl⁻, Mg²⁺</td><td>Uric acid; also glucose, lipids</td></tr>
+</table>
+<p>= hypokalaemic, hypochloraemic alkalosis with hypercalcaemia.</p>
+<h2>(e) Osmotic diuretics: not effective</h2>
 <ul>
-<li>↓ K⁺, ↓ Na⁺, ↓ Mg²⁺, ↓ Cl⁻.</li>
-<li>↑ Ca²⁺, ↑ uric acid, ↑ HCO₃⁻ (metabolic alkalosis).</li>
+<li>Mannitol removes mainly <b>water, little Na⁺</b>; does not oppose aldosterone.</li>
+<li>First <b>expands plasma volume</b> → pulmonary oedema, ↑ portal pressure.</li>
+<li>Used in ↑ intracranial tension and acute glaucoma, not for oedema.</li>
 </ul>
-<h2>(e) Osmotic diuretics <span class="star">★</span></h2>
-<ul><li>Not effective: don't counter aldosterone; expand plasma volume; risk of fluid and electrolyte shifts.</li></ul>
-<p><b>Hence,</b> cirrhotic oedema is driven by aldosterone, so spironolactone is the diuretic of choice.</p>
+<p><b>Hence,</b> spironolactone, with furosemide added, is the diuretic of choice in cirrhotic oedema.</p>
 </div>
 </div>
 <div class="col">
 <top3>
-<li>Loop/thiazide fail: secondary hyperaldosteronism reabsorbs Na⁺ downstream</li>
-<li>Spironolactone (± furosemide) is effective: blocks aldosterone</li>
-<li>Thiazides: ↓ K⁺, Na⁺, Mg²⁺; ↑ Ca²⁺, uric acid; alkalosis. Osmotic: not useful</li>
+<li>Failure = secondary hyperaldosteronism: Na⁺ is taken back in the collecting duct</li>
+<li>Spironolactone blocks the aldosterone receptor: Na⁺ out, K⁺ saved. Add furosemide 100 : 40</li>
+<li>Thiazide: K⁺, Na⁺, Cl⁻, Mg²⁺ ↓ · Ca²⁺, HCO₃⁻, uric acid ↑. Mannitol: no</li>
 </top3>
 <div class="lock"><b>🔁 Lock it in</b><br>
-<b>Must-write keywords:</b> cirrhosis · ascites · secondary hyperaldosteronism · spironolactone · high ceiling · loop diuretic · thiazide · hypokalaemia · hypercalcaemia · metabolic alkalosis · mannitol<br>
-<b>Common mistake:</b> increasing furosemide dose further instead of adding spironolactone.<br>
-<b>Related PYQs:</b> KID-B3 · KID-B4 · KID-C6 · patho GP-A1</div>
-<div class="box"><b>Check yourself</b><br>1. Why do loop diuretics fail in cirrhosis?<br>2. Diuretic of choice?<br>3. Why "high ceiling"?<br>4. Calcium change with thiazides?</div>
-<div class="self" style="margin-top:auto"><b>Answers:</b> 1. High aldosterone reabsorbs the Na⁺ in the collecting duct. 2. Spironolactone. 3. Large Na⁺ load at the loop and a steep, high dose–response. 4. It rises (less excretion).</div>
+<b>Must-write keywords:</b> effective arterial volume · RAAS · secondary hyperaldosteronism · collecting duct · mineralocorticoid receptor · aldosterone-induced proteins · K⁺ sparing · thick ascending limb · 25% · hypokalaemic alkalosis · plasma volume expansion<br>
+<b>Common mistake:</b> "increase the furosemide". Also: writing that Ca²⁺ falls with a thiazide.<br>
+<b>Related PYQs:</b> KID-B3 · KID-B4 · KID-C6 · KID-A1 · KID-A4 · Patho LIV-B15</div>
+<div class="viva"><div class="t">🩺 Viva: the examiner's next three questions</div><ol>
+<li><b>Which diuretic does not need to reach the urine?</b> <span class="a">Spironolactone (and eplerenone). It enters the cell from the blood side.</span></li>
+<li><b>Why does spironolactone do little in a healthy person?</b> <span class="a">There is little aldosterone to block.</span></li>
+<li><b>How does low K⁺ bring on hepatic coma?</b> <span class="a">The kidney makes more ammonia, and alkaline blood lets it slip into the brain.</span></li>
+</ol></div>
+<div class="box"><b>Check yourself</b><br>1. Furosemide 160 mg and no response: next drug?<br>2. He gets painful breasts: change to what?<br>3. Which ion rises with a thiazide but falls with furosemide?</div>
+<div class="self" style="margin-top:auto"><b>Answers:</b> 1. Spironolactone. 2. Amiloride (or eplerenone). 3. Ca²⁺.</div>
 </div>
 </page>
