@@ -7,6 +7,7 @@ IDs are from banks/text/microbiology_pyq.md. Rules, sizes and answer style: subj
 
 - **M1 (malaria + culture media) is APPROVED by Anmol, 23 Dec 2026 ("this is good work, approved"), and is the official sample for every micro PDF.** 19 pages, files in questions/micro/M1/. Copy its structure, page plan, length and level.
 - **M2 to M7 are off hold: all were asked for on 23 Dec 2026.** M8 to M23 stay on hold until he asks for micro again; then the next one in the table comes first and the usual split applies (START.md, "How the work is split").
+- **Micro writing moves to Gemini (Anmol, 23 Dec 2026)**, because a safety check keeps stopping Claude on micro. Every set not yet in questions/micro/ is written in the Gemini app from a file made by tools/gemini_kit.py, then brought in here: docs/GEMINI.md. First trial: M2, enteric fever. Claude chats: don't start writing a micro set unless Anmol asks for it by name. Building stays here.
 - Order: must-know diseases first, exam-only topics last. If Anmol names a disease, that comes first.
 - The builder makes disease sets (added with M1): docs/FORMAT.md, "Disease sets (microbiology)". Copy the structure of questions/micro/M1/. Build: `python3 build.py questions/micro/M<n>/*.html -o out/Micro-M<n>.pdf --preview`.
 
