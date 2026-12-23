@@ -92,7 +92,7 @@ In bank order inside each unit: long questions up to 5 per PDF, the other groups
 | 3 · Answer the following 2/3 | Other kidney; Glomerular disease; Renal cell carcinoma; Colorectal cancer | KID-C1, KID-C2 (+C7), KID-C3 (+C4), KID-C5, KID-C6, KID-C8, KID-C9, KID-C10, GIT-C1 | READY TO BUILD (written 23 Dec 2026) |
 | 3 · Answer the following 3/3 | Colorectal cancer; Peptic ulcer; Gastric carcinoma; Ascites, complications; Gallstones; Cirrhosis | GIT-C2, GIT-C3 (+C4), GIT-C5, GIT-C6, LIV-C1 (+C9), LIV-C2, LIV-C3 (+C5, C6), LIV-C4 (+C8), LIV-C7 | READY TO BUILD (written 23 Dec 2026) |
 | 3 · Short notes 1/4 | Other heart, vessels; Atherosclerosis; Rheumatic heart; Myocardial infarction; Other kidney; Glomerular disease | CVS-D1, CVS-D2, CVS-D3, CVS-D4, CVS-D5, CVS-D6, KID-D1 (+D4), KID-D2 | IN PROGRESS (write, 23 Dec 2026, 23:13 IST) |
-| 3 · Short notes 2/4 | Renal cell carcinoma; Other kidney; Acute nephritis; Salivary adenoma; Peptic ulcer | KID-D3 (+D6), KID-D5, KID-D7, KID-D8, KID-D9, KID-D10, GIT-D1 (+D2, D4, D7), GIT-D3 | IN PROGRESS (write, 23 Dec 2026, 23:14 IST) |
+| 3 · Short notes 2/4 | Renal cell carcinoma; Other kidney; Acute nephritis; Salivary adenoma; Peptic ulcer | KID-D3 (+D6), KID-D5, KID-D7, KID-D8, KID-D9, KID-D10, GIT-D1 (+D2, D4, D7), GIT-D3 | IN PROGRESS (write, 24 Dec 2026, 01:35 IST) |
 | 3 · Short notes 3/4 | Barrett's oesophagus; Appendicitis; Inflammatory bowel; Peptic ulcer; Intestinal ulcers; PSA; Gallstones | GIT-D5 (+D10), GIT-D6, GIT-D8, GIT-D9, GIT-D11, GIT-D12, GIT-D13, LIV-D1 (+D2) | READY TO BUILD (written 23 Dec 2026) |
 | 3 · Short notes 4/4 | Viral hepatitis; Other liver; Emphysema; Lung cancer; Pneumonia | LIV-D3, LIV-D4, LIV-D5, RS-D1, RS-D2, RS-D3, RS-D4 | READY TO BUILD (written 23 Dec 2026) |
 
