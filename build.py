@@ -10,6 +10,9 @@ Without it, a PHOTO NEEDED note that nobody filled ends the build with exit code
 A question file = YAML front matter + <page title="..."> blocks (see docs/FORMAT.md).
 The build adds: running header with ID and "Page i of n", the title block on the first page,
 <photo> images with their credits from library/photos.yaml, <chart> SVG snippets, and the CSS.
+A microbiology disease set (front matter with a "set:" line, docs/FORMAT.md "Disease set") is built differently:
+all the sets given in one command become one PDF with one "Spot the disease" page first and one "Last look" page last,
+and the question wording, ×N, years and marks are copied from the bank by ID.
 render.js then prints the PDF, reports any page whose content overflows, and (with --preview)
 writes PNGs of every page to out/preview/ so the pages can be checked by eye.
 """
@@ -174,12 +177,143 @@ def night_page(qid, qq, sk, t3, sks, lock="", viva="", right=False):
     return f'<section class="page night">{head}<div class="body c2">{left}{side}</div></section>'
 
 
+# ---------------------------------------------------------------- microbiology: disease sets (one explanation, then all its questions)
+GROUPS = {"A": "Long question", "B": "Short note", "C": "Comment on", "D": "Differences"}
+
+
+def load_bank(subject):
+    """ID -> exact wording, count, years, marks, reworded repeats. Read from banks/text, so a question is never retyped."""
+    name = {"micro": "microbiology", "patho": "pathology", "pharma": "pharmacology"}[subject]
+    whole = open(os.path.join(ROOT, "banks", "text", f"{name}_pyq.md")).read()
+    txt = whole.split("## PART 3", 1)[1].split("## PART 4", 1)[0]
+    # MUST = asked 3+ times, or in a TOP topic asked since 2022 · HIGH = asked twice, RECENT, or TOP · ONCE = the rest
+    top = {i: int(y) for y, ids in re.findall(r"last (\d{4}) · TOP[^\n]*?questions: ([^\n]+)", whole) for i in re.findall(r"[A-Z]+-[A-D]\d+", ids)}
+    out = {}
+    for blk in re.split(r"\n(?=\*\*[A-Z]+-[A-D]\d+\*\* )", txt):
+        m = re.match(r"\*\*([A-Z]+-[A-D]\d+)\*\* · (.*)", blk)
+        if not m or "ADDED" in m.group(2): continue
+        qid, head = m.groups()
+        lines = re.split(r"\n\n?(?=#)", blk)[0].split("\n")[1:]
+        q = {"id": qid, "group": qid.split("-")[1][0], "n": int(re.search(r"×(\d+)", head).group(1)), "recent": "RECENT" in head, "top": top.get(qid, 0),
+             "marks": (re.search(r"Marks: ([^·]+)", head) or [0, ""])[1].strip(), "text": [], "parts": [], "ref": "", "asked": "", "also": []}
+        cur = q
+        for l in lines:
+            t = l.strip()
+            r = re.match(r"- ([A-Z]+-[A-D]\d+) \((.*?)\)(?: · Marks: (.*?))?: (.*)$", t)
+            if r and "Same question" in "".join(lines):
+                cur = {"id": r.group(1), "asked": r.group(2), "marks": r.group(3) or "", "text": [r.group(4)], "parts": [], "ref": ""}
+                q["also"].append(cur)
+            elif t.startswith("Asked:"): cur["asked"] = t[6:].strip()
+            elif t.startswith("Topic ref:"): cur["ref"] = t[10:].strip()
+            elif t.startswith(("Same question", "Belongs with")) or not t: continue
+            elif re.match(r"\([a-z]\) ", t): cur["parts"].append(t)
+            else: cur["text"].append(t)
+        for x in [q] + q["also"]: x["text"] = " ".join(x["text"])
+        out[qid] = q
+    return out
+
+
+def q_text(x, cls="qq"):
+    parts = "".join(f"<br>{esc(p)}" for p in x["parts"])
+    return f'<p class="{cls}">{esc(x["text"])}{parts}</p>'
+
+
+def q_head(q, short=False):
+    """Header line and exact question text of a lead."""
+    marks = f' · {esc(q["marks"])} marks' if q["marks"] else ""
+    pri = "🔴 MUST" if q["n"] >= 3 or q["top"] >= 2022 else "🟠 HIGH" if q["n"] == 2 or q["recent"] or q["top"] else "⚪ ONCE"
+    also = ""
+    if q["also"] and q["group"] != "A":  # short rewordings go right under the lead; long ones get <reworded>
+        also = '<div class="also">Same question, other wording: ' + " · ".join(f'<b>{x["id"]}</b> ({esc(x["asked"])}) “{esc(x["text"])}”' for x in q["also"]) + "</div>"
+    return (f'<div class="askq" data-q="{q["id"]}"><div class="hd"><b>{q["id"]}</b> · ×{q["n"]} ({esc(q["asked"]) if not q["also"] else esc(", ".join(dict.fromkeys([q["asked"]] + [x["asked"] for x in q["also"]])))}) · '
+            f'{GROUPS[q["group"]]}{marks} · {pri}</div>{q_text(q)}{also}</div>')
+
+
+def set_blocks(inner, bank):
+    def need(i):
+        if i not in bank: sys.exit(f"question {i} is not a lead in the bank")
+        return bank[i]
+    allx = {x["id"]: x for q in bank.values() for x in q["also"]}
+    inner = re.sub(r'<ask id="([^"]+)">(.*?)</ask>', lambda m: f'<div class="ask">{q_head(need(m.group(1)))}<div class="pen">{m.group(2)}</div></div>', inner, flags=re.S)
+    inner = re.sub(r'<askhead id="([^"]+)"\s*/>', lambda m: q_head(need(m.group(1))), inner)
+
+    def rew(m):
+        a = attrs_of(m.group(1)); x = allx.get(a["id"]) or sys.exit(f'{a["id"]} is not a reworded repeat in the bank')
+        mk = f' · {esc(x["marks"])}' if x["marks"] else ""
+        wr = "".join(f'<span class="bn">{n}</span>' for n in a.get("write", "").split())
+        return (f'<div class="rew" data-q="{x["id"]}"><div class="hd"><b>{x["id"]}</b> · {esc(x["asked"])}{mk}</div>{q_text(x)}'
+                f'<div class="wr"><b>Write</b> {wr} {m.group(2).strip()}</div></div>')
+    inner = re.sub(r"<reworded\b([^>]*)>(.*?)</reworded>", rew, inner, flags=re.S)
+    inner = re.sub(r'<bk n="(\d+)">(.*?)</bk>', r'<h2><span class="bn">\1</span> \2</h2>', inner, flags=re.S)
+
+    def lab(m):
+        a = attrs_of(m.group(1))
+        cells = "".join(f'<div class="lb"><i>{n}</i><b>{t}</b><span>{a.get(k, "")}</span></div>' for n, (k, t) in enumerate((("sample", "Sample"), ("see", "See it"), ("grow", "Grow it"), ("test", "Test it")), 1))
+        return f'<div class="labf">{cells}</div>'
+    return re.sub(r"<lab\b(.*?)/>", lab, inner, flags=re.S)
+
+
+def media(inner):
+    inner = re.sub(r"<photo\s+([^>]*?)>(.*?)</photo>", photo, inner, flags=re.S)
+    if PLACEHOLDERS: inner = re.sub(r"<!-- PHOTO NEEDED:(.*?)-->", placeholder, inner, flags=re.S)
+    return blocks(re.sub(r"<chart\s+([^>]*?)/?>", chart, inner))
+
+
+def build_sets(paths):
+    """Disease sets -> one PDF: spot page, then each set's pages, then the last-look page."""
+    sets = []
+    for p in paths:
+        fm, body = re.match(r"---\n(.*?)\n---\n(.*)", open(p).read(), re.S).groups()
+        q = {k.strip(): v.strip() for k, v in (l.split(":", 1) for l in fm.splitlines() if ":" in l)}
+        sets.append((q, body))
+    bank = load_bank(sets[0][0].get("subject", "micro"))
+    pdf = sets[0][0].get("pdf", "")
+    names = " + ".join(q["set"] for q, _ in sets)
+    size = {"must": "🔴 must-know", "less": "🟡 less common", "exam": "⚪ exam-only"}
+    pages, where = [], {}
+    for q, body in sets:
+        for title, layout, inner in re.findall(r'<page(?:\s+title="([^"]*)")?(?:\s+layout="([^"]*)")?\s*>(.*?)</page>', body, re.S):
+            inner = media(set_blocks(inner, bank))
+            pages.append((q["set"], title, layout, inner))
+            for i in re.findall(r'data-q="([^"]+)"', inner): where.setdefault(i, len(pages) + 1)
+    n = len(pages) + 2
+
+    def sec(left, no, layout, inner, extra="", cls=""):
+        return (f'<section class="page set{cls}"><div class="run"><span>{left}</span><span>Micro {esc(pdf)} · page {no} of {n}</span></div>{extra}'
+                f'<div class="body {layout or "c2"}">{inner}</div></section>')
+
+    def index():
+        rows = []
+        for q, _ in sets:
+            rows.append(f'<tr class="g"><td colspan="3">{esc(q["set"])} · {size.get(q.get("size", ""), "")}</td></tr>')
+            for i in q["ids"].split():
+                x = bank[i]; t = x["text"] + (" " + x["parts"][0] if x["parts"] and len(x["text"]) < 40 else "")
+                t = t if len(t) <= 92 else t[:88].rsplit(" ", 1)[0] + " …"
+                also = f' <small>(+ {", ".join(a["id"].split("-")[1] for a in x["also"])})</small>' if x["also"] else ""
+                rows.append(f'<tr><td class="k">{i}{also}</td><td>{esc(t)}</td><td class="pg">p {where.get(i, "?")}</td></tr>')
+        return f'<table class="idx">{"".join(rows)}</table>'
+    pick = lambda tag: ["".join(re.findall(rf"<{tag}>(.*?)</{tag}>", b, re.S)) for _, b in sets]
+    count = sum(len(q["ids"].split()) for q, _ in sets)
+    head = f'<h1>Micro {esc(pdf)}: {esc(names)}</h1><div class="meta"><span><b>{count}</b> questions, each with its full exam answer</span><span>understand first, then write</span></div>'
+    spot = "".join(media(set_blocks(x, bank)) for x in pick("spot"))
+    out = [sec("<b>🔎 Spot the disease</b>", 1, "c32", f'<div class="col">{spot}</div><div class="col"><h2>📋 What is inside</h2>{index()}</div>', head)]
+    for k, (name, title, layout, inner) in enumerate(pages, 2):
+        out.append(sec(f"<b>{esc(name)}</b> · {esc(title)}", k, layout, inner))
+    look = "".join(media(set_blocks(x, bank)) for x in pick("lastlook"))
+    out.append(sec(f"<b>🌙 Last look</b> · {esc(names)}", n, "c3", look, "", " look"))
+    lost = [i for q, _ in sets for lead in q["ids"].split() for i in [lead] + [a["id"] for a in bank[lead]["also"] if lead.split("-")[1][0] == "A"] if i not in where]
+    if lost: sys.exit("no answer written for: " + ", ".join(lost))
+    return "\n".join(out)
+
+
 def main(a):
     files = [x for x in a if x.endswith(".html")]
     outpdf = a[a.index("-o") + 1] if "-o" in a else "out/out.pdf"
     os.makedirs(os.path.dirname(os.path.abspath(outpdf)), exist_ok=True)
+    sets = [f for f in files if re.search(r"^set:", open(f).read().split("\n---", 1)[0], re.M)]
+    if sets and len(sets) != len(files): sys.exit("don't mix disease sets (micro) with single questions in one PDF")
     doc = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>PYQ</title><style>' + CSS +
-           "</style></head><body>\n" + "\n".join(build_question(f) for f in files) + "\n</body></html>")
+           "</style></head><body>\n" + (build_sets(files) if sets else "\n".join(build_question(f) for f in files)) + "\n</body></html>")
     tmp = os.path.abspath(outpdf)[:-4] + ".html"
     open(tmp, "w").write(doc)
     args = ["node", os.path.join(ROOT, "render.js"), tmp, os.path.abspath(outpdf)]
