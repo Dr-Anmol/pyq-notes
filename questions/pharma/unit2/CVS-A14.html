@@ -4,140 +4,233 @@ label: Unit 2 · Long 14
 unit: 2
 group: A
 type: Long question
-marks: 15
+marks: 5+5
 question: Mention the drug used in acute MI. Indicate their MOA.
 pyq: ×1 · 2016 Supple
 priority: HIGH
 priority_note: topic "Acute myocardial infarction: drugs and prevention" ×6, TOP, last 2022
-kdt: KDT8 Ch 39–42 · MI, antiplatelets, thrombolytics (check on your PDF; I'm not certain of the chapters)
-note: Marks: 5 + 5. Case version: CVS-A5.
+kdt: KDT8 Ch 40 · Antianginal drugs and drugs in myocardial infarction (chapter from my roadmap's order of Ch 36–41: check on your PDF)
+night: viva
+note: Marks 5 + 5 (10 in the paper). "the drug" = the drugs; MOA = mechanism of action. Redone to GEN-A1 depth on 23 Dec 2026.
 ---
 <page layout="c121">
 <div class="col">
 <h2>🎯 The idea in one line</h2>
-<p>Acute MI drugs do four jobs: <b>relieve pain</b> (nitrates, morphine), <b>stop the clot growing</b> (aspirin, clopidogrel/ticagrelor, heparin), <b>open the artery</b> (thrombolytics: streptokinase, alteplase, tenecteplase, or PCI) and <b>protect the heart</b> (β blockers, ACE inhibitors, statins). Each has a clear mechanism.</p>
-<h3>Analogy: a burst water main</h3>
-<p>A pipe bursts and a clot blocks it. You calm the panicking residents (pain relief), stop more debris piling up (antiplatelets, heparin), dissolve the blockage (thrombolytics), and reinforce the pipes for later (statins, β blockers).</p>
+<p>In <span class="k">acute MI</span> a clot blocks a coronary artery and the muscle beyond it is dying. So the drugs do three jobs: <b>stop the clot growing</b> (aspirin, clopidogrel, heparin), <b>open the artery</b> (streptokinase, tenecteplase, or a stent) and <b>rest the muscle</b> (nitrate, β blocker, morphine, ACE inhibitor).</p>
+<h3>Analogy: a lorry overturned on the only road to a village</h3>
+<p>First <b>stop more cars from piling up</b> behind it (aspirin, heparin). Then bring the <b>crane</b> to clear the road (thrombolytic, stent). While you wait, ask the village to <b>use less food</b> (nitrate, β blocker). After that, <b>repair the road</b> so that it doesn't happen again (statin).</p>
+<h3>Where the analogy breaks</h3>
+<p>1. A village can wait for days. Heart muscle starts to die in <b>about 20–30 minutes</b>, and dead muscle never grows back. 2. The crane is not harmless: a thrombolytic dissolves <b>every</b> clot, also a useful one in the brain.</p>
 </div>
 <div class="col vsum">
-<chart name="mi-drug-moa"/>
+<chart name="mi-three-jobs"/>
 <div class="kws">
-<kw sub="nitrates, morphine">Pain</kw>
-<kw sub="aspirin, P2Y12 blocker, heparin, lysis">Clot</kw>
-<kw sub="β blocker, ACEi, statin">Protect</kw>
+<kw sub="aspirin (COX-1) · clopidogrel (P2Y₁₂) · heparin (Xa, IIa)">Stop the clot</kw>
+<kw sub="plasminogen → plasmin → fibrin cut; or a stent">Open the artery</kw>
+<kw sub="↓ O₂ need: nitrate, β blocker, morphine; statin, ACEi">Rest and protect</kw>
 </div>
 </div>
 <div class="col">
-<div class="box"><b>Also asked on this topic</b><br><b>CVS-A5</b> (MI case) · <b>CVS-B8</b>, <b>CVS-B9</b> (explain why) · <b>CVS-A7</b> (nitrates)</div>
-<div class="xlink"><span class="x">🔗 Cross-subject</span> Patho <b>CVS-A2</b> ×5 (2024 P2): MI case: pathogenesis, tests, complications · <b>CVS-C1</b>, <b>CVS-C2</b>, <b>CVS-D4</b>.</div>
+<photo key="ecg_stemi" h="32mm" fit="contain"><b>ST elevation, V2 to V4.</b> This ECG alone is enough to start.</photo>
+<div class="box"><b>Also asked on this topic</b><br>
+<b>CVS-B9</b> ×3: "Low dose aspirin is used as anti-platelet agents."<br>
+<b>CVS-A5</b> (2022): chest pain case, prophylaxis of MI<br>
+<b>CVS-B8</b> (2015): alteplase or streptokinase in MI<br>
+<b>BLD-C10</b>, <b>BLD-B13</b>: streptokinase; aspirin with clopidogrel</div>
+<xlink subj="Patho" id="CVS-A2" n="×5 · 2024 P2" why="The same patient from the disease side.">A 45 year old male was brought to the hospital with complain of uneasiness and squeezing type pain in chest radiate to left arm. His ECG showed ST elevation and T inversion in Lead V3 V4</xlink>
 </div>
 </page>
 
 <page title="Why-ladder · the biology underneath" layout="c2">
 <div class="col">
 <h2>🪜 Why-ladder: from the exam line down to biology</h2>
-<ladder top="Exam line: drugs in acute MI and their MOA" bottom="Biology: plaque rupture → platelet clot → necrosis">
-<rung q="Why antiplatelets first?">The clot starts as a <b>platelet plug</b> on a ruptured plaque.</rung>
-<rung q="Why aspirin chewed?">Faster absorption; irreversibly blocks <b>COX-1</b> → no TXA2 for the platelet's life.</rung>
-<rung q="Why thrombolytics early?">They convert <b>plasminogen to plasmin</b>, which digests fibrin; benefit falls with every hour.</rung>
-<rung q="Why β blockers?">↓ heart rate and force → ↓ O2 demand; fewer arrhythmias.</rung>
-<rung q="Why ACEi?">Prevent <b>remodelling</b> of the scarred ventricle.</rung>
+<ladder top="Exam line: aspirin, heparin and a thrombolytic are given in acute MI" bottom="Biology: a clot is platelets first, then a fibrin net over them">
+<rung q="Why did the artery close today, and not last year?">The fatty plaque was there for years. Today its <b>thin cap burst</b>, and blood touched what lies under it.</rung>
+<rung q="Why does that make a clot?">Platelets stick to the raw surface, wake up, and call others with <b>thromboxane A₂</b> and <b>ADP</b>. Aspirin and clopidogrel cut these two calls.</rung>
+<rung q="Why is heparin added to the antiplatelets?">Thrombin spins a <b>fibrin net</b> that ties the platelets down. Heparin stops new thrombin and new net.</rung>
+<rung q="Why are these three still not enough?">They stop <b>growth</b>. The old net still blocks the pipe. Only <b>plasmin</b> (thrombolytic) or a <b>balloon and stent</b> can open it.</rung>
+<rung q="Why the hurry?">Muscle without blood dies from the inside outwards, like a wave. In about <b>6 hours</b> most of the wall is gone. Each hour saved is muscle saved.</rung>
 </ladder>
 </div>
 <div class="col">
 <h2>🧱 The biology behind it</h2>
-<p><b>MI:</b> atheromatous plaque ruptures → collagen exposed → platelets adhere (vWF), activate (ADP, TXA2), aggregate (GP IIb/IIIa) → coagulation adds fibrin.</p>
-<p><b>Necrosis:</b> starts within 20–30 min of complete block, mostly complete by about 6 h (as usually taught): "time is muscle".</p>
-<p><b>Fibrinolysis:</b> plasminogen → plasmin by tissue plasminogen activator.</p>
+<div class="ph2">
+<photo key="coronary_thrombus" h="44mm"><b>The culprit.</b> A coronary artery cut across: clot on a burst plaque.</photo>
+<photo key="mi_nbt_gross" h="44mm"><b>The result.</b> Living muscle takes the blue dye; dead muscle stays pale.</photo>
+</div>
+<chart name="mi-time-muscle"/>
+<p><b>STEMI or NSTEMI?</b> Full block → ST segment goes up → <b>STEMI</b>: open the artery now. Partial block → no ST rise, but troponin rises → <b>NSTEMI</b>: antiplatelets, heparin and an early angiogram, but <b>never a thrombolytic</b>.</p>
 </div>
 </page>
 
-<page title="Drugs in acute MI" layout="c32">
+<page title="Part 1 · The drugs used in acute MI" layout="c32">
 <div class="col">
-<h2>📋 Drugs and mechanisms</h2>
+<h2>📖 The list, by the job each group does</h2>
 <table>
-<tr><th>Drug</th><th>Mechanism</th></tr>
-<tr><td class="k">Nitroglycerin</td><td>NO → cGMP → venodilation, ↓ preload; coronary dilation</td></tr>
-<tr><td class="k">Morphine</td><td>μ agonist: ↓ pain, anxiety, sympathetic drive</td></tr>
-<tr><td class="k">Aspirin</td><td>Irreversible COX-1 block → ↓ TXA2</td></tr>
-<tr><td class="k">Clopidogrel, ticagrelor</td><td>Block P2Y12 ADP receptor (clopidogrel irreversible prodrug; ticagrelor reversible)</td></tr>
-<tr><td class="k">Heparin, enoxaparin</td><td>Activate antithrombin → inactivate thrombin and Xa</td></tr>
+<tr><th>Job</th><th>Drugs and usual dose</th><th>Remember</th></tr>
+<tr><td class="k">1. Relieve pain</td><td><b>Morphine</b> 2–4 mg IV slowly; <b>nitroglycerin</b> 0.5 mg under the tongue, then drip</td><td>Never IM: bleeds, absorbs badly, disturbs enzyme tests</td></tr>
+<tr><td class="k">2. Oxygen</td><td>Mask or nasal tube</td><td>Only if SpO₂ is below 90%</td></tr>
+<tr><td class="k">3. Antiplatelet</td><td><b>Aspirin 325 mg chewed</b>, then 75 mg daily<br><b>+ clopidogrel</b> 300 mg, then 75 mg<br>or ticagrelor 180 mg, then 90 mg twice</td><td>Clopidogrel 75 mg only, if above 75 years and getting a thrombolytic</td></tr>
+<tr><td class="k">4. Anticoagulant</td><td><b>Heparin</b> IV, or <b>enoxaparin</b> 1 mg/kg SC twice a day; fondaparinux</td><td>For 2–8 days, or until the stent</td></tr>
+<tr><td class="k">5. Open the artery</td><td><b>Streptokinase</b> 1.5 million units over 30–60 min<br><b>Tenecteplase</b> 30–50 mg by weight, one push<br>Alteplase, reteplase</td><td>Within 12 hours, if no stent within 120 min</td></tr>
+<tr><td class="k">6. β blocker</td><td><b>Metoprolol</b> 25–50 mg by mouth within 24 h</td><td>Not in failure, shock, slow pulse, asthma</td></tr>
+<tr><td class="k">7. ACE inhibitor</td><td><b>Ramipril</b> 2.5 mg, <b>enalapril</b>; within 24 h</td><td>Most useful: front-wall MI, weak heart</td></tr>
+<tr><td class="k">8. Statin</td><td><b>Atorvastatin 80 mg</b></td><td>Same day, whatever the LDL</td></tr>
+<tr><td class="k">9. For complications</td><td>VF, VT: shock, amiodarone, lignocaine · slow pulse: atropine · lung oedema: furosemide · shock: noradrenaline, dobutamine</td><td>No lignocaine "just in case"</td></tr>
 </table>
+<p class="note">Aspirin and clopidogrel doses as in the ICMR workflow; streptokinase and tenecteplase as in an Indian guideline table (2017), searched 23 Dec 2026. The rest as usually taught.</p>
 </div>
 <div class="col">
-<h2>📋 (continued)</h2>
-<table>
-<tr><th>Drug</th><th>Mechanism</th></tr>
-<tr><td class="k">Streptokinase</td><td>Forms complex with plasminogen → activates other plasminogen to plasmin (non-fibrin specific)</td></tr>
-<tr><td class="k">Alteplase, tenecteplase</td><td>Recombinant tPA: activate fibrin-bound plasminogen (fibrin-specific)</td></tr>
-<tr><td class="k">β blockers (metoprolol)</td><td>↓ HR, contractility, O2 demand; antiarrhythmic</td></tr>
-<tr><td class="k">ACE inhibitors</td><td>↓ Ang II: ↓ afterload, remodelling</td></tr>
-<tr><td class="k">Statins</td><td>↓ LDL; plaque stabilisation</td></tr>
-<tr><td class="k">Oxygen</td><td>Only if saturation low</td></tr>
-</table>
-<div class="rule"><b>Primary PCI</b> is preferred when available quickly; thrombolysis otherwise.</div>
+<chart name="mi-first-day"/>
+<div class="ph2">
+<photo key="aspirin_low_dose" h="30mm"><b>Aspirin.</b> Chewed, it works in about 15–30 minutes.</photo>
+<photo key="en_clopidogrel" h="30mm"><b>Clopidogrel.</b> The second antiplatelet.</photo>
+</div>
+<div class="warn"><b>Before the nitrate, ask three things:</b> Is systolic BP below 90? Is it a right-ventricle MI? Has he taken <b>sildenafil</b> in the last 24 h (tadalafil: 48 h)? One "yes" = no nitrate.</div>
+<div class="rule"><b>Aspirin comes first.</b> In the ISIS-2 trial (1988) aspirin alone and streptokinase alone each cut deaths by about a quarter; together by about 40%.</div>
 </div>
 </page>
 
-<page title="Using them in practice" layout="c32">
+<page title="Part 2 · Mechanism: drugs that stop the clot" layout="c2">
 <div class="col">
-<h2>🚑 Sequence</h2>
-<chart name="mi-drug-plan"/>
+<h2>⚙ Antiplatelet drugs</h2>
+<chart name="mi-platelet-switches"/>
+<ol>
+<li><b>Aspirin</b> puts an acetyl group on <b>COX-1</b> for ever. No thromboxane A₂. A platelet has no nucleus, so it can't make new enzyme: the effect lasts its whole life, <b>7–10 days</b>.</li>
+<li><b>Clopidogrel</b> is a prodrug. The liver (CYP2C19) turns it on; then it blocks the ADP receptor <b>P2Y₁₂</b> for ever. <b>Ticagrelor</b> needs no liver and lets go again.</li>
+<li><b>Tirofiban, eptifibatide</b> block <b>GP IIb/IIIa</b>, the last common step. Only in the cath lab.</li>
+</ol>
+<div class="rule"><b>Why two and not one?</b> Aspirin cuts one call, clopidogrel the other. Either alone leaves a way round.</div>
 </div>
 <div class="col">
-<h2>🚫 Cautions</h2>
-<ul>
-<li>Nitrates: avoid in low BP, RV infarct, after sildenafil</li>
-<li>β blockers: avoid in HF, shock, heart block, asthma</li>
-<li>Thrombolytics: avoid in recent bleeding, stroke, surgery, uncontrolled BP; streptokinase not repeated (antibodies)</li>
-<li>Morphine: respiratory depression, vomiting</li>
-</ul>
-<h2>🛡 After discharge</h2>
-<p>Aspirin + P2Y12 blocker (usually 12 months, as usually taught), statin, β blocker, ACEi; stop smoking.</p>
+<h2>⚙ Heparin and the thrombolytics</h2>
+<chart name="mi-fibrin-scissors"/>
+<ol>
+<li><b>Heparin</b> holds <b>antithrombin</b> and makes it 1000 times faster. Antithrombin then kills thrombin and factor Xa. No new fibrin.</li>
+<li><b>Enoxaparin</b> is a shorter chain: mainly factor Xa. Steady effect, no aPTT test, injection under the skin.</li>
+<li><b>Streptokinase</b> is a bacterial protein. It joins plasminogen, and the pair turns other plasminogen into <b>plasmin</b>, also in free blood.</li>
+<li><b>Tenecteplase, alteplase</b> are copies of our own t-PA. They work <b>mostly on plasminogen that sits on fibrin</b>, so they aim better at the clot.</li>
+</ol>
+</div>
+</page>
+
+<page title="Part 2 continued · Drugs that rest and protect · which way to open the artery" layout="c2">
+<div class="col">
+<h2>⚙ Drugs that rest the muscle</h2>
+<chart name="mi-rest-muscle"/>
+<table>
+<tr><th>Drug</th><th>Step by step</th></tr>
+<tr><td class="k">Nitroglycerin</td><td>NO → cGMP ↑ → veins relax → ↓ preload → ↓ O₂ need; also opens coronaries</td></tr>
+<tr><td class="k">Morphine</td><td>μ receptor → no pain, no fear → ↓ adrenaline; opens veins</td></tr>
+<tr><td class="k">β blocker</td><td>β₁ block → ↓ rate and force → ↓ O₂ need; longer diastole; fewer fatal arrhythmias</td></tr>
+<tr><td class="k">ACE inhibitor</td><td>↓ angiotensin II, aldosterone → ↓ afterload; stops the scar from stretching (<b>remodelling</b>)</td></tr>
+<tr><td class="k">Statin</td><td>HMG-CoA reductase block → ↓ LDL; calms the plaque, less inflammation</td></tr>
+</table>
+<p><b>A catch with morphine:</b> it slows the stomach, so clopidogrel is absorbed late. Use it only if pain is severe.</p>
+</div>
+<div class="col">
+<h2>🚑 Stent or thrombolytic?</h2>
+<chart name="mi-stent-or-lysis"/>
+<div class="ph2">
+<photo key="rca_before_after" h="32mm" fit="contain"><b>Right coronary artery</b> blocked (A) and open after a stent (B).</photo>
+<photo key="cath_lab" h="32mm"><b>Cath lab.</b> The team works under a moving X-ray machine.</photo>
+</div>
+<div class="warn"><b>No thrombolytic if:</b> brain bleed ever · ischaemic stroke in the last 6 months · brain tumour or AV malformation · big injury, surgery or gut bleed in the last month · aortic dissection · bleeding disorder. <b>Think twice:</b> BP above 180/110, on warfarin, pregnancy, long CPR.</div>
+</div>
+</page>
+
+<page title="Look-alikes · read the prescription" layout="c23">
+<div class="col">
+<div class="ph2">
+<photo key="morphine_vial" h="36mm"><b>Morphine.</b> Keep naloxone near.</photo>
+<photo key="heparin_vial" h="36mm"><b>Heparin.</b> Antidote: protamine.</photo>
+</div>
+<div class="report"><div class="rh">💊 Prescription to read · Mr Hansda, 58, 68 kg, STEMI for 3 hours, asthma since childhood; nearest cath lab 5 hours away</div>
+<table>
+<tr><td>1</td><td>Aspirin 325 mg, chew now</td></tr>
+<tr><td>2</td><td>Clopidogrel 300 mg now</td></tr>
+<tr><td>3</td><td class="hi">Diclofenac 75 mg IM for the pain</td></tr>
+<tr><td>4</td><td class="hi">Propranolol 40 mg now</td></tr>
+<tr><td>5</td><td>Enoxaparin 30 mg IV, then 1 mg/kg SC</td></tr>
+<tr><td>6</td><td class="hi">Streptokinase 1.5 million units IV push in 2 minutes</td></tr>
+</table>
+<p class="read"><b>What is wrong:</b> 3: NSAIDs raise the risk of a second MI and of rupture, and an IM needle bleeds after lysis → <b>morphine IV</b>. 4: non-selective β blocker in asthma. 6: must run over <b>30–60 min</b>, or BP crashes. Better: <b>tenecteplase 35 mg</b>, one push.</p></div>
+</div>
+<div class="col">
+<h2>⚠ Look-alikes the examiner tests</h2>
+<table>
+<tr><th></th><th>Streptokinase</th><th>Tenecteplase</th></tr>
+<tr><td class="k">Source</td><td>streptococci (foreign protein)</td><td>copy of human t-PA</td></tr>
+<tr><td class="k">Aims at fibrin?</td><td><b>no</b>: plasmin everywhere</td><td><b>yes</b>, strongly</td></tr>
+<tr><td class="k">How given</td><td>drip, 30–60 min</td><td>one push in 5–10 seconds</td></tr>
+<tr><td class="k">Allergy, BP fall</td><td>yes</td><td>rare</td></tr>
+<tr><td class="k">Use again?</td><td><b>no</b>: antibodies</td><td>yes</td></tr>
+<tr><td class="k">Needs heparin after?</td><td>less strictly</td><td>always</td></tr>
+<tr><td class="k">Price</td><td>low</td><td>high</td></tr>
+</table>
+<table>
+<tr><th>Pair</th><th>The decider</th></tr>
+<tr><td class="k">Antiplatelet vs anticoagulant vs thrombolytic</td><td>Stops platelets joining · stops fibrin forming · <b>dissolves</b> fibrin already there</td></tr>
+<tr><td class="k">Angina vs MI</td><td>Goes in minutes with rest or nitrate · lasts over 20–30 min, sweating, troponin up</td></tr>
+<tr><td class="k">STEMI vs NSTEMI</td><td>ST up: open now, drug allowed · ST not up: <b>no thrombolytic</b></td></tr>
+<tr><td class="k">MI vs aortic dissection</td><td>Crushing, builds up · tearing, goes to the back, BP differs in the two arms: <b>a thrombolytic kills</b></td></tr>
+</table>
 </div>
 </page>
 
 <page title="Patient · India" layout="c23">
 <div class="col">
-<div class="box"><b>Acute MI at the bedside</b><br>
-• <b>ECG within 10 min</b>; troponin<br>• <b>Aspirin chewed</b> at once<br>• <b>Door-to-needle</b> (lysis) or door-to-balloon (PCI) as fast as possible<br>• <b>Watch</b> arrhythmias, bleeding, BP</div>
+<photo key="stent_balloon" h="48mm" fit="contain"><b>Drawing: how a stent works.</b> The balloon presses the plaque aside; the metal mesh stays and holds the artery open.</photo>
+<div class="box"><b>What goes home with him</b><br>
+• <b>Aspirin</b> 75 mg: for life<br>• <b>Clopidogrel or ticagrelor</b>: about 12 months<br>• <b>Atorvastatin</b> 40–80 mg: for life<br>• <b>ACE inhibitor</b>: if EF is low, diabetes, high BP<br>• <b>β blocker</b>: surely if EF is low; see "Since KDT8"<br>• Nitroglycerin tablet for the pocket<br>• No tobacco. Walks, less salt and ghee</div>
+<div class="box"><b>Signs that the artery has opened</b><br>Pain goes · ST falls by half or more in 60–90 min · short runs of ectopic beats, which are harmless</div>
 </div>
 <div class="col">
 <h2>🩺 A patient in India</h2>
-<p>Arup, 55, a schoolteacher in Malda, has crushing chest pain for an hour; ECG shows ST elevation. The nearest PCI centre is hours away.</p>
-<p><b>What the team does:</b> chewed aspirin, clopidogrel, SL nitroglycerin, IV morphine; tenecteplase; enoxaparin; then metoprolol, ramipril, atorvastatin; transfer for angiography.</p>
-<p><b>What I tell him:</b> "This injection dissolves the clot blocking your heart's artery. We will watch for bleeding."</p>
-<p><b>What I monitor:</b> pain, ST resolution, rhythm, BP, bleeding.</p>
+<p>Lakhiram Hansda, 58, a farmer near Jhargram, wakes at 4 am with a weight on his chest and cold sweat. He takes an antacid and waits. At 6.30 am his son brings him to the block hospital.</p>
+<p><b>What the team does:</b> ECG in 10 minutes: STEMI, front wall. Aspirin chewed, clopidogrel, enoxaparin. The nearest stent is 5 hours away and he has no bleeding risk, so <b>tenecteplase 35 mg</b> goes in at 7 am. By 8 am the pain has gone and ST has come down. An ambulance takes him for an angiogram the same day.</p>
+<p><b>What I tell the patient:</b> "Chest pain with sweat is not gas. Chew an aspirin and come within the hour; don't wait for morning. Never stop the two blood thinners by yourself, not even for a tooth, without asking us."</p>
+<p><b>What I monitor:</b> ECG at 60–90 min; BP and pulse; gums, urine, stool and his alertness for bleeding; K⁺ and creatinine on the ACE inhibitor.</p>
+<p><b>Special groups:</b> above 75 years: half dose of tenecteplase is advised in several guidelines, and no big first dose of clopidogrel. Diabetics may have <b>no pain</b>. Pregnancy: a stent is preferred.</p>
 <div class="india"><b>🇮🇳 India status</b><br>
-• Tenecteplase in district STEMI programmes: ? not checked</div>
+• NLEM 2022: aspirin, clopidogrel, enoxaparin, heparin, streptokinase, tenecteplase (10.5); metoprolol, nitroglycerin (10.1); atorvastatin (10.6). Alteplase is not in this section · F file 07 (checked 20 Dec 2026)<br>
+• ICMR hub-and-spoke STEMI project: ECG and tenecteplase in small hospitals, linked to a big one. Punjab gives tenecteplase free at district hospitals · ✓ searched 23 Dec 2026 (nivarana.org, Punjab news)</div>
+<div class="upd"><b>📌 Since KDT8 (2019):</b> a <b>β blocker for everyone is in doubt</b>. If the heart still pumps normally (EF 50% or more), REDUCE-AMI (2024) and REBOOT (2025) found no gain; BETAMI–DANBLOCK (2025) found a small one. With a low EF it is still a must. Oxygen is no longer routine.</div>
 </div>
 </page>
 
 <page title="✍ Exam answer · page 1 of 2" layout="c2">
-<skeleton total="≈27 min" label="for 15 marks"><step t="2 min">Intro</step><step t="3 min">Sketch</step><step t="10 min">Drugs (pain, clot)</step><step t="8 min">Drugs (lysis, protect)</step><step t="2 min">Cautions</step><step t="2 min">Hence</step></skeleton>
+<skeleton total="≈27 min" label="for 5+5 marks"><step t="1 min">Define</step><step t="8 min">List of drugs</step><step t="7 min">MOA: clot drugs</step><step t="3 min">Sketch</step><step t="6 min">MOA: other drugs</step><step t="1 min">Contraindications</step><step t="1 min">Hence</step></skeleton>
 <div class="col">
 <div class="pen">
-<div class="hd">CVS-A14 · ×1 (2016 Supple) · Group A · long · 🟠 HIGH</div>
+<div class="hd">CVS-A14 · ×1 (2016 Supple) · Group A · 5+5 · 🟠 HIGH</div>
+<p><b>Acute MI:</b> death of heart muscle due to sudden block of a coronary artery, usually by a thrombus on a ruptured plaque.</p>
 <h2>Drugs used in acute MI <span class="star">★</span></h2>
-<sketch name="sketch-mi-moa" title="Draw: nitrate → aspirin → heparin → lysis → β, ACEi"/>
 <ol>
-<li><b>Nitrates</b> (GTN): NO → cGMP → venodilation, ↓ preload, coronary dilation.</li>
-<li><b>Morphine:</b> μ agonist; ↓ pain, anxiety.</li>
-<li><b>Aspirin:</b> irreversible COX-1 inhibition → ↓ TXA2.</li>
-<li><b>Clopidogrel/ticagrelor:</b> P2Y12 (ADP) receptor block.</li>
+<li><b>For pain:</b> morphine 2–4 mg IV; nitroglycerin sublingual / IV</li>
+<li><b>Oxygen,</b> if SpO₂ is below 90%</li>
+<li><b>Antiplatelets:</b> aspirin 325 mg chewed + clopidogrel 300 mg (or ticagrelor); tirofiban</li>
+<li><b>Anticoagulants:</b> heparin, enoxaparin</li>
+<li><b>Thrombolytics:</b> streptokinase 1.5 million units, alteplase, tenecteplase (within 12 h). Primary PCI is better if available.</li>
+<li><b>β blocker:</b> metoprolol</li>
+<li><b>ACE inhibitor:</b> ramipril, enalapril</li>
+<li><b>Statin:</b> atorvastatin 80 mg</li>
+<li><b>For complications:</b> amiodarone or lignocaine (arrhythmia), atropine (bradycardia), furosemide (LVF), dobutamine (shock)</li>
 </ol>
 </div>
 </div>
 <div class="col">
 <div class="pen">
-<ol start="5">
-<li><b>Heparin/enoxaparin:</b> potentiate antithrombin → ↓ thrombin, Xa.</li>
-<li><b>Thrombolytics:</b> streptokinase (plasminogen activator complex), alteplase, tenecteplase (fibrin-specific tPA) → plasmin → fibrinolysis. <span class="star">★</span></li>
-<li><b>β blockers:</b> ↓ HR, contractility, O2 demand, arrhythmias.</li>
-<li><b>ACE inhibitors:</b> ↓ remodelling, afterload.</li>
-<li><b>Statins:</b> ↓ LDL, plaque stabilisation.</li>
-<li>Oxygen if hypoxic; stool softener, antiemetic.</li>
+<h2>Mechanism of action</h2>
+<p><b>A. Drugs acting on the clot</b> <span class="star">★</span></p>
+<ol>
+<li><b>Aspirin:</b> irreversibly inhibits <b>COX-1</b> → ↓ TXA₂ → ↓ platelet aggregation for 7–10 days.</li>
+<li><b>Clopidogrel:</b> prodrug; blocks <b>P2Y₁₂</b> (ADP) receptor.</li>
+<li><b>Tirofiban:</b> blocks GP IIb/IIIa, so fibrinogen can't join platelets.</li>
+<li><b>Heparin:</b> activates <b>antithrombin III</b> → inhibits Xa and thrombin → no new fibrin. LMWH: mainly Xa.</li>
+<li><b>Streptokinase, tenecteplase:</b> plasminogen → <b>plasmin</b> → fibrin dissolved → artery opens.</li>
 </ol>
+<sketch name="sketch-mi-artery" title="Draw: where each drug acts on the blocked artery" time="60 s"/>
 </div>
 </div>
 </page>
@@ -145,26 +238,36 @@ note: Marks: 5 + 5. Case version: CVS-A5.
 <page title="✍ Exam answer · page 2 of 2 · lock it in" layout="c2">
 <div class="col">
 <div class="pen">
-<h2>Key points <span class="star">★</span></h2>
-<ul>
-<li>Primary PCI preferred; thrombolysis if PCI not quickly available.</li>
-<li>Earlier reperfusion = more muscle saved.</li>
-<li>Streptokinase is antigenic: not repeated.</li>
-</ul>
-<p><b>Hence,</b> MI drugs relieve pain, stop and dissolve the clot, and protect the heart.</p>
+<p><b>B. Drugs which reduce O₂ demand and protect the heart</b> <span class="star">★</span></p>
+<table>
+<tr><th>Drug</th><th>Mechanism</th></tr>
+<tr><td>Nitroglycerin</td><td>NO → ↑ cGMP → venodilatation → ↓ preload; coronary dilatation</td></tr>
+<tr><td>Morphine</td><td>μ agonist: relieves pain and anxiety → ↓ sympathetic activity</td></tr>
+<tr><td>Metoprolol</td><td>β₁ block → ↓ heart rate, force → ↓ O₂ demand; prevents arrhythmia</td></tr>
+<tr><td>Ramipril</td><td>↓ angiotensin II → ↓ afterload, prevents remodelling</td></tr>
+<tr><td>Atorvastatin</td><td>inhibits HMG-CoA reductase → ↓ LDL, stabilises plaque</td></tr>
+</table>
+<sketch name="sketch-platelet-switches" title="Draw: three antiplatelet targets" time="50 s"/>
+<p><b>Thrombolytics are contraindicated in:</b> previous brain haemorrhage, recent stroke, active bleeding, recent surgery, aortic dissection.</p>
+<p><b>Hence,</b> in acute MI antiplatelets and heparin stop the clot, a thrombolytic or PCI opens the artery, and the other drugs reduce the work of the heart and prevent the next attack.</p>
 </div>
 </div>
 <div class="col">
 <top3>
-<li>Pain: nitrates (NO/cGMP), morphine (μ)</li>
-<li>Clot: aspirin (COX-1), clopidogrel (P2Y12), heparin (antithrombin), thrombolytics (plasmin)</li>
-<li>Protect: β blocker, ACEi, statin</li>
+<li>Aspirin (COX-1) + clopidogrel (P2Y₁₂) + heparin (antithrombin): stop the clot</li>
+<li>Streptokinase / tenecteplase: plasminogen → plasmin → fibrin dissolved; within 12 h; PCI is better</li>
+<li>Nitrate, morphine, β blocker: ↓ O₂ demand; ACE inhibitor and statin protect</li>
 </top3>
 <div class="lock"><b>🔁 Lock it in</b><br>
-<b>Must-write keywords:</b> myocardial infarction · nitroglycerin · morphine · aspirin · clopidogrel · P2Y12 · heparin · antithrombin · streptokinase · alteplase · tenecteplase · plasmin · β blocker · ACE inhibitor · statin<br>
-<b>Common mistake:</b> mixing up antiplatelets and thrombolytics.<br>
-<b>Related PYQs:</b> CVS-A5 · CVS-B8 · CVS-B9 · patho CVS-A2</div>
-<div class="box"><b>Check yourself</b><br>1. How does aspirin work?<br>2. Receptor blocked by clopidogrel?<br>3. How do thrombolytics work?<br>4. Why is streptokinase not repeated?</div>
-<div class="self" style="margin-top:auto"><b>Answers:</b> 1. Irreversibly blocks COX-1, so less TXA2. 2. P2Y12 ADP receptor. 3. Convert plasminogen to plasmin, which digests fibrin. 4. It is antigenic; antibodies form.</div>
+<b>Must-write keywords:</b> plaque rupture · COX-1 · TXA₂ · P2Y₁₂ · GP IIb/IIIa · antithrombin III · factor Xa · plasmin · fibrin-specific · reperfusion · preload · remodelling · primary PCI<br>
+<b>Common mistake:</b> saying that heparin dissolves the clot; giving a thrombolytic in NSTEMI.<br>
+<b>Related PYQs:</b> CVS-A5 · CVS-B8 · CVS-B9 · BLD-C10 · BLD-B13 · Patho CVS-A2</div>
+<div class="viva"><div class="t">🩺 Viva: the examiner's next three questions</div><ol>
+<li><b>Why is aspirin chewed and not swallowed whole?</b> <span class="a">It is absorbed faster, so platelets are blocked within half an hour.</span></li>
+<li><b>He had streptokinase last year. What now?</b> <span class="a">Tenecteplase or PCI: his antibodies would destroy streptokinase and may cause allergy.</span></li>
+<li><b>He bleeds after a thrombolytic. The antidote?</b> <span class="a">Stop it; tranexamic acid, and fresh plasma or cryoprecipitate.</span></li>
+</ol></div>
+<div class="box"><b>Check yourself</b><br>1. Why does one aspirin work on a platelet for its whole life?<br>2. Which drug group needs antithrombin to work?<br>3. ST is not raised but troponin is high. Which drug on the list must he not get?</div>
+<div class="self" style="margin-top:auto"><b>Answers:</b> 1. COX-1 is blocked for ever and a platelet can't make new enzyme. 2. Heparins. 3. A thrombolytic.</div>
 </div>
 </page>
