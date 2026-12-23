@@ -29,6 +29,7 @@ AS OF: 15 Nov 2026. Lines marked [checked] were verified against a primary or ne
 ## 3. Lists, prices, generics
 - NLEM 2022: 384 medicines in 27 categories; still the current list. A civil-society group asked for revision in July 2026. [checked]
 - How NLEM 2022 chose its drugs: the disease is a public health problem in India; approved by the DCGI; proven efficacy and safety; cost-effective for the whole treatment; in current treatment guidelines or a national programme; a fixed-dose combination only if it has a proven advantage. Older lists: NLEM 2011 (348 medicines) had enalapril and losartan; NLEM 2015 had 376. [checked: search extracts, 23 Dec 2026]
+- Heparin group: enoxaparin 40 mg and 60 mg syringes are under the NPPA price ceiling. [checked: search extracts, 23 Dec 2026]
 - National Formulary of India: published by the Indian Pharmacopoeia Commission; check the latest edition.
 - NPPA fixes ceiling prices for NLEM medicines under the Drugs (Prices Control) Order 2013.
 - Jan Aushadhi (PMBJP) stores sell generics; product list on the scheme's site.
@@ -127,3 +128,6 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - Datura is used to drug and rob travellers: a 2015 Indian case report describes a man given "prasad" on a train; tests found datura.
 - Hypertension: the ICMR workflow of May 2026 goes amlodipine, then telmisartan, then chlorthalidone; no beta blocker in the routine steps.
 - Donanemab: CDSCO approval November 2025, launched May 2026, early Alzheimer disease only. Lecanemab: not certain.
+
+## Vitamin B12 lack in India [checked: search extracts, 23 Dec 2026]
+- Urban South India, 630 adults: 35% deficient; vegetarians 54%, mixed diet 31%.
