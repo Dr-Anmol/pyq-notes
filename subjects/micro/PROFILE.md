@@ -1,6 +1,6 @@
 # Microbiology profile (decided with Anmol, 23 Dec 2026)
 
-Bank: banks/text/microbiology_pyq.md. PDF list and status: progress/micro.md. **Status: the plan is agreed and the sample M1 (malaria + culture media, questions/micro/M1/, 19 pages) is built, 23 Dec 2026. Don't write any other micro PDF until Anmol approves it.** File format: docs/FORMAT.md, "Disease sets".
+Bank: banks/text/microbiology_pyq.md. PDF list and status: progress/micro.md. **Status: the sample M1 (malaria + culture media, 19 pages) is APPROVED by Anmol, 23 Dec 2026. It is the model for every micro PDF: open questions/micro/M1/ before writing. M2 to M23 are on hold until he asks for them.** File format: docs/FORMAT.md, "Disease sets".
 
 ## What Anmol wants from micro
 Good pass marks, and a proper understanding of the diseases every doctor meets. Not topper level. His pharma and patho PDFs take long to read; micro must be **short, simple and easy to learn**. Where this file differs from subjects/STYLE.md or docs/DEPTH.md, **this file wins for micro**: the depth bar, the 5-page plan per question, the photo and chart counts and the night page after every question do NOT apply.

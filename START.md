@@ -35,7 +35,7 @@ subjects/STYLE.md applies to ALL subjects (simple explanations, average-student 
 |---|---|---|---|---|
 | Pharmacology | subjects/pharma/PROFILE.md | subjects/pharma/TUTOR.md | subjects/pharma/reference/ | banks/text/pharmacology_pyq.md |
 | Pathology | subjects/patho/PROFILE.md | subjects/patho/TUTOR.md | subjects/patho/reference/ | banks/text/pathology_pyq.md |
-| Microbiology | subjects/micro/PROFILE.md (short, by disease: overrides the shared page and depth rules; file format: docs/FORMAT.md, "Disease sets"; sample M1 must be approved before other writing) | (to come) | (to come) | banks/text/microbiology_pyq.md |
+| Microbiology | subjects/micro/PROFILE.md (short, by disease: overrides the shared page and depth rules; file format: docs/FORMAT.md, "Disease sets"; approved model: questions/micro/M1/, 23 Dec 2026; the rest is on hold until Anmol asks) | (to come) | (to come) | banks/text/microbiology_pyq.md |
 
 Never mix subjects in one PDF. Use another subject's bank only for a one-line cross-link ("🔗 Patho asks this as HAEM-A3"). Codes repeat across subjects, so prefix another bank's ID ("Patho CVS-A3").
 
@@ -44,7 +44,7 @@ One progress file per subject: progress/pharma.md, progress/patho.md, progress/m
 
 ## 3. Build a PDF
 0. Read docs/DEPTH.md (depth bar and the four rules).
-1. **Pathology:** start from the patho models listed in subjects/patho/PROFILE.md. **Other subjects:** start from the approved model for the question type (questions/pharma/unit1/GEN-A1, GEN-B1, GEN-C1 or GEN-D1.html): copy its page plan to questions/<subject>/unit<N>/<ID>.html and write the new question into it, keeping its number of charts and photos (questions/_TEMPLATE-explain-why.html is an older, thinner skeleton: don't start from it), following docs/FORMAT.md and the subject's PROFILE.md.
+1. **Pathology:** start from the patho models listed in subjects/patho/PROFILE.md. **Microbiology:** start from the approved sample questions/micro/M1/ and docs/FORMAT.md, "Disease sets" (one file per disease, not per question). **Pharmacology:** start from the approved model for the question type (questions/pharma/unit1/GEN-A1, GEN-B1, GEN-C1 or GEN-D1.html): copy its page plan to questions/<subject>/unit<N>/<ID>.html and write the new question into it, keeping its number of charts and photos (questions/_TEMPLATE-explain-why.html is an older, thinner skeleton: don't start from it), following docs/FORMAT.md and the subject's PROFILE.md.
 2. Photos come FIRST (see "Photos are never dropped for speed" in section 4): `python3 tools/photos.py needs FILES` lists every photo still to find. Look in this order, and go on to the next source for whatever is still missing:
    1. `find WORD`: the library.
    2. `papers "raynaud fingers" -o cand.png`: open-access medical papers, in seconds. Best for patients, signs, specimens, scans, ECGs, smears.

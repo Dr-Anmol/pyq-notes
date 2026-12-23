@@ -132,7 +132,7 @@ The pen answer covers every part the question asks, written as an average studen
 
 ## Disease sets (microbiology; added 23 Dec 2026 with sample M1)
 
-Micro teaches one disease, then answers all its questions, so its files are different. Rules on what goes in: subjects/micro/PROFILE.md. Model: `questions/micro/M1/`. One file per disease or topic, `questions/micro/M<n>/<k>-<name>.html`; all files of a PDF are built together, in order:
+Micro teaches one disease, then answers all its questions, so its files are different. Rules on what goes in: subjects/micro/PROFILE.md. Model, approved by Anmol on 23 Dec 2026: `questions/micro/M1/`. One file per disease or topic, `questions/micro/M<n>/<k>-<name>.html`; all files of a PDF are built together, in order:
 
 `python3 build.py questions/micro/M1/*.html -o out/Micro-M1.pdf --preview`
 
