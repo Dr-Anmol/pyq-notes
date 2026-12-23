@@ -4,6 +4,6 @@
 #tob_buerger_gangrene		500	tobacco,buerger,gangrene	Buerger disease: gangrene of the toes; use it in a blood-vessel (CVS) question (22 Dec 2026: the one on Commons is only 226 px wide, too small to download)
 #gp_brain_infarct_gross		500	infarct,brain,liquefactive,gross	Softened or cystic brain infarct, cut surface; use it in GP-C21 (coagulative vs liquefactive) or a CNS question (22 Dec 2026: Commons has only an unclear jar specimen)
 #gp_nephrotic_eyelids		500	nephrotic,periorbital-oedema,child	A child with nephrotic puffy eyelids; for GP-B2, GP-C26 or a KID question (23 Dec 2026: papers tried with 8 wordings, Wikipedia articles: none large enough)
-#gp_vein_thrombus_gross		500	thrombus,vein,gross	A leg vein opened to show a thrombus; for GP-C22, GP-C30, GP-B25 (23 Dec 2026: papers tried with 12 wordings: none; the Wikimedia venous thrombosis categories did not answer, NOT CHECKED)
+#gp_vein_thrombus_gross		500	thrombus,vein,gross	A leg vein opened to show a thrombus; for GP-C22, GP-C30 (GP-B25 uses thrombus_leg_removed: pieces taken out of leg veins; 23 Dec 2026: papers tried with 12 wordings: none; the Wikimedia venous thrombosis categories did not answer, NOT CHECKED)
 #frothy_urine		500	urine,proteinuria,frothy	Frothy urine of heavy proteinuria (23 Dec 2026: none free on PMC or Commons; GP-A10 uses the drawing kd-frothy)
 #adrenal_haemorrhage_gross		500	adrenal,haemorrhage,waterhouse-friderichsen,gross	Fresh gross bilateral adrenal haemorrhage (23 Dec 2026: Commons has only small faded museum specimens)
