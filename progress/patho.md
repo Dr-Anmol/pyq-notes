@@ -46,7 +46,7 @@ In bank order inside each unit: long questions up to 5 per PDF, the other groups
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 2 · Long questions 1/3 | Acute leukaemia; Hodgkin lymphoma; Megaloblastic; Thalassaemia | HAEM-A1 (+A9, A12, A17), HAEM-A2, HAEM-A3 (+A11), HAEM-A4 (+A6, A13) | IN PROGRESS (write, 23 Dec 2026, 21:54 IST) |
+| 2 · Long questions 1/3 | Acute leukaemia; Hodgkin lymphoma; Megaloblastic; Thalassaemia | HAEM-A1 (+A9, A12, A17), HAEM-A2, HAEM-A3 (+A11), HAEM-A4 (+A6, A13) | IN PROGRESS (A1, A2 written; A3, A4 next; 23 Dec 2026 22:05 IST) |
 | 2 · Long questions 2/3 | Iron deficiency; Haemophilia; ITP; Multiple myeloma | HAEM-A5 (+A18, A23), HAEM-A7 (+A20), HAEM-A8 (+A21), HAEM-A10 (+A15) | IN PROGRESS (write, 23 Dec 2026, 21:55 IST) |
 | 2 · Long questions 3/3 | ITP; Haemolytic anaemia; Aplastic anaemia | HAEM-A14 (+A22), HAEM-A16, HAEM-A19 | IN PROGRESS (adding the missing photos, 23 Dec 2026, 21:55 IST) |
 | 2 · Comment on 1/2 | Thalassaemia; Megaloblastic; Cross-matching; Components; Reticulocyte count | HAEM-B1 (+B3), HAEM-B2, HAEM-B4, HAEM-B5, HAEM-B6, HAEM-B7 | IN PROGRESS (write, 23 Dec 2026, 21:58 IST) |
