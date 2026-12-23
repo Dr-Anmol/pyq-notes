@@ -6,11 +6,11 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 | | Total | Written at full depth | Thin, to redo | To write | Final PDF with the new blocks |
 |---|---|---|---|---|---|
 | Unit 1 (GEN, ANS, RS) | 103 | 103 | 0 | 0 | 21 |
-| Unit 2 (CVS, KID, BLD) | 83 | 32 | 51 | 0 | 0 |
+| Unit 2 (CVS, KID, BLD) | 83 | 40 | 43 | 0 | 0 |
 | Unit 3 (CNS, PNS, AUT) | 89 | 0 | 5 | 84 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 0 | 0 | 84 | 0 |
 | Unit 5 (AMA) | 76 | 0 | 0 | 76 | 0 |
-| **All** | **435** | **135** | **56** | **244** | **21** |
+| **All** | **435** | **143** | **48** | **244** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
 - **Next to write:** the REDO rows of Unit 2, in order (next: Mechanism 1/3). Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
@@ -71,9 +71,9 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 2 · Explain why 1/3 | PSVT; ACE inhibitors, ARBs; Statins; Beta blockers; Thiazides; Myocardial infarction | CVS-B1, CVS-B2, CVS-B3, CVS-B4, CVS-B5, CVS-B6, CVS-B7, CVS-B8 | IN PROGRESS (write, 23 Dec 2026, 21:55, project thread) |
+| 2 · Explain why 1/3 | PSVT; ACE inhibitors, ARBs; Statins; Beta blockers; Thiazides; Myocardial infarction | CVS-B1, CVS-B2, CVS-B3, CVS-B4, CVS-B5, CVS-B6, CVS-B7, CVS-B8 | READY TO BUILD (full depth, new blocks in; written 23 Dec 2026; every page test-built and looked at; one extra photo still open in CVS-B8, a streptokinase vial) |
 | 2 · Explain why 2/3 | Myocardial infarction; Nitrates; Beta blockers; Thiazides; Furosemide; Spironolactone; B12, folate | CVS-B9, CVS-B10, CVS-B11, KID-B1, KID-B2 (+B5), KID-B3, KID-B4, BLD-B1 (+B11) | READY TO BUILD (full depth, new blocks in; written 23 Dec 2026; all photos are in the library, every page test-built and looked at) |
-| 2 · Explain why 3/3 | Antiplatelets; Iron chelation; Warfarin; Heparin; Iron | BLD-B2, BLD-B3, BLD-B4, BLD-B5 (+B6), BLD-B7 (+B10), BLD-B8, BLD-B9 (+B12), BLD-B13 | IN PROGRESS (write, 23 Dec 2026, 22:16 IST; saved so far: BLD-B2, BLD-B3, BLD-B4, BLD-B5, BLD-B7, BLD-B8) |
+| 2 · Explain why 3/3 | Antiplatelets; Iron chelation; Warfarin; Heparin; Iron | BLD-B2, BLD-B3, BLD-B4, BLD-B5 (+B6), BLD-B7 (+B10), BLD-B8, BLD-B9 (+B12), BLD-B13 | IN PROGRESS (write, 23 Dec 2026, 22:20 IST; saved so far: BLD-B2, BLD-B3, BLD-B4, BLD-B5, BLD-B7, BLD-B8, BLD-B9, BLD-B13) |
 
 **Mechanism** (23 to prepare, 3 batches)
 
