@@ -1,5 +1,7 @@
 # Depth bar for question files
 
+**Not for microbiology** (Anmol, 23 Dec 2026): micro is short on purpose. Follow subjects/micro/PROFILE.md.
+
 Anmol's rule (19–20 Dec 2026, his words): there is **no time or token limit**. Take as much time and as many tokens as a question needs. **Depth comes first, never the number of batches.** If a batch can't be done at full depth in one session, do fewer questions at full depth and say so.
 
 ## Why this file exists
