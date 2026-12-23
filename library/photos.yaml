@@ -1305,3 +1305,4 @@ varices_endoscopy: {"file": "PMC13676461/cureus-0018-00000116424-i12.webp", "aut
 willow_tree: {"file": "INAT:338429431/615459237", "author": "Полина Полежанкина, iNaturalist", "license": "CC BY", "desc": "White willow tree (Salix alba)", "tags": ["willow", "aspirin", "idea", "plant"]}
 iron_sucrose_drip: {"file": "File:Iron sucrose IV drip.jpg", "author": "Smokefoot", "license": "CC BY-SA 4.0", "desc": "Iron sucrose given as an intravenous drip", "tags": ["iron", "iron-sucrose", "intravenous", "drip"]}
 hydroxocobalamin_vial: {"file": "File:Hydroxocobalamin Injection.jpg", "author": "Sbharris", "license": "CC BY-SA 3.0", "desc": "Hydroxocobalamin injection vial: red solution", "tags": ["b12", "hydroxocobalamin", "injection"]}
+iron_dextran_vial: {"file": "File:Dextrana con hierro 20220202 123315.jpg", "author": "Paul790905", "license": "CC BY-SA 4.0", "desc": "Iron dextran injection", "tags": ["iron", "dextran", "parenteral"]}
