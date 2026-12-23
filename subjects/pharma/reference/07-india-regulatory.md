@@ -89,3 +89,12 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - 21.4 Glaucoma: acetazolamide tablet 250 mg, latanoprost 0.005%, pilocarpine 2% and 4%, timolol 0.25% and 0.5%. 21.5 Mydriatics: atropine 1%, homatropine 2%, tropicamide 1%.
 - 24 Respiratory: budesonide (MDI/DPI 100, 200 mcg; nebuliser), budesonide + formoterol, ipratropium (MDI/DPI 20 mcg; nebuliser), salbutamol (tablet, syrup, MDI 100 mcg, respirator solution).
 - Not listed: chlorpheniramine, beclomethasone, physostigmine, pyridostigmine, edrophonium.
+
+## NLEM 2022 entries: single drugs [checked: search extracts of the NLEM 2022 list hosted by WHO, 23 Dec 2026; the PDF itself could not be opened]
+- Morphine: injection 10 and 15 mg/mL, tablet 10 mg (section 1.3.4 for the injection; tablet from a second listing).
+- Gentamicin: injection 10 and 40 mg/mL (section 6.2.2.8).
+- Lithium: tablet 300 mg, secondary and tertiary level (section 23.2.2.1, bipolar disorder).
+
+## Bioequivalence rule [checked: 23 Dec 2026]
+- G.S.R. 327(E), 3 April 2017 (Drugs and Cosmetics Ninth Amendment Rules): bioequivalence results go with the licence application for oral dosage forms of BCS class II and IV drugs (CDSCO notice 27 June 2017).
+- CDSCO bioavailability and bioequivalence guideline (March 2005): 90% confidence interval of AUC and Cmax usually within 80-125%.

@@ -1,9 +1,9 @@
-<svg viewBox="0 0 470 210"><defs><marker id="lw" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<svg viewBox="0 0 470 210"><defs><marker id="lw" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker><marker id="lwr" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0L9,4.5L0,9z" fill="#B5523B"/></marker></defs>
 <text x="235" y="16" text-anchor="middle" font-size="13" font-weight="650">Why the kidney needs water-soluble drugs</text>
 <rect x="20" y="40" width="430" height="44" rx="6" fill="#fbe6df" stroke="#B5523B"/><text x="30" y="58" font-size="10.5" font-weight="650" fill="#B5523B">Blood</text>
 <rect x="20" y="120" width="430" height="44" rx="6" fill="#eef3f7" stroke="#1f5f8b"/><text x="30" y="138" font-size="10.5" font-weight="650" fill="#1f5f8b">Tubule (becoming urine) →</text>
 <path d="M120,84 L120,118" stroke="#555" marker-end="url(#lw)"/><text x="126" y="104" font-size="9.6" fill="#555">filtered</text>
-<path d="M210,120 L210,86" stroke="#B5523B" stroke-width="1.6" marker-end="url(#lw)"/><text x="216" y="100" font-size="9.6" fill="#B5523B">lipid-soluble drug slips back</text><text x="216" y="112" font-size="9.6" fill="#B5523B">through the wall (reabsorbed)</text>
+<path d="M210,120 L210,86" stroke="#B5523B" stroke-width="1.6" marker-end="url(#lwr)"/><text x="220" y="100" font-size="9.6" fill="#B5523B">lipid-soluble drug slips back</text><text x="220" y="112" font-size="9.6" fill="#B5523B">through the wall (reabsorbed)</text>
 <circle cx="380" cy="146" r="6" fill="#2F7D66"/><circle cx="400" cy="150" r="6" fill="#2F7D66"/><circle cx="420" cy="144" r="6" fill="#2F7D66"/>
 <text x="150" y="182" font-size="10" fill="#2F7D66">polar metabolite stays in the tubule → passed in urine</text>
 <text x="20" y="202" font-size="9.6" fill="#777">Schematic. Unchanged lipid-soluble drug keeps being reabsorbed.</text>
