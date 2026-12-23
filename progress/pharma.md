@@ -6,14 +6,14 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 | | Total | Written at full depth | Thin, to redo | To write | Final PDF with the new blocks |
 |---|---|---|---|---|---|
 | Unit 1 (GEN, ANS, RS) | 103 | 103 | 0 | 0 | 11 |
-| Unit 2 (CVS, KID, BLD) | 83 | 5 | 78 | 0 | 0 |
+| Unit 2 (CVS, KID, BLD) | 83 | 10 | 73 | 0 | 0 |
 | Unit 3 (CNS, PNS, AUT) | 89 | 0 | 5 | 84 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 0 | 0 | 84 | 0 |
 | Unit 5 (AMA) | 76 | 0 | 0 | 76 | 0 |
-| **All** | **435** | **108** | **83** | **244** | **11** |
+| **All** | **435** | **113** | **78** | **244** | **11** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
-- **Next to write:** the REDO rows of Unit 2, in order. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
+- **Next to write:** the REDO rows of Unit 2, in order (next: Long questions 3/5). Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
 - **New blocks, 22 Dec 2026:** all 108 full-depth files got a viva box, look-alikes, a fuller night-before page and a "Since KDT8" line; 69 got a report or prescription to read. Every page was test-built with `--placeholders`: nothing overflows once the photos are in. PDFs built before this date (Long Batch 1 on 20 Dec, Long Batch 2 on 21 Dec, the samples) don't have them.
 - Who does what, and how to claim a batch: START.md, "How the work is split".
 
@@ -62,7 +62,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 2 · Long questions 1/5 | Statins; Heart failure; ACE inhibitors, ARBs; Myocardial infarction | CVS-A1, CVS-A2, CVS-A3, CVS-A4, CVS-A5 | READY TO BUILD (full depth, new blocks in) |
-| 2 · Long questions 2/5 | Heart failure; Nitrates; Antihypertensives | CVS-A6, CVS-A7 (+A10, A15), CVS-A8, CVS-A9, CVS-A11 | IN PROGRESS (write, 23 Dec 2026) |
+| 2 · Long questions 2/5 | Heart failure; Nitrates; Antihypertensives | CVS-A6, CVS-A7 (+A10, A15), CVS-A8, CVS-A9, CVS-A11 | READY TO BUILD (full depth, new blocks in; written 23 Dec 2026 without a browser: page fit was only checked approximately, so look for overflow) |
 | 2 · Long questions 3/5 | Heart failure; Myocardial infarction; Iron; Antihypertensives; Furosemide | CVS-A12 (+A13), CVS-A14, CVS-A16, CVS-A17, KID-A1 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
 | 2 · Long questions 4/5 | Spironolactone; ACE inhibitors, ARBs; Furosemide; Iron; Heparin | KID-A2, KID-A3, KID-A4, BLD-A1, BLD-A2 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
 | 2 · Long questions 5/5 | Iron; Iron chelation; B12, folate | BLD-A3, BLD-A4, BLD-A5, BLD-A6 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
