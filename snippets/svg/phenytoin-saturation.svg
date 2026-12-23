@@ -6,7 +6,7 @@
 <line x1="60" y1="225" x2="430" y2="225" stroke="#555" marker-end="url(#c)"/><line x1="60" y1="225" x2="60" y2="26" stroke="#555" marker-end="url(#c)"/>
 <path d="M60,225 L420,120" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
 <text x="300" y="185" font-size="10.5" fill="#777">first-order drug:</text><text x="300" y="199" font-size="10.5" fill="#777">straight line</text>
-<path d="M60,225 C200,200 260,170 300,130 C320,105 330,70 338,32" stroke="#B5523B" stroke-width="2.8" fill="none"/>
+<path d="M60,225 C190,203 262,172 300,130 C319,109 330,72 338,32" stroke="#B5523B" stroke-width="2.8" fill="none"/>
 <text x="150" y="44" font-size="11" fill="#B5523B" font-weight="650">Phenytoin: enzymes saturate,</text>
 <text x="150" y="58" font-size="11" fill="#B5523B" font-weight="650">level shoots up →</text>
 <text x="245" y="242" text-anchor="middle" font-size="11" fill="#555">Daily dose →</text>
