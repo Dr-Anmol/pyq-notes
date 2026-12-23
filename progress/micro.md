@@ -5,17 +5,17 @@ IDs are from banks/text/microbiology_pyq.md. Rules, sizes and answer style: subj
 ## Now (23 Dec 2026)
 353 to prepare, nothing written. They are grouped by disease into 23 PDFs, about 420 pages in all (an estimate: about 160 of explanation, 240 of exam answers, 23 last-look pages).
 
-- **Next: the sample, M1 (malaria + culture media).** It is made in Anmol's project thread, for him to approve.
+- **Next: the sample, M1 (malaria + culture media).** M1 is open now: any chat Anmol asks ("make micro M1", in either of his accounts) writes AND builds it in one go, then sends it to him to approve. It needs a chat that can run code and reach the photo sites, so not Claude Duet.
 - **Don't write or build M2 to M23 until he approves M1.** Then their status becomes `to write`, and the usual split applies (START.md, "How the work is split").
 - Order: must-know diseases first, exam-only topics last. If Anmol names a disease, that comes first.
-- The builder doesn't yet make a disease set (several questions behind one explanation, one last-look page per PDF). That is added with the sample.
+- The builder doesn't yet make a disease set (several questions behind one explanation, one last-look page per PDF). Whoever makes M1 adds that to build.py and docs/FORMAT.md, without changing how pharma and patho files build. Exam-answer model: questions/pharma/unit1/GEN-A1.html, its last two pages.
 
 ## PDF plan
 🔴 must-know · 🟡 less common · ⚪ exam-only. Codes are lead questions; rewordings in brackets are answered with the lead. Every one of the 353 lead questions is here exactly once. Status: WAIT · to write · READY TO BUILD · IN PROGRESS (write or build, date) · BUILT (date, PDF, pages).
 
 | PDF | Diseases and questions | Questions | Pages (about) | Status |
 |---|---|---|---|---|
-| M1 | 🔴 **Malaria**: BSI-A1 (+A8, A19, A20, A21, A22, A30), BSI-A7, BSI-A23, BSI-C4, BSI-C5, BSI-C10, BSI-C18, BSI-C19 (+C20, C21), BSI-C22, BSI-D2 (+D4), BSI-D3<br>⚪ **Culture media**: GM-B6, GM-B7, GM-B8, GM-B14, GM-C3, GM-C8, GM-C25, GM-D12, IMM-C22 | 20 | 19 | to write (SAMPLE, made in the project thread) |
+| M1 | 🔴 **Malaria**: BSI-A1 (+A8, A19, A20, A21, A22, A30), BSI-A7, BSI-A23, BSI-C4, BSI-C5, BSI-C10, BSI-C18, BSI-C19 (+C20, C21), BSI-C22, BSI-D2 (+D4), BSI-D3<br>⚪ **Culture media**: GM-B6, GM-B7, GM-B8, GM-B14, GM-C3, GM-C8, GM-C25, GM-D12, IMM-C22 | 20 | 19 | to write (SAMPLE: open now, write and build together) |
 | M2 | 🔴 **Dengue, arboviruses, Zika**: BSI-A16 (+A17, A18), BSI-B4, BSI-C9, BSI-C16, BSI-C17 (+C31), MISC-B3<br>🔴 **Enteric fever (typhoid)**: BSI-A5 (+A11, A12, A13, A27, A28, A29), BSI-C8 (+C14, C15), BSI-C11, BSI-D1, BSI-D9<br>🟡 **Scrub typhus**: BSI-B3 | 12 | 19 | WAIT: sample not approved |
 | M3 | 🔴 **HIV/AIDS, opportunistic infections**: BSI-A9 (+A14, A15, A31), BSI-B2, BSI-B5, BSI-C1, BSI-C3, BSI-C30, HEP-A2, ANX-C3<br>🟡 **TORCH, toxoplasmosis**: MISC-B1, MISC-C1 | 10 | 14 | WAIT: sample not approved |
 | M4 | 🔴 **Tuberculosis**: RS-A4, RS-A6 (+A7, A8, A11, A12, A15), RS-B7, RS-C8, RS-C12<br>🟡 **Atypical mycobacteria**: RS-B1 (+B2), RS-C4, RS-D2<br>🟡 **Leprosy**: SST-A2, SST-A5 (+A6) | 10 | 18 | WAIT: sample not approved |
