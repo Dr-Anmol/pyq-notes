@@ -4,155 +4,269 @@ label: Unit 2 · Long 22
 unit: 2
 group: A
 type: Long question
-marks: 15
+marks: 5+2+3
 question: A patient is diagnosed with iron deficiency anaemia (a) Enumerate oral iron preparations which may be used to treat this case (b) What are the indications of parenteral iron therapy? (c) What and how is the antidote used to treat iron overdose
 pyq: ×1 · 2025 P1
 priority: MUST
-priority_note: asked since 2022 in a TOP topic; topic "Oral and parenteral iron; anaemia in pregnancy" ×9, TOP HOT, last 2025
-kdt: KDT8 Ch 43 · Haematinics: iron (check on your PDF; I'm not certain of the chapter)
-note: Marks: 5 + 2 + 3.
+priority_note: asked in the latest paper; topic "Oral and parenteral iron; anaemia in pregnancy" ×9, TOP HOT, last 2025
+kdt: KDT8 Ch 44 · Haematinics (chapter from my roadmap: check on your PDF)
+night: viva
+note: Marks 5 + 2 + 3. Redone to GEN-A1 depth on 23 Dec 2026. The injections one by one are in BLD-A3; iron overload in thalassaemia is in BLD-A4.
 ---
 <page layout="c121">
 <div class="col">
 <h2>🎯 The idea in one line</h2>
-<p>Iron deficiency anaemia is treated with <b>oral ferrous salts</b> (sulfate, fumarate, gluconate) first. <b>Parenteral iron</b> is for <b>intolerance or failure</b> of oral iron, <b>malabsorption</b>, ongoing blood loss, CKD on erythropoietin, and <b>late pregnancy</b> with severe anaemia. Iron overdose (often children) is treated with <b>desferrioxamine</b>, a chelator given by <b>IV infusion</b>, plus supportive care and whole bowel irrigation.</p>
-<h3>Analogy: refilling a fuel tank</h3>
-<p>Oral iron is filling the tank slowly at a pump; IV iron is a tanker refill when the pump fails or time is short. Too much fuel is dangerous: desferrioxamine siphons it off.</p>
+<p>Give iron <b>by mouth</b>: ferrous salts, about <b>200 mg of elemental iron a day</b> in adults. Use a <b>drip</b> only when the gut can't take it, can't absorb it, can't keep up, or can't wait. If a child swallows a strip, the antidote is <span class="k">desferrioxamine</span>.</p>
+<h3>Analogy: a house with an entry gate and no exit</h3>
+<p>Iron enters the body like people entering a house with a <b>guard at the gate</b> (the gut wall). He lets in few when the house is full and more when it is empty. A drip is like coming in <b>through the roof</b>: no guard. An overdose is a <b>crowd that breaks the gate</b>. Desferrioxamine builds an <b>exit</b>.</p>
+<h3>Where the analogy breaks</h3>
+<p>1. Even in an empty house the guard lets in only <b>20–30%</b>. So we give much more than is needed. 2. The new exit is not for everyone: it takes out <b>loose</b> iron, not the iron working inside Hb.</p>
 </div>
 <div class="col vsum">
-<chart name="iron-preparations"/>
+<chart name="fe1-three-roads"/>
 <div class="kws">
-<kw sub="first choice">Oral ferrous salts</kw>
-<kw sub="intolerance, malabsorption, late pregnancy, CKD">Parenteral when</kw>
-<kw sub="desferrioxamine IV">Overdose</kw>
+<kw sub="ferrous sulfate, fumarate, gluconate: 3–6 months">Tablet first</kw>
+<kw sub="can't take, absorb, keep up, or wait">Drip: four cannots</kw>
+<kw sub="IV 15 mg/kg/hour, red urine">Desferrioxamine</kw>
 </div>
 </div>
 <div class="col">
-<!-- PHOTO NEEDED: key=iron_tablets · show: red-brown ferrous sulfate (or iron + folic acid) tablets in a strip · caption: "<b>Iron and folic acid tablets</b>." · size h=28mm -->
-<div class="box"><b>Also asked on this topic</b><br><b>BLD-A3</b> (parenteral iron) · <b>BLD-A6</b> (iron preparations, ADRs) · <b>CVS-A16</b> (anaemia in pregnancy) · <b>BLD-B9</b> · <b>BLD-D2</b>, <b>BLD-D7</b></div>
-<div class="xlink"><span class="x">🔗 Cross-subject</span> Patho <b>HAEM-A5</b>, <b>HAEM-C17</b>: iron deficiency anaemia.</div>
+<photo key="pallor_conjunctiva" h="33mm"><b>Pale inner eyelid.</b> Our patient.</photo>
+<div class="box"><b>Also asked on this topic</b><br>
+<b>BLD-A3</b>: "Write down the indications of parenteral iron therapy…"<br>
+<b>BLD-A6</b>: "Enumerate the iron preparations used in iron deficiency anaemia and mention their adverse drug reactions."<br>
+<b>BLD-D2</b> ×2: "Parenteral iron therapy"<br>
+<b>BLD-D7</b>: "Oral iron preparation."<br>
+<b>BLD-B4</b> ×6: desferrioxamine in thalassaemia<br>
+<b>BLD-B9</b> ×2 · <b>BLD-A4</b> · <b>CVS-A16</b></div>
+<xlink subj="Patho" id="HAEM-A5" n="×3 · 2022 P1" why="The same patient in the lab: Hb 6, low MCV.">A 30-year-old female is presented with severe anaemia, weakness and dyspnoea…</xlink>
 </div>
 </page>
 
 <page title="Why-ladder · the biology underneath" layout="c2">
 <div class="col">
 <h2>🪜 Why-ladder: from the exam line down to biology</h2>
-<ladder top="Exam line: oral iron, parenteral iron, iron overdose" bottom="Biology: the body has no way to excrete extra iron">
-<rung q="Why ferrous, not ferric?"><b>Ferrous (Fe²⁺)</b> is better absorbed in the duodenum (via DMT1).</rung>
-<rung q="Why vitamin C helps?">It keeps iron in the <b>ferrous</b> form.</rung>
-<rung q="Why parenteral sometimes?">Gut can't absorb (coeliac, bariatric surgery), patient can't tolerate, or iron is needed <b>quickly</b>.</rung>
-<rung q="Why is overdose dangerous?">Free iron is <b>corrosive</b> to gut and toxic to mitochondria: shock, acidosis, liver failure.</rung>
-<rung q="How does desferrioxamine work?">It <b>chelates</b> free iron into ferrioxamine, excreted in urine (red "vin rosé" urine).</rung>
+<ladder top="Exam line: oral ferrous salts first, a drip for few, desferrioxamine for overdose" bottom="Biology: free iron makes poison radicals, so the body keeps every atom locked">
+<rung q="Why ferrous and not ferric tablets?">The door <b>DMT1</b> takes only Fe²⁺. Ferric iron must first be changed by acid and vitamin C.</rung>
+<rung q="Why is so little absorbed?">The liver hormone <b>hepcidin</b> shuts the back door of the gut cell (ferroportin) when stores are full.</rung>
+<rung q="Why does the body guard iron so strictly?">It has <b>no way to throw iron out</b>. It loses only about 1 mg a day in dead cells, and in periods.</rung>
+<rung q="Why is extra iron dangerous?">In the blood it rides on <b>transferrin</b>. When all seats are full, <b>free iron</b> floats about.</rung>
+<rung q="What does free iron do?">It makes <b>hydroxyl radicals</b>. These burn cell walls and mitochondria: gut, liver, heart, vessels.</rung>
 </ladder>
+<div class="rule"><b>One word for the exam:</b> <b>mucosal block</b>. The gut wall controls iron. A drip and an overdose both pass it by.</div>
 </div>
 <div class="col">
 <h2>🧱 The biology behind it</h2>
-<p><b>Iron balance:</b> absorbed in duodenum; carried by transferrin; stored as ferritin; lost only by bleeding and cell shedding (about 1 mg/day, as usually taught).</p>
-<p><b>Hepcidin</b> controls absorption; high in inflammation, so oral iron works poorly in chronic disease.</p>
-<p><b>Response to iron:</b> reticulocytes rise in about 1 week; Hb rises about 1 g/dL in 2–3 weeks (as usually taught).</p>
+<chart name="fe1-absorb"/>
+<div class="ph3">
+<photo key="smear_ida" h="30mm"><b>Smear.</b> Small cells, big pale centre.</photo>
+<photo key="koilonychia" h="30mm"><b>Spoon nails.</b> Long iron lack.</photo>
+<photo key="glossitis_atrophic" h="30mm"><b>Smooth tongue.</b> It burns with chilli.</photo>
+</div>
 </div>
 </page>
 
-<page title="(a) Oral iron · (b) Parenteral indications" layout="c32">
+<page title="Part (a) · Oral iron preparations" layout="c32">
 <div class="col">
-<h2>💊 (a) Oral iron preparations</h2>
+<h2>💊 The list to write (5 marks)</h2>
 <table>
-<tr><th>Preparation</th><th>Note</th></tr>
-<tr><td class="k">Ferrous sulfate (hydrated/dried)</td><td>Cheapest, standard; about 20–30% elemental iron</td></tr>
-<tr><td class="k">Ferrous fumarate</td><td>About 33% elemental iron</td></tr>
-<tr><td class="k">Ferrous gluconate</td><td>About 12%; better tolerated</td></tr>
-<tr><td class="k">Ferrous succinate, bisglycinate</td><td>Better tolerated</td></tr>
-<tr><td class="k">Ferric ammonium citrate (liquid)</td><td>Children</td></tr>
-<tr><td class="k">Iron polymaltose, carbonyl iron</td><td>Fewer GI effects; costlier</td></tr>
-<tr><td class="k">Iron + folic acid</td><td>Pregnancy programmes</td></tr>
+<tr><th>Preparation</th><th>Usual tablet</th><th>Real iron in it</th><th>Remember</th></tr>
+<tr><td class="k">Ferrous sulfate ★</td><td>200 mg (dried)</td><td>about 60 mg</td><td><b>cheapest, first choice</b>; upsets some stomachs</td></tr>
+<tr><td class="k">Ferrous fumarate ★</td><td>200 mg</td><td>66 mg</td><td>less water in it; almost no taste; fewer complaints</td></tr>
+<tr><td class="k">Ferrous gluconate ★</td><td>300 mg</td><td>36 mg</td><td>gentle, because it holds <b>less iron</b></td></tr>
+<tr><td class="k">Ferrous succinate</td><td>100 mg</td><td>35 mg</td><td>well absorbed, costly</td></tr>
+<tr><td class="k">Colloidal ferric hydroxide</td><td>400 mg</td><td>200 mg</td><td>much iron, less absorbed</td></tr>
+<tr><td class="k">Iron polymaltose</td><td>varies</td><td>100 mg</td><td>no stomach upset, but <b>poorly absorbed</b></td></tr>
+<tr><td class="k">Carbonyl iron</td><td>varies</td><td>45–100 mg</td><td>pure iron powder; slow, safer if a child eats it</td></tr>
+<tr><td class="k">Ferric ammonium citrate</td><td>syrup</td><td>20%</td><td>for children; stains teeth</td></tr>
 </table>
-<p class="note">Elemental iron percentages as usually taught.</p>
+<p class="note">Also in KDT: iron choline citrate, iron calcium complex, ferrous aminoate. Tablet strengths vary by brand: read the strip.</p>
+<div class="rule"><b>Dose:</b> adult <b>200 mg elemental iron a day</b> (one 60 mg tablet, three times) · child 3–5 mg/kg/day · to prevent anaemia: 30 mg a day.</div>
 </div>
 <div class="col">
-<h2>💉 (b) Indications for parenteral iron</h2>
-<ul>
-<li><b>Intolerance</b> to oral iron (GI upset)</li>
-<li><b>Malabsorption</b>: coeliac disease, IBD, gastrectomy, bariatric surgery</li>
-<li><b>Non-compliance</b>, or failure of oral therapy</li>
-<li><b>Ongoing blood loss</b> exceeding oral replacement</li>
-<li><b>Severe anaemia in late pregnancy</b></li>
-<li><b>CKD</b> on dialysis/erythropoietin</li>
-<li>Before surgery when time is short</li>
-</ul>
-<p><b>Preparations:</b> iron sucrose, ferric carboxymaltose (preferred IV); iron dextran, iron sorbitol (older).</p>
+<h2>⚖ Which one is “more iron”?</h2>
+<chart name="fe1-content"/>
+<div class="warn"><b>Shop traps:</b> <b>sustained-release</b> capsules let the iron go too far down, past the duodenum: less is absorbed. Tonics with many vitamins, liver extract and Hb syrup cost more and add nothing.</div>
+<div class="box"><b>Vitamin C with it?</b> It keeps iron as Fe²⁺ and helps absorption, but also adds stomach upset. A lemon with food is enough.</div>
 </div>
 </page>
 
-<page title="(c) Iron overdose" layout="c32">
+<page title="Part (a) continued · Taking it, and the expected answer" layout="c2">
 <div class="col">
-<h2>☠ Iron poisoning</h2>
-<ul>
-<li>Often children eating iron tablets</li>
-<li><b>Stage 1</b> (hours): vomiting, bloody diarrhoea, abdominal pain</li>
-<li>Then apparent recovery, then <b>shock, metabolic acidosis, liver failure</b></li>
-<li>Late: gastric scarring, pyloric stenosis</li>
-</ul>
-<p class="note">Staging as usually taught.</p>
+<h2>📈 What a good tablet does</h2>
+<chart name="fe1-response"/>
+<table>
+<tr><th>Not rising? Ask</th><th>Clue</th></tr>
+<tr><td class="k">Is she swallowing it?</td><td>stool should be <b>black</b></td></tr>
+<tr><td class="k">With tea, milk, Ca²⁺ or antacid?</td><td>all of them bind iron</td></tr>
+<tr><td class="k">Still bleeding?</td><td>periods, piles, hookworm, aspirin</td></tr>
+<tr><td class="k">Wrong diagnosis?</td><td>thalassaemia trait, chronic disease, B₁₂ lack</td></tr>
+</table>
 </div>
 <div class="col">
-<h2>💉 Antidote: desferrioxamine</h2>
+<h2>⚠ Side effects and mixing</h2>
+<table>
+<tr><th>Problem</th><th>What to do</th></tr>
+<tr><td class="k">Heartburn, nausea, belly pain ★</td><td>depends on the <b>amount of iron</b>, not the salt: take less, or after food</td></tr>
+<tr><td class="k">Constipation; some get loose motions</td><td>water, fibre, change the salt</td></tr>
+<tr><td class="k">Black stool</td><td>harmless: tell her on day 1</td></tr>
+<tr><td class="k">Black teeth, metal taste (syrup)</td><td>drink with a straw</td></tr>
+</table>
+<photo key="iron_pill_gastritis" h="35mm"><b>Iron pill gastritis.</b> Left: brown iron lumps burn the stomach lining. Right: the same iron stained blue. Take tablets with a full glass of water, sitting up.</photo>
+<div class="alike"><div class="t">⚖ Look-alikes and the decider</div>
+<p><b>Iron stool vs bleeding stool:</b> dark, firm, no smell · tarry, sticky, foul (melaena).</p>
+<p><b>Iron lack vs thalassaemia trait:</b> ferritin <b>low</b> · ferritin normal, HbA₂ high.</p>
+<p><b>Keeps from absorbing:</b> iron also blocks <b>tetracycline, quinolones and thyroxine</b>. Keep 2–4 hours apart.</p></div>
+</div>
+</page>
+
+<page title="Part (b) · When a drip is right" layout="c2">
+<div class="col">
+<h2>💉 Indications of parenteral iron (2 marks)</h2>
+<chart name="fe1-cannots"/>
+<ol>
+<li><b>Cannot tolerate</b> oral iron: vomiting, severe pain.</li>
+<li><b>Failure to absorb:</b> malabsorption, inflammatory bowel disease, gut surgery; long infection or inflammation (hepcidin is high).</li>
+<li><b>Won't take</b> tablets: poor compliance, some old or mentally ill patients.</li>
+<li><b>Severe deficiency with continuing bleeding.</b></li>
+<li><b>With erythropoietin</b> in kidney disease: new cells are made faster than tablets can supply.</li>
+<li><b>Late pregnancy with severe anaemia:</b> no time for the stores to fill.</li>
+</ol>
+</div>
+<div class="col">
+<h2>🧴 Which injection, how much</h2>
+<table>
+<tr><th>Drug</th><th>In one sitting</th><th>Note</th></tr>
+<tr><td class="k">Iron sucrose ★</td><td>200 mg, slow IV, every 2–3 days</td><td>very safe; many visits; IV only</td></tr>
+<tr><td class="k">Ferric carboxymaltose ★</td><td>up to 1000 mg in 15 min</td><td>one or two visits; can lower phosphate</td></tr>
+<tr><td class="k">Iron dextran</td><td>total dose as a slow drip; also IM</td><td>small test dose; <b>anaphylaxis</b></td></tr>
+<tr><td class="k">Iron sorbitol citrate</td><td>IM only, 75–100 mg</td><td>old; painful, stains skin</td></tr>
+</table>
+<div class="rule"><b>Total iron needed (mg)</b> = 4.4 × weight (kg) × Hb lacking (g/dL). It includes the stores. A woman of 45 kg with Hb 7 who needs 12: 4.4 × 45 × 5 = <b>about 1000 mg</b>.</div>
+<div class="ph3">
+<photo key="iron_sucrose_drip" h="31mm" pos="center 62%"><b>The drip.</b> The brown is iron.</photo>
+<photo key="iron_stain_arm" h="31mm"><b>Leak:</b> brown skin for months.</photo>
+<photo key="coeliac_scalloped" h="31mm"><b>Coeliac gut:</b> notched folds, tablets fail.</photo>
+</div>
+</div>
+</page>
+
+<page title="Part (c) · Iron overdose: what it does" layout="c2">
+<div class="col">
+<h2>☠ The poisoning, stage by stage</h2>
+<chart name="fe1-stages"/>
+<p>Most cases are <b>children of 1–5 years</b>. The tablets are red and shiny and look like sweets. The mother is taking them, so the strip is in the house.</p>
+<div class="warn"><b>The calm is a trap.</b> Vomiting stops because iron has left the gut and is now <b>inside the cells</b>. Watch every such child for at least 6 hours; admit if he vomited again and again.</div>
+<div class="report"><div class="rh">🧪 Report to read · boy, 2 years, 10 kg, 5 hours after eating a strip</div>
+<table>
+<tr><td>Serum iron</td><td class="hi">560 µg/dL (50–120)</td><td>pH</td><td class="lo">7.21 (7.35–7.45)</td></tr>
+<tr><td>HCO₃⁻</td><td class="lo">12 mEq/L (22–26)</td><td>Sugar</td><td class="hi">182 mg/dL (70–140)</td></tr>
+</table>
+<p class="read"><b>Read it:</b> iron above 500 <b>and</b> acidosis: either one alone is enough. Start desferrioxamine <b>now</b>.</p></div>
+</div>
+<div class="col">
+<h2>🧲 The antidote: desferrioxamine</h2>
+<chart name="fe1-claw"/>
+<ol>
+<li>It comes from a soil germ, <b>Streptomyces pilosus</b>, which uses it to catch iron.</li>
+<li>Its grip on iron is very strong, its grip on <b>Ca²⁺</b> is weak. So it does not disturb the body's calcium.</li>
+<li>The complex dissolves in water and leaves in <b>urine</b>, some in bile.</li>
+<li>Free iron falls → radicals stop → acidosis clears.</li>
+</ol>
+<div class="box"><b>The brothers:</b> <b>deferiprone</b> and <b>deferasirox</b> are tablets for the slow iron overload of thalassaemia (BLD-A4). They are too slow for acute poisoning.</div>
+</div>
+</page>
+
+<page title="Part (c) continued · How to give it" layout="c32">
+<div class="col">
+<h2>🚑 Step by step</h2>
+<chart name="fe1-emergency"/>
+<table>
+<tr><th>Desferrioxamine</th><th>Detail</th></tr>
+<tr><td class="k">IV (shock, very ill) ★</td><td><b>10–15 mg/kg/hour</b> as a drip; not more than <b>75 mg/kg in a day</b>. Never a fast push</td></tr>
+<tr><td class="k">IM (mild, not in shock)</td><td><b>0.5–1 g (50 mg/kg)</b> every 4–12 hours</td></tr>
+<tr><td class="k">Go on until</td><td>he is well, acidosis has gone and serum iron is <b>below 300 µg/dL</b> (KDT). Often within 24 hours</td></tr>
+<tr><td class="k">Too fast</td><td><b>BP falls</b>, flushing, itching</td></tr>
+<tr><td class="k">Too long (over 24 h)</td><td>lung injury; a germ that loves iron, <b>Yersinia</b>, can cause sepsis</td></tr>
+</table>
+<p class="note">Urine may turn orange-red (“vin rosé”). It shows that iron is leaving, but don't use the colour alone to decide when to stop (searched 23 Dec 2026).</p>
+</div>
+<div class="col">
+<h2>🧹 Help in the gut</h2>
 <ul>
-<li><b>Chelating agent</b>: binds free iron → ferrioxamine → urine</li>
-<li>Given by <b>slow IV infusion</b> (about 15 mg/kg/h, as usually taught) in moderate-severe poisoning</li>
-<li>Urine turns reddish (vin rosé): sign of iron removal</li>
-<li>Stop when patient improves and urine clears</li>
-<li>ADRs: hypotension if infused fast, ARDS with long infusion</li>
+<li><b>Whole bowel wash</b> with PEG solution, if the X-ray shows tablets.</li>
+<li><b>KDT also lists:</b> vomiting or a stomach wash with <b>NaHCO₃</b> (makes iron insoluble), and <b>egg yolk or milk</b> to bind it. Fine to write in the exam; today they are little used.</li>
+<li><b>Charcoal does not bind iron.</b></li>
 </ul>
-<h2>🧰 Supportive</h2>
-<p>Fluids, correct acidosis; <b>whole bowel irrigation</b> (tablets on X-ray); avoid gastric lavage with bicarbonate (as usually taught).</p>
+<div class="warn"><b>Never BAL (dimercaprol)</b> in iron poisoning: the BAL-iron pair is itself poisonous to the kidney. If desferrioxamine is not available: <b>DTPA</b> or calcium edetate.</div>
+<h2>🩹 Support</h2>
+<ul>
+<li>Saline for shock, <b>NaHCO₃ IV</b> for acidosis</li>
+<li>Diazepam for fits; glucose if sugar falls</li>
+<li>Kidney failure: dialysis, since the iron complex can't leave</li>
+</ul>
 </div>
 </page>
 
 <page title="Patient · India" layout="c23">
 <div class="col">
-<div class="box"><b>Iron therapy at the bedside</b><br>
-• <b>Black stools</b> on iron are expected<br>• <b>Take apart from</b> tea, milk, antacids<br>• <b>Continue 3 months</b> after Hb normal (stores)<br>• <b>Keep tablets away</b> from children</div>
+<div class="box"><b>What I tell every person on iron</b><br>
+• One hour before food if you can; <b>after food</b> if it hurts<br>• <b>No tea or milk</b> for 1–2 hours<br>• Black stool is normal<br>• Hb normal? <b>Three more months</b>, to fill the stores<br>• <b>Lock the strip away. It can kill a small child</b></div>
+<div class="box"><b>Special groups</b><br>
+<b>Pregnant:</b> iron + folic acid tablet daily, drip if severe (CVS-A16). <b>Kidney disease:</b> IV iron with erythropoietin. <b>Fever or infection now:</b> wait with the drip; germs also eat iron. <b>Thalassaemia:</b> no iron unless ferritin is low. <b>Man, or woman past menopause:</b> look for a bleeding gut cancer.</div>
+<photo key="reticulocyte_smear" h="33mm"><b>Reticulocyte</b> (arrow): a baby red cell. A rise in 5–10 days proves the tablet works.</photo>
 </div>
 <div class="col">
 <h2>🩺 A patient in India</h2>
-<p>Pooja, 19, a college student in Kolkata, has Hb 8 g/dL with heavy periods and low ferritin.</p>
-<p><b>What the team does:</b> oral ferrous sulfate (on alternate days or daily, as tolerated), treat heavy periods; IV ferric carboxymaltose if she can't tolerate tablets.</p>
-<p><b>What I tell her:</b> "These tablets rebuild your blood over weeks. Take them with lemon water, not tea. Your stools will turn black; that's normal."</p>
-<p><b>What I monitor:</b> Hb at 3–4 weeks, ferritin, side effects.</p>
+<p>Meena Soren, 30, from Bankura, has heavy periods and three children. She is tired and eats raw rice from the bowl. Hb <b>6.8</b>, MCV 64, ferritin 5. The health centre gives <b>ferrous sulfate</b>, one tablet three times a day. On day 12 her two-year-old son finds the strip on the bed. He eats ten red tablets, vomits brown fluid, then falls asleep and looks fine.</p>
+<p><b>What the team does:</b> Nobody trusts the "looks fine". Weight 10 kg, so he ate about <b>60 mg/kg</b>. X-ray shows six tablets. He gets saline, a whole bowel wash, and <b>desferrioxamine 15 mg/kg/hour</b>. The urine turns orange-red. After 16 hours the acidosis is gone. He goes home on day 4, with a review at 4 weeks for vomiting. Meena restarts her tablets, one a day after food, kept in a locked tin. Her Hb is 9.1 after five weeks.</p>
+<p><b>What I tell her:</b> "The tablet is good for you and poison for him. Your stool will be black: that is iron, not blood."</p>
+<p><b>What I monitor:</b> her: Hb at 4 weeks, ferritin at the end. Him: iron, gas, sugar, liver tests, INR.</p>
 <div class="india"><b>🇮🇳 India status</b><br>
-• IFA tablets in Anaemia Mukt Bharat; IV FCM in district hospitals: ? not checked</div>
+• NLEM 2022: ferrous salts, ferrous salt + folic acid, iron dextran, iron sorbitol citrate, <b>iron sucrose</b> · F file 07. Desferrioxamine 500 mg injection · ✓ searched 23 Dec 2026<br>
+• Anaemia Mukt Bharat, new guidelines June 2026: Test, Treat, Talk, Track; IV ferric carboxymaltose or iron sucrose for severe anaemia in pregnancy · F file 07</div>
+<div class="upd"><b>📌 Since KDT8 (2019):</b> KDT gives iron three times a day. New studies say <b>once a day or on alternate days</b> may be enough, because each dose raises hepcidin for about a day. A 2025 review of 11 trials (1014 people) found nearly the same Hb and fewer side effects on alternate days; the proof is still weak · ✓ searched 23 Dec 2026. In the exam write the KDT dose</div>
 </div>
 </page>
 
 <page title="✍ Exam answer · page 1 of 2" layout="c2">
-<skeleton total="≈27 min" label="for 15 marks"><step t="2 min">Intro</step><step t="9 min">(a) Oral preparations</step><step t="2 min">Sketch</step><step t="6 min">(b) Parenteral indications</step><step t="6 min">(c) Overdose, antidote</step><step t="2 min">Hence</step></skeleton>
+<skeleton total="≈18 min" label="for 5+2+3 marks"><step t="6 min">(a) Oral list</step><step t="2 min">Dose, tips</step><step t="4 min">(b) Parenteral</step><step t="2 min">Sketch</step><step t="4 min">(c) Antidote</step></skeleton>
 <div class="col">
 <div class="pen">
-<div class="hd">BLD-A1 · ×1 (2025 P1) · Group A · long · 🔴 MUST</div>
+<div class="hd">BLD-A1 · ×1 (2025 P1) · Group A · 5+2+3 · 🔴 MUST</div>
 <h2>(a) Oral iron preparations <span class="star">★</span></h2>
-<ol>
-<li><b>Ferrous sulfate</b> (cheapest, standard).</li>
-<li><b>Ferrous fumarate</b>.</li>
-<li><b>Ferrous gluconate</b>.</li>
-<li>Ferrous succinate, ferrous bisglycinate.</li>
-<li>Ferric ammonium citrate (syrup).</li>
-<li>Iron polymaltose complex, carbonyl iron.</li>
-<li>Iron + folic acid combination.</li>
-</ol>
-<sketch name="sketch-iron-forms" title="Draw: oral ferrous → IV sucrose/FCM → desferrioxamine"/>
+<p>Ferrous salts are preferred: better absorbed than ferric.</p>
+<table>
+<tr><th>Preparation</th><th>Elemental iron</th></tr>
+<tr><td><b>Ferrous sulfate</b>: cheapest, first choice</td><td>hydrated 20%, dried 32%</td></tr>
+<tr><td><b>Ferrous fumarate</b></td><td>33%</td></tr>
+<tr><td><b>Ferrous gluconate</b></td><td>12%</td></tr>
+<tr><td>Ferrous succinate</td><td>35%</td></tr>
+<tr><td>Colloidal ferric hydroxide</td><td>50%</td></tr>
+<tr><td>Ferric ammonium citrate (liquid)</td><td>20%</td></tr>
+<tr><td>Others: iron polymaltose, carbonyl iron</td><td></td></tr>
+</table>
+<ul>
+<li><b>Dose:</b> 200 mg elemental iron/day in divided doses; child 3–5 mg/kg/day.</li>
+<li><b>Duration:</b> till Hb is normal (1–3 months) + 2–3 months more to fill stores.</li>
+<li><b>Response:</b> reticulocytes ↑ in 5–10 days; Hb ↑ 0.5–1 g/dL per week.</li>
+<li><b>Side effects:</b> epigastric pain, nausea, constipation, black stool.</li>
+</ul>
 </div>
 </div>
 <div class="col">
 <div class="pen">
+<sketch name="sketch-fe1-absorb" title="Draw: how oral iron is absorbed" time="50 s"/>
 <h2>(b) Indications of parenteral iron <span class="star">★</span></h2>
-<ul>
-<li>Intolerance or non-compliance to oral iron.</li>
-<li>Malabsorption: coeliac, IBD, post-gastrectomy.</li>
-<li>Continued blood loss.</li>
-<li>Severe anaemia in late pregnancy.</li>
-<li>CKD on erythropoietin.</li>
-<li>Need for rapid repletion (pre-op).</li>
-</ul>
+<ol>
+<li><b>Intolerance</b> to oral iron</li>
+<li><b>Failure to absorb:</b> malabsorption, inflammatory bowel disease, chronic inflammation</li>
+<li><b>Non-compliance</b></li>
+<li><b>Severe deficiency with chronic bleeding</b></li>
+<li>Along with <b>erythropoietin</b> in chronic kidney disease</li>
+<li>Severe anaemia in late pregnancy</li>
+</ol>
+<p>Preparations: iron sucrose, ferric carboxymaltose, iron dextran.<br>Dose (mg) = 4.4 × body weight (kg) × Hb deficit (g/dL).</p>
 </div>
 </div>
 </page>
@@ -160,27 +274,37 @@ note: Marks: 5 + 2 + 3.
 <page title="✍ Exam answer · page 2 of 2 · lock it in" layout="c2">
 <div class="col">
 <div class="pen">
-<h2>(c) Iron overdose: antidote <span class="star">★</span></h2>
-<ul>
-<li><b>Desferrioxamine</b>: iron chelator → ferrioxamine excreted in urine (red urine).</li>
-<li>Given by <b>slow IV infusion</b> in moderate–severe toxicity.</li>
-<li>Supportive: fluids, correct acidosis, whole bowel irrigation.</li>
-<li>ADR: hypotension with rapid infusion.</li>
-</ul>
-<p><b>Hence,</b> oral ferrous salts treat most iron deficiency, parenteral iron is for special cases, and iron overdose is treated with IV desferrioxamine.</p>
+<h2>(c) Antidote: desferrioxamine <span class="star">★</span></h2>
+<p><b>What:</b> an iron chelator from <i>Streptomyces pilosus</i>. High affinity for iron, low for calcium.</p>
+<sketch name="sketch-fe1-claw" title="Draw: chelation" time="30 s"/>
+<p><b>How it acts:</b> binds free iron and iron of ferritin and haemosiderin → <b>ferrioxamine</b> → water soluble → excreted in urine (orange-red). Does not take iron from Hb or cytochromes.</p>
+<p><b>How it is used:</b></p>
+<ol>
+<li><b>IV infusion 10–15 mg/kg/hour</b>, max 75 mg/kg/day, in severe poisoning or shock.</li>
+<li><b>IM 0.5–1 g (50 mg/kg)</b> every 4–12 hours in milder cases.</li>
+<li>Continue till symptoms go and serum iron is <b>&lt; 300 µg/dL</b>.</li>
+<li>Rapid IV → <b>hypotension</b>, flushing, urticaria.</li>
+</ol>
+<p><b>Other measures:</b> whole bowel irrigation; gastric lavage with NaHCO₃; IV fluids; correct acidosis; diazepam for convulsions. DTPA if desferrioxamine is not available. <b>BAL is contraindicated.</b></p>
+<p><b>Hence,</b> oral ferrous sulfate is the treatment, parenteral iron has few indications, and desferrioxamine is the life-saving antidote.</p>
 </div>
 </div>
 <div class="col">
 <top3>
-<li>Oral: ferrous sulfate, fumarate, gluconate (first choice)</li>
-<li>Parenteral: intolerance, malabsorption, blood loss, late pregnancy, CKD</li>
-<li>Overdose: desferrioxamine IV infusion (vin rosé urine) + supportive</li>
+<li>Ferrous sulfate, fumarate, gluconate: 200 mg elemental a day, and 2–3 months more after Hb is normal</li>
+<li>Drip: intolerance, malabsorption, non-compliance, bleeding, erythropoietin, late pregnancy</li>
+<li>Desferrioxamine IV 10–15 mg/kg/h: binds free iron, red urine. Never BAL</li>
 </top3>
 <div class="lock"><b>🔁 Lock it in</b><br>
-<b>Must-write keywords:</b> iron deficiency anaemia · ferrous sulfate · ferrous fumarate · elemental iron · parenteral iron · iron sucrose · ferric carboxymaltose · iron poisoning · desferrioxamine · chelation · ferrioxamine<br>
-<b>Common mistake:</b> giving desferrioxamine by mouth as the main treatment.<br>
-<b>Related PYQs:</b> BLD-A3 · BLD-A6 · CVS-A16 · BLD-B9</div>
-<div class="box"><b>Check yourself</b><br>1. Cheapest standard oral iron?<br>2. Two indications for IV iron?<br>3. Antidote for iron poisoning?<br>4. Sign that it is working?</div>
-<div class="self" style="margin-top:auto"><b>Answers:</b> 1. Ferrous sulfate. 2. Any two: intolerance, malabsorption, ongoing blood loss, late pregnancy, CKD. 3. Desferrioxamine (IV infusion). 4. Reddish (vin rosé) urine.</div>
+<b>Must-write keywords:</b> elemental iron · ferrous salts · reticulocytosis · iron stores · malabsorption · erythropoietin · chelating agent · ferrioxamine · Streptomyces pilosus · 75 mg/kg/day · whole bowel irrigation · BAL contraindicated<br>
+<b>Common mistake:</b> giving only names in (a), without the iron content or dose. Also: writing deferasirox as the antidote for <b>acute</b> poisoning.<br>
+<b>Related PYQs:</b> BLD-A3 · BLD-A4 · BLD-A6 · BLD-B4 · BLD-B9 · BLD-D2 · BLD-D7 · CVS-A16 · Patho HAEM-A5</div>
+<div class="viva"><div class="t">🩺 Viva: the examiner's next three questions</div><ol>
+<li><b>Does IV iron raise Hb faster than oral iron?</b> <span class="a">No, if the tablet is taken and absorbed. The drip fills the stores faster.</span></li>
+<li><b>Why is desferrioxamine not given by mouth?</b> <span class="a">It is hardly absorbed.</span></li>
+<li><b>Why go on for three months after Hb is normal?</b> <span class="a">Hb fills first and stores last. Stop early, and she is anaemic again.</span></li>
+</ol></div>
+<div class="box"><b>Check yourself</b><br>1. Which salt has the least iron: fumarate, gluconate, sulfate?<br>2. A child vomits after iron, then looks well: send home?<br>3. How many mg of iron does 1 g desferrioxamine hold?</div>
+<div class="self" style="margin-top:auto"><b>Answers:</b> 1. Gluconate, 12%. 2. No: the calm stage. 3. 85 mg.</div>
 </div>
 </page>
