@@ -71,9 +71,9 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 2 · Explain why 1/3 | PSVT; ACE inhibitors, ARBs; Statins; Beta blockers; Thiazides; Myocardial infarction | CVS-B1, CVS-B2, CVS-B3, CVS-B4, CVS-B5, CVS-B6, CVS-B7, CVS-B8 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
-| 2 · Explain why 2/3 | Myocardial infarction; Nitrates; Beta blockers; Thiazides; Furosemide; Spironolactone; B12, folate | CVS-B9, CVS-B10, CVS-B11, KID-B1, KID-B2 (+B5), KID-B3, KID-B4, BLD-B1 (+B11) | REDO (thin version, 19 Dec): rewrite from the model, don't build |
-| 2 · Explain why 3/3 | Antiplatelets; Iron chelation; Warfarin; Heparin; Iron | BLD-B2, BLD-B3, BLD-B4, BLD-B5 (+B6), BLD-B7 (+B10), BLD-B8, BLD-B9 (+B12), BLD-B13 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
+| 2 · Explain why 1/3 | PSVT; ACE inhibitors, ARBs; Statins; Beta blockers; Thiazides; Myocardial infarction | CVS-B1, CVS-B2, CVS-B3, CVS-B4, CVS-B5, CVS-B6, CVS-B7, CVS-B8 | IN PROGRESS (write, 23 Dec 2026, 21:55, project thread) |
+| 2 · Explain why 2/3 | Myocardial infarction; Nitrates; Beta blockers; Thiazides; Furosemide; Spironolactone; B12, folate | CVS-B9, CVS-B10, CVS-B11, KID-B1, KID-B2 (+B5), KID-B3, KID-B4, BLD-B1 (+B11) | IN PROGRESS (write, 23 Dec 2026, 21:50 IST) |
+| 2 · Explain why 3/3 | Antiplatelets; Iron chelation; Warfarin; Heparin; Iron | BLD-B2, BLD-B3, BLD-B4, BLD-B5 (+B6), BLD-B7 (+B10), BLD-B8, BLD-B9 (+B12), BLD-B13 | IN PROGRESS (write, 23 Dec 2026, 21:50 IST) |
 
 **Mechanism** (23 to prepare, 3 batches)
 
