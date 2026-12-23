@@ -24,7 +24,7 @@ AS OF: 15 Nov 2026. Lines marked [checked] were verified on that date. Lines mar
 - Also: filariasis, scrub typhus, leptospirosis, chikungunya, mucormycosis in uncontrolled diabetes, hydatid disease, Nipah outbreaks in Kerala.
 
 ## Blood and nutrition
-- Anaemia: 57% of women aged 15-49 and 67% of children aged 6-59 months (NFHS-5, 2019-21) [memory]. Mostly iron deficiency; also B12 and folate deficiency, hookworm, malaria.
+- Anaemia: 57% of women aged 15-49 and 67% of children aged 6-59 months (NFHS-5, 2019-21, finger-prick blood) [checked: news report on both surveys, 26 Nov 2026]; ICMR SAMPADA 2023-25 (vein blood): women 55.9%, breastfeeding 58.1%, pregnant 43.6%, children 12-59 months 41.8%, men 20-59 22%; iron deficiency in 34.1% of women [checked: The Print and Newslaundry reports, Nov 2026]. Mostly iron deficiency; also B12 and folate deficiency, hookworm, malaria.
 - Thalassaemia: beta-thalassaemia trait in about 3-4% of the population, higher in some communities [memory]. Screening: red cell indices, then haemoglobin HPLC.
 - Sickle cell disease: tribal populations across central, western and southern India; National Sickle Cell Anaemia Elimination Mission launched in 2023.
 - G6PD deficiency: matters before giving primaquine and dapsone.
