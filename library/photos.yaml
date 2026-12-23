@@ -1278,3 +1278,4 @@ xl_ip: {"file": "PMC6020482/CRIPE2018-1376910.003.jpg", "author": "Abdollahimajd
 xl_knee: {"file": "PMC11016159/cureus-0016-00000056198-i02.jpg", "author": "Pappa et al., PMC11016159", "license": "CC BY 4.0", "desc": "X-ray of both knees in haemophilia: the left joint is destroyed", "tags": ["haemophilia", "knee", "xray"]}
 xl_rickets_xray: {"file": "PMC9407333/genes-13-01392-g004.jpg", "author": "Jurca et al., PMC9407333", "license": "CC BY 4.0, cropped", "desc": "X-ray of both legs in X-linked hypophosphataemia: bowed tibiae", "tags": ["xlh", "rickets", "xray"]}
 propranolol_tabs: {"file": "File:Propranolol hci sandoz 10mg.jpg", "author": "Amin", "license": "CC BY-SA 4.0", "desc": "Propranolol 10 mg tablets (Sandoz)", "tags": ["propranolol", "beta-blocker", "tablet"]}
+iron_tablets: {"file": "File:Ferromia.jpg", "author": "Hanabishi", "license": "CC0", "desc": "Iron tablets in a blister pack (Japan)", "tags": ["iron", "tablet", "oral"]}

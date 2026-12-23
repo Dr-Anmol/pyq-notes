@@ -65,7 +65,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | 2 · Long questions 2/5 | Heart failure; Nitrates; Antihypertensives | CVS-A6, CVS-A7 (+A10, A15), CVS-A8, CVS-A9, CVS-A11 | READY TO BUILD (full depth, new blocks in; written 23 Dec 2026 without a browser: page fit was only checked approximately, so look for overflow) |
 | 2 · Long questions 3/5 | Heart failure; Myocardial infarction; Iron; Antihypertensives; Furosemide | CVS-A12 (+A13), CVS-A14, CVS-A16, CVS-A17, KID-A1 | READY TO BUILD (full depth, new blocks in; written 23 Dec 2026; all photos are in the library, every page test-built and looked at) |
 | 2 · Long questions 4/5 | Spironolactone; ACE inhibitors, ARBs; Furosemide; Iron; Heparin | KID-A2, KID-A3, KID-A4, BLD-A1, BLD-A2 | IN PROGRESS (write, 23 Dec 2026, 22:05 IST) |
-| 2 · Long questions 5/5 | Iron; Iron chelation; B12, folate | BLD-A3, BLD-A4, BLD-A5, BLD-A6 | READY TO BUILD (full depth, new blocks in; written 23 Dec 2026; every page test-built and looked at; one photo still missing: iron_tablets in BLD-A6) |
+| 2 · Long questions 5/5 | Iron; Iron chelation; B12, folate | BLD-A3, BLD-A4, BLD-A5, BLD-A6 | READY TO BUILD (full depth, new blocks in; written 23 Dec 2026; all photos are in the library, every page test-built and looked at) |
 
 **Explain why** (24 to prepare, 3 batches)
 
