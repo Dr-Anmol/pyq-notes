@@ -24,7 +24,7 @@ AS OF: 15 Nov 2026. Lines marked [checked] were verified against a primary or ne
 - 18 Aug 2026: all formulations of chlorpheniramine maleate + phenylephrine for children under four, S.O. 4595(E). [checked]
 - Older single-drug actions: nimesulide in children under 12 (2011); rosiglitazone (2010); dextropropoxyphene (2013); cisapride; phenylpropanolamine. Pioglitazone was suspended and restored in 2013. Metamizole (analgin) remains sold in India. [Oct file]
 - Some bans are under court challenge with interim protection, so confirm a specific product's status before relying on it.
-- Cough syrup safety: the 2025 Coldrif diethylene glycol deaths in Madhya Pradesh led to state advisories against cough syrups under 2 years and tighter excipient testing. [Oct file]
+- Cough syrup safety: the 2025 Coldrif diethylene glycol deaths in Madhya Pradesh led to state advisories against cough syrups under 2 years and tighter excipient testing. [Oct file] The centre's DGHS advisory of 3 Oct 2025: no cough or cold medicine under 2 years, generally not recommended under 5; fluids and rest first. [checked: news reports of the advisory, 23 Dec 2026]
 
 ## 3. Lists, prices, generics
 - NLEM 2022: 384 medicines in 27 categories; still the current list. A civil-society group asked for revision in July 2026. [checked]
@@ -97,6 +97,8 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 ## NLEM 2022 entries: single drugs [checked: search extracts of the NLEM 2022 list hosted by WHO, 23 Dec 2026; the PDF itself could not be opened]
 - Morphine: injection 10 and 15 mg/mL, tablet 10 mg (section 1.3.4 for the injection; tablet from a second listing).
 - Gentamicin: injection 10 and 40 mg/mL (section 6.2.2.8).
+- Prednisolone: tablets 5, 10, 20 mg, oral liquid 5 mg/5 mL (section 3.6). Magnesium sulphate: injection 500 mg/mL (section 5.1.6).
+- Montelukast: tablets, new in NLEM 2022 (section 24.1). Tiotropium: section 24.1. Theophylline, aminophylline, doxofylline: not among the section 24 asthma medicines.
 - Lithium: tablet 300 mg, secondary and tertiary level (section 23.2.2.1, bipolar disorder).
 
 ## Bioequivalence rule [checked: 23 Dec 2026]
@@ -110,7 +112,7 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - Eculizumab: approved January 2025 for PNH and aHUS, not for myasthenia gravis. Efgartigimod, rozanolixizumab: no India approval found.
 - Anti-AChR antibody test: offered by private lab chains, about Rs 2,700-4,700 by city (Metropolis price pages).
 - Nicotine replacement therapy: added to the essential list for the first time in NLEM 2022.
-- Tiotropium: sold by several Indian companies, under a government price ceiling since 2017. Whether it is in NLEM 2022: not certain. Same for dicyclomine and trihexyphenidyl (the list itself did not open).
+- Tiotropium: sold by several Indian companies, under a government price ceiling since 2017. In NLEM 2022 (section 24.1; list extract, 23 Dec 2026). Whether in NLEM 2022, not certain: dicyclomine and trihexyphenidyl (the list itself did not open).
 - Propranolol 10 mg tablet: seen on the 2023 government price list in a search extract only, not in the list itself.
 - Xanomeline-trospium: a CDSCO expert panel allowed an Indian trial in October 2024; no approval found.
 - Physostigmine: not in NLEM 2022; no source found on whether Indian hospitals stock it.
