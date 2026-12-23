@@ -12,7 +12,7 @@ IDs are from banks/text/pathology_pyq.md. Page plans and models: subjects/patho/
 - Who does what, and how to claim a batch: START.md, "How the work is split".
 
 ## Batch plan
-In bank order inside each unit: long questions up to 5 per PDF, the other groups up to 10. Codes are lead questions; rewordings in brackets are answered on the lead's pages. Status: to write · READY TO BUILD · IN PROGRESS (write or build, date) · BUILT (date, PDF, pages).
+In bank order inside each unit: long questions up to 5 per PDF, the other groups up to 10. Codes are lead questions; rewordings in brackets are answered on the lead's pages. Status: to write · READY TO BUILD · IN PROGRESS (write or build, date, time) · BUILT (date, PDF, pages).
 
 ### Patho Unit 1: General pathology (GP), 127 to prepare
 

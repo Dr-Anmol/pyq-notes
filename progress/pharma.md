@@ -18,7 +18,7 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 - Who does what, and how to claim a batch: START.md, "How the work is split".
 
 ## Batch plan
-Codes are lead questions; rewordings in brackets are answered on the lead's pages. Status: to write · REDO · READY TO BUILD · REBUILD · IN PROGRESS (write or build, date) · BUILT (date, PDF, pages).
+Codes are lead questions; rewordings in brackets are answered on the lead's pages. Status: to write · REDO · READY TO BUILD · REBUILD · IN PROGRESS (write or build, date, time) · BUILT (date, PDF, pages).
 
 ### Pharma Unit 1 (GEN + ANS + RS)
 
