@@ -41,7 +41,7 @@ In bank order inside each unit: long questions up to 5 per PDF, the other groups
 |---|---|---|---|
 | 2 · Long questions 1/3 | Acute leukaemia; Hodgkin lymphoma; Megaloblastic; Thalassaemia | HAEM-A1 (+A9, A12, A17), HAEM-A2, HAEM-A3 (+A11), HAEM-A4 (+A6, A13) | IN PROGRESS (write, 23 Dec 2026, 20:25 IST) |
 | 2 · Long questions 2/3 | Iron deficiency; Haemophilia; ITP; Multiple myeloma | HAEM-A5 (+A18, A23), HAEM-A7 (+A20), HAEM-A8 (+A21), HAEM-A10 (+A15) | to write |
-| 2 · Long questions 3/3 | ITP; Haemolytic anaemia; Aplastic anaemia | HAEM-A14 (+A22), HAEM-A16, HAEM-A19 | IN PROGRESS (write, 23 Dec 2026, 20:15 IST) |
+| 2 · Long questions 3/3 | ITP; Haemolytic anaemia; Aplastic anaemia | HAEM-A14 (+A22), HAEM-A16, HAEM-A19 | IN PROGRESS (write, 23 Dec 2026, 20:26 IST) |
 | 2 · Comment on 1/2 | Thalassaemia; Megaloblastic; Cross-matching; Components; Reticulocyte count | HAEM-B1 (+B3), HAEM-B2, HAEM-B4, HAEM-B5, HAEM-B6, HAEM-B7 | to write |
 | 2 · Comment on 2/2 | Spherocytosis; Leukemoid reaction; Blood smear; Transfusion disease; Acute leukaemia; Hodgkin lymphoma | HAEM-B8 (+B13), HAEM-B9, HAEM-B10 (+B12), HAEM-B11, HAEM-B14, HAEM-B15 | to write |
 | 2 · Answer the following 1/2 | PT and INR; DIC; Transfusion disease; Thalassaemia; Reticulocyte count; Components; Leukemoid reaction; Sickle cell; Multiple myeloma | HAEM-C1, HAEM-C2, HAEM-C3 (+C10), HAEM-C4 (+C20), HAEM-C5, HAEM-C6 (+C9), HAEM-C7, HAEM-C8, HAEM-C11, HAEM-C12 (+C19) | to write |
