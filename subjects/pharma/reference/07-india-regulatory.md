@@ -28,6 +28,7 @@ AS OF: 15 Nov 2026. Lines marked [checked] were verified against a primary or ne
 
 ## 3. Lists, prices, generics
 - NLEM 2022: 384 medicines in 27 categories; still the current list. A civil-society group asked for revision in July 2026. [checked]
+- How NLEM 2022 chose its drugs: the disease is a public health problem in India; approved by the DCGI; proven efficacy and safety; cost-effective for the whole treatment; in current treatment guidelines or a national programme; a fixed-dose combination only if it has a proven advantage. Older lists: NLEM 2011 (348 medicines) had enalapril and losartan; NLEM 2015 had 376. [checked: search extracts, 23 Dec 2026]
 - National Formulary of India: published by the Indian Pharmacopoeia Commission; check the latest edition.
 - NPPA fixes ceiling prices for NLEM medicines under the Drugs (Prices Control) Order 2013.
 - Jan Aushadhi (PMBJP) stores sell generics; product list on the scheme's site.
