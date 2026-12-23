@@ -3,7 +3,7 @@
 IDs are from banks/text/microbiology_pyq.md.
 
 ## Now (22 Dec 2026)
-353 to prepare. Nothing written. Anmol wants Micro Unit 1 written after Patho Unit 1.
+353 to prepare. Nothing written. Anmol's usual plan is Micro Unit 1 after Patho Unit 1, but the subject order is not fixed: when he asks for micro, start it (subjects/STYLE.md item 10).
 
 | Unit | Chapters | To prepare |
 |---|---|---|
