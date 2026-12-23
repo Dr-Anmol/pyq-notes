@@ -14,3 +14,5 @@
 #pralidoxime_vial		700	pralidoxime,antidote,op-poisoning	Pralidoxime vial, Indian if possible; for ANS-A1, ANS-A10 (23 Dec 2026: papers: none; Commons search did not answer, NOT CHECKED; ANS-A10 uses pam_autoinjector)
 #physostigmine_amp		700	physostigmine,ampoule,antidote	Physostigmine ampoule; for ANS-A14, ANS-D2 (23 Dec 2026: papers, iNaturalist and Wellcome: none free; Commons search did not answer, NOT CHECKED; ANS-A14 uses the drawing physo-barrier)
 #metoprolol_strip_india		700	metoprolol,tablet,india	Metoprolol strip sold in India; for ANS-B14, CVS-B4 (23 Dec 2026: ANS-A15 uses a European pack; not searched further)
+#peak_flow_child		700	peak-flow,child,asthma	A child blowing into a peak flow meter (23 Dec 2026: papers: none; Commons category NOT CHECKED; RS-A1 uses peak_flow, the meter alone)
+#hand_tremor		700	tremor,hand	An outstretched hand with fine tremor; for RS-A8, RS-B2 (23 Dec 2026: papers with 4 wordings and the Wikipedia article: none; RS-A8 uses tremor_spiral)

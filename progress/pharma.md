@@ -5,12 +5,12 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 ## Now (23 Dec 2026)
 | | Total | Written at full depth | Thin, to redo | To write | Final PDF with the new blocks |
 |---|---|---|---|---|---|
-| Unit 1 (GEN, ANS, RS) | 103 | 103 | 0 | 0 | 17 |
+| Unit 1 (GEN, ANS, RS) | 103 | 103 | 0 | 0 | 21 |
 | Unit 2 (CVS, KID, BLD) | 83 | 10 | 73 | 0 | 0 |
 | Unit 3 (CNS, PNS, AUT) | 89 | 0 | 5 | 84 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 0 | 0 | 84 | 0 |
 | Unit 5 (AMA) | 76 | 0 | 0 | 76 | 0 |
-| **All** | **435** | **113** | **78** | **244** | **17** |
+| **All** | **435** | **113** | **78** | **244** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
 - **Next to write:** the REDO rows of Unit 2, in order (next: Long questions 3/5). Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
@@ -29,7 +29,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | 1 · Long questions 1/4 | Tolerance; Clearance, half-life; Routes; Metabolism; Bioavailability | GEN-A1, GEN-A2, GEN-A3 (+A5), GEN-A4 (+A8), GEN-A6, GEN-A7 | BUILT (23 Dec 2026, Pharma-U1-Long-Batch1-v2.pdf, 51 pages) |
 | 1 · Long questions 2/4 | OP poisoning; Anaphylaxis; Glaucoma; Myasthenia gravis | ANS-A1 (+A5), ANS-A2 (+A6), ANS-A3, ANS-A4, ANS-A7 | BUILT (23 Dec 2026, Pharma-U1-Long-Batch2-v2.pdf, 44 pages) |
 | 1 · Long questions 3/4 | Glaucoma; Receptors, Alzheimer's; OP poisoning; Atropine; Beta blockers | ANS-A8 (+A11, A13), ANS-A9, ANS-A10, ANS-A12, ANS-A14, ANS-A15 | BUILT (23 Dec 2026, Pharma-U1-Long-Batch3.pdf, 49 pages) |
-| 1 · Long questions 4/4 | Acute asthma; Asthma drugs | RS-A1 (+A3, A7), RS-A2, RS-A4 (+A5, A6), RS-A8 | IN PROGRESS (build, 23 Dec 2026) |
+| 1 · Long questions 4/4 | Acute asthma; Asthma drugs | RS-A1 (+A3, A7), RS-A2, RS-A4 (+A5, A6), RS-A8 | BUILT (23 Dec 2026, Pharma-U1-Long-Batch4.pdf, 32 pages) |
 
 **Explain why** (30 to prepare, 3 batches)
 
@@ -201,3 +201,4 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | 2026-12-23 | Unit 1 · Long questions 1/4: GEN-A1, A2, A3 (+A5), A4 (+A8), A6, A7 | Pharma-U1-Long-Batch1-v2.pdf, 51 pages | Replaces the 20 Dec PDF; has the 22 Dec blocks. No new photos needed. Wrong graphs corrected: IV vs oral (the oral area is now really smaller; chart and sketch), blood level by route (every route now reaches the effective level), clearance sketch, low-clearance sketch labels. Labels that ran out of boxes fixed in 8 shared charts; the 17 unbuilt questions that share charts were test-built and still fit. "Not checked" lines searched: NLEM 2022, GINA 2019, CKD-EPI 2021, India's bioequivalence rule (added to reference file 07). |
 | 2026-12-23 | Unit 1 · Long questions 2/4: ANS-A1 (+A5), A2 (+A6), A3, A4, A7 | Pharma-U1-Long-Batch2-v2.pdf, 44 pages | Replaces the 21 Dec PDF; has the 22 Dec blocks. New photos: neostigmine test before and after, latanoprost pack, Indian hornet. New drawings: front of the eye with drug sites, pressing the tear duct. Corrected: anaphylaxis cascade (mediators hit vessels and airways side by side), atropine and the closed angle (now drawn), OPs are uncharged, not "tertiary". Text that ran out of boxes fixed in shared charts; the 18 other questions that share them were test-built and still fit. "Not checked" lines searched (reference files 07 and 08). Photos still wanted: see library/photo-wishlist.tsv (pyridostigmine strip, neostigmine ampoule, punctal occlusion). |
 | 2026-12-23 | Unit 1 · Long questions 3/4: ANS-A8 (+A11, A13), A9, A10, A12, A14, A15 | Pharma-U1-Long-Batch3.pdf, 49 pages | 12 new photos (glaucoma field chart, nicotinic receptor, datura seeds, fly agaric, tobacco, dilated pupil, tiotropium inhaler, two glucometers, metoprolol, timolol, pralidoxime pen). Drawings: tear-duct pressing reused; new physo-barrier (physostigmine crosses into the brain, neostigmine does not) instead of an ampoule photo. Redrawn: pilocarpine angle (chart and sketch), receptor tree, anticholinergic face, datura treatment, beta blocker and BP. Corrected: OP steps now start with the airway; M4 and M5 added to the receptor sketch. Labels that ran out of boxes fixed in shared charts; the 14 other questions that share them were test-built and still fit. "Not checked" lines searched (reference file 07). Photos still wanted: library/photo-wishlist.tsv (latanoprost lashes, pralidoxime vial, physostigmine ampoule, Indian metoprolol strip). |
+| 2026-12-23 | Unit 1 · Long questions 4/4: RS-A1 (+A3, A7), A2, A4 (+A5, A6), A8 | Pharma-U1-Long-Batch4.pdf, 32 pages | 8 new photos (peak flow meter, nasal polyp, hydrocortisone vial, theophylline, montelukast, salbutamol tablets, low-potassium ECG, tremor spirals). Corrected: the four first-hour drugs start together (chart and sketch showed one after another); seasonal steroid now starts 2-4 weeks before the season (chart showed 2 months); montelukast acts at the airway, not the mast cell; antihistamines moved to antitussives, as in the answer. Added the parts RS-A3 and RS-A7 ask (two side effects per drug, classification). 11 shared charts and 3 sketches redrawn; the 12 other questions tested still fit. "Not checked" lines searched (reference file 07). Photos still wanted: library/photo-wishlist.tsv. |
