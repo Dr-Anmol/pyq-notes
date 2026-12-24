@@ -87,7 +87,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 2 · Short notes 1/2 | Antihypertensives; ACE inhibitors, ARBs; Digoxin; Furosemide; Thrombolytics; Iron | CVS-D1, CVS-D2, CVS-D3, KID-D1, BLD-D1, BLD-D2 | IN PROGRESS (write, 24 Dec 2026, 18:15 IST) |
+| 2 · Short notes 1/2 | Antihypertensives; ACE inhibitors, ARBs; Digoxin; Furosemide; Thrombolytics; Iron | CVS-D1, CVS-D2, CVS-D3, KID-D1, BLD-D1, BLD-D2 | IN PROGRESS (write, 24 Dec 2026, 18:21 IST) |
 | 2 · Short notes 2/2 | Thrombolytics; Heparin; Erythropoietin; Iron | BLD-D3, BLD-D4, BLD-D5, BLD-D6, BLD-D7, BLD-D8 | IN PROGRESS (write, 24 Dec 2026, 18:15 IST) |
 
 ### Pharma Unit 3 (CNS + PNS + AUT)
