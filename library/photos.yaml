@@ -3249,3 +3249,9 @@ pnr_pod: {"file": "File:Opium pod cut to demonstrate fluid extraction1.jpg", "au
 pnr_poppy: {"file": "INAT:284761550/511803826", "author": "Jorge Íñiguez, iNaturalist", "license": "CC BY", "desc": "Papaver somniferum", "tags": ["morphine", "opium", "poppy"]}
 pnr_trigem: {"file": "File:Trigeminal Neuralgia.png", "author": "BruceBlaus", "license": "CC BY-SA 4.0", "desc": "Drawing: trigeminal neuralgia", "tags": ["trigeminal-neuralgia", "pain", "face"]}
 pnr_voltaren: {"file": "File:Voltaren tablets.jpg", "author": "Editor182 (talk)", "license": "Public domain", "desc": "Diclofenac tablets", "tags": ["diclofenac", "nsaid", "tablet"]}
+thorazine_advert: {"file": "File:Thorazine advert.jpg", "author": "Unknown author", "license": "Public domain", "desc": "Old American advertisement for chlorpromazine (Thorazine)", "tags": ["chlorpromazine", "history", "advert"]}
+naloxone_ampoules: {"file": "File:Naloxone 2 (cropped).jpg", "author": "Mark Oniffrey", "license": "CC BY-SA 4.0", "desc": "Naloxone ampoules", "tags": ["naloxone", "antidote", "ampoule"]}
+morphine_mst_tabs: {"file": "File:MST Continus branded morphine 10mg (NAPP side).jpg", "author": "Psiĥedelisto", "license": "CC0", "desc": "Morphine sustained-release tablets (MST Continus)", "tags": ["morphine", "sustained release", "tablets"]}
+tramadol_caps: {"file": "File:Tramadol capsules - 2022-09-22 - Andy Mabbett.jpg", "author": "Andy Mabbett", "license": "CC BY-SA 4.0", "desc": "Tramadol capsules", "tags": ["tramadol", "opioid", "capsules"]}
+buprenorphine_strip: {"file": "File:8mg Suboxone strip.jpg", "author": "Sintegral", "license": "CC BY-SA 4.0", "desc": "Buprenorphine with naloxone film for under the tongue", "tags": ["buprenorphine", "naloxone", "sublingual"]}
+poppy_latex_collect: {"file": "File:Collecting the latex from the opium poppy capsules.jpg", "author": "范皓程", "license": "CC BY 4.0", "desc": "Collecting latex from cut opium poppy capsules", "tags": ["opium", "poppy", "latex"]}

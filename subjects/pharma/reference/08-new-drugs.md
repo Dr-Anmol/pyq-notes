@@ -17,6 +17,7 @@ AS OF: 15 Nov 2026. Rows marked [checked] were confirmed on that date. All other
 | tirzepatide | GIP + GLP-1 agonist | Approved | Approved | Launched 2025 |
 | semaglutide | GLP-1 agonist | Approved | Approved | Generics from Mar 2026 |
 | retatrutide | GIP + GLP-1 + glucagon agonist | Phase 3 | - | - |
+| cenobamate (Xcopri; India: NeuCeno) | Na⁺ channel + GABA-A; focal seizures in adults | Approved 2019 | Approved 2021 | Approved 2026; Alkem launch September 2026 [checked 24 Dec 2026] |
 | suzetrigine (Journavx) | NaV1.8 blocker; non-opioid analgesic | Approved Jan 2025 | verify | - |
 | lenacapavir | capsid inhibitor; twice-yearly HIV prevention | Approved 2025 | Approved | verify |
 | gepotidacin | new-class antibiotic; uncomplicated UTI, gonorrhoea | Approved 2025 | verify | - |
