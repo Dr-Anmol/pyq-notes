@@ -176,3 +176,14 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - LMWH at home v heparin drip in leg clots (500 patients): clot back 5.3% v 6.7%, 1.1 v 6.5 days in hospital. [NEJM 1996]
 - Streptokinase: ISIS-2 (17,187): deaths in 5 weeks 13.2% neither drug, 8.0% with aspirin and streptokinase. Antibodies stay 4 years or more in about half. South Indian study 2012: 65% of 1905 STEMI patients got it. Indian tenecteplase registry: 15,222 patients. [Lancet 1988; study reports]
 - Not checked: whether bovine heparin is still sold in India.
+
+## Facts for Unit 2 Short notes 2/2 [checked: 24 Dec 2026, search extracts]
+- Stroke lysis by time, alteplase v none (Emberson, Lancet 2014, 9 trials, 6,756 patients): odds of a good result +75% within 3 h, +26% at 3-4.5 h, +15% (not significant) later. India: tenecteplase 0.25 mg/kg not approved for stroke, the CDSCO panel asked for a phase III trial; 0.2 mg/kg is.
+- ISIS-2, single drugs: vascular deaths in 5 weeks 10.7% aspirin alone, 10.4% streptokinase alone (13.2% neither, 8.0% both).
+- MEDENOX (NEJM 1999): clots by day 14 14.9% dummy, 15.0% enoxaparin 20 mg, 5.5% enoxaparin 40 mg.
+- Enoxaparin NPPA ceiling 2026: Rs 114.68 per 0.1 mL (40 mg syringe is 0.4 mL, so about Rs 459 before GST: own arithmetic).
+- Oral iron, Stoffel, Lancet Haematology 2017: 16.3% of each dose absorbed with daily tablets, 21.8% every second day; 131 mg v 175 mg in all.
+- Anaemia Mukt Bharat prevention doses (2018 plan): 6-59 months syrup 1 mL twice a week (20 mg iron + 100 mcg folic acid); 5-9 years pink weekly (45 mg + 400 mcg); 10-19 years blue weekly (60 mg + 500 mcg); women 20-49 red weekly (60 mg + 500 mcg). Dose tables of the June 2026 guideline not confirmed (nhm.gov.in is blocked here).
+- Whole blood in injured patients: SWiFT (NEJM March 2026) death or massive transfusion 48.7% whole blood v 47.7% components; TOWAR (NEJM May 2026, 1,020 patients) no difference in deaths.
+- Blood in India: a "drug" under the Drugs and Cosmetics Act (Schedule F, Part XII-B); donor 18-65 years, 45 kg or more, Hb 12.5 or more, gap 90 days (men), 120 days (women); 1.46 crore units in 2024-25, about 70% voluntary.
+- From textbook knowledge, not searched: CPDA-1 storage table (pH, potassium, 2,3-DPG, ATP), spinal needle waits of 12 and 24 h after LMWH, half-lives of the EPO forms.
