@@ -118,7 +118,7 @@ In bank order inside each unit: long questions up to 5 per PDF, the other groups
 | 4 · Answer the following 2/3 | Meningitis; Bone tumours; Osteomyelitis; Cervix | CNS-C1, CNS-C2 (+C3), BONE-C1 (+C6), BONE-C2, BONE-C3 (+C5, C7, C8), BONE-C4, FGT-C1 (+C3, C9) | to write |
 | 4 · Answer the following 3/3 | Ovary; Uterus; Cervix | FGT-C2, FGT-C4, FGT-C5, FGT-C6, FGT-C7 (+C10), FGT-C8, FGT-C11 | READY TO BUILD (written 24 Dec 2026) |
 | 4 · Short notes 1/2 | Thyroid; Parathyroid; Diabetes; Fibroadenoma, phyllodes; Meningitis; Meningioma; Basal cell carcinoma | ENDO-D1 (+D3, D6, D7), ENDO-D2, ENDO-D4, ENDO-D5 (+D8), ENDO-D9, BR-D1, BR-D2, CNS-D1 (+D2, D3, D4), CNS-D5, SKIN-D1 (+D2) | READY TO BUILD (written 24 Dec 2026) |
-| 4 · Short notes 2/2 | Bone tumours; Giant cell lesions; Osteomyelitis; Ovary; Cervix; Prostate; Testis | BONE-D1, BONE-D2, BONE-D3, BONE-D4, BONE-D5, FGT-D1 (+D2), FGT-D3, MGT-D1 (+D2, D3, D6, D7), MGT-D4 (+D5, D8), MGT-D9 | IN PROGRESS (write, 24 Dec 2026, 14:58 IST) |
+| 4 · Short notes 2/2 | Bone tumours; Giant cell lesions; Osteomyelitis; Ovary; Cervix; Prostate; Testis | BONE-D1, BONE-D2, BONE-D3, BONE-D4, BONE-D5, FGT-D1 (+D2), FGT-D3, MGT-D1 (+D2, D3, D6, D7), MGT-D4 (+D5, D8), MGT-D9 | IN PROGRESS (write, 24 Dec 2026, 15:01 IST) |
 
 ## Done
 | Date | Questions | Output | Notes |
