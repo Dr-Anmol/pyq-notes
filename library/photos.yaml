@@ -3386,3 +3386,5 @@ apap_nomogram_case: {"file": "PMC10435042/ac9-10-e01126-g001.jpg", "author": "Ha
 lido_viscous: {"file": "File:Vicouslodi.jpeg", "author": "Doc James", "license": "CC BY-SA 3.0", "desc": "Viscous lidocaine bottle", "tags": ["lignocaine", "viscous", "mouth"]}
 coca_leaves: {"file": "File:Three coca leaves.jpeg", "author": "Nils R. Barth", "license": "CC0", "desc": "Three coca leaves", "tags": ["coca", "cocaine", "local-anaesthetic", "plant"]}
 lido_spray: {"file": "File:Лидокаин спрей, Эгис Венгрия (Lidocain, made in Hungary) 01.jpg", "author": "Retired electrician", "license": "CC0", "desc": "Lidocaine 10% spray", "tags": ["lignocaine", "spray", "throat"]}
+gout_dect_wrist: {"file": "PMC12603964/cureus-0017-00000094385-i02.jpg", "author": "Chan et al., PMC12603964", "license": "CC BY 4.0", "desc": "Dual-energy CT of the wrist: urate coloured", "tags": ["gout", "dual-energy-ct", "wrist"]}
+gout_ear_tophi: {"file": "PMC11221271/gr1.jpg", "author": "Santos et al., PMC11221271", "license": "CC BY 4.0", "desc": "Tophi: ulcer on the nose (A), yellow papules on the ear (B)", "tags": ["gout", "tophus", "ear"]}
