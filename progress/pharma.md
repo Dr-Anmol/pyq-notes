@@ -7,10 +7,10 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 |---|---|---|---|---|---|
 | Unit 1 (GEN, ANS, RS) | 103 | 103 | 0 | 0 | 21 |
 | Unit 2 (CVS, KID, BLD) | 83 | 83 | 0 | 0 | 0 |
-| Unit 3 (CNS, PNS, AUT) | 89 | 14 | 0 | 75 | 0 |
+| Unit 3 (CNS, PNS, AUT) | 89 | 23 | 0 | 66 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 0 | 0 | 84 | 0 |
 | Unit 5 (AMA) | 76 | 0 | 0 | 76 | 0 |
-| **All** | **435** | **200** | **0** | **235** | **21** |
+| **All** | **435** | **209** | **0** | **226** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
 - **Next to write:** Unit 2 is fully written (24 Dec 2026), so next is Unit 3. Its Long questions and Explain why 1/3 were taken first (24 Dec 2026); the next free batch is Explain why 2/3. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
@@ -105,7 +105,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 3 · Explain why 1/3 | Local anaesthetics; Antidepressants; Morphine; Valproate; Benzodiazepines; Drug-induced | CNS-B1, CNS-B2, CNS-B3, CNS-B4, CNS-B5, CNS-B6, CNS-B7, CNS-B8, CNS-B9 | IN PROGRESS (write, 24 Dec 2026, 23:01 IST); saved so far: CNS-B1 to B9 (all); last checks left |
+| 3 · Explain why 1/3 | Local anaesthetics; Antidepressants; Morphine; Valproate; Benzodiazepines; Drug-induced | CNS-B1, CNS-B2, CNS-B3, CNS-B4, CNS-B5, CNS-B6, CNS-B7, CNS-B8, CNS-B9 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at: 54 pages with night-before) |
 | 3 · Explain why 2/3 | Naloxone, methadone; Morphine; Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Antipsychotics; Benzodiazepines; Muscle relaxants | CNS-B10, CNS-B11, CNS-B12 (+B13), CNS-B14, CNS-B15, CNS-B16, CNS-B17, CNS-B18, CNS-B19 | to write |
 | 3 · Explain why 3/3 | IV anaesthetics; Muscle relaxants; Local anaesthetics; Aspirin; Rheumatoid arthritis; Migraine; Paracetamol | CNS-B20, PNS-B1, PNS-B2, PNS-B3, PNS-B4, AUT-B1, AUT-B2 (+B3), AUT-B4, AUT-B5 | to write |
 

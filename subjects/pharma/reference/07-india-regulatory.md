@@ -222,3 +222,16 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - WHO cancer pain guideline 2018: the ladder is a teaching guide, not a strict protocol; low-dose strong opioid may be the first opioid.
 - Antipsychotics: NLEM 2022 psychotic disorders: clozapine tablet, fluphenazine injection, haloperidol tablet, liquid and injection, risperidone tablet, liquid and long-acting injection; olanzapine not seen there but NOT confirmed. The FDA ended the clozapine REMS in 2025 (blood counts stay). Guideline of December 2024 (Schizophrenia Bulletin): start metformin together with olanzapine or clozapine. Tele-MANAS helpline 14416.
 - From textbook knowledge, not searched: clozapine white cell cut-offs, D2 occupancy ranges, relative opioid potency.
+
+## Facts for Unit 3 Explain why 1/3 (local anaesthetics, MAO inhibitors, tricyclics, head injury) [checked: 24 Dec 2026, search extracts or PubMed abstracts]
+- NLEM 2022: lignocaine plain and lignocaine + adrenaline 1:200,000; bupivacaine 0.25%, 0.5% and 0.5% with 7.5% glucose; amitriptyline, fluoxetine, escitalopram; haloperidol.
+- Lignocaine largest dose (US label): plain 4.5 mg/kg, 300 mg; with adrenaline 7 mg/kg, 500 mg. Adrenaline in finger blocks: Cochrane 2015 found too little evidence for or against.
+- Bupivacaine 0.75%: US boxed warning, not for obstetric use. Labour epidural: Cochrane 2018 (40 trials, over 11,000 women): caesarean rate same, more low BP, fever, urine retention and longer labour, fewer babies needed naloxone. Scotland, BMJ 2024 (567,216 births): 35% fewer severe illnesses in mothers (a link).
+- Labour pain relief in India: 72.9% of anaesthetists answering a 2024 survey give it, 59.4% by epidural; in one Maharashtra study of 200 pregnant women 98% had never heard of it.
+- Opioids that raise serotonin with MAO inhibitors: pethidine, tramadol, methadone, dextromethorphan (BJA 2005, BJA 2020). Morphine, codeine and buprenorphine are not among them.
+- Tyramine: about 6 mg or more in one serving is dangerous on an irreversible MAO inhibitor; a 2022 prescriber's guide says most modern foods hold much less than old lists claim.
+- Opioids in head injury, 2019 review of 22 studies: a bolus tended to raise ICP, an infusion mostly did not. CRASH-3 (Lancet 2019): tranexamic acid within 3 h cut deaths in mild to moderate head injury (RR 0.78), not in severe.
+- Old age: Beers list 2023 keeps strongly anticholinergic antidepressants as "best avoided" from 65. English study, JAMA Intern Med 2019: long use of these antidepressants, odds ratio 1.29 for dementia (a link).
+- Barbiturate poisoning, EXTRIP 2014: haemodialysis for severe long-acting barbiturate poisoning (long coma, ventilator, shock).
+- Drug-induced movement disorders, APA 2020: anticholinergic for acute dystonia (1C); lower the dose, switch or add an anticholinergic for parkinsonism (2C). Valbenazine and deutetrabenazine: US approval 2017, Indian approval not found.
+- From textbook knowledge, not searched: length of action of each local anaesthetic, protein binding, 2-week MAO inhibitor gap, phentolamine dose, ~10 hypnotic doses for barbiturates.
