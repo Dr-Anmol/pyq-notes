@@ -3382,3 +3382,4 @@ motion_rig_reading: {"file": "PMC13468930/sensors-26-04774-g001.jpg", "author": 
 spravato_spray: {"file": "File:Spravato.jpg", "author": "CzarJobKhaya", "license": "CC BY-SA 4.0", "desc": "Esketamine nasal spray (Spravato)", "tags": ["esketamine", "nasal", "depression"]}
 serotonin_pathways: {"file": "File:Dopamine and serotonin pathways.png", "author": "NIH", "license": "Public domain", "desc": "Drawing: dopamine (blue) and serotonin (red) pathways of the brain", "tags": ["serotonin", "dopamine", "raphe", "brain"]}
 zolpidem_10: {"file": "File:Kc-zolpidem-10mg.jpg", "author": "Freakinout", "license": "CC0", "desc": "Zolpidem 10 mg tablets", "tags": ["zolpidem", "hypnotic", "z-drug"]}
+apap_nomogram_case: {"file": "PMC10435042/ac9-10-e01126-g001.jpg", "author": "Haider et al., PMC10435042", "license": "CC BY 4.0", "desc": "Rumack-Matthew nomogram with one patient's levels plotted", "tags": ["paracetamol", "nomogram", "nac"]}
