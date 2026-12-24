@@ -107,7 +107,7 @@ In bank order inside each unit: long questions up to 5 per PDF, the other groups
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 4 · Long questions 1/2 | Diabetes; Breast cancer; Bone tumours | ENDO-A1, BR-A1 (+A2, A3), BONE-A1 | IN PROGRESS (write, 24 Dec 2026, 14:21 IST) |
+| 4 · Long questions 1/2 | Diabetes; Breast cancer; Bone tumours | ENDO-A1, BR-A1 (+A2, A3), BONE-A1 | IN PROGRESS (write, 24 Dec 2026, 14:42 IST) |
 | 4 · Long questions 2/2 | Osteomyelitis; Bone tumours; Cervix | BONE-A2, BONE-A3, FGT-A1 | READY TO BUILD |
 | 4 · Comment on 1/2 | Diabetes; Thyroid; Meningitis; FNAC, cytology; Osteomyelitis; Bone tumours | ENDO-B1, ENDO-B2, CNS-B1, CYTO-B1 (+B6), CYTO-B2 (+B3, B5), CYTO-B4, BONE-B1 (+B2, B5, B7), BONE-B3, BONE-B4 | IN PROGRESS (write, 24 Dec 2026, 14:42 IST) |
 | 4 · Comment on 2/2 | Giant cell lesions; Cervix; Uterus; Prostate; Testis | BONE-B6, BONE-B8, FGT-B1 (+B2, B4), FGT-B3, FGT-B5, FGT-B6, MGT-B1, MGT-B2, MGT-B3 | READY TO BUILD (written 24 Dec 2026) |
