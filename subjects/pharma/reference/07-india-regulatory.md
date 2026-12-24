@@ -158,3 +158,10 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - Chlorthalidone: DCP 2022, no fewer events than hydrochlorothiazide; CLICK 2021 lowered BP in stage 4 kidney disease. [trial reports]
 - STOP-ACEi 2022: stopping the ACE inhibitor or ARB in advanced kidney disease did not save kidney function. [trial report]
 - Not checked: schedule of adenosine; amiloride as a single tablet in India; approval of bentracimab.
+
+## Facts for Unit 2 Short notes 1/2 [checked: 24 Dec 2026, search extracts, source after each line]
+- Losartan: bioavailability 33%, about 14% turned into E-3174 (10-40 times stronger, half-life 6-9 h) [Clin Pharmacokinet 2005]. LIFE (9193): stroke 232 v 309, main events 508 v 588, heart attacks not fewer [Lancet 2002]. HEAAL: 150 mg 43% v 50 mg 46%. Impurity recalls 2018-19 (nitrosamines) and 2021 (azido). Losar 50 mg about Rs 150 for 15. [shop listing]
+- Lanoxin 0.25 mg about Rs 14 for 10. Yellow oleander poisoning: common in South India and Sri Lanka; Fab worked in a Sri Lankan trial (66 patients, Lancet 2000). Fab supply in India not checked.
+- Furosemide: oral absorption 10-90%. TRANSFORM-HF (2859): deaths 26.1% torsemide, 26.2% furosemide. Lasix 40 mg about Rs 15 for 15; injection about Rs 33. [trial report, shop listings]
+- Alteplase in stroke: US guideline 2026 accepts alteplase 0.9 mg/kg or tenecteplase 0.25 mg/kg (most 25 mg) within 4.5 h; tenecteplase is licensed for stroke in India at 0.2 mg/kg. Nine trials (6756, Lancet 2014): good result 32.9% v 23.1% within 3 h, 35.3% v 30.1% at 3-4.5 h; brain bleed 6.8% v 1.3%. Indian stroke patients given a clot drug: 3.7% (2009-13) to 11% in registries.
+- IV iron: anaphylaxis per 100,000, first dose 68 dextran v 24 others; 1000 mg course 82 dextran v 21 sucrose [JAMA 2015]. Low phosphate about 75% ferric carboxymaltose v 8% isomaltoside [US trials 2020]. Heart failure: 6 trials, 7175 patients, fewer admissions [Nature Medicine 2025]. Iron sucrose ceiling Rs 51.20 per mL (2023); ferric carboxymaltose 500 mg Rs 950-3150. [listings]
