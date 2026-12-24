@@ -209,3 +209,13 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - Febrile seizures: AOCN consensus statement, Indian Pediatr 2022;59:300-306 (only the summary was open).
 - Valproate in the UK: no new start under 55 (men or women) unless two specialists agree; men use contraception during and for 3 months after. Malformations about 11%, developmental problems 30-40%.
 - Fasting and semaglutide-type drugs: US multi-society guidance, October 2024: most patients continue; high-risk patients take liquids only for 24 h before. Fasting rule of an Indian society not checked.
+
+## Facts for Unit 3 Long questions 3/4 (BZD overdose, carbamazepine, opioids, antipsychotics) [checked: 24 Dec 2026, search extracts]
+- Benzodiazepines: FDA boxed warning for the whole class (abuse, addiction, dependence, withdrawal), 23 September 2020. Flumazenil label: 0.2, then 0.3, then 0.5 mg at 1-minute gaps, most respond by 1-3 mg, not over 3 mg in an hour; not in serious tricyclic overdose. Clonazepam is in NLEM 2022 for anxiety and sleep. Alprazolam, diazepam and chlordiazepoxide are NDPS psychotropics.
+- Carbamazepine: NLEM 2022 lists it also under bipolar disorder; levetiracetam was new in the 2022 list. Indian study (Epilepsia 2014): HLA-B*15:02 in 2 of 5 SJS/TEN cases and 2 of 52 tolerant patients; no Indian rule for the test found. Half-life about 36 h at first, 12-17 h after weeks (autoinduction).
+- Cenobamate: approved in India in 2026; Alkem launched NeuCeno in September 2026 (adults, focal seizures, 12.5-200 mg).
+- Opioids: NDPS amendment notified 10 March 2014 (essential narcotic drugs, Recognised Medical Institutions). India used 278 kg of morphine in 2014; a 2022 report found RMIs in 2 of Bihar's 38 districts. Tramadol: Schedule H1, and NDPS since 2018. NLEM 2022 has tramadol, and buprenorphine (also with naloxone) was added for opioid dependence.
+- Morphine in acute heart failure: European guidance no longer advises routine use. In a heart attack it delays ticagrelor and clopidogrel (IMPRESSION trial).
+- WHO cancer pain guideline 2018: the ladder is a teaching guide, not a strict protocol; low-dose strong opioid may be the first opioid.
+- Antipsychotics: NLEM 2022 psychotic disorders: clozapine tablet, fluphenazine injection, haloperidol tablet, liquid and injection, risperidone tablet, liquid and long-acting injection; olanzapine not seen there but NOT confirmed. The FDA ended the clozapine REMS in 2025 (blood counts stay). Guideline of December 2024 (Schizophrenia Bulletin): start metformin together with olanzapine or clozapine. Tele-MANAS helpline 14416.
+- From textbook knowledge, not searched: clozapine white cell cut-offs, D2 occupancy ranges, relative opioid potency.
