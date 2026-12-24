@@ -7,13 +7,13 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 |---|---|---|---|---|---|
 | Unit 1 (GEN, ANS, RS) | 103 | 103 | 0 | 0 | 21 |
 | Unit 2 (CVS, KID, BLD) | 83 | 83 | 0 | 0 | 0 |
-| Unit 3 (CNS, PNS, AUT) | 89 | 43 | 0 | 46 | 0 |
+| Unit 3 (CNS, PNS, AUT) | 89 | 51 | 0 | 38 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 0 | 0 | 84 | 0 |
 | Unit 5 (AMA) | 76 | 0 | 0 | 76 | 0 |
-| **All** | **435** | **229** | **0** | **206** | **21** |
+| **All** | **435** | **237** | **0** | **198** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
-- **Next to write:** Unit 2 is fully written (24 Dec 2026), so next is Unit 3. Its Long questions (all four batches) and Explain why 1/3 and 2/3 are written (24 Dec 2026); Explain why 3/3 and Mechanism 1/3, 2/3, 3/3 were taken on 25 Dec 2026 (see the table); the next free batch is Short notes 1/3. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
+- **Next to write:** Unit 2 is fully written (24 Dec 2026), so next is Unit 3. Its Long questions (all four batches) and Explain why 1/3 and 2/3 are written (24 Dec 2026), and so are Mechanism 1/3 and 3/3 (25 Dec 2026); Explain why 3/3 and Mechanism 2/3 were taken on 25 Dec 2026 (see the table); the next free batch is Short notes 1/3. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
 - **New blocks, 22 Dec 2026:** all 108 full-depth files got a viva box, look-alikes, a fuller night-before page and a "Since KDT8" line; 69 got a report or prescription to read. Every page was test-built with `--placeholders`: nothing overflows once the photos are in. PDFs built before this date (Long Batch 1 on 20 Dec, Long Batch 2 on 21 Dec, the samples) don't have them.
 - Who does what, and how to claim a batch: START.md, "How the work is split".
 
@@ -113,7 +113,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 3 · Mechanism 1/3 | Lithium; IV anaesthetics; Antidepressants; Benzodiazepines; Premedication; Naloxone, methadone; Local anaesthetics; Morphine | CNS-C1, CNS-C2, CNS-C3, CNS-C4, CNS-C5, CNS-C6, CNS-C7 (+C10), CNS-C8 | IN PROGRESS (write, 25 Dec 2026, 02:00 IST; saved: CNS-C1 to C8, one photo to come) |
+| 3 · Mechanism 1/3 | Lithium; IV anaesthetics; Antidepressants; Benzodiazepines; Premedication; Naloxone, methadone; Local anaesthetics; Morphine | CNS-C1, CNS-C2, CNS-C3, CNS-C4, CNS-C5, CNS-C6, CNS-C7 (+C10), CNS-C8 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 48 pages with night-before) |
 | 3 · Mechanism 2/3 | Muscle relaxants; Premedication; Antihistamines; Prostaglandins; Aspirin; Paracetamol; Gout | CNS-C9, CNS-C11, AUT-C1, AUT-C2, AUT-C3, AUT-C4 (+C10), AUT-C5, AUT-C6 | IN PROGRESS (write, 25 Dec 2026, 01:59 IST) |
 | 3 · Mechanism 3/3 | Migraine; Gout; Rheumatoid arthritis; Aspirin | AUT-C7, AUT-C8, AUT-C9, AUT-C11, AUT-C12, AUT-C13 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 36 pages with night-before) |
 
