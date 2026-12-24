@@ -3388,3 +3388,5 @@ coca_leaves: {"file": "File:Three coca leaves.jpeg", "author": "Nils R. Barth", 
 lido_spray: {"file": "File:Лидокаин спрей, Эгис Венгрия (Lidocain, made in Hungary) 01.jpg", "author": "Retired electrician", "license": "CC0", "desc": "Lidocaine 10% spray", "tags": ["lignocaine", "spray", "throat"]}
 gout_dect_wrist: {"file": "PMC12603964/cureus-0017-00000094385-i02.jpg", "author": "Chan et al., PMC12603964", "license": "CC BY 4.0", "desc": "Dual-energy CT of the wrist: urate coloured", "tags": ["gout", "dual-energy-ct", "wrist"]}
 gout_ear_tophi: {"file": "PMC11221271/gr1.jpg", "author": "Santos et al., PMC11221271", "license": "CC BY 4.0", "desc": "Tophi: ulcer on the nose (A), yellow papules on the ear (B)", "tags": ["gout", "tophus", "ear"]}
+narcan_opened: {"file": "File:NARCAN teardown.jpg", "author": "Graywalls", "license": "CC BY-SA 4.0", "desc": "Naloxone nasal spray, opened to show its parts", "tags": ["naloxone", "nasal-spray"]}
+sertuerner: {"file": "File:Friedrich Wilhelm Adam Sertuerner.jpg", "author": "Julius Giere", "license": "Public domain", "desc": "Friedrich Sertuerner, who isolated morphine", "tags": ["morphine", "history"]}
