@@ -105,7 +105,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 3 · Explain why 1/3 | Local anaesthetics; Antidepressants; Morphine; Valproate; Benzodiazepines; Drug-induced | CNS-B1, CNS-B2, CNS-B3, CNS-B4, CNS-B5, CNS-B6, CNS-B7, CNS-B8, CNS-B9 | IN PROGRESS (write, 24 Dec 2026, 22:58 IST); saved so far: CNS-B1 to B7 |
+| 3 · Explain why 1/3 | Local anaesthetics; Antidepressants; Morphine; Valproate; Benzodiazepines; Drug-induced | CNS-B1, CNS-B2, CNS-B3, CNS-B4, CNS-B5, CNS-B6, CNS-B7, CNS-B8, CNS-B9 | IN PROGRESS (write, 24 Dec 2026, 23:00 IST); saved so far: CNS-B1 to B8 |
 | 3 · Explain why 2/3 | Naloxone, methadone; Morphine; Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Antipsychotics; Benzodiazepines; Muscle relaxants | CNS-B10, CNS-B11, CNS-B12 (+B13), CNS-B14, CNS-B15, CNS-B16, CNS-B17, CNS-B18, CNS-B19 | to write |
 | 3 · Explain why 3/3 | IV anaesthetics; Muscle relaxants; Local anaesthetics; Aspirin; Rheumatoid arthritis; Migraine; Paracetamol | CNS-B20, PNS-B1, PNS-B2, PNS-B3, PNS-B4, AUT-B1, AUT-B2 (+B3), AUT-B4, AUT-B5 | to write |
 
