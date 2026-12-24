@@ -21,6 +21,9 @@ AS OF: 15 Nov 2026. Rows marked [checked] were confirmed on that date. All other
 | lenacapavir | capsid inhibitor; twice-yearly HIV prevention | Approved 2025 | Approved | verify |
 | gepotidacin | new-class antibiotic; uncomplicated UTI, gonorrhoea | Approved 2025 | verify | - |
 | lecanemab, donanemab | anti-amyloid antibodies; early Alzheimer disease | Approved 2023, 2024 | Approved with restrictions | donanemab launched May 2026 [checked 23 Dec 2026]; lecanemab verify |
+| foscarbidopa-foslevodopa (Vyalev) | 24-hour infusion under the skin; advanced Parkinson disease | Approved Oct 2024 [checked 24 Dec 2026] | verify | verify |
+| apomorphine infusion (Onapgo) | dopamine agonist pump; Parkinson disease | Approved Feb 2025 [checked 24 Dec 2026] | verify | verify |
+| tavapadon | oral D1/D5 partial agonist; Parkinson disease | Filed; no approval found 24 Dec 2026 | - | - |
 | xanomeline-trospium (Cobenfy) | muscarinic agonist; schizophrenia | Approved 2024 | - | Trial allowed Oct 2024; no approval found (23 Dec 2026) |
 | resmetirom | thyroid-receptor-beta agonist; steatohepatitis | Approved 2024 | Approved 2025 | - |
 | sotatercept | activin-signalling inhibitor; pulmonary arterial hypertension | Approved 2024 | Approved | - |
