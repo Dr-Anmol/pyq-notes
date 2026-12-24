@@ -3386,3 +3386,5 @@ apap_nomogram_case: {"file": "PMC10435042/ac9-10-e01126-g001.jpg", "author": "Ha
 lido_viscous: {"file": "File:Vicouslodi.jpeg", "author": "Doc James", "license": "CC BY-SA 3.0", "desc": "Viscous lidocaine bottle", "tags": ["lignocaine", "viscous", "mouth"]}
 coca_leaves: {"file": "File:Three coca leaves.jpeg", "author": "Nils R. Barth", "license": "CC0", "desc": "Three coca leaves", "tags": ["coca", "cocaine", "local-anaesthetic", "plant"]}
 lido_spray: {"file": "File:Лидокаин спрей, Эгис Венгрия (Lidocain, made in Hungary) 01.jpg", "author": "Retired electrician", "license": "CC0", "desc": "Lidocaine 10% spray", "tags": ["lignocaine", "spray", "throat"]}
+narcan_opened: {"file": "File:NARCAN teardown.jpg", "author": "Graywalls", "license": "CC BY-SA 4.0", "desc": "Naloxone nasal spray, opened to show its parts", "tags": ["naloxone", "nasal-spray"]}
+sertuerner: {"file": "File:Friedrich Wilhelm Adam Sertuerner.jpg", "author": "Julius Giere", "license": "Public domain", "desc": "Friedrich Sertuerner, who isolated morphine", "tags": ["morphine", "history"]}
