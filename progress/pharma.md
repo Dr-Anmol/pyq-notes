@@ -96,16 +96,16 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 3 · Long questions 1/4 | Seizure case; Levodopa; Premedication; Morphine; Valproate | CNS-A1, CNS-A2 (+A16), CNS-A3, CNS-A4, CNS-A5 | IN PROGRESS (write, 24 Dec 2026, 20:45 IST); CNS-A1, A2 rewritten; the rest is still the thin version of 19 Dec, don't build yet |
-| 3 · Long questions 2/4 | Levodopa; Benzodiazepines; Phenytoin, carbamazepine; Valproate; Morphine | CNS-A6 (+A9), CNS-A7, CNS-A8 (+A10, A12), CNS-A11, CNS-A13 | IN PROGRESS (write, 24 Dec 2026, 20:46 IST; CNS-A6, A7 saved) |
+| 3 · Long questions 1/4 | Seizure case; Levodopa; Premedication; Morphine; Valproate | CNS-A1, CNS-A2 (+A16), CNS-A3, CNS-A4, CNS-A5 | IN PROGRESS (write, 24 Dec 2026, 22:48 IST); CNS-A1, A2, A3 rewritten; the rest is still the thin version of 19 Dec, don't build yet |
+| 3 · Long questions 2/4 | Levodopa; Benzodiazepines; Phenytoin, carbamazepine; Valproate; Morphine | CNS-A6 (+A9), CNS-A7, CNS-A8 (+A10, A12), CNS-A11, CNS-A13 | IN PROGRESS (write, 24 Dec 2026, 22:49 IST; CNS-A6, A7, A8 saved) |
 | 3 · Long questions 3/4 | Benzodiazepines; Phenytoin, carbamazepine; Morphine; Antipsychotics | CNS-A14, CNS-A15, CNS-A17, CNS-A18, CNS-A19 | IN PROGRESS (write, 24 Dec 2026, 22:48 IST); saved so far: CNS-A14, CNS-A15 |
-| 3 · Long questions 4/4 | Muscle relaxants; Gout; Rheumatoid arthritis | PNS-A1, AUT-A1, AUT-A2, AUT-A3 | IN PROGRESS (write, 24 Dec 2026, 20:46 IST); saved so far: PNS-A1, AUT-A1 |
+| 3 · Long questions 4/4 | Muscle relaxants; Gout; Rheumatoid arthritis | PNS-A1, AUT-A1, AUT-A2, AUT-A3 | IN PROGRESS (write, 24 Dec 2026, 22:50 IST); saved so far: PNS-A1, AUT-A1, AUT-A2 |
 
 **Explain why** (27 to prepare, 3 batches)
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 3 · Explain why 1/3 | Local anaesthetics; Antidepressants; Morphine; Valproate; Benzodiazepines; Drug-induced | CNS-B1, CNS-B2, CNS-B3, CNS-B4, CNS-B5, CNS-B6, CNS-B7, CNS-B8, CNS-B9 | IN PROGRESS (write, 24 Dec 2026, 22:47 IST); saved so far: CNS-B1 |
+| 3 · Explain why 1/3 | Local anaesthetics; Antidepressants; Morphine; Valproate; Benzodiazepines; Drug-induced | CNS-B1, CNS-B2, CNS-B3, CNS-B4, CNS-B5, CNS-B6, CNS-B7, CNS-B8, CNS-B9 | IN PROGRESS (write, 24 Dec 2026, 22:49 IST); saved so far: CNS-B1, B2 |
 | 3 · Explain why 2/3 | Naloxone, methadone; Morphine; Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Antipsychotics; Benzodiazepines; Muscle relaxants | CNS-B10, CNS-B11, CNS-B12 (+B13), CNS-B14, CNS-B15, CNS-B16, CNS-B17, CNS-B18, CNS-B19 | to write |
 | 3 · Explain why 3/3 | IV anaesthetics; Muscle relaxants; Local anaesthetics; Aspirin; Rheumatoid arthritis; Migraine; Paracetamol | CNS-B20, PNS-B1, PNS-B2, PNS-B3, PNS-B4, AUT-B1, AUT-B2 (+B3), AUT-B4, AUT-B5 | to write |
 
