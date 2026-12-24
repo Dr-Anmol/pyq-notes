@@ -7,13 +7,13 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 |---|---|---|---|---|---|
 | Unit 1 (GEN, ANS, RS) | 103 | 103 | 0 | 0 | 21 |
 | Unit 2 (CVS, KID, BLD) | 83 | 83 | 0 | 0 | 0 |
-| Unit 3 (CNS, PNS, AUT) | 89 | 23 | 0 | 66 | 0 |
+| Unit 3 (CNS, PNS, AUT) | 89 | 28 | 0 | 61 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 0 | 0 | 84 | 0 |
 | Unit 5 (AMA) | 76 | 0 | 0 | 76 | 0 |
-| **All** | **435** | **209** | **0** | **226** | **21** |
+| **All** | **435** | **214** | **0** | **221** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
-- **Next to write:** Unit 2 is fully written (24 Dec 2026), so next is Unit 3. Its Long questions and Explain why 1/3 were taken first (24 Dec 2026); the next free batch is Explain why 2/3. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
+- **Next to write:** Unit 2 is fully written (24 Dec 2026), so next is Unit 3. Its Long questions (all four batches) and Explain why 1/3 are written (24 Dec 2026); the next free batch is Explain why 2/3. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
 - **New blocks, 22 Dec 2026:** all 108 full-depth files got a viva box, look-alikes, a fuller night-before page and a "Since KDT8" line; 69 got a report or prescription to read. Every page was test-built with `--placeholders`: nothing overflows once the photos are in. PDFs built before this date (Long Batch 1 on 20 Dec, Long Batch 2 on 21 Dec, the samples) don't have them.
 - Who does what, and how to claim a batch: START.md, "How the work is split".
 
@@ -98,7 +98,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 3 · Long questions 1/4 | Seizure case; Levodopa; Premedication; Morphine; Valproate | CNS-A1, CNS-A2 (+A16), CNS-A3, CNS-A4, CNS-A5 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at: 51 pages with night-before) |
 | 3 · Long questions 2/4 | Levodopa; Benzodiazepines; Phenytoin, carbamazepine; Valproate; Morphine | CNS-A6 (+A9), CNS-A7, CNS-A8 (+A10, A12), CNS-A11, CNS-A13 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at: 49 pages with night-before) |
-| 3 · Long questions 3/4 | Benzodiazepines; Phenytoin, carbamazepine; Morphine; Antipsychotics | CNS-A14, CNS-A15, CNS-A17, CNS-A18, CNS-A19 | IN PROGRESS (write, 24 Dec 2026, 23:07 IST); all 5 written: CNS-A14, CNS-A15, CNS-A17, CNS-A18, CNS-A19; one last photo coming |
+| 3 · Long questions 3/4 | Benzodiazepines; Phenytoin, carbamazepine; Morphine; Antipsychotics | CNS-A14, CNS-A15, CNS-A17, CNS-A18, CNS-A19 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at: 50 pages with night-before) |
 | 3 · Long questions 4/4 | Muscle relaxants; Gout; Rheumatoid arthritis | PNS-A1, AUT-A1, AUT-A2, AUT-A3 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at) |
 
 **Explain why** (27 to prepare, 3 batches)
