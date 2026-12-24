@@ -200,3 +200,12 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - Methotrexate taken daily by mistake: 7 deaths with documented daily dosing in one Australian review (MJA 2016). No Indian count found.
 - Not checked: sugammadex sale in India; HLA-B*58:01 testing in India; NSAIDs, prednisolone and folic acid entries in NLEM 2022. No ICMR workflow for gout or RA was found.
 - From textbook knowledge, not searched: European agency 2019 "once a week" pack reminder for methotrexate; usual doses.
+
+## Brain drugs: facts for Unit 3 Long questions 1/4 [checked: 24 Dec 2026, search extracts]
+- Morphine: since the 2014 change in the NDPS Act a Recognised Medical Institution stocks it on one licence. National survey 2022: only 5.8% of centres had oral morphine without a break.
+- Naloxone nasal spray, remimazolam: no Indian approval found.
+- Levodopa + carbidopa (100 + 10, 100 + 25, 250 + 25 mg) and the triple tablet with entacapone are sold in India. NLEM 2022, section 5.3: levodopa + carbidopa tablets 100 + 10, 100 + 25, 250 + 25 mg and modified-release; trihexyphenidyl tablet 2 mg (CDSCO list).
+- Valproate: NIMHANS audit 2021-22, 647 of 3,837 women with epilepsy (16.9%) were on it. No CDSCO rule for women found.
+- Febrile seizures: AOCN consensus statement, Indian Pediatr 2022;59:300-306 (only the summary was open).
+- Valproate in the UK: no new start under 55 (men or women) unless two specialists agree; men use contraception during and for 3 months after. Malformations about 11%, developmental problems 30-40%.
+- Fasting and semaglutide-type drugs: US multi-society guidance, October 2024: most patients continue; high-risk patients take liquids only for 24 h before. Fasting rule of an Indian society not checked.
