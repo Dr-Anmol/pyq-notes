@@ -140,3 +140,12 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 
 ## Vitamin B12 lack in India [checked: search extracts, 23 Dec 2026]
 - Urban South India, 630 adults: 35% deficient; vegetarians 54%, mixed diet 31%.
+
+## Heart and BP drugs: facts for Unit 2 Mechanism 1/3 [checked: 24 Dec 2026, source after each line]
+- NLEM 2022 strengths: ramipril 2.5, 5 mg (10.3.5); verapamil 40, 80 mg and 2.5 mg/mL (10.2.6); digoxin 0.25 mg, 0.05 mg/mL liquid, 0.25 mg/mL injection (10.2.3, 10.4.1); furosemide 40 mg, 10 mg/mL liquid and injection (15.1); nifedipine 10 mg only to stop early labour (22.2.2); olmesartan not listed. [NLEM 2022 PDF]
+- Ramipril: heart failure starts at 1.25 mg once a day, doubled every 1-2 weeks, most 10 mg a day [Indian Cardace leaflet]. AIRE: deaths 17% v 23% in 15 months. PARADISE-MI 2021: sacubitril/valsartan not better than ramipril after a heart attack. [trial reports]
+- Frusemide: at most 4 mg a minute, 2.5 in severe kidney failure [Indian Lasix leaflet]. 80 mg/mL pen under the skin approved in the USA, July 2026. [company news]
+- Nitrates: ESC 2024 no longer ranks antianginal drugs as first and second line. [ESC guideline]
+- Nifedipine capsule: label forbids it for high BP. Nagpur trial (Lancet 2019, 894 women, severe high BP of pregnancy): controlled in 6 hours in 84% nifedipine, 77% labetalol, 76% methyldopa. [label, trial report]
+- Verapamil IV label: PSVT ends in 60-80%; AF slows in about 70%, turns normal in about 10%. Etripamil nose spray 70 mg for PSVT approved in the USA, December 2025: 64% v 31% normal in 30 minutes; sale in India not checked. [label; AJMC, 16 Dec 2025]
+- Digoxin: DIG deaths 34.8% v 35.1%, admissions 26.8% v 34.7%; DECISION (1001) not significant; DIGIT-HF (digitoxin, 1240) 18% lower. US guideline 2022: class 2b. [trial reports]
