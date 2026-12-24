@@ -106,16 +106,16 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 3 · Explain why 1/3 | Local anaesthetics; Antidepressants; Morphine; Valproate; Benzodiazepines; Drug-induced | CNS-B1, CNS-B2, CNS-B3, CNS-B4, CNS-B5, CNS-B6, CNS-B7, CNS-B8, CNS-B9 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at: 54 pages with night-before) |
-| 3 · Explain why 2/3 | Naloxone, methadone; Morphine; Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Antipsychotics; Benzodiazepines; Muscle relaxants | CNS-B10, CNS-B11, CNS-B12 (+B13), CNS-B14, CNS-B15, CNS-B16, CNS-B17, CNS-B18, CNS-B19 | IN PROGRESS (write, 25 Dec 2026, 01:42 IST) |
-| 3 · Explain why 3/3 | IV anaesthetics; Muscle relaxants; Local anaesthetics; Aspirin; Rheumatoid arthritis; Migraine; Paracetamol | CNS-B20, PNS-B1, PNS-B2, PNS-B3, PNS-B4, AUT-B1, AUT-B2 (+B3), AUT-B4, AUT-B5 | IN PROGRESS (write, 25 Dec 2026, 00:54 IST) |
+| 3 · Explain why 2/3 | Naloxone, methadone; Morphine; Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Antipsychotics; Benzodiazepines; Muscle relaxants | CNS-B10, CNS-B11, CNS-B12 (+B13), CNS-B14, CNS-B15, CNS-B16, CNS-B17, CNS-B18, CNS-B19 | IN PROGRESS (write, 25 Dec 2026, 01:46 IST) |
+| 3 · Explain why 3/3 | IV anaesthetics; Muscle relaxants; Local anaesthetics; Aspirin; Rheumatoid arthritis; Migraine; Paracetamol | CNS-B20, PNS-B1, PNS-B2, PNS-B3, PNS-B4, AUT-B1, AUT-B2 (+B3), AUT-B4, AUT-B5 | IN PROGRESS (write, 25 Dec 2026, 01:46 IST) |
 
 **Mechanism** (22 to prepare, 3 batches)
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 3 · Mechanism 1/3 | Lithium; IV anaesthetics; Antidepressants; Benzodiazepines; Premedication; Naloxone, methadone; Local anaesthetics; Morphine | CNS-C1, CNS-C2, CNS-C3, CNS-C4, CNS-C5, CNS-C6, CNS-C7 (+C10), CNS-C8 | IN PROGRESS (write, 25 Dec 2026, 00:54 IST) |
+| 3 · Mechanism 1/3 | Lithium; IV anaesthetics; Antidepressants; Benzodiazepines; Premedication; Naloxone, methadone; Local anaesthetics; Morphine | CNS-C1, CNS-C2, CNS-C3, CNS-C4, CNS-C5, CNS-C6, CNS-C7 (+C10), CNS-C8 | IN PROGRESS (write, 25 Dec 2026, 01:45 IST; saved: CNS-C1) |
 | 3 · Mechanism 2/3 | Muscle relaxants; Premedication; Antihistamines; Prostaglandins; Aspirin; Paracetamol; Gout | CNS-C9, CNS-C11, AUT-C1, AUT-C2, AUT-C3, AUT-C4 (+C10), AUT-C5, AUT-C6 | IN PROGRESS (write, 25 Dec 2026, 01:44 IST) |
-| 3 · Mechanism 3/3 | Migraine; Gout; Rheumatoid arthritis; Aspirin | AUT-C7, AUT-C8, AUT-C9, AUT-C11, AUT-C12, AUT-C13 | IN PROGRESS (write, 25 Dec 2026, 00:54 IST) |
+| 3 · Mechanism 3/3 | Migraine; Gout; Rheumatoid arthritis; Aspirin | AUT-C7, AUT-C8, AUT-C9, AUT-C11, AUT-C12, AUT-C13 | IN PROGRESS (write, 25 Dec 2026, 01:46 IST) |
 
 **Short notes** (21 to prepare, 3 batches)
 
