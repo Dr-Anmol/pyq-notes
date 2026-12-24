@@ -3390,3 +3390,5 @@ gout_dect_wrist: {"file": "PMC12603964/cureus-0017-00000094385-i02.jpg", "author
 gout_ear_tophi: {"file": "PMC11221271/gr1.jpg", "author": "Santos et al., PMC11221271", "license": "CC BY 4.0", "desc": "Tophi: ulcer on the nose (A), yellow papules on the ear (B)", "tags": ["gout", "tophus", "ear"]}
 narcan_opened: {"file": "File:NARCAN teardown.jpg", "author": "Graywalls", "license": "CC BY-SA 4.0", "desc": "Naloxone nasal spray, opened to show its parts", "tags": ["naloxone", "nasal-spray"]}
 sertuerner: {"file": "File:Friedrich Wilhelm Adam Sertuerner.jpg", "author": "Julius Giere", "license": "Public domain", "desc": "Friedrich Sertuerner, who isolated morphine", "tags": ["morphine", "history"]}
+aspirin_old_pack: {"file": "File:Old Package of Aspirin.jpg", "author": "Nikolay Komarov", "license": "CC BY-SA 4.0", "desc": "Old package of aspirin", "tags": ["aspirin", "history"]}
+paracetamol_crystals: {"file": "File:Парацетамол 9.jpg", "author": "Alexander Klepnev", "license": "CC BY 4.0", "desc": "Paracetamol crystals under polarised light", "tags": ["paracetamol", "crystals", "microscope"]}
