@@ -187,3 +187,16 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - Whole blood in injured patients: SWiFT (NEJM March 2026) death or massive transfusion 48.7% whole blood v 47.7% components; TOWAR (NEJM May 2026, 1,020 patients) no difference in deaths.
 - Blood in India: a "drug" under the Drugs and Cosmetics Act (Schedule F, Part XII-B); donor 18-65 years, 45 kg or more, Hb 12.5 or more, gap 90 days (men), 120 days (women); 1.46 crore units in 2024-25, about 70% voluntary.
 - From textbook knowledge, not searched: CPDA-1 storage table (pH, potassium, 2,3-DPG, ATP), spinal needle waits of 12 and 24 h after LMWH, half-lives of the EPO forms.
+
+## Facts for Unit 3 Long questions 4/4 (muscle relaxants, gout, RA) [checked: 24 Dec 2026, search extracts unless marked]
+- NLEM 2022: 1.4 atracurium 10 mg/mL, succinylcholine 50 mg/mL, vecuronium 4 and 10 mg, neostigmine 15 mg tablet and 0.5 mg/mL. 2.3 gout: allopurinol 100, 300 mg; colchicine 0.5 mg. 2.4 DMARDs: azathioprine (2.4.1), hydroxychloroquine 200, 400 mg (2.4.2), methotrexate 2.5, 5, 10 mg (2.4.3), sulfasalazine 500 mg (2.4.4). Leflunomide was removed in 2022.
+- Malignant hyperthermia: dantrolene 2.5 mg/kg, repeated, up to 10 mg/kg; deaths fell from over 80% to under 10%. Pune doctors proposed a shared city stock in July 2025 after two deaths. European MH Group stock advice 2020. Ryanodex (US) 250 mg in 5 mL.
+- Gout, ACR 2020: allopurinol first for all, also in kidney disease; start 100 mg or less; target below 6 mg/dL; cover 3-6 months; HLA-B*58:01 test for Southeast Asian descent and African Americans. The gene was about 15% of samples in one Indian laboratory report.
+- Colchicine, AGREE trial: 1.2 mg then 0.6 mg worked as well as the high dose; diarrhoea 23% v 77%. Febuxostat: FDA boxed warning for heart death, February 2019 (CARES).
+- Allopurinol or febuxostat with azathioprine or 6-MP: Medsafe 2020 and TGA say avoid, else cut the thiopurine to about one quarter.
+- Prices: Zyloric 100 mg about Rs 16-21 for 10; Zycolchin 0.5 mg about Rs 31-36 for 10; generic tofacitinib 5 mg about Rs 20-40 a tablet (2024 onwards; generics since November 2020); Exemptia (adalimumab copy) since December 2014.
+- RA in India: 0.3-0.7% in community surveys (COPCORD); women about 5 to 1. Methotrexate was 86% of DMARD use in one multicentre study.
+- RA, EULAR 2025 update (Ann Rheum Dis 2026): methotrexate first, best with short-term steroid; no target at 3-6 months: add a biologic; JAK inhibitor only after weighing heart, cancer and clot risk.
+- Methotrexate taken daily by mistake: 7 deaths with documented daily dosing in one Australian review (MJA 2016). No Indian count found.
+- Not checked: sugammadex sale in India; HLA-B*58:01 testing in India; NSAIDs, prednisolone and folic acid entries in NLEM 2022. No ICMR workflow for gout or RA was found.
+- From textbook knowledge, not searched: European agency 2019 "once a week" pack reminder for methotrexate; usual doses.
