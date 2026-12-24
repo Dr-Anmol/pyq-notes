@@ -98,7 +98,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 3 · Long questions 1/4 | Seizure case; Levodopa; Premedication; Morphine; Valproate | CNS-A1, CNS-A2 (+A16), CNS-A3, CNS-A4, CNS-A5 | IN PROGRESS (write, 24 Dec 2026, 20:42 IST); CNS-A1 rewritten; the rest is still the thin version of 19 Dec, don't build yet |
 | 3 · Long questions 2/4 | Levodopa; Benzodiazepines; Phenytoin, carbamazepine; Valproate; Morphine | CNS-A6 (+A9), CNS-A7, CNS-A8 (+A10, A12), CNS-A11, CNS-A13 | IN PROGRESS (write, 24 Dec 2026, 19:22 IST) |
-| 3 · Long questions 3/4 | Benzodiazepines; Phenytoin, carbamazepine; Morphine; Antipsychotics | CNS-A14, CNS-A15, CNS-A17, CNS-A18, CNS-A19 | IN PROGRESS (write, 24 Dec 2026, 19:22 IST) |
+| 3 · Long questions 3/4 | Benzodiazepines; Phenytoin, carbamazepine; Morphine; Antipsychotics | CNS-A14, CNS-A15, CNS-A17, CNS-A18, CNS-A19 | IN PROGRESS (write, 24 Dec 2026, 20:43 IST); photos being collected, CNS-A14 being written |
 | 3 · Long questions 4/4 | Muscle relaxants; Gout; Rheumatoid arthritis | PNS-A1, AUT-A1, AUT-A2, AUT-A3 | IN PROGRESS (write, 24 Dec 2026, 20:41 IST); saved so far: PNS-A1 |
 
 **Explain why** (27 to prepare, 3 batches)
