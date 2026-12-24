@@ -79,7 +79,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 2 · Mechanism 1/3 | Statins; Heart failure; Nitrates; ACE inhibitors, ARBs; Antihypertensives; PSVT; Digoxin | CVS-C1 (+C7), CVS-C2, CVS-C3, CVS-C4 (+C5, C11), CVS-C6, CVS-C8, CVS-C9, CVS-C10 | IN PROGRESS (write, 24 Dec 2026, 09:28 IST; saved: CVS-C1, C2, C3, C4, C6, C8) |
+| 2 · Mechanism 1/3 | Statins; Heart failure; Nitrates; ACE inhibitors, ARBs; Antihypertensives; PSVT; Digoxin | CVS-C1 (+C7), CVS-C2, CVS-C3, CVS-C4 (+C5, C11), CVS-C6, CVS-C8, CVS-C9, CVS-C10 | IN PROGRESS (write, 24 Dec 2026, 09:33 IST; saved: all 8) |
 | 2 · Mechanism 2/3 | PSVT; Overactive bladder; ACE inhibitors, ARBs; Thiazides; Spironolactone; Antiplatelets; Erythropoietin | CVS-C12, KID-C1 (+C2), KID-C3, KID-C4, KID-C5, KID-C6, BLD-C1, BLD-C2 (+C11) | IN PROGRESS (write, 24 Dec 2026, 09:31 IST) |
 | 2 · Mechanism 3/3 | Warfarin; Antiplatelets; Heparin; B12, folate; Thrombolytics | BLD-C3, BLD-C4, BLD-C5, BLD-C6, BLD-C7, BLD-C8 (+C9), BLD-C10 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
 
