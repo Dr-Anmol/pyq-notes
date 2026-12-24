@@ -149,3 +149,12 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - Nifedipine capsule: label forbids it for high BP. Nagpur trial (Lancet 2019, 894 women, severe high BP of pregnancy): controlled in 6 hours in 84% nifedipine, 77% labetalol, 76% methyldopa. [label, trial report]
 - Verapamil IV label: PSVT ends in 60-80%; AF slows in about 70%, turns normal in about 10%. Etripamil nose spray 70 mg for PSVT approved in the USA, December 2025: 64% v 31% normal in 30 minutes; sale in India not checked. [label; AJMC, 16 Dec 2025]
 - Digoxin: DIG deaths 34.8% v 35.1%, admissions 26.8% v 34.7%; DECISION (1001) not significant; DIGIT-HF (digitoxin, 1240) 18% lower. US guideline 2022: class 2b. [trial reports]
+
+## Kidney and blood drugs: facts for Unit 2 Mechanism 2/3 [checked: 24 Dec 2026, source after each line]
+- Prices are printed MRPs seen on Indian online pharmacy pages and change often: Soliten 5 mg Rs 418 for 10; Mirago 25 mg Rs 287 for 10; Cardace 5 mg Rs 131 for 15; CTD 12.5 mg Rs 159.50 for 15; Aldactone 50 mg Rs 70 for 15; Brigrel Rs 240 for 10, Ticus Rs 273 for 10, Ticagat Rs 239 for 14; Wepox 4000 IU syringe about Rs 1,678 (stored copy, October 2026); Oxemia 100 mg Rs 1,493 for 6. [online pharmacy pages]
+- Desidustat (Oxemia, Zydus): DCGI approval March 2022 for anaemia of chronic kidney disease, 100 mg three times a week. Hb rise: DREAM-ND 1.95 v 1.83 g/dL (darbepoetin); DREAM-D 0.95 v 0.80 (epoetin). [company news, trial reports]
+- KDIGO anaemia guideline 2026: iron first; start an ESA at Hb 9-10 on dialysis, 8.5-10 not on dialysis; don't keep Hb at 11.5 or more; ESA suggested before HIF tablets. [KDIGO]
+- CHOIR 2006: aim 13.5 v 11.3 g/dL, events 17.5% v 13.5%. TREAT 2009: stroke 101 v 53 patients. Eschbach 1987: 25 dialysis patients, the 12 who had needed transfusions and got a working dose stopped needing them. [NEJM reports]
+- Chlorthalidone: DCP 2022, no fewer events than hydrochlorothiazide; CLICK 2021 lowered BP in stage 4 kidney disease. [trial reports]
+- STOP-ACEi 2022: stopping the ACE inhibitor or ARB in advanced kidney disease did not save kidney function. [trial report]
+- Not checked: schedule of adenosine; amiloride as a single tablet in India; approval of bentracimab.
