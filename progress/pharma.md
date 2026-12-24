@@ -6,14 +6,14 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 | | Total | Written at full depth | Thin, to redo | To write | Final PDF with the new blocks |
 |---|---|---|---|---|---|
 | Unit 1 (GEN, ANS, RS) | 103 | 103 | 0 | 0 | 21 |
-| Unit 2 (CVS, KID, BLD) | 83 | 64 | 19 | 0 | 0 |
+| Unit 2 (CVS, KID, BLD) | 83 | 77 | 6 | 0 | 0 |
 | Unit 3 (CNS, PNS, AUT) | 89 | 0 | 5 | 84 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 0 | 0 | 84 | 0 |
 | Unit 5 (AMA) | 76 | 0 | 0 | 76 | 0 |
-| **All** | **435** | **167** | **24** | **244** | **21** |
+| **All** | **435** | **180** | **11** | **244** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
-- **Next to write:** the REDO rows of Unit 2, in order (next: Mechanism 3/3). Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
+- **Next to write:** the last thin batch of Unit 2, Short notes 2/2, is being rewritten now (24 Dec 2026); after it Unit 3. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
 - **New blocks, 22 Dec 2026:** all 108 full-depth files got a viva box, look-alikes, a fuller night-before page and a "Since KDT8" line; 69 got a report or prescription to read. Every page was test-built with `--placeholders`: nothing overflows once the photos are in. PDFs built before this date (Long Batch 1 on 20 Dec, Long Batch 2 on 21 Dec, the samples) don't have them.
 - Who does what, and how to claim a batch: START.md, "How the work is split".
 
@@ -81,14 +81,14 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 2 · Mechanism 1/3 | Statins; Heart failure; Nitrates; ACE inhibitors, ARBs; Antihypertensives; PSVT; Digoxin | CVS-C1 (+C7), CVS-C2, CVS-C3, CVS-C4 (+C5, C11), CVS-C6, CVS-C8, CVS-C9, CVS-C10 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026 without a browser: page fit was only checked approximately, so look for overflow; one photo to find: nifedipine strip in CVS-C8) |
 | 2 · Mechanism 2/3 | PSVT; Overactive bladder; ACE inhibitors, ARBs; Thiazides; Spironolactone; Antiplatelets; Erythropoietin | CVS-C12, KID-C1 (+C2), KID-C3, KID-C4, KID-C5, KID-C6, BLD-C1, BLD-C2 (+C11) | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026 without a browser: page fit was only checked with WeasyPrint, where every column fitted, so look for overflow, above all on each last page; 5 photos to find: solifenacin strip and dry tongue in KID-C1, chlorthalidone strip in KID-C4, enalapril strip in KID-C5, epoetin syringe in BLD-C2) |
-| 2 · Mechanism 3/3 | Warfarin; Antiplatelets; Heparin; B12, folate; Thrombolytics | BLD-C3, BLD-C4, BLD-C5, BLD-C6, BLD-C7, BLD-C8 (+C9), BLD-C10 | IN PROGRESS (write, 24 Dec 2026, 18:15 IST) |
+| 2 · Mechanism 3/3 | Warfarin; Antiplatelets; Heparin; B12, folate; Thrombolytics | BLD-C3, BLD-C4, BLD-C5, BLD-C6, BLD-C7, BLD-C8 (+C9), BLD-C10 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at) |
 
 **Short notes** (12 to prepare, 2 batches)
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 2 · Short notes 1/2 | Antihypertensives; ACE inhibitors, ARBs; Digoxin; Furosemide; Thrombolytics; Iron | CVS-D1, CVS-D2, CVS-D3, KID-D1, BLD-D1, BLD-D2 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
-| 2 · Short notes 2/2 | Thrombolytics; Heparin; Erythropoietin; Iron | BLD-D3, BLD-D4, BLD-D5, BLD-D6, BLD-D7, BLD-D8 | IN PROGRESS (write, 24 Dec 2026, 18:15 IST) |
+| 2 · Short notes 1/2 | Antihypertensives; ACE inhibitors, ARBs; Digoxin; Furosemide; Thrombolytics; Iron | CVS-D1, CVS-D2, CVS-D3, KID-D1, BLD-D1, BLD-D2 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at) |
+| 2 · Short notes 2/2 | Thrombolytics; Heparin; Erythropoietin; Iron | BLD-D3, BLD-D4, BLD-D5, BLD-D6, BLD-D7, BLD-D8 | IN PROGRESS (write, 24 Dec 2026, 18:35 IST) |
 
 ### Pharma Unit 3 (CNS + PNS + AUT)
 
