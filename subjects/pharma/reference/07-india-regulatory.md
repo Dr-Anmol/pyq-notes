@@ -67,6 +67,9 @@ AS OF: 15 Nov 2026. Lines marked [checked] were verified against a primary or ne
 - Adenosine 6 mg/2 mL (Adenocor, Adenoject): about Rs 200-310. Etripamil nasal spray (Cardamyst) for PSVT: US approval 12 Dec 2025, none seen for India. [checked: search extracts, 23 Dec 2026]
 - Beta blocker after a heart attack: 2025 trials pooled (17,801 patients) show no benefit when EF is 50% or more; possible benefit at 40-49%; still essential at 40% or less. [checked: search extracts, 23 Dec 2026]
 - Diabetes insipidus was renamed in 2022: AVP deficiency (central), AVP resistance (nephrogenic). Takayasu arteritis is the commonest cause of renovascular hypertension in India. [checked: search extracts, 23 Dec 2026]
+- Epilepsy drugs: WHO mhGAP 2023: lamotrigine or levetiracetam first (valproate too in generalised seizures, never for women and girls who could become pregnant); phenytoin or phenobarbitone if these are not available. ESETT (NEJM 2019): levetiracetam 47%, fosphenytoin 45%, valproate 46% stopped benzodiazepine-resistant status. No CDSCO rule on valproate for young women was found. [checked: search extracts, 24 Dec 2026]
+- HLA-B*15:02 in Indians: linked to carbamazepine SJS in a PGIMER study (2 of 9 cases, 0 of 37 controls); not found in 8 phenytoin SJS/TEN cases. Small studies. [checked: PubMed 25305458 and 29076187, 24 Dec 2026]
+- Pain and migraine: mefenamic acid, IPC safety alert for DRESS, 30 Nov 2023. Rimegepant 75 mg (Pfizer) launched in India 17 Nov 2025 for adults not helped by triptans. Suzetrigine (NaV1.8 blocker): US approval Jan 2025, none seen for India. [checked: search extracts, 24 Dec 2026]
 - Immunisation: BCG, polio (oral and injectable), pentavalent, rotavirus, pneumococcal, measles-rubella, JE in endemic districts, Td. HPV: national campaign launched 28 Feb 2026, one free dose (quadrivalent vaccine) for girls aged 14. [checked for HPV]
 - Antimicrobial resistance: ICMR treatment guidelines; WHO AWaRe groups; the red vertical line on prescription-only antibiotic packs.
 - Pharmacovigilance (PvPI, run by the Indian Pharmacopoeia Commission): report suspected reactions by form, app or the helpline 1800-180-3024.
@@ -219,3 +222,16 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - WHO cancer pain guideline 2018: the ladder is a teaching guide, not a strict protocol; low-dose strong opioid may be the first opioid.
 - Antipsychotics: NLEM 2022 psychotic disorders: clozapine tablet, fluphenazine injection, haloperidol tablet, liquid and injection, risperidone tablet, liquid and long-acting injection; olanzapine not seen there but NOT confirmed. The FDA ended the clozapine REMS in 2025 (blood counts stay). Guideline of December 2024 (Schizophrenia Bulletin): start metformin together with olanzapine or clozapine. Tele-MANAS helpline 14416.
 - From textbook knowledge, not searched: clozapine white cell cut-offs, D2 occupancy ranges, relative opioid potency.
+
+## Facts for Unit 3 Explain why 1/3 (local anaesthetics, MAO inhibitors, tricyclics, head injury) [checked: 24 Dec 2026, search extracts or PubMed abstracts]
+- NLEM 2022: lignocaine plain and lignocaine + adrenaline 1:200,000; bupivacaine 0.25%, 0.5% and 0.5% with 7.5% glucose; amitriptyline, fluoxetine, escitalopram; haloperidol.
+- Lignocaine largest dose (US label): plain 4.5 mg/kg, 300 mg; with adrenaline 7 mg/kg, 500 mg. Adrenaline in finger blocks: Cochrane 2015 found too little evidence for or against.
+- Bupivacaine 0.75%: US boxed warning, not for obstetric use. Labour epidural: Cochrane 2018 (40 trials, over 11,000 women): caesarean rate same, more low BP, fever, urine retention and longer labour, fewer babies needed naloxone. Scotland, BMJ 2024 (567,216 births): 35% fewer severe illnesses in mothers (a link).
+- Labour pain relief in India: 72.9% of anaesthetists answering a 2024 survey give it, 59.4% by epidural; in one Maharashtra study of 200 pregnant women 98% had never heard of it.
+- Opioids that raise serotonin with MAO inhibitors: pethidine, tramadol, methadone, dextromethorphan (BJA 2005, BJA 2020). Morphine, codeine and buprenorphine are not among them.
+- Tyramine: about 6 mg or more in one serving is dangerous on an irreversible MAO inhibitor; a 2022 prescriber's guide says most modern foods hold much less than old lists claim.
+- Opioids in head injury, 2019 review of 22 studies: a bolus tended to raise ICP, an infusion mostly did not. CRASH-3 (Lancet 2019): tranexamic acid within 3 h cut deaths in mild to moderate head injury (RR 0.78), not in severe.
+- Old age: Beers list 2023 keeps strongly anticholinergic antidepressants as "best avoided" from 65. English study, JAMA Intern Med 2019: long use of these antidepressants, odds ratio 1.29 for dementia (a link).
+- Barbiturate poisoning, EXTRIP 2014: haemodialysis for severe long-acting barbiturate poisoning (long coma, ventilator, shock).
+- Drug-induced movement disorders, APA 2020: anticholinergic for acute dystonia (1C); lower the dose, switch or add an anticholinergic for parkinsonism (2C). Valbenazine and deutetrabenazine: US approval 2017, Indian approval not found.
+- From textbook knowledge, not searched: length of action of each local anaesthetic, protein binding, 2-week MAO inhibitor gap, phentolamine dose, ~10 hypnotic doses for barbiturates.
