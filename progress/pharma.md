@@ -81,7 +81,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 2 · Mechanism 1/3 | Statins; Heart failure; Nitrates; ACE inhibitors, ARBs; Antihypertensives; PSVT; Digoxin | CVS-C1 (+C7), CVS-C2, CVS-C3, CVS-C4 (+C5, C11), CVS-C6, CVS-C8, CVS-C9, CVS-C10 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026 without a browser: page fit was only checked approximately, so look for overflow; one photo to find: nifedipine strip in CVS-C8) |
 | 2 · Mechanism 2/3 | PSVT; Overactive bladder; ACE inhibitors, ARBs; Thiazides; Spironolactone; Antiplatelets; Erythropoietin | CVS-C12, KID-C1 (+C2), KID-C3, KID-C4, KID-C5, KID-C6, BLD-C1, BLD-C2 (+C11) | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026 without a browser: page fit was only checked with WeasyPrint, where every column fitted, so look for overflow, above all on each last page; 5 photos to find: solifenacin strip and dry tongue in KID-C1, chlorthalidone strip in KID-C4, enalapril strip in KID-C5, epoetin syringe in BLD-C2) |
-| 2 · Mechanism 3/3 | Warfarin; Antiplatelets; Heparin; B12, folate; Thrombolytics | BLD-C3, BLD-C4, BLD-C5, BLD-C6, BLD-C7, BLD-C8 (+C9), BLD-C10 | REDO (thin version, 19 Dec): rewrite from the model, don't build |
+| 2 · Mechanism 3/3 | Warfarin; Antiplatelets; Heparin; B12, folate; Thrombolytics | BLD-C3, BLD-C4, BLD-C5, BLD-C6, BLD-C7, BLD-C8 (+C9), BLD-C10 | IN PROGRESS (write, 24 Dec 2026, 18:15 IST) |
 
 **Short notes** (12 to prepare, 2 batches)
 
