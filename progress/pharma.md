@@ -123,7 +123,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 3 · Short notes 1/3 | Antipsychotics; IV anaesthetics; Prazosin; Premedication; Benzodiazepines; Muscle relaxants; Lithium | CNS-D1, CNS-D2, CNS-D3, CNS-D4, CNS-D5, CNS-D6, CNS-D7 (+D11) | IN PROGRESS (write, 25 Dec 2026, 11:09 IST) |
 | 3 · Short notes 2/3 | Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Valproate; Local anaesthetics; Antidepressants | CNS-D8, CNS-D9, CNS-D10, CNS-D12, CNS-D13, CNS-D14, PNS-D1 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 42 pages with night-before) |
-| 3 · Short notes 3/3 | Rheumatoid arthritis; Prostaglandins; Gout; Antihistamines; Paracetamol | AUT-D1, AUT-D2, AUT-D3, AUT-D4, AUT-D5, AUT-D6, AUT-D7 | IN PROGRESS (write, 25 Dec 2026, 11:08 IST) |
+| 3 · Short notes 3/3 | Rheumatoid arthritis; Prostaglandins; Gout; Antihistamines; Paracetamol | AUT-D1, AUT-D2, AUT-D3, AUT-D4, AUT-D5, AUT-D6, AUT-D7 | IN PROGRESS (write, 25 Dec 2026, 11:09 IST) |
 
 ### Pharma Unit 4 (HOR + GIT + MISC)
 
