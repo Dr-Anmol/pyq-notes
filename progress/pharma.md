@@ -121,8 +121,8 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 3 · Short notes 1/3 | Antipsychotics; IV anaesthetics; Prazosin; Premedication; Benzodiazepines; Muscle relaxants; Lithium | CNS-D1, CNS-D2, CNS-D3, CNS-D4, CNS-D5, CNS-D6, CNS-D7 (+D11) | IN PROGRESS (write, 25 Dec 2026, 11:02 IST) |
-| 3 · Short notes 2/3 | Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Valproate; Local anaesthetics; Antidepressants | CNS-D8, CNS-D9, CNS-D10, CNS-D12, CNS-D13, CNS-D14, PNS-D1 | IN PROGRESS (write, 25 Dec 2026, 11:03 IST) |
+| 3 · Short notes 1/3 | Antipsychotics; IV anaesthetics; Prazosin; Premedication; Benzodiazepines; Muscle relaxants; Lithium | CNS-D1, CNS-D2, CNS-D3, CNS-D4, CNS-D5, CNS-D6, CNS-D7 (+D11) | IN PROGRESS (write, 25 Dec 2026, 11:04 IST) |
+| 3 · Short notes 2/3 | Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Valproate; Local anaesthetics; Antidepressants | CNS-D8, CNS-D9, CNS-D10, CNS-D12, CNS-D13, CNS-D14, PNS-D1 | IN PROGRESS (write, 25 Dec 2026, 11:06 IST) |
 | 3 · Short notes 3/3 | Rheumatoid arthritis; Prostaglandins; Gout; Antihistamines; Paracetamol | AUT-D1, AUT-D2, AUT-D3, AUT-D4, AUT-D5, AUT-D6, AUT-D7 | IN PROGRESS (write, 25 Dec 2026, 11:04 IST) |
 
 ### Pharma Unit 4 (HOR + GIT + MISC)
@@ -131,8 +131,8 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 4 · Long questions 1/4 | Oral drugs; Glucocorticoids; Contraceptives; Ketoacidosis | HOR-A1, HOR-A2 (+A10), HOR-A3, HOR-A4 | IN PROGRESS (write, 25 Dec 2026, 11:01 IST) |
-| 4 · Long questions 2/4 | Hyperthyroidism; Insulin; Contraceptives; Oral drugs | HOR-A5, HOR-A6, HOR-A7, HOR-A8 (+A15) | IN PROGRESS (write, 25 Dec 2026, 11:04 IST) |
+| 4 · Long questions 1/4 | Oral drugs; Glucocorticoids; Contraceptives; Ketoacidosis | HOR-A1, HOR-A2 (+A10), HOR-A3, HOR-A4 | IN PROGRESS (write, 25 Dec 2026, 11:05 IST) |
+| 4 · Long questions 2/4 | Hyperthyroidism; Insulin; Contraceptives; Oral drugs | HOR-A5, HOR-A6, HOR-A7, HOR-A8 (+A15) | IN PROGRESS (write, 25 Dec 2026, 11:05 IST) |
 | 4 · Long questions 3/4 | Hypothyroidism; Ketoacidosis; Insulin; Glucocorticoids | HOR-A9, HOR-A11 (+A17), HOR-A12, HOR-A13 | to write |
 | 4 · Long questions 4/4 | Insulin; Hyperthyroidism; Antiemetics; Peptic ulcer | HOR-A14, HOR-A16, GIT-A1, GIT-A2 (+A3, A4) | to write |
 
