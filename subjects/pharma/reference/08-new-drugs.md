@@ -7,7 +7,7 @@ AS OF: 15 Nov 2026. Rows marked [checked] were confirmed on that date. All other
 | bepirovirsen (Hibsago) | antisense oligonucleotide; chronic hepatitis B, with existing antivirals | Approved 20 Oct 2026 [checked] | verify | verify |
 | pritelivir (Hovilpri) | helicase-primase inhibitor; resistant herpes simplex lesions in immunocompromised adults | Approved 9 Oct 2026 [checked] | verify | verify |
 | orforglipron (Foundayo) | oral non-peptide GLP-1 agonist; obesity | Approved 1 Apr 2026 | UK Aug 2026 | verify |
-| insulin icodec (Awiqli) | once-weekly basal insulin | Approved Mar 2026 | Approved 2024 | verify |
+| insulin icodec (Awiqli) | once-weekly basal insulin | Approved Mar 2026 | Approved 2024 | launched 9 July 2026 [checked 25 Dec 2026] |
 | baxdrostat (Baxfendy) | aldosterone-synthase inhibitor; hypertension | Approved 15 May 2026 | verify | - |
 | enlicitide | oral PCSK9 inhibitor; LDL lowering | Approved 2026 | verify | - |
 | icotrokinra (Icotyde) | oral IL-23 receptor peptide; psoriasis | Approved 17 Mar 2026 | verify | - |
