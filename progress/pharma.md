@@ -7,13 +7,13 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 |---|---|---|---|---|---|
 | Unit 1 (GEN, ANS, RS) | 103 | 103 | 0 | 0 | 21 |
 | Unit 2 (CVS, KID, BLD) | 83 | 83 | 0 | 0 | 0 |
-| Unit 3 (CNS, PNS, AUT) | 89 | 68 | 0 | 21 | 0 |
+| Unit 3 (CNS, PNS, AUT) | 89 | 75 | 0 | 14 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 0 | 0 | 84 | 0 |
 | Unit 5 (AMA) | 76 | 0 | 0 | 76 | 0 |
-| **All** | **435** | **254** | **0** | **181** | **21** |
+| **All** | **435** | **261** | **0** | **174** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
-- **Next to write:** Unit 2 is fully written (24 Dec 2026), so next is Unit 3. Its Long questions (all four batches) and all three Explain why batches are written (24 and 25 Dec 2026), and so are all three Mechanism batches (25 Dec 2026); the next free batch is Short notes 1/3. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
+- **Next to write:** Unit 2 is fully written (24 Dec 2026), so next is Unit 3. Its Long questions (all four batches) and all three Explain why batches are written (24 and 25 Dec 2026), and so are all three Mechanism batches (25 Dec 2026). Short notes 2/3 is written; 1/3 and 3/3 are being written (25 Dec 2026). In Unit 4, Long questions 1/4 and 2/4 are being written, so the next free batch is Unit 4 Long questions 3/4. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
 - **New blocks, 22 Dec 2026:** all 108 full-depth files got a viva box, look-alikes, a fuller night-before page and a "Since KDT8" line; 69 got a report or prescription to read. Every page was test-built with `--placeholders`: nothing overflows once the photos are in. PDFs built before this date (Long Batch 1 on 20 Dec, Long Batch 2 on 21 Dec, the samples) don't have them.
 - Who does what, and how to claim a batch: START.md, "How the work is split".
 
@@ -121,8 +121,8 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 3 · Short notes 1/3 | Antipsychotics; IV anaesthetics; Prazosin; Premedication; Benzodiazepines; Muscle relaxants; Lithium | CNS-D1, CNS-D2, CNS-D3, CNS-D4, CNS-D5, CNS-D6, CNS-D7 (+D11) | IN PROGRESS (write, 25 Dec 2026, 11:04 IST) |
-| 3 · Short notes 2/3 | Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Valproate; Local anaesthetics; Antidepressants | CNS-D8, CNS-D9, CNS-D10, CNS-D12, CNS-D13, CNS-D14, PNS-D1 | IN PROGRESS (write, 25 Dec 2026, 11:06 IST) |
+| 3 · Short notes 1/3 | Antipsychotics; IV anaesthetics; Prazosin; Premedication; Benzodiazepines; Muscle relaxants; Lithium | CNS-D1, CNS-D2, CNS-D3, CNS-D4, CNS-D5, CNS-D6, CNS-D7 (+D11) | IN PROGRESS (write, 25 Dec 2026, 11:07 IST) |
+| 3 · Short notes 2/3 | Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Valproate; Local anaesthetics; Antidepressants | CNS-D8, CNS-D9, CNS-D10, CNS-D12, CNS-D13, CNS-D14, PNS-D1 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 42 pages with night-before) |
 | 3 · Short notes 3/3 | Rheumatoid arthritis; Prostaglandins; Gout; Antihistamines; Paracetamol | AUT-D1, AUT-D2, AUT-D3, AUT-D4, AUT-D5, AUT-D6, AUT-D7 | IN PROGRESS (write, 25 Dec 2026, 11:06 IST) |
 
 ### Pharma Unit 4 (HOR + GIT + MISC)
@@ -131,7 +131,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 4 · Long questions 1/4 | Oral drugs; Glucocorticoids; Contraceptives; Ketoacidosis | HOR-A1, HOR-A2 (+A10), HOR-A3, HOR-A4 | IN PROGRESS (write, 25 Dec 2026, 11:05 IST) |
+| 4 · Long questions 1/4 | Oral drugs; Glucocorticoids; Contraceptives; Ketoacidosis | HOR-A1, HOR-A2 (+A10), HOR-A3, HOR-A4 | IN PROGRESS (write, 25 Dec 2026, 11:07 IST) |
 | 4 · Long questions 2/4 | Hyperthyroidism; Insulin; Contraceptives; Oral drugs | HOR-A5, HOR-A6, HOR-A7, HOR-A8 (+A15) | IN PROGRESS (write, 25 Dec 2026, 11:05 IST) |
 | 4 · Long questions 3/4 | Hypothyroidism; Ketoacidosis; Insulin; Glucocorticoids | HOR-A9, HOR-A11 (+A17), HOR-A12, HOR-A13 | to write |
 | 4 · Long questions 4/4 | Insulin; Hyperthyroidism; Antiemetics; Peptic ulcer | HOR-A14, HOR-A16, GIT-A1, GIT-A2 (+A3, A4) | to write |
