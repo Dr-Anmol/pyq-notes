@@ -182,7 +182,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 5 · Mechanism 1/2 | Monoclonal antibodies; Rifampicin; TB drugs; Cytotoxic drugs; Worms; Antifungals; Penicillin | AMA-C1, AMA-C2, AMA-C3, AMA-C4, AMA-C5, AMA-C6, AMA-C7 | to write |
+| 5 · Mechanism 1/2 | Monoclonal antibodies; Rifampicin; TB drugs; Cytotoxic drugs; Worms; Antifungals; Penicillin | AMA-C1, AMA-C2, AMA-C3, AMA-C4, AMA-C5, AMA-C6, AMA-C7 | IN PROGRESS (write, 01 Jan 2027, 12:01 IST) |
 | 5 · Mechanism 2/2 | Fluoroquinolones; Aminoglycosides; Antifungals; Herpes, interferon; Cytotoxic drugs | AMA-C8, AMA-C9, AMA-C10, AMA-C11, AMA-C12, AMA-C13, AMA-C14 | IN PROGRESS (write, 01 Jan 2027, 12:01 IST) |
 
 **Short notes** (29 to prepare, 3 batches)
@@ -190,8 +190,8 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 5 · Short notes 1/3 | Herpes, interferon; Other beta-lactams; Chemoprophylaxis; HIV; Chloroquine; Monoclonal antibodies; Resistance, superinfection; Leprosy; Antifungals | AMA-D1, AMA-D2, AMA-D3, AMA-D4, AMA-D5, AMA-D6, AMA-D7, AMA-D8, AMA-D9, AMA-D10 | IN PROGRESS (write, 01 Jan 2027, 12:01 IST) |
-| 5 · Short notes 2/3 | Other beta-lactams; Amoebiasis; Rifampicin; HIV; Aminoglycosides; Resistance, superinfection; Antifungals; Macrolides; Worms | AMA-D11, AMA-D12, AMA-D13, AMA-D14, AMA-D15, AMA-D16, AMA-D17, AMA-D18, AMA-D19, AMA-D20 | IN PROGRESS (write, 01 Jan 2027, 12:01 IST) |
-| 5 · Short notes 3/3 | Fluoroquinolones; Resistance, superinfection; Worms; Other beta-lactams; Herpes, interferon; Tetracyclines; Cytotoxic drugs; Antifungals | AMA-D21, AMA-D22, AMA-D23, AMA-D24, AMA-D25, AMA-D26, AMA-D27, AMA-D28, AMA-D29 | to write |
+| 5 · Short notes 2/3 | Other beta-lactams; Amoebiasis; Rifampicin; HIV; Aminoglycosides; Resistance, superinfection; Antifungals; Macrolides; Worms | AMA-D11, AMA-D12, AMA-D13, AMA-D14, AMA-D15, AMA-D16, AMA-D17, AMA-D18, AMA-D19, AMA-D20 | to write |
+| 5 · Short notes 3/3 | Fluoroquinolones; Resistance, superinfection; Worms; Other beta-lactams; Herpes, interferon; Tetracyclines; Cytotoxic drugs; Antifungals | AMA-D21, AMA-D22, AMA-D23, AMA-D24, AMA-D25, AMA-D26, AMA-D27, AMA-D28, AMA-D29 | IN PROGRESS (write, 01 Jan 2027, 12:01 IST) |
 
 ## Done
 | Date | Batch | PDF | Notes |
