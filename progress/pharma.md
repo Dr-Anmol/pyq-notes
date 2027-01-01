@@ -35,7 +35,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 1 · Explain why 1/3 | Pharmacovigilance; Bioavailability; Clinical trials; Routes; Clearance, half-life; Modifying factors; Atropine; Anaphylaxis; Glaucoma | GEN-B1, GEN-B2, GEN-B3, GEN-B4, GEN-B5, GEN-B6, GEN-B7, ANS-B1, ANS-B2 (+B7), ANS-B3 | READY TO BUILD (full depth, new blocks in; photos being collected, 01 Jan 2027, 13:40 IST) |
+| 1 · Explain why 1/3 | Pharmacovigilance; Bioavailability; Clinical trials; Routes; Clearance, half-life; Modifying factors; Atropine; Anaphylaxis; Glaucoma | GEN-B1, GEN-B2, GEN-B3, GEN-B4, GEN-B5, GEN-B6, GEN-B7, ANS-B1, ANS-B2 (+B7), ANS-B3 | READY TO BUILD (full depth, new blocks in; photos being collected, 01 Jan 2027, 13:42 IST) |
 | 1 · Explain why 2/3 | Myasthenia gravis; Atropine; Glaucoma; Beta blockers; Dopamine; OP poisoning; Alpha blockers | ANS-B4, ANS-B5, ANS-B6, ANS-B8, ANS-B9 (+B10), ANS-B11, ANS-B12, ANS-B13, ANS-B14, ANS-B15 | READY TO BUILD (full depth, new blocks in; photos being collected, 1 Jan 2027, 13:35 IST, in Claude Duet) |
 | 1 · Explain why 3/3 | Alpha blockers; Receptors, Alzheimer's; Aspirin asthma; Acute asthma; Asthma drugs; Cough | ANS-B16, ANS-B17, RS-B1, RS-B2, RS-B3, RS-B4, RS-B5, RS-B6, RS-B7, RS-B8 | READY TO BUILD (full depth, new blocks in; photos being collected, 01 Jan 2027, 13:40 IST) |
 
@@ -49,8 +49,8 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 1 · Short notes 1/5 | Pharmacovigilance; Bioavailability; Antagonism; Distribution; Receptors; Essential drugs; Tolerance; Clearance, half-life | GEN-D1, GEN-D2, GEN-D3, GEN-D4, GEN-D5, GEN-D6, GEN-D7, GEN-D8 (+D36), GEN-D9 | READY TO BUILD (full depth, new blocks in; photos being collected, 1 Jan 2027, 13:32 IST) |
-| 1 · Short notes 2/5 | Sources, names; Metabolism; Antagonism; Essential drugs; Clinical trials; Clearance, half-life | GEN-D10, GEN-D11, GEN-D12, GEN-D13, GEN-D14, GEN-D15, GEN-D16, GEN-D17, GEN-D18 | READY TO BUILD (full depth, new blocks in); photos being collected, 01 Jan 2027, 13:38 IST |
+| 1 · Short notes 1/5 | Pharmacovigilance; Bioavailability; Antagonism; Distribution; Receptors; Essential drugs; Tolerance; Clearance, half-life | GEN-D1, GEN-D2, GEN-D3, GEN-D4, GEN-D5, GEN-D6, GEN-D7, GEN-D8 (+D36), GEN-D9 | READY TO BUILD (full depth, new blocks in; photos being collected, 1 Jan 2027, 13:43 IST) |
+| 1 · Short notes 2/5 | Sources, names; Metabolism; Antagonism; Essential drugs; Clinical trials; Clearance, half-life | GEN-D10, GEN-D11, GEN-D12, GEN-D13, GEN-D14, GEN-D15, GEN-D16, GEN-D17, GEN-D18 | READY TO BUILD (full depth, new blocks in); photos being collected, 01 Jan 2027, 13:43 IST |
 | 1 · Short notes 3/5 | Distribution; Essential drugs; Receptors; Antagonism; Metabolism; Sources, names | GEN-D19, GEN-D20, GEN-D21, GEN-D22, GEN-D23, GEN-D24, GEN-D25, GEN-D26, GEN-D27 | READY TO BUILD; photos being collected (01 Jan 2027, 13:31 IST) |
 | 1 · Short notes 4/5 | Receptors; Modifying factors; Metabolism; Clearance, half-life; Essential drugs; Routes; Tolerance | GEN-D28, GEN-D29, GEN-D30, GEN-D31, GEN-D32, GEN-D33, GEN-D34, GEN-D35, GEN-D37 | READY TO BUILD (photos being collected, 01 Jan 2027, 13:31 IST) |
 | 1 · Short notes 5/5 | Routes; Atropine; Myasthenia gravis; Glaucoma; Asthma drugs; Cough | GEN-D38, ANS-D1 (+D4), ANS-D2, ANS-D3, ANS-D5, RS-D1, RS-D2, RS-D3 | READY TO BUILD (full depth, new blocks in); photos being collected (since 01 Jan 2027, 13:31 IST) |
@@ -88,7 +88,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 2 · Short notes 1/2 | Antihypertensives; ACE inhibitors, ARBs; Digoxin; Furosemide; Thrombolytics; Iron | CVS-D1, CVS-D2, CVS-D3, KID-D1, BLD-D1, BLD-D2 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at) |
-| 2 · Short notes 2/2 | Thrombolytics; Heparin; Erythropoietin; Iron | BLD-D3, BLD-D4, BLD-D5, BLD-D6, BLD-D7, BLD-D8 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at; dose check in progress, 01 Jan 2027, 13:31 IST) |
+| 2 · Short notes 2/2 | Thrombolytics; Heparin; Erythropoietin; Iron | BLD-D3, BLD-D4, BLD-D5, BLD-D6, BLD-D7, BLD-D8 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at; doses looked up, 1 Jan 2027) |
 
 ### Pharma Unit 3 (CNS + PNS + AUT)
 
@@ -98,7 +98,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 3 · Long questions 1/4 | Seizure case; Levodopa; Premedication; Morphine; Valproate | CNS-A1, CNS-A2 (+A16), CNS-A3, CNS-A4, CNS-A5 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at: 51 pages with night-before) |
 | 3 · Long questions 2/4 | Levodopa; Benzodiazepines; Phenytoin, carbamazepine; Valproate; Morphine | CNS-A6 (+A9), CNS-A7, CNS-A8 (+A10, A12), CNS-A11, CNS-A13 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at: 49 pages with night-before) |
-| 3 · Long questions 3/4 | Benzodiazepines; Phenytoin, carbamazepine; Morphine; Antipsychotics | CNS-A14, CNS-A15, CNS-A17, CNS-A18, CNS-A19 | READY TO BUILD, but wait: dose check in progress (1 Jan 2027, 13:31 IST) (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at: 50 pages with night-before) |
+| 3 · Long questions 3/4 | Benzodiazepines; Phenytoin, carbamazepine; Morphine; Antipsychotics | CNS-A14, CNS-A15, CNS-A17, CNS-A18, CNS-A19 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; doses looked up, 1 Jan 2027; all photos are in the library, every page test-built and looked at: 50 pages with night-before) |
 | 3 · Long questions 4/4 | Muscle relaxants; Gout; Rheumatoid arthritis | PNS-A1, AUT-A1, AUT-A2, AUT-A3 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at; dose check in progress, 01 Jan 2027, 13:32 IST) |
 
 **Explain why** (27 to prepare, 3 batches)
@@ -107,7 +107,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 3 · Explain why 1/3 | Local anaesthetics; Antidepressants; Morphine; Valproate; Benzodiazepines; Drug-induced | CNS-B1, CNS-B2, CNS-B3, CNS-B4, CNS-B5, CNS-B6, CNS-B7, CNS-B8, CNS-B9 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at: 54 pages with night-before; doses looked up, 1 Jan 2027, sources in reference 07) |
 | 3 · Explain why 2/3 | Naloxone, methadone; Morphine; Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Antipsychotics; Benzodiazepines; Muscle relaxants | CNS-B10, CNS-B11, CNS-B12 (+B13), CNS-B14, CNS-B15, CNS-B16, CNS-B17, CNS-B18, CNS-B19 | READY TO BUILD (dose check in progress, 01 Jan 2027, 13:31 IST; full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 54 pages with night-before) |
-| 3 · Explain why 3/3 | IV anaesthetics; Muscle relaxants; Local anaesthetics; Aspirin; Rheumatoid arthritis; Migraine; Paracetamol | CNS-B20, PNS-B1, PNS-B2, PNS-B3, PNS-B4, AUT-B1, AUT-B2 (+B3), AUT-B4, AUT-B5 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 54 pages with night-before) |
+| 3 · Explain why 3/3 | IV anaesthetics; Muscle relaxants; Local anaesthetics; Aspirin; Rheumatoid arthritis; Migraine; Paracetamol | CNS-B20, PNS-B1, PNS-B2, PNS-B3, PNS-B4, AUT-B1, AUT-B2 (+B3), AUT-B4, AUT-B5 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 54 pages with night-before; doses looked up, 1 Jan 2027, sources in reference 07; changed pages checked with WeasyPrint, not build.py) |
 
 **Mechanism** (22 to prepare, 3 batches)
 
@@ -115,7 +115,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 3 · Mechanism 1/3 | Lithium; IV anaesthetics; Antidepressants; Benzodiazepines; Premedication; Naloxone, methadone; Local anaesthetics; Morphine | CNS-C1, CNS-C2, CNS-C3, CNS-C4, CNS-C5, CNS-C6, CNS-C7 (+C10), CNS-C8 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 48 pages with night-before) · doses looked up, 1 Jan 2027 |
 | 3 · Mechanism 2/3 | Muscle relaxants; Premedication; Antihistamines; Prostaglandins; Aspirin; Paracetamol; Gout | CNS-C9, CNS-C11, AUT-C1, AUT-C2, AUT-C3, AUT-C4 (+C10), AUT-C5, AUT-C6 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 48 pages with night-before) |
-| 3 · Mechanism 3/3 | Migraine; Gout; Rheumatoid arthritis; Aspirin | AUT-C7, AUT-C8, AUT-C9, AUT-C11, AUT-C12, AUT-C13 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 36 pages with night-before; dose check IN PROGRESS, 1 Jan 2027, 13:31 IST) |
+| 3 · Mechanism 3/3 | Migraine; Gout; Rheumatoid arthritis; Aspirin | AUT-C7, AUT-C8, AUT-C9, AUT-C11, AUT-C12, AUT-C13 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 36 pages with night-before; doses looked up, 1 Jan 2027, sources in reference 07) |
 
 **Short notes** (21 to prepare, 3 batches)
 
@@ -123,7 +123,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 3 · Short notes 1/3 | Antipsychotics; IV anaesthetics; Prazosin; Premedication; Benzodiazepines; Muscle relaxants; Lithium | CNS-D1, CNS-D2, CNS-D3, CNS-D4, CNS-D5, CNS-D6, CNS-D7 (+D11) | READY TO BUILD (dose check IN PROGRESS, 01 Jan 2027, 13:31 IST; full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 42 pages with night-before) |
 | 3 · Short notes 2/3 | Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Valproate; Local anaesthetics; Antidepressants | CNS-D8, CNS-D9, CNS-D10, CNS-D12, CNS-D13, CNS-D14, PNS-D1 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 42 pages with night-before; doses looked up, 1 Jan 2027: 11 figures corrected, sources in reference 07; changed pages checked with WeasyPrint) |
-| 3 · Short notes 3/3 | Rheumatoid arthritis; Prostaglandins; Gout; Antihistamines; Paracetamol | AUT-D1, AUT-D2, AUT-D3, AUT-D4, AUT-D5, AUT-D6, AUT-D7 | READY TO BUILD (dose check in progress, 01 Jan 2027, 13:31 IST; full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 42 pages with night-before) |
+| 3 · Short notes 3/3 | Rheumatoid arthritis; Prostaglandins; Gout; Antihistamines; Paracetamol | AUT-D1, AUT-D2, AUT-D3, AUT-D4, AUT-D5, AUT-D6, AUT-D7 | READY TO BUILD (doses looked up, 1 Jan 2027: AUT-D1 to D7, sources in reference 07; full depth, new blocks in; written 25 Dec 2026; all photos are in the library; changed pages checked with WeasyPrint, not build.py; 42 pages with night-before) |
 
 ### Pharma Unit 4 (HOR + GIT + MISC)
 
@@ -132,7 +132,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 4 · Long questions 1/4 | Oral drugs; Glucocorticoids; Contraceptives; Ketoacidosis | HOR-A1, HOR-A2 (+A10), HOR-A3, HOR-A4 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 36 pages with night-before; dose check in progress, 01 Jan 2027, 13:36 IST) |
-| 4 · Long questions 2/4 | Hyperthyroidism; Insulin; Contraceptives; Oral drugs | HOR-A5, HOR-A6, HOR-A7, HOR-A8 (+A15) | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 43 pages with night-before; dose check in progress, 01 Jan 2027, 13:35 IST) |
+| 4 · Long questions 2/4 | Hyperthyroidism; Insulin; Contraceptives; Oral drugs | HOR-A5, HOR-A6, HOR-A7, HOR-A8 (+A15) | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 43 pages with night-before; doses looked up, 1 Jan 2027, in HOR-A7 and HOR-A8; HOR-A5 and HOR-A6 left as they are, at the user's wish) |
 | 4 · Long questions 3/4 | Hypothyroidism; Ketoacidosis; Insulin; Glucocorticoids | HOR-A9, HOR-A11 (+A17), HOR-A12, HOR-A13 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; every dose looked up the same day; all photos are in the library, a few are stand-ins; page fit checked with WeasyPrint, not build.py (no Chromium here), every column has 3 mm or more to spare and every page was looked at: 42 pages with night-before) |
 | 4 · Long questions 4/4 | Insulin; Hyperthyroidism; Antiemetics; Peptic ulcer | HOR-A14, HOR-A16, GIT-A1, GIT-A2 (+A3, A4) | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; doses and numbers all looked up the same day, sources in reference file 07; all photos are in the library, a few are stand-ins; page fit checked with WeasyPrint, not build.py (no Chromium in that chat), every page looked at: 42 pages with night-before) |
 
