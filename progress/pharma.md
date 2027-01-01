@@ -35,7 +35,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 1 · Explain why 1/3 | Pharmacovigilance; Bioavailability; Clinical trials; Routes; Clearance, half-life; Modifying factors; Atropine; Anaphylaxis; Glaucoma | GEN-B1, GEN-B2, GEN-B3, GEN-B4, GEN-B5, GEN-B6, GEN-B7, ANS-B1, ANS-B2 (+B7), ANS-B3 | READY TO BUILD (full depth, new blocks in; photos being collected, 01 Jan 2027, 13:42 IST) |
+| 1 · Explain why 1/3 | Pharmacovigilance; Bioavailability; Clinical trials; Routes; Clearance, half-life; Modifying factors; Atropine; Anaphylaxis; Glaucoma | GEN-B1, GEN-B2, GEN-B3, GEN-B4, GEN-B5, GEN-B6, GEN-B7, ANS-B1, ANS-B2 (+B7), ANS-B3 | READY TO BUILD (full depth, new blocks in; photos in, 1 Jan 2027: all 22 spaces filled and looked at; stand-ins say so in the caption; page fit checked with WeasyPrint, not build.py (no Chromium here)) |
 | 1 · Explain why 2/3 | Myasthenia gravis; Atropine; Glaucoma; Beta blockers; Dopamine; OP poisoning; Alpha blockers | ANS-B4, ANS-B5, ANS-B6, ANS-B8, ANS-B9 (+B10), ANS-B11, ANS-B12, ANS-B13, ANS-B14, ANS-B15 | READY TO BUILD (full depth, new blocks in; photos being collected, 1 Jan 2027, 13:35 IST, in Claude Duet) |
 | 1 · Explain why 3/3 | Alpha blockers; Receptors, Alzheimer's; Aspirin asthma; Acute asthma; Asthma drugs; Cough | ANS-B16, ANS-B17, RS-B1, RS-B2, RS-B3, RS-B4, RS-B5, RS-B6, RS-B7, RS-B8 | READY TO BUILD (full depth, new blocks in; photos being collected, 01 Jan 2027, 13:45 IST) |
 
