@@ -31,3 +31,5 @@
 #budesonide_respule		500	budesonide,nebuliser,asthma	Budesonide respule for the nebuliser; for HOR-A13, RS-A1 (1 Jan 2027: Commons search was busy, NOT CHECKED)
 #prednisolone_strip_in		500	prednisolone,steroid,tablet	Indian prednisolone strip; for HOR-A13 (1 Jan 2027: a Japanese strip is used as the stand-in)
 #thrush_adult		600	candidiasis,thrush,inhaled steroid	Thrush in an adult on a steroid inhaler; for HOR-A13, RS-A2 (1 Jan 2027: NOT SEARCHED; the baby photo is used)
+#ergometrine_ampoule	500	ergometrine,oxytocic,ampoule	Methylergometrine or ergometrine ampoule; for HOR-B3, HOR-B16, HOR-C11 (1 Jan 2027: open papers, Wikipedia article and Commons search: none; HOR-B3 uses the ergot fungus)
+#teriparatide_pen	500	teriparatide,pen,osteoporosis	Teriparatide pen (Forteo, Terifrac); for HOR-B7 (1 Jan 2027: open papers, Wikipedia article and Commons search: none; HOR-B7 uses an insulin pen and says so)
