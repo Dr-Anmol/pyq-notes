@@ -156,7 +156,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 4 · Short notes 1/3 | SERMs; Oral drugs; Ketoacidosis; Osteoporosis; Insulin; Contraceptives | HOR-D1, HOR-D2, HOR-D3, HOR-D4, HOR-D5, HOR-D6, HOR-D7 (+D12, D14) | IN PROGRESS (write, 01 Jan 2027, 11:14 IST) |
+| 4 · Short notes 1/3 | SERMs; Oral drugs; Ketoacidosis; Osteoporosis; Insulin; Contraceptives | HOR-D1, HOR-D2, HOR-D3, HOR-D4, HOR-D5, HOR-D6, HOR-D7 (+D12, D14) | IN PROGRESS (write, 01 Jan 2027, 11:27 IST) |
 | 4 · Short notes 2/3 | Anabolic steroids; Oral drugs; Oxytocics; Hyperthyroidism; Glucocorticoids; Peptic ulcer; Antiemetics | HOR-D8, HOR-D9, HOR-D10, HOR-D11, HOR-D13, GIT-D1, GIT-D2 | IN PROGRESS (write, 01 Jan 2027, 11:14 IST) |
 | 4 · Short notes 3/3 | Bowel, ORS; Prokinetics; Interferons, toxoid; Antidotes | GIT-D3, GIT-D4, MISC-D1, MISC-D2, MISC-D3, MISC-D4, MISC-D5 | IN PROGRESS (write, 01 Jan 2027, 11:26 IST) |
 
