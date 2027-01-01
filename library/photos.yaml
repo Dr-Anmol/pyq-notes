@@ -4305,3 +4305,6 @@ pharma_rs_b8_coffee: {"file": "File:Latte and dark coffee.jpg", "author": "Bex W
 pharma_rs_b8_tea: {"file": "File:South Indian tea (5399611578).jpg", "author": "Miran  Rijavec", "license": "CC BY 2.0", "desc": "A glass of South Indian tea", "tags": ["tea", "caffeine", "india"]}
 pharma_gen_d15_hosp: {"file": "File:Hospital Pharmacy.JPG", "author": "User:Mattes", "license": "Public domain", "desc": "Pharmacy of a public hospital", "tags": ["pharmacy", "hospital"]}
 pharma_gen_d15_shelf: {"file": "File:Pharmacy Products on Shelves in Chandigarh, India.jpg", "author": "Suzchisum", "license": "CC0", "desc": "Medicines on shelves, Chandigarh", "tags": ["pharmacy", "india", "shelves"]}
+pharma_rs_b1_aspirin2: {"file": "File:Bayer Aspirin Pills.jpg", "author": "Bodhi Peace", "license": "CC BY-SA 4.0", "desc": "Low-dose enteric-coated aspirin tablets (Bayer 81 mg), bottle", "tags": ["aspirin", "tablet"]}
+pharma_rs_b2_dpi: {"file": "File:Dry powder inhalers.jpg", "author": "BrettMontgomery", "license": "CC BY-SA 4.0", "desc": "Three dry powder inhalers; the dose counters of the first two read 0 (empty)", "tags": ["inhaler", "dry-powder", "dose-counter"]}
+pharma_rs_b3_o2: {"file": "File:O2regulator.JPG", "author": "Heggyhomolit (talk)", "license": "CC BY-SA 3.0", "desc": "Oxygen regulator with a flow dial", "tags": ["oxygen", "flowmeter", "regulator"]}
