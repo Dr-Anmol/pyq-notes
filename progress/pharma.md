@@ -9,8 +9,8 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 | Unit 2 (CVS, KID, BLD) | 83 | 83 | 0 | 0 | 0 |
 | Unit 3 (CNS, PNS, AUT) | 89 | 89 | 0 | 0 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 84 | 0 | 0 | 0 |
-| Unit 5 (AMA) | 76 | 0 | 0 | 76 | 0 |
-| **All** | **435** | **359** | **0** | **76** | **21** |
+| Unit 5 (AMA) | 76 | 38 | 0 | 38 | 0 |
+| **All** | **435** | **397** | **0** | **38** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
 - **Next to write:** Unit 2 (24 Dec 2026) and Unit 3 (25 Dec 2026) are fully written, so next is Unit 4. On 1 Jan 2027 five Unit 4 batches were started together (Long questions 3/4 and 4/4, Explain why 1/3 to 3/3). The next free batch is the first Unit 4 row marked `to write`. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
@@ -168,7 +168,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 5 · Long questions 1/3 | Typhoid; Antimalarials; HIV; Prophylaxis | AMA-A1, AMA-A2 (+A6, A10), AMA-A3, AMA-A4 | IN PROGRESS (write, 01 Jan 2027, 12:27 IST) |
 | 5 · Long questions 2/3 | Antimalarials; HIV; Penicillin; TB drugs | AMA-A5, AMA-A7, AMA-A8, AMA-A9 | IN PROGRESS (write, 01 Jan 2027, 12:23 IST) |
-| 5 · Long questions 3/3 | Rifampicin; TB drugs; Leprosy | AMA-A11, AMA-A12, AMA-A13 | IN PROGRESS (write, 01 Jan 2027, 12:24 IST) |
+| 5 · Long questions 3/3 | Rifampicin; TB drugs; Leprosy | AMA-A11, AMA-A12, AMA-A13 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses looked up one by one, sources in reference 07; quotes matched to the bank; photos all in library and looked at, stand-ins say so; page fit checked with WeasyPrint, not build.py (no Chromium here), every page looked at) |
 
 **Explain why** (22 to prepare, 3 batches)
 
