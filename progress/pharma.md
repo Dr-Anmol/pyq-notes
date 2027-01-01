@@ -9,8 +9,8 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 | Unit 2 (CVS, KID, BLD) | 83 | 83 | 0 | 0 | 0 |
 | Unit 3 (CNS, PNS, AUT) | 89 | 89 | 0 | 0 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 84 | 0 | 0 | 0 |
-| Unit 5 (AMA) | 76 | 58 | 0 | 18 | 0 |
-| **All** | **435** | **417** | **0** | **18** | **21** |
+| Unit 5 (AMA) | 76 | 61 | 0 | 15 | 0 |
+| **All** | **435** | **420** | **0** | **15** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
 - **Next to write:** Unit 2 (24 Dec 2026) and Unit 3 (25 Dec 2026) are fully written, so next is Unit 4. On 1 Jan 2027 five Unit 4 batches were started together (Long questions 3/4 and 4/4, Explain why 1/3 to 3/3). The next free batch is the first Unit 4 row marked `to write`. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
@@ -183,7 +183,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 5 · Mechanism 1/2 | Monoclonal antibodies; Rifampicin; TB drugs; Cytotoxic drugs; Worms; Antifungals; Penicillin | AMA-C1, AMA-C2, AMA-C3, AMA-C4, AMA-C5, AMA-C6, AMA-C7 | READY TO BUILD (written 01 Jan 2027: AMA-C1 to C7, none flagged; doses looked up, sources in reference 07; quotes match the bank; depth PASS x7; every chart, sketch and photo file found; page fit by WeasyPrint, not build.py (no Chromium), all pages looked at; tightest AMA-C1 page 5, about 5 mm free; stand-in photos say so in the caption) |
-| 5 · Mechanism 2/2 | Fluoroquinolones; Aminoglycosides; Antifungals; Herpes, interferon; Cytotoxic drugs | AMA-C8, AMA-C9, AMA-C10, AMA-C11, AMA-C12, AMA-C13, AMA-C14 | IN PROGRESS (write, 01 Jan 2027, 12:34 IST) |
+| 5 · Mechanism 2/2 | Fluoroquinolones; Aminoglycosides; Antifungals; Herpes, interferon; Cytotoxic drugs | AMA-C8, AMA-C9, AMA-C10, AMA-C11, AMA-C12, AMA-C13, AMA-C14 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses and numbers looked up one by one, sources in reference 07; NLEM 2022 line for itraconazole and cisplatin not found; all photos are in the library and looked at, a few are stand-ins and their captions say so; quotes matched with the bank; page fit checked with WeasyPrint, not build.py (no Chromium here), so look at AMA-C8 page 4 and AMA-C11 page 4 first when building) |
 
 **Short notes** (29 to prepare, 3 batches)
 
