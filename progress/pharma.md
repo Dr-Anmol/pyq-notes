@@ -175,7 +175,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 5 · Explain why 1/3 | Antimalarials; Amoebiasis; Other beta-lactams; Cytotoxic drugs; TB drugs; Tetracyclines | AMA-B1 (+B13), AMA-B2, AMA-B3 (+B24), AMA-B4, AMA-B5, AMA-B6, AMA-B7, AMA-B8 | IN PROGRESS (write, 01 Jan 2027, 12:37 IST) |
-| 5 · Explain why 2/3 | Aminoglycosides; Leprosy; Primaquine; Amoebiasis; Cotrimoxazole; Fluoroquinolones | AMA-B9, AMA-B10, AMA-B11 (+B23), AMA-B12, AMA-B14, AMA-B15, AMA-B16, AMA-B17 | IN PROGRESS (write, 01 Jan 2027, 12:35 IST) |
+| 5 · Explain why 2/3 | Aminoglycosides; Leprosy; Primaquine; Amoebiasis; Cotrimoxazole; Fluoroquinolones | AMA-B9, AMA-B10, AMA-B11 (+B23), AMA-B12, AMA-B14, AMA-B15, AMA-B16, AMA-B17 | IN PROGRESS (write, 01 Jan 2027, 12:39 IST) |
 | 5 · Explain why 3/3 | Rifampicin; Tetracyclines; Chloroquine; Penicillin; Macrolides; Amoebiasis | AMA-B18, AMA-B19, AMA-B20, AMA-B21, AMA-B22, AMA-B25 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses looked up one by one, sources in reference 07; quotes matched to the bank; 56 photo places, all in library and looked at, no free photo of a probenecid pack found (shown in words), lung macrophages in AMA-B22 and the old German Resochin pack in AMA-B20 are stand-ins and say so; page fit checked with WeasyPrint, not build.py (no Chromium here), every page looked at) |
 
 **Mechanism** (14 to prepare, 2 batches)
