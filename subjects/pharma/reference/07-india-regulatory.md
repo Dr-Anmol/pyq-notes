@@ -750,3 +750,7 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
 - **Liposomal amphotericin drip (C6, D9):** 30 to 60 min; above 5 mg/kg (so the 10 mg/kg kala-azar dose) over 2 hours (UK label, emc 15711).
 - **Doxycycline for malaria prevention (A4, A5, D3, D27):** start 2 days before (ICMR); CDC 1 to 2 days.
 - Same already, no change: antimalarials, HIV drugs, MDT, acyclovir, aminoglycosides, antifungals, albendazole, C. difficile drugs, beta-lactams, monoclonal antibodies.
+
+## Ethics committee and NLEM levels [checked: 1 Jan 2027]
+- Ethics committee, NDCT Rules 2019: at least 7 members, with one lay person, one woman, one legal expert and one independent member (social scientist, NGO, ethicist). At least 5 review the papers: medical scientist, clinician, legal expert, social scientist or ethicist, lay person (PMC7034142).
+- NLEM 2022 levels (PDF on qps.nhsrcindia.org): paracetamol P,S,T; metformin P,S,T; digoxin S,T; lithium S,T.
