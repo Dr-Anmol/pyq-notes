@@ -31,3 +31,8 @@
 #budesonide_respule		500	budesonide,nebuliser,asthma	Budesonide respule for the nebuliser; for HOR-A13, RS-A1 (1 Jan 2027: Commons search was busy, NOT CHECKED)
 #prednisolone_strip_in		500	prednisolone,steroid,tablet	Indian prednisolone strip; for HOR-A13 (1 Jan 2027: a Japanese strip is used as the stand-in)
 #thrush_adult		600	candidiasis,thrush,inhaled steroid	Thrush in an adult on a steroid inhaler; for HOR-A13, RS-A2 (1 Jan 2027: NOT SEARCHED; the baby photo is used)
+#clomiphene_strip_in		500	clomiphene,infertility,tablet	Indian clomiphene 50 mg strip; for HOR-B12 (1 Jan 2027: Commons has no clomiphene category)
+#renal_rickets_xray		700	rickets,ckd,xray	X-ray of rickets caused by kidney failure in a child; for HOR-B15 (1 Jan 2027: open papers searched; phosphate-losing and food rickets are used as stand-ins)
+#alfacalcidol_caps		500	alfacalcidol,capsule,vitamin-d	Alfacalcidol 0.25 µg capsules; for HOR-B15 (1 Jan 2027: none found)
+#oxytocin_ampoule_in		500	oxytocin,ampoule,obstetrics	Indian oxytocin and methylergometrine ampoules; for HOR-B16 (1 Jan 2027: Commons search was busy; a ready-mixed oxytocin bag is used)
+#liothyronine_tab		500	liothyronine,tablet,thyroid	T3 tablets; for HOR-B21 (1 Jan 2027: none found in the thyroid categories)
