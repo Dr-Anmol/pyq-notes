@@ -3733,3 +3733,8 @@ pharma_misc_d2_eyes: {"file": "PMC8614168/cureus-0013-00000019097-i01.jpg", "aut
 pharma_misc_d2_krait: {"file": "File:Common Krait.jpg", "author": "Raju Kidoor", "license": "CC BY-SA 4.0", "desc": "Common krait (Bungarus caeruleus)", "tags": ["snake", "krait"]}
 pharma_misc_d2_milking: {"file": "File:Snake Milking.jpg", "author": "Barry Rogge", "license": "CC BY 2.0", "desc": "Milking a snake for its venom", "tags": ["snake", "venom", "antivenom"]}
 pharma_misc_d2_sawscaled: {"file": "File:Saw-scaled Viper (Echis carinatus) Photographed By Shantanu Kuveskar.jpg", "author": "Shantanu Kuveskar", "license": "CC BY-SA 4.0", "desc": "Saw-scaled viper (Echis carinatus)", "tags": ["snake", "viper"]}
+pharma_misc_d3_cstones: {"file": "PMC9818792/healthcare-11-00002-g005.jpg", "author": "Letavernier et al., PMC9818792", "license": "CC BY 4.0, cropped", "desc": "Two cystine stones: yellow, waxy", "tags": ["cystine", "kidney-stone"]}
+pharma_misc_d3_cystine: {"file": "PMC6254100/bmdcn-8-26-fig2.jpg", "author": "Mohammadi et al., PMC6254100", "license": "CC BY 4.0", "desc": "Cystine crystals in urine: flat hexagons", "tags": ["cystine", "crystal", "urine"]}
+pharma_misc_d3_eps: {"file": "PMC12648526/vzaf060f2.jpg", "author": "Ma et al., PMC12648526", "license": "CC BY 4.0", "desc": "Elastosis perforans serpiginosa", "tags": ["penicillamine", "elastosis", "skin"]}
+pharma_misc_d3_kf: {"file": "File:KF ring 1.jpg", "author": "Imrankabirhossain", "license": "CC BY-SA 4.0", "desc": "Kayser-Fleischer ring", "tags": ["wilson", "kayser-fleischer"]}
+pharma_misc_d3_mri: {"file": "PMC10573579/tohm-13-1-794-g1.jpg", "author": "Mahale et al., PMC10573579", "license": "CC BY 4.0", "desc": "MRI brain in Wilson disease", "tags": ["wilson", "mri"]}
