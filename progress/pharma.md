@@ -9,8 +9,8 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 | Unit 2 (CVS, KID, BLD) | 83 | 83 | 0 | 0 | 0 |
 | Unit 3 (CNS, PNS, AUT) | 89 | 89 | 0 | 0 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 84 | 0 | 0 | 0 |
-| Unit 5 (AMA) | 76 | 38 | 0 | 38 | 0 |
-| **All** | **435** | **397** | **0** | **38** | **21** |
+| Unit 5 (AMA) | 76 | 45 | 0 | 31 | 0 |
+| **All** | **435** | **404** | **0** | **31** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
 - **Next to write:** Unit 2 (24 Dec 2026) and Unit 3 (25 Dec 2026) are fully written, so next is Unit 4. On 1 Jan 2027 five Unit 4 batches were started together (Long questions 3/4 and 4/4, Explain why 1/3 to 3/3). The next free batch is the first Unit 4 row marked `to write`. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
