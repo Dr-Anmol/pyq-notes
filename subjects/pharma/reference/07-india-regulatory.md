@@ -361,7 +361,7 @@ CDSCO gazette notifications page · e-Gazette · PIB releases · NPPA · IPC and
   - Famotidine 40 mg at night or 20 mg twice a day (label). Sucralfate 1 g four times a day, 6 h on the ulcer, 2 h away from other drugs. Misoprostol 200 mcg four times a day. Bismuth subcitrate 120 mg four times a day. Antacid after food: up to 2 h (PMC8966100).
   - Before an H. pylori test: stop the PPI for 2 weeks, antibiotics and bismuth for 4 weeks (PMC12691815); Merck Manual says 1 week for the PPI.
   - Where KDT8 may differ, the page says so: glimepiride top dose, storm doses, Lugol drops, hyoscine and cinnarizine doses, percent of acid stopped.
-  - Searched, no figure found: the pH at which sucralfate turns into a gel (taken off the page); the sleeping pulse that shows a patient is ready for thyroid surgery (80-90 is usual teaching).
+  - Searched, no figure found: the pH at which sucralfate turns into a gel (taken off the page). Resting pulse before thyroid surgery: under 90 (PMC12481699) or under 80 (PMC11668560).
 
 ## Facts for Unit 4 Long questions 3/4 (iodides, T4 and T3, all diabetes drugs, ketoacidosis, insulin, hypoglycaemic coma, steroids in asthma, mifepristone) [checked: 1 Jan 2027, abstracts, guideline summaries, news and search extracts]
 - Type 2 diabetes in India: RSSDI 2026 recommendations (Int J Diabetes Dev Ctries, 5 Nov 2026; read in a South First report of 28 Nov 2026): metformin no longer automatic first drug, choose by heart and kidney risk, weight and cost; screen from age 30; 1-hour glucose 155 or more counts; remission = HbA1c below 6.5% for 3 months without drugs; watch B12.
