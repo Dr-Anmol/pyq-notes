@@ -43,7 +43,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 1 · Mechanism 1/1 | Routes; OP poisoning; Glaucoma; Myasthenia gravis; Anaphylaxis; Atropine; Alpha blockers; Dopamine | GEN-C1, ANS-C1 (+C5), ANS-C2, ANS-C3, ANS-C4, ANS-C6, ANS-C7, ANS-C8 | READY TO BUILD; photos being collected (1 Jan 2027, 13:31 IST) |
+| 1 · Mechanism 1/1 | Routes; OP poisoning; Glaucoma; Myasthenia gravis; Anaphylaxis; Atropine; Alpha blockers; Dopamine | GEN-C1, ANS-C1 (+C5), ANS-C2, ANS-C3, ANS-C4, ANS-C6, ANS-C7, ANS-C8 | READY TO BUILD; photos being collected (1 Jan 2027, 13:41 IST) |
 
 **Short notes** (44 to prepare, 5 batches)
 
