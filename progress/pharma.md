@@ -182,7 +182,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 5 · Mechanism 1/2 | Monoclonal antibodies; Rifampicin; TB drugs; Cytotoxic drugs; Worms; Antifungals; Penicillin | AMA-C1, AMA-C2, AMA-C3, AMA-C4, AMA-C5, AMA-C6, AMA-C7 | IN PROGRESS (write, 01 Jan 2027, 12:18 IST) |
+| 5 · Mechanism 1/2 | Monoclonal antibodies; Rifampicin; TB drugs; Cytotoxic drugs; Worms; Antifungals; Penicillin | AMA-C1, AMA-C2, AMA-C3, AMA-C4, AMA-C5, AMA-C6, AMA-C7 | IN PROGRESS (write, 01 Jan 2027, 12:21 IST) |
 | 5 · Mechanism 2/2 | Fluoroquinolones; Aminoglycosides; Antifungals; Herpes, interferon; Cytotoxic drugs | AMA-C8, AMA-C9, AMA-C10, AMA-C11, AMA-C12, AMA-C13, AMA-C14 | IN PROGRESS (write, 01 Jan 2027, 12:19 IST) |
 
 **Short notes** (29 to prepare, 3 batches)
