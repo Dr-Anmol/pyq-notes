@@ -9,11 +9,11 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 | Unit 2 (CVS, KID, BLD) | 83 | 83 | 0 | 0 | 0 |
 | Unit 3 (CNS, PNS, AUT) | 89 | 89 | 0 | 0 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 84 | 0 | 0 | 0 |
-| Unit 5 (AMA) | 76 | 72 | 0 | 4 | 0 |
-| **All** | **435** | **431** | **0** | **4** | **21** |
+| Unit 5 (AMA) | 76 | 73 | 0 | 3 | 0 |
+| **All** | **435** | **432** | **0** | **3** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
-- **Next to write:** Unit 2 (24 Dec 2026) and Unit 3 (25 Dec 2026) are fully written, so next is Unit 4. On 1 Jan 2027 five Unit 4 batches were started together (Long questions 3/4 and 4/4, Explain why 1/3 to 3/3). The next free batch is the first Unit 4 row marked `to write`. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
+- **Next to write:** Units 1 to 4 are fully written. All 11 Unit 5 batches were started together on 1 Jan 2027; the last ones are the Unit 5 rows below that still say IN PROGRESS. After them pharma has nothing left to write.
 - **New blocks, 22 Dec 2026:** all 108 full-depth files got a viva box, look-alikes, a fuller night-before page and a "Since KDT8" line; 69 got a report or prescription to read. Every page was test-built with `--placeholders`: nothing overflows once the photos are in. PDFs built before this date (Long Batch 1 on 20 Dec, Long Batch 2 on 21 Dec, the samples) don't have them.
 - Who does what, and how to claim a batch: START.md, "How the work is split".
 
@@ -175,7 +175,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 5 · Explain why 1/3 | Antimalarials; Amoebiasis; Other beta-lactams; Cytotoxic drugs; TB drugs; Tetracyclines | AMA-B1 (+B13), AMA-B2, AMA-B3 (+B24), AMA-B4, AMA-B5, AMA-B6, AMA-B7, AMA-B8 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses and numbers looked up one by one, sources in reference 07; quotes matched with the bank; photos all in the library and looked at, 10 stand-ins say so in the caption; no free photo of an imipenem or mesna pack found, so none shown; page fit checked with WeasyPrint, not build.py (no Chromium here), every page looked at) |
-| 5 · Explain why 2/3 | Aminoglycosides; Leprosy; Primaquine; Amoebiasis; Cotrimoxazole; Fluoroquinolones | AMA-B9, AMA-B10, AMA-B11 (+B23), AMA-B12, AMA-B14, AMA-B15, AMA-B16, AMA-B17 | IN PROGRESS (write, 01 Jan 2027, 12:42 IST) |
+| 5 · Explain why 2/3 | Aminoglycosides; Leprosy; Primaquine; Amoebiasis; Cotrimoxazole; Fluoroquinolones | AMA-B9, AMA-B10, AMA-B11 (+B23), AMA-B12, AMA-B14, AMA-B15, AMA-B16, AMA-B17 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; 8 answers cover 9 bank questions, B11 with B23; none flagged; depth check, bank quotes, files and arrowheads pass; every dose looked up, sources in reference/07; page fit checked with WeasyPrint, not build.py (no Chromium here); stand-in: gentamicin for amikacin; no free photo of primaquine or diloxanide packs) |
 | 5 · Explain why 3/3 | Rifampicin; Tetracyclines; Chloroquine; Penicillin; Macrolides; Amoebiasis | AMA-B18, AMA-B19, AMA-B20, AMA-B21, AMA-B22, AMA-B25 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses looked up one by one, sources in reference 07; quotes matched to the bank; 56 photo places, all in library and looked at, no free photo of a probenecid pack found (shown in words), lung macrophages in AMA-B22 and the old German Resochin pack in AMA-B20 are stand-ins and say so; page fit checked with WeasyPrint, not build.py (no Chromium here), every page looked at) |
 
 **Mechanism** (14 to prepare, 2 batches)
@@ -190,7 +190,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 5 · Short notes 1/3 | Herpes, interferon; Other beta-lactams; Chemoprophylaxis; HIV; Chloroquine; Monoclonal antibodies; Resistance, superinfection; Leprosy; Antifungals | AMA-D1, AMA-D2, AMA-D3, AMA-D4, AMA-D5, AMA-D6, AMA-D7, AMA-D8, AMA-D9, AMA-D10 | IN PROGRESS (write, 01 Jan 2027, 12:44 IST) |
-| 5 · Short notes 2/3 | Other beta-lactams; Amoebiasis; Rifampicin; HIV; Aminoglycosides; Resistance, superinfection; Antifungals; Macrolides; Worms | AMA-D11, AMA-D12, AMA-D13, AMA-D14, AMA-D15, AMA-D16, AMA-D17, AMA-D18, AMA-D19, AMA-D20 | IN PROGRESS (write, 01 Jan 2027, 12:43 IST) |
+| 5 · Short notes 2/3 | Other beta-lactams; Amoebiasis; Rifampicin; HIV; Aminoglycosides; Resistance, superinfection; Antifungals; Macrolides; Worms | AMA-D11, AMA-D12, AMA-D13, AMA-D14, AMA-D15, AMA-D16, AMA-D17, AMA-D18, AMA-D19, AMA-D20 | READY TO BUILD (written 01 Jan 2027: AMA-D11 to D20, none flagged; every dose looked up, sources in reference 07; quotes match the bank; depth PASS x10; all 68 charts and sketches and 110 photo places found, photos looked at, 1 stand-in says so (gynaecomastia, AMA-D17); no free photo of an amikacin vial or of orange urine; page fit by WeasyPrint, not build.py (no Chromium), every page looked at; tightest pages: D12 p4, D14 p2, D11 p5, D13 p2, each about 5 mm free) |
 | 5 · Short notes 3/3 | Fluoroquinolones; Resistance, superinfection; Worms; Other beta-lactams; Herpes, interferon; Tetracyclines; Cytotoxic drugs; Antifungals | AMA-D21, AMA-D22, AMA-D23, AMA-D24, AMA-D25, AMA-D26, AMA-D27, AMA-D28, AMA-D29 | READY TO BUILD (written 01 Jan 2027: AMA-D21 to D29, none flagged; every dose looked up, sources in reference 07; quotes match the bank; depth PASS x9; every chart, sketch and photo file found, arrowheads checked; page fit by WeasyPrint, not build.py (no Chromium), all pages looked at; tightest AMA-D28 page 3, about 2 mm free; stand-in photos say so in the caption) |
 
 ## Done
