@@ -167,7 +167,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 5 · Long questions 1/3 | Typhoid; Antimalarials; HIV; Prophylaxis | AMA-A1, AMA-A2 (+A6, A10), AMA-A3, AMA-A4 | IN PROGRESS (write, 01 Jan 2027, 12:01 IST) |
-| 5 · Long questions 2/3 | Antimalarials; HIV; Penicillin; TB drugs | AMA-A5, AMA-A7, AMA-A8, AMA-A9 | to write |
+| 5 · Long questions 2/3 | Antimalarials; HIV; Penicillin; TB drugs | AMA-A5, AMA-A7, AMA-A8, AMA-A9 | IN PROGRESS (write, 01 Jan 2027, 12:01 IST) |
 | 5 · Long questions 3/3 | Rifampicin; TB drugs; Leprosy | AMA-A11, AMA-A12, AMA-A13 | IN PROGRESS (write, 01 Jan 2027, 12:01 IST) |
 
 **Explain why** (22 to prepare, 3 batches)
@@ -189,7 +189,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 5 · Short notes 1/3 | Herpes, interferon; Other beta-lactams; Chemoprophylaxis; HIV; Chloroquine; Monoclonal antibodies; Resistance, superinfection; Leprosy; Antifungals | AMA-D1, AMA-D2, AMA-D3, AMA-D4, AMA-D5, AMA-D6, AMA-D7, AMA-D8, AMA-D9, AMA-D10 | to write |
+| 5 · Short notes 1/3 | Herpes, interferon; Other beta-lactams; Chemoprophylaxis; HIV; Chloroquine; Monoclonal antibodies; Resistance, superinfection; Leprosy; Antifungals | AMA-D1, AMA-D2, AMA-D3, AMA-D4, AMA-D5, AMA-D6, AMA-D7, AMA-D8, AMA-D9, AMA-D10 | IN PROGRESS (write, 01 Jan 2027, 12:01 IST) |
 | 5 · Short notes 2/3 | Other beta-lactams; Amoebiasis; Rifampicin; HIV; Aminoglycosides; Resistance, superinfection; Antifungals; Macrolides; Worms | AMA-D11, AMA-D12, AMA-D13, AMA-D14, AMA-D15, AMA-D16, AMA-D17, AMA-D18, AMA-D19, AMA-D20 | to write |
 | 5 · Short notes 3/3 | Fluoroquinolones; Resistance, superinfection; Worms; Other beta-lactams; Herpes, interferon; Tetracyclines; Cytotoxic drugs; Antifungals | AMA-D21, AMA-D22, AMA-D23, AMA-D24, AMA-D25, AMA-D26, AMA-D27, AMA-D28, AMA-D29 | IN PROGRESS (write, 01 Jan 2027, 12:01 IST) |
 
