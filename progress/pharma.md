@@ -37,13 +37,13 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 1 · Explain why 1/3 | Pharmacovigilance; Bioavailability; Clinical trials; Routes; Clearance, half-life; Modifying factors; Atropine; Anaphylaxis; Glaucoma | GEN-B1, GEN-B2, GEN-B3, GEN-B4, GEN-B5, GEN-B6, GEN-B7, ANS-B1, ANS-B2 (+B7), ANS-B3 | READY TO BUILD (full depth, new blocks in; photos in, 1 Jan 2027: all 22 spaces filled and looked at; stand-ins say so in the caption; page fit checked with WeasyPrint, not build.py (no Chromium here)) |
 | 1 · Explain why 2/3 | Myasthenia gravis; Atropine; Glaucoma; Beta blockers; Dopamine; OP poisoning; Alpha blockers | ANS-B4, ANS-B5, ANS-B6, ANS-B8, ANS-B9 (+B10), ANS-B11, ANS-B12, ANS-B13, ANS-B14, ANS-B15 | READY TO BUILD (full depth, new blocks in; photos in, 1 Jan 2027: all 42 open notes filled, every photo looked at; stand-ins with honest captions: ANS-B4 edrophonium test for the ampoule, ANS-B5 Buscopan box as the one not to take, ANS-B6 slit lamp for the torch test, ANS-B8 pressure study for the Doppler and chilblain-like toes, ANS-B11 army auto-injector for the pralidoxime vial, ANS-B12 two real blood pressure records for the drug packs and a sitting BP check, ANS-B13 eyes before and after neostigmine for the drug packs, ANS-B15 bimatoprost for latanoprost lashes; photos sit side by side and bigger than the notes asked; page fit checked with WeasyPrint, not build.py (no Chromium in that chat); tightest: ANS-B11 page 5 right 2.6 mm, ANS-B12 page 1 right 6.5 mm; the right column of page 5 in ANS-B6 and B12 reaches the bottom margin, as before the photos) |
-| 1 · Explain why 3/3 | Alpha blockers; Receptors, Alzheimer's; Aspirin asthma; Acute asthma; Asthma drugs; Cough | ANS-B16, ANS-B17, RS-B1, RS-B2, RS-B3, RS-B4, RS-B5, RS-B6, RS-B7, RS-B8 | READY TO BUILD (full depth, new blocks in; photos being collected, 01 Jan 2027, 13:55 IST) |
+| 1 · Explain why 3/3 | Alpha blockers; Receptors, Alzheimer's; Aspirin asthma; Acute asthma; Asthma drugs; Cough | ANS-B16, ANS-B17, RS-B1, RS-B2, RS-B3, RS-B4, RS-B5, RS-B6, RS-B7, RS-B8 | READY TO BUILD (full depth, new blocks in; photos in, 1 Jan 2027: 55 open places, 53 filled with photos, 1 with a drawing (classic triad, ANS-B16), 1 left out (montelukast granules sachet, RS-B7: no free photo); stand-ins say so in their captions; page fit checked with WeasyPrint, not build.py (no Chromium here), every page with a new photo was looked at) |
 
 **Mechanism** (8 to prepare, 1 batch)
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 1 · Mechanism 1/1 | Routes; OP poisoning; Glaucoma; Myasthenia gravis; Anaphylaxis; Atropine; Alpha blockers; Dopamine | GEN-C1, ANS-C1 (+C5), ANS-C2, ANS-C3, ANS-C4, ANS-C6, ANS-C7, ANS-C8 | READY TO BUILD; photos being collected (1 Jan 2027, 13:52 IST) |
+| 1 · Mechanism 1/1 | Routes; OP poisoning; Glaucoma; Myasthenia gravis; Anaphylaxis; Atropine; Alpha blockers; Dopamine | GEN-C1, ANS-C1 (+C5), ANS-C2, ANS-C3, ANS-C4, ANS-C6, ANS-C7, ANS-C8 | READY TO BUILD (full depth, new blocks in; photos in, 1 Jan 2027) |
 
 **Short notes** (44 to prepare, 5 batches)
 
@@ -51,7 +51,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 1 · Short notes 1/5 | Pharmacovigilance; Bioavailability; Antagonism; Distribution; Receptors; Essential drugs; Tolerance; Clearance, half-life | GEN-D1, GEN-D2, GEN-D3, GEN-D4, GEN-D5, GEN-D6, GEN-D7, GEN-D8 (+D36), GEN-D9 | READY TO BUILD (full depth, new blocks in; photos in, 1 Jan 2027) |
 | 1 · Short notes 2/5 | Sources, names; Metabolism; Antagonism; Essential drugs; Clinical trials; Clearance, half-life | GEN-D10, GEN-D11, GEN-D12, GEN-D13, GEN-D14, GEN-D15, GEN-D16, GEN-D17, GEN-D18 | READY TO BUILD (full depth, new blocks in; photos in, 1 Jan 2027) |
-| 1 · Short notes 3/5 | Distribution; Essential drugs; Receptors; Antagonism; Metabolism; Sources, names | GEN-D19, GEN-D20, GEN-D21, GEN-D22, GEN-D23, GEN-D24, GEN-D25, GEN-D26, GEN-D27 | READY TO BUILD; photos being collected (01 Jan 2027, 13:52 IST) |
+| 1 · Short notes 3/5 | Distribution; Essential drugs; Receptors; Antagonism; Metabolism; Sources, names | GEN-D19, GEN-D20, GEN-D21, GEN-D22, GEN-D23, GEN-D24, GEN-D25, GEN-D26, GEN-D27 | READY TO BUILD (full depth, new blocks in; photos in, 1 Jan 2027) |
 | 1 · Short notes 4/5 | Receptors; Modifying factors; Metabolism; Clearance, half-life; Essential drugs; Routes; Tolerance | GEN-D28, GEN-D29, GEN-D30, GEN-D31, GEN-D32, GEN-D33, GEN-D34, GEN-D35, GEN-D37 | READY TO BUILD (full depth, new blocks in; photos in, 1 Jan 2027) |
 | 1 · Short notes 5/5 | Routes; Atropine; Myasthenia gravis; Glaucoma; Asthma drugs; Cough | GEN-D38, ANS-D1 (+D4), ANS-D2, ANS-D3, ANS-D5, RS-D1, RS-D2, RS-D3 | READY TO BUILD (full depth, new blocks in); photos being collected (01 Jan 2027, 13:55 IST) |
 
