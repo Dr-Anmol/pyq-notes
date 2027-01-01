@@ -148,7 +148,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 4 · Mechanism 1/3 | Hyperthyroidism; Osteoporosis; Oxytocics; Glucocorticoids; Oral drugs; SERMs; Contraceptives | HOR-C1, HOR-C2, HOR-C3, HOR-C4, HOR-C5, HOR-C6, HOR-C7, HOR-C8, HOR-C9 | IN PROGRESS (write, 01 Jan 2027, 11:25 IST) |
+| 4 · Mechanism 1/3 | Hyperthyroidism; Osteoporosis; Oxytocics; Glucocorticoids; Oral drugs; SERMs; Contraceptives | HOR-C1, HOR-C2, HOR-C3, HOR-C4, HOR-C5, HOR-C6, HOR-C7, HOR-C8, HOR-C9 | IN PROGRESS (write, 01 Jan 2027, 11:29 IST) |
 | 4 · Mechanism 2/3 | Hyperthyroidism; Oxytocics; Antiemetics; Bowel, ORS; Peptic ulcer; Prokinetics | HOR-C10, HOR-C11, GIT-C1, GIT-C2, GIT-C3, GIT-C4, GIT-C5, GIT-C6, GIT-C7 | IN PROGRESS (write, 01 Jan 2027, 11:14 IST) |
 | 4 · Mechanism 3/3 | Prokinetics; Bowel, ORS; Peptic ulcer; Antiemetics | GIT-C8, GIT-C9, GIT-C10, GIT-C11, GIT-C12, GIT-C13, GIT-C14 | IN PROGRESS (write, 01 Jan 2027, 11:26 IST) |
 
