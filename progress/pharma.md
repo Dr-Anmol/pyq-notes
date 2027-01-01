@@ -8,9 +8,9 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 | Unit 1 (GEN, ANS, RS) | 103 | 103 | 0 | 0 | 21 |
 | Unit 2 (CVS, KID, BLD) | 83 | 83 | 0 | 0 | 0 |
 | Unit 3 (CNS, PNS, AUT) | 89 | 89 | 0 | 0 | 0 |
-| Unit 4 (HOR, GIT, MISC) | 84 | 38 | 0 | 46 | 0 |
+| Unit 4 (HOR, GIT, MISC) | 84 | 79 | 0 | 5 | 0 |
 | Unit 5 (AMA) | 76 | 0 | 0 | 76 | 0 |
-| **All** | **435** | **313** | **0** | **122** | **21** |
+| **All** | **435** | **354** | **0** | **81** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
 - **Next to write:** Unit 2 (24 Dec 2026) and Unit 3 (25 Dec 2026) are fully written, so next is Unit 4. On 1 Jan 2027 five Unit 4 batches were started together (Long questions 3/4 and 4/4, Explain why 1/3 to 3/3). The next free batch is the first Unit 4 row marked `to write`. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
@@ -149,16 +149,16 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 4 · Mechanism 1/3 | Hyperthyroidism; Osteoporosis; Oxytocics; Glucocorticoids; Oral drugs; SERMs; Contraceptives | HOR-C1, HOR-C2, HOR-C3, HOR-C4, HOR-C5, HOR-C6, HOR-C7, HOR-C8, HOR-C9 | IN PROGRESS (write, 01 Jan 2027, 11:42 IST) |
-| 4 · Mechanism 2/3 | Hyperthyroidism; Oxytocics; Antiemetics; Bowel, ORS; Peptic ulcer; Prokinetics | HOR-C10, HOR-C11, GIT-C1, GIT-C2, GIT-C3, GIT-C4, GIT-C5, GIT-C6, GIT-C7 | IN PROGRESS (write, 01 Jan 2027, 11:42 IST) |
-| 4 · Mechanism 3/3 | Prokinetics; Bowel, ORS; Peptic ulcer; Antiemetics | GIT-C8, GIT-C9, GIT-C10, GIT-C11, GIT-C12, GIT-C13, GIT-C14 | IN PROGRESS (write, 01 Jan 2027, 11:41 IST) |
+| 4 · Mechanism 2/3 | Hyperthyroidism; Oxytocics; Antiemetics; Bowel, ORS; Peptic ulcer; Prokinetics | HOR-C10, HOR-C11, GIT-C1, GIT-C2, GIT-C3, GIT-C4, GIT-C5, GIT-C6, GIT-C7 | IN PROGRESS (write, 01 Jan 2027, 11:49 IST) |
+| 4 · Mechanism 3/3 | Prokinetics; Bowel, ORS; Peptic ulcer; Antiemetics | GIT-C8, GIT-C9, GIT-C10, GIT-C11, GIT-C12, GIT-C13, GIT-C14 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses and numbers looked up one by one, sources in reference 07; quotes matched with the bank; photos in the library and looked at, stand-ins say so; no photo of a sucralfate pack found, a drawing is used; page fit checked with WeasyPrint, not build.py (no Chromium here), every page looked at: 42 pages with night-before) |
 
 **Short notes** (21 to prepare, 3 batches)
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 4 · Short notes 1/3 | SERMs; Oral drugs; Ketoacidosis; Osteoporosis; Insulin; Contraceptives | HOR-D1, HOR-D2, HOR-D3, HOR-D4, HOR-D5, HOR-D6, HOR-D7 (+D12, D14) | IN PROGRESS (write, 01 Jan 2027, 11:40 IST) |
-| 4 · Short notes 2/3 | Anabolic steroids; Oral drugs; Oxytocics; Hyperthyroidism; Glucocorticoids; Peptic ulcer; Antiemetics | HOR-D8, HOR-D9, HOR-D10, HOR-D11, HOR-D13, GIT-D1, GIT-D2 | IN PROGRESS (write, 01 Jan 2027, 11:42 IST) |
-| 4 · Short notes 3/3 | Bowel, ORS; Prokinetics; Interferons, toxoid; Antidotes | GIT-D3, GIT-D4, MISC-D1, MISC-D2, MISC-D3, MISC-D4, MISC-D5 | IN PROGRESS (write, 01 Jan 2027, 11:40 IST) |
+| 4 · Short notes 1/3 | SERMs; Oral drugs; Ketoacidosis; Osteoporosis; Insulin; Contraceptives | HOR-D1, HOR-D2, HOR-D3, HOR-D4, HOR-D5, HOR-D6, HOR-D7 (+D12, D14) | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses and numbers looked up one by one, sources in reference 07; quotes matched with the bank; 69 photos, all in the library and looked at, two stand-ins say so in the caption: food-pipe ulcers in HOR-D4, hysteroscopy polyp in HOR-D6; no Chromium here, so build.py was not used: pages made with WeasyPrint and looked at, 42 pages with night-before, tightest column HOR-D4 page 5 with 4 mm spare) |
+| 4 · Short notes 2/3 | Anabolic steroids; Oral drugs; Oxytocics; Hyperthyroidism; Glucocorticoids; Peptic ulcer; Antiemetics | HOR-D8, HOR-D9, HOR-D10, HOR-D11, HOR-D13, GIT-D1, GIT-D2 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses and numbers looked up one by one, sources in reference 07; quotes matched with the bank; 68 photos, all in the library and looked at, stand-ins say so in the caption; page fit checked with WeasyPrint, not build.py (no Chromium here), every page looked at: 42 pages with night-before) |
+| 4 · Short notes 3/3 | Bowel, ORS; Prokinetics; Interferons, toxoid; Antidotes | GIT-D3, GIT-D4, MISC-D1, MISC-D2, MISC-D3, MISC-D4, MISC-D5 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses and numbers looked up one by one, sources in reference 07; all photos are in the library and looked at, a few are stand-ins and their captions say so; quotes matched with the bank; page fit checked with WeasyPrint, not build.py (no Chromium here), so look at MISC-D4 pages 4 and 5, GIT-D3 page 5 and MISC-D2 page 1 first when building) |
 
 ### Pharma Unit 5 (AMA)
 
