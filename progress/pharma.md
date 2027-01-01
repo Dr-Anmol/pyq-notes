@@ -142,7 +142,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 4 · Explain why 1/3 | SERMs; Oral drugs; Oxytocics; Long-term steroids; Osteoporosis; Hyperthyroidism | HOR-B1, HOR-B2, HOR-B3 (+B5, B9), HOR-B4 (+B18), HOR-B6 (+B14), HOR-B7, HOR-B8 (+B13), HOR-B10 | IN PROGRESS (write, 01 Jan 2027, 10:41 IST) |
 | 4 · Explain why 2/3 | Glucocorticoids; SERMs; Osteoporosis; Oxytocics; Sildenafil; Ketoacidosis; Contraceptives; Hypothyroidism | HOR-B11, HOR-B12, HOR-B15, HOR-B16, HOR-B17, HOR-B19, HOR-B20, HOR-B21 | IN PROGRESS (write, 01 Jan 2027, 10:47 IST) |
-| 4 · Explain why 3/3 | Transplant drugs; Glucocorticoids; Osteoporosis; Antiemetics; Prokinetics; Antidotes | HOR-B22, HOR-B23, HOR-B24, GIT-B1, GIT-B2, MISC-B1 | IN PROGRESS (write, 01 Jan 2027, 10:46 IST) |
+| 4 · Explain why 3/3 | Transplant drugs; Glucocorticoids; Osteoporosis; Antiemetics; Prokinetics; Antidotes | HOR-B22, HOR-B23, HOR-B24, GIT-B1, GIT-B2, MISC-B1 | IN PROGRESS (write, 01 Jan 2027, 10:49 IST) |
 
 **Mechanism** (25 to prepare, 3 batches)
 
