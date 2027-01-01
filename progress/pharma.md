@@ -113,7 +113,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 3 · Mechanism 1/3 | Lithium; IV anaesthetics; Antidepressants; Benzodiazepines; Premedication; Naloxone, methadone; Local anaesthetics; Morphine | CNS-C1, CNS-C2, CNS-C3, CNS-C4, CNS-C5, CNS-C6, CNS-C7 (+C10), CNS-C8 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 48 pages with night-before) · dose check in progress (1 Jan 2027, 13:32 IST) |
+| 3 · Mechanism 1/3 | Lithium; IV anaesthetics; Antidepressants; Benzodiazepines; Premedication; Naloxone, methadone; Local anaesthetics; Morphine | CNS-C1, CNS-C2, CNS-C3, CNS-C4, CNS-C5, CNS-C6, CNS-C7 (+C10), CNS-C8 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 48 pages with night-before) · doses looked up, 1 Jan 2027 |
 | 3 · Mechanism 2/3 | Muscle relaxants; Premedication; Antihistamines; Prostaglandins; Aspirin; Paracetamol; Gout | CNS-C9, CNS-C11, AUT-C1, AUT-C2, AUT-C3, AUT-C4 (+C10), AUT-C5, AUT-C6 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 48 pages with night-before) |
 | 3 · Mechanism 3/3 | Migraine; Gout; Rheumatoid arthritis; Aspirin | AUT-C7, AUT-C8, AUT-C9, AUT-C11, AUT-C12, AUT-C13 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 36 pages with night-before; dose check IN PROGRESS, 1 Jan 2027, 13:31 IST) |
 
