@@ -8,9 +8,9 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 | Unit 1 (GEN, ANS, RS) | 103 | 103 | 0 | 0 | 21 |
 | Unit 2 (CVS, KID, BLD) | 83 | 83 | 0 | 0 | 0 |
 | Unit 3 (CNS, PNS, AUT) | 89 | 89 | 0 | 0 | 0 |
-| Unit 4 (HOR, GIT, MISC) | 84 | 33 | 0 | 51 | 0 |
+| Unit 4 (HOR, GIT, MISC) | 84 | 38 | 0 | 46 | 0 |
 | Unit 5 (AMA) | 76 | 0 | 0 | 76 | 0 |
-| **All** | **435** | **308** | **0** | **127** | **21** |
+| **All** | **435** | **313** | **0** | **122** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
 - **Next to write:** Unit 2 (24 Dec 2026) and Unit 3 (25 Dec 2026) are fully written, so next is Unit 4. On 1 Jan 2027 five Unit 4 batches were started together (Long questions 3/4 and 4/4, Explain why 1/3 to 3/3). The next free batch is the first Unit 4 row marked `to write`. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
@@ -133,14 +133,14 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 4 · Long questions 1/4 | Oral drugs; Glucocorticoids; Contraceptives; Ketoacidosis | HOR-A1, HOR-A2 (+A10), HOR-A3, HOR-A4 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 36 pages with night-before) |
 | 4 · Long questions 2/4 | Hyperthyroidism; Insulin; Contraceptives; Oral drugs | HOR-A5, HOR-A6, HOR-A7, HOR-A8 (+A15) | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 43 pages with night-before) |
-| 4 · Long questions 3/4 | Hypothyroidism; Ketoacidosis; Insulin; Glucocorticoids | HOR-A9, HOR-A11 (+A17), HOR-A12, HOR-A13 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; all photos are in the library, a few are stand-ins; page fit checked with WeasyPrint, not build.py (no Chromium here), every column has 3 mm or more to spare and every page was looked at: 42 pages with night-before) |
+| 4 · Long questions 3/4 | Hypothyroidism; Ketoacidosis; Insulin; Glucocorticoids | HOR-A9, HOR-A11 (+A17), HOR-A12, HOR-A13 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; every dose looked up the same day; all photos are in the library, a few are stand-ins; page fit checked with WeasyPrint, not build.py (no Chromium here), every column has 3 mm or more to spare and every page was looked at: 42 pages with night-before) |
 | 4 · Long questions 4/4 | Insulin; Hyperthyroidism; Antiemetics; Peptic ulcer | HOR-A14, HOR-A16, GIT-A1, GIT-A2 (+A3, A4) | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; all photos are in the library, a few are stand-ins; page fit checked with WeasyPrint, not build.py (no Chromium in that chat), every page looked at: 42 pages with night-before) |
 
 **Explain why** (22 to prepare, 3 batches)
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 4 · Explain why 1/3 | SERMs; Oral drugs; Oxytocics; Long-term steroids; Osteoporosis; Hyperthyroidism | HOR-B1, HOR-B2, HOR-B3 (+B5, B9), HOR-B4 (+B18), HOR-B6 (+B14), HOR-B7, HOR-B8 (+B13), HOR-B10 | IN PROGRESS (write, 01 Jan 2027, 10:41 IST) |
+| 4 · Explain why 1/3 | SERMs; Oral drugs; Oxytocics; Long-term steroids; Osteoporosis; Hyperthyroidism | HOR-B1, HOR-B2, HOR-B3 (+B5, B9), HOR-B4 (+B18), HOR-B6 (+B14), HOR-B7, HOR-B8 (+B13), HOR-B10 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses and numbers looked up one by one, sources in reference 07; quotes matched with the bank; all photos are in the library and looked at, a few are stand-ins and their captions say so; page fit checked with WeasyPrint, not build.py (no Chromium in that chat), every page looked at: 48 pages with night-before) |
 | 4 · Explain why 2/3 | Glucocorticoids; SERMs; Osteoporosis; Oxytocics; Sildenafil; Ketoacidosis; Contraceptives; Hypothyroidism | HOR-B11, HOR-B12, HOR-B15, HOR-B16, HOR-B17, HOR-B19, HOR-B20, HOR-B21 | IN PROGRESS (write, 01 Jan 2027, 10:51 IST) |
 | 4 · Explain why 3/3 | Transplant drugs; Glucocorticoids; Osteoporosis; Antiemetics; Prokinetics; Antidotes | HOR-B22, HOR-B23, HOR-B24, GIT-B1, GIT-B2, MISC-B1 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses and numbers looked up one by one, sources in reference 07; all photos are in the library and looked at, a few are stand-ins and their captions say so; quotes matched with the bank; page fit checked with WeasyPrint, not build.py (no Chromium here), every column has 6 mm or more to spare and every page was looked at: 36 pages with night-before) |
 

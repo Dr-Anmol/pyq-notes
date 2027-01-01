@@ -36,3 +36,5 @@
 #alfacalcidol_caps		500	alfacalcidol,capsule,vitamin-d	Alfacalcidol 0.25 µg capsules; for HOR-B15 (1 Jan 2027: none found)
 #oxytocin_ampoule_in		500	oxytocin,ampoule,obstetrics	Indian oxytocin and methylergometrine ampoules; for HOR-B16 (1 Jan 2027: Commons search was busy; a ready-mixed oxytocin bag is used)
 #liothyronine_tab		500	liothyronine,tablet,thyroid	T3 tablets; for HOR-B21 (1 Jan 2027: none found in the thyroid categories)
+#ergometrine_ampoule	500	ergometrine,oxytocic,ampoule	Methylergometrine or ergometrine ampoule; for HOR-B3, HOR-B16, HOR-C11 (1 Jan 2027: open papers, Wikipedia article and Commons search: none; HOR-B3 uses the ergot fungus)
+#teriparatide_pen	500	teriparatide,pen,osteoporosis	Teriparatide pen (Forteo, Terifrac); for HOR-B7 (1 Jan 2027: open papers, Wikipedia article and Commons search: none; HOR-B7 uses an insulin pen and says so)
