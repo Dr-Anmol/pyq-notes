@@ -3737,3 +3737,5 @@ pharma_misc_d2_eyes: {"file": "PMC8614168/cureus-0013-00000019097-i01.jpg", "aut
 pharma_misc_d2_krait: {"file": "File:Common Krait.jpg", "author": "Raju Kidoor", "license": "CC BY-SA 4.0", "desc": "Common krait (Bungarus caeruleus)", "tags": ["snake", "krait"]}
 pharma_misc_d2_milking: {"file": "File:Snake Milking.jpg", "author": "Barry Rogge", "license": "CC BY 2.0", "desc": "Milking a snake for its venom", "tags": ["snake", "venom", "antivenom"]}
 pharma_misc_d2_sawscaled: {"file": "File:Saw-scaled Viper (Echis carinatus) Photographed By Shantanu Kuveskar.jpg", "author": "Shantanu Kuveskar", "license": "CC BY-SA 4.0", "desc": "Saw-scaled viper (Echis carinatus)", "tags": ["snake", "viper"]}
+pharma_hor_d2_jardiance: {"file": "File:Jardiance 10mg tablets.jpg", "author": "Grendelkhan", "license": "CC BY-SA 4.0", "desc": "Empagliflozin 10 mg tablets, both faces", "tags": ["empagliflozin", "sglt2", "tablet"]}
+pharma_hor_d2_toe: {"file": "PMC10377911/diagnostics-13-02366-g004.jpg", "author": "Ardelean et al., PMC10377911", "license": "CC BY 4.0", "desc": "Diabetic foot ulcer after a toe was removed", "tags": ["diabetic-foot", "amputation", "ulcer"]}
