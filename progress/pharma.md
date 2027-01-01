@@ -88,7 +88,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 2 · Short notes 1/2 | Antihypertensives; ACE inhibitors, ARBs; Digoxin; Furosemide; Thrombolytics; Iron | CVS-D1, CVS-D2, CVS-D3, KID-D1, BLD-D1, BLD-D2 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at) |
-| 2 · Short notes 2/2 | Thrombolytics; Heparin; Erythropoietin; Iron | BLD-D3, BLD-D4, BLD-D5, BLD-D6, BLD-D7, BLD-D8 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at) |
+| 2 · Short notes 2/2 | Thrombolytics; Heparin; Erythropoietin; Iron | BLD-D3, BLD-D4, BLD-D5, BLD-D6, BLD-D7, BLD-D8 | READY TO BUILD (full depth, new blocks in; written 24 Dec 2026; all photos are in the library, every page test-built and looked at; dose check in progress, 01 Jan 2027, 13:31 IST) |
 
 ### Pharma Unit 3 (CNS + PNS + AUT)
 
@@ -121,9 +121,9 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 3 · Short notes 1/3 | Antipsychotics; IV anaesthetics; Prazosin; Premedication; Benzodiazepines; Muscle relaxants; Lithium | CNS-D1, CNS-D2, CNS-D3, CNS-D4, CNS-D5, CNS-D6, CNS-D7 (+D11) | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 42 pages with night-before) |
+| 3 · Short notes 1/3 | Antipsychotics; IV anaesthetics; Prazosin; Premedication; Benzodiazepines; Muscle relaxants; Lithium | CNS-D1, CNS-D2, CNS-D3, CNS-D4, CNS-D5, CNS-D6, CNS-D7 (+D11) | READY TO BUILD (dose check IN PROGRESS, 01 Jan 2027, 13:31 IST; full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 42 pages with night-before) |
 | 3 · Short notes 2/3 | Levodopa; IV anaesthetics; Phenytoin, carbamazepine; Valproate; Local anaesthetics; Antidepressants | CNS-D8, CNS-D9, CNS-D10, CNS-D12, CNS-D13, CNS-D14, PNS-D1 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 42 pages with night-before) |
-| 3 · Short notes 3/3 | Rheumatoid arthritis; Prostaglandins; Gout; Antihistamines; Paracetamol | AUT-D1, AUT-D2, AUT-D3, AUT-D4, AUT-D5, AUT-D6, AUT-D7 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 42 pages with night-before) |
+| 3 · Short notes 3/3 | Rheumatoid arthritis; Prostaglandins; Gout; Antihistamines; Paracetamol | AUT-D1, AUT-D2, AUT-D3, AUT-D4, AUT-D5, AUT-D6, AUT-D7 | READY TO BUILD (dose check in progress, 01 Jan 2027, 13:31 IST; full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 42 pages with night-before) |
 
 ### Pharma Unit 4 (HOR + GIT + MISC)
 
