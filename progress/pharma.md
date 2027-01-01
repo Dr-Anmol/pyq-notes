@@ -167,7 +167,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 5 · Long questions 1/3 | Typhoid; Antimalarials; HIV; Prophylaxis | AMA-A1, AMA-A2 (+A6, A10), AMA-A3, AMA-A4 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses and numbers looked up one by one, sources in reference 07; quotes matched with the bank; photos in the library and looked at, stand-ins say so in the caption; page fit checked with WeasyPrint, not build.py (no Chromium here), every page looked at: 42 pages with night-before) |
-| 5 · Long questions 2/3 | Antimalarials; HIV; Penicillin; TB drugs | AMA-A5, AMA-A7, AMA-A8, AMA-A9 | IN PROGRESS (write, 01 Jan 2027, 12:36 IST) |
+| 5 · Long questions 2/3 | Antimalarials; HIV; Penicillin; TB drugs | AMA-A5, AMA-A7, AMA-A8, AMA-A9 | IN PROGRESS (write, 01 Jan 2027, 12:41 IST) |
 | 5 · Long questions 3/3 | Rifampicin; TB drugs; Leprosy | AMA-A11, AMA-A12, AMA-A13 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses looked up one by one, sources in reference 07; quotes matched to the bank; photos all in library and looked at, stand-ins say so; page fit checked with WeasyPrint, not build.py (no Chromium here), every page looked at) |
 
 **Explain why** (22 to prepare, 3 batches)
