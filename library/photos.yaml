@@ -3756,3 +3756,5 @@ pharma_misc_d3_cystine: {"file": "PMC6254100/bmdcn-8-26-fig2.jpg", "author": "Mo
 pharma_misc_d3_eps: {"file": "PMC12648526/vzaf060f2.jpg", "author": "Ma et al., PMC12648526", "license": "CC BY 4.0", "desc": "Elastosis perforans serpiginosa", "tags": ["penicillamine", "elastosis", "skin"]}
 pharma_misc_d3_kf: {"file": "File:KF ring 1.jpg", "author": "Imrankabirhossain", "license": "CC BY-SA 4.0", "desc": "Kayser-Fleischer ring", "tags": ["wilson", "kayser-fleischer"]}
 pharma_misc_d3_mri: {"file": "PMC10573579/tohm-13-1-794-g1.jpg", "author": "Mahale et al., PMC10573579", "license": "CC BY 4.0", "desc": "MRI brain in Wilson disease", "tags": ["wilson", "mri"]}
+pharma_hor_d2_jardiance: {"file": "File:Jardiance 10mg tablets.jpg", "author": "Grendelkhan", "license": "CC BY-SA 4.0", "desc": "Empagliflozin 10 mg tablets, both faces", "tags": ["empagliflozin", "sglt2", "tablet"]}
+pharma_hor_d2_toe: {"file": "PMC10377911/diagnostics-13-02366-g004.jpg", "author": "Ardelean et al., PMC10377911", "license": "CC BY 4.0", "desc": "Diabetic foot ulcer after a toe was removed", "tags": ["diabetic-foot", "amputation", "ulcer"]}
