@@ -9,8 +9,8 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 | Unit 2 (CVS, KID, BLD) | 83 | 83 | 0 | 0 | 0 |
 | Unit 3 (CNS, PNS, AUT) | 89 | 89 | 0 | 0 | 0 |
 | Unit 4 (HOR, GIT, MISC) | 84 | 84 | 0 | 0 | 0 |
-| Unit 5 (AMA) | 76 | 55 | 0 | 21 | 0 |
-| **All** | **435** | **414** | **0** | **21** | **21** |
+| Unit 5 (AMA) | 76 | 61 | 0 | 15 | 0 |
+| **All** | **435** | **420** | **0** | **15** | **21** |
 
 - **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
 - **Next to write:** Unit 2 (24 Dec 2026) and Unit 3 (25 Dec 2026) are fully written, so next is Unit 4. On 1 Jan 2027 five Unit 4 batches were started together (Long questions 3/4 and 4/4, Explain why 1/3 to 3/3). The next free batch is the first Unit 4 row marked `to write`. Anmol's usual plan is to do Patho Unit 1 and Micro Unit 1 first, but that is not a fixed rule: when he asks for pharma, write pharma (subjects/STYLE.md item 10).
@@ -166,16 +166,16 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 5 · Long questions 1/3 | Typhoid; Antimalarials; HIV; Prophylaxis | AMA-A1, AMA-A2 (+A6, A10), AMA-A3, AMA-A4 | IN PROGRESS (write, 01 Jan 2027, 12:34 IST) |
-| 5 · Long questions 2/3 | Antimalarials; HIV; Penicillin; TB drugs | AMA-A5, AMA-A7, AMA-A8, AMA-A9 | IN PROGRESS (write, 01 Jan 2027, 12:31 IST) |
+| 5 · Long questions 1/3 | Typhoid; Antimalarials; HIV; Prophylaxis | AMA-A1, AMA-A2 (+A6, A10), AMA-A3, AMA-A4 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses and numbers looked up one by one, sources in reference 07; quotes matched with the bank; photos in the library and looked at, stand-ins say so in the caption; page fit checked with WeasyPrint, not build.py (no Chromium here), every page looked at: 42 pages with night-before) |
+| 5 · Long questions 2/3 | Antimalarials; HIV; Penicillin; TB drugs | AMA-A5, AMA-A7, AMA-A8, AMA-A9 | IN PROGRESS (write, 01 Jan 2027, 12:36 IST) |
 | 5 · Long questions 3/3 | Rifampicin; TB drugs; Leprosy | AMA-A11, AMA-A12, AMA-A13 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses looked up one by one, sources in reference 07; quotes matched to the bank; photos all in library and looked at, stand-ins say so; page fit checked with WeasyPrint, not build.py (no Chromium here), every page looked at) |
 
 **Explain why** (22 to prepare, 3 batches)
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 5 · Explain why 1/3 | Antimalarials; Amoebiasis; Other beta-lactams; Cytotoxic drugs; TB drugs; Tetracyclines | AMA-B1 (+B13), AMA-B2, AMA-B3 (+B24), AMA-B4, AMA-B5, AMA-B6, AMA-B7, AMA-B8 | IN PROGRESS (write, 01 Jan 2027, 12:34 IST) |
-| 5 · Explain why 2/3 | Aminoglycosides; Leprosy; Primaquine; Amoebiasis; Cotrimoxazole; Fluoroquinolones | AMA-B9, AMA-B10, AMA-B11 (+B23), AMA-B12, AMA-B14, AMA-B15, AMA-B16, AMA-B17 | IN PROGRESS (write, 01 Jan 2027, 12:32 IST) |
+| 5 · Explain why 1/3 | Antimalarials; Amoebiasis; Other beta-lactams; Cytotoxic drugs; TB drugs; Tetracyclines | AMA-B1 (+B13), AMA-B2, AMA-B3 (+B24), AMA-B4, AMA-B5, AMA-B6, AMA-B7, AMA-B8 | IN PROGRESS (write, 01 Jan 2027, 12:37 IST) |
+| 5 · Explain why 2/3 | Aminoglycosides; Leprosy; Primaquine; Amoebiasis; Cotrimoxazole; Fluoroquinolones | AMA-B9, AMA-B10, AMA-B11 (+B23), AMA-B12, AMA-B14, AMA-B15, AMA-B16, AMA-B17 | IN PROGRESS (write, 01 Jan 2027, 12:35 IST) |
 | 5 · Explain why 3/3 | Rifampicin; Tetracyclines; Chloroquine; Penicillin; Macrolides; Amoebiasis | AMA-B18, AMA-B19, AMA-B20, AMA-B21, AMA-B22, AMA-B25 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses looked up one by one, sources in reference 07; quotes matched to the bank; 56 photo places, all in library and looked at, no free photo of a probenecid pack found (shown in words), lung macrophages in AMA-B22 and the old German Resochin pack in AMA-B20 are stand-ins and say so; page fit checked with WeasyPrint, not build.py (no Chromium here), every page looked at) |
 
 **Mechanism** (14 to prepare, 2 batches)
@@ -183,14 +183,14 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 5 · Mechanism 1/2 | Monoclonal antibodies; Rifampicin; TB drugs; Cytotoxic drugs; Worms; Antifungals; Penicillin | AMA-C1, AMA-C2, AMA-C3, AMA-C4, AMA-C5, AMA-C6, AMA-C7 | READY TO BUILD (written 01 Jan 2027: AMA-C1 to C7, none flagged; doses looked up, sources in reference 07; quotes match the bank; depth PASS x7; every chart, sketch and photo file found; page fit by WeasyPrint, not build.py (no Chromium), all pages looked at; tightest AMA-C1 page 5, about 5 mm free; stand-in photos say so in the caption) |
-| 5 · Mechanism 2/2 | Fluoroquinolones; Aminoglycosides; Antifungals; Herpes, interferon; Cytotoxic drugs | AMA-C8, AMA-C9, AMA-C10, AMA-C11, AMA-C12, AMA-C13, AMA-C14 | IN PROGRESS (write, 01 Jan 2027, 12:34 IST) |
+| 5 · Mechanism 2/2 | Fluoroquinolones; Aminoglycosides; Antifungals; Herpes, interferon; Cytotoxic drugs | AMA-C8, AMA-C9, AMA-C10, AMA-C11, AMA-C12, AMA-C13, AMA-C14 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses and numbers looked up one by one, sources in reference 07; NLEM 2022 line for itraconazole and cisplatin not found; all photos are in the library and looked at, a few are stand-ins and their captions say so; quotes matched with the bank; page fit checked with WeasyPrint, not build.py (no Chromium here), so look at AMA-C8 page 4 and AMA-C11 page 4 first when building) |
 
 **Short notes** (29 to prepare, 3 batches)
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 5 · Short notes 1/3 | Herpes, interferon; Other beta-lactams; Chemoprophylaxis; HIV; Chloroquine; Monoclonal antibodies; Resistance, superinfection; Leprosy; Antifungals | AMA-D1, AMA-D2, AMA-D3, AMA-D4, AMA-D5, AMA-D6, AMA-D7, AMA-D8, AMA-D9, AMA-D10 | IN PROGRESS (write, 01 Jan 2027, 12:33 IST) |
-| 5 · Short notes 2/3 | Other beta-lactams; Amoebiasis; Rifampicin; HIV; Aminoglycosides; Resistance, superinfection; Antifungals; Macrolides; Worms | AMA-D11, AMA-D12, AMA-D13, AMA-D14, AMA-D15, AMA-D16, AMA-D17, AMA-D18, AMA-D19, AMA-D20 | IN PROGRESS (write, 01 Jan 2027, 12:33 IST) |
+| 5 · Short notes 1/3 | Herpes, interferon; Other beta-lactams; Chemoprophylaxis; HIV; Chloroquine; Monoclonal antibodies; Resistance, superinfection; Leprosy; Antifungals | AMA-D1, AMA-D2, AMA-D3, AMA-D4, AMA-D5, AMA-D6, AMA-D7, AMA-D8, AMA-D9, AMA-D10 | IN PROGRESS (write, 01 Jan 2027, 12:36 IST) |
+| 5 · Short notes 2/3 | Other beta-lactams; Amoebiasis; Rifampicin; HIV; Aminoglycosides; Resistance, superinfection; Antifungals; Macrolides; Worms | AMA-D11, AMA-D12, AMA-D13, AMA-D14, AMA-D15, AMA-D16, AMA-D17, AMA-D18, AMA-D19, AMA-D20 | IN PROGRESS (write, 01 Jan 2027, 12:36 IST) |
 | 5 · Short notes 3/3 | Fluoroquinolones; Resistance, superinfection; Worms; Other beta-lactams; Herpes, interferon; Tetracyclines; Cytotoxic drugs; Antifungals | AMA-D21, AMA-D22, AMA-D23, AMA-D24, AMA-D25, AMA-D26, AMA-D27, AMA-D28, AMA-D29 | IN PROGRESS (write, 01 Jan 2027, 12:34 IST) |
 
 ## Done
