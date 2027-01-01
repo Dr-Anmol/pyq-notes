@@ -166,7 +166,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 5 · Long questions 1/3 | Typhoid; Antimalarials; HIV; Prophylaxis | AMA-A1, AMA-A2 (+A6, A10), AMA-A3, AMA-A4 | IN PROGRESS (write, 01 Jan 2027, 12:27 IST) |
+| 5 · Long questions 1/3 | Typhoid; Antimalarials; HIV; Prophylaxis | AMA-A1, AMA-A2 (+A6, A10), AMA-A3, AMA-A4 | IN PROGRESS (write, 01 Jan 2027, 12:34 IST) |
 | 5 · Long questions 2/3 | Antimalarials; HIV; Penicillin; TB drugs | AMA-A5, AMA-A7, AMA-A8, AMA-A9 | IN PROGRESS (write, 01 Jan 2027, 12:31 IST) |
 | 5 · Long questions 3/3 | Rifampicin; TB drugs; Leprosy | AMA-A11, AMA-A12, AMA-A13 | READY TO BUILD (full depth, new blocks in; written 1 Jan 2027; none flagged; doses looked up one by one, sources in reference 07; quotes matched to the bank; photos all in library and looked at, stand-ins say so; page fit checked with WeasyPrint, not build.py (no Chromium here), every page looked at) |
 
@@ -183,7 +183,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 5 · Mechanism 1/2 | Monoclonal antibodies; Rifampicin; TB drugs; Cytotoxic drugs; Worms; Antifungals; Penicillin | AMA-C1, AMA-C2, AMA-C3, AMA-C4, AMA-C5, AMA-C6, AMA-C7 | IN PROGRESS (write, 01 Jan 2027, 12:33 IST) |
-| 5 · Mechanism 2/2 | Fluoroquinolones; Aminoglycosides; Antifungals; Herpes, interferon; Cytotoxic drugs | AMA-C8, AMA-C9, AMA-C10, AMA-C11, AMA-C12, AMA-C13, AMA-C14 | IN PROGRESS (write, 01 Jan 2027, 12:32 IST) |
+| 5 · Mechanism 2/2 | Fluoroquinolones; Aminoglycosides; Antifungals; Herpes, interferon; Cytotoxic drugs | AMA-C8, AMA-C9, AMA-C10, AMA-C11, AMA-C12, AMA-C13, AMA-C14 | IN PROGRESS (write, 01 Jan 2027, 12:34 IST) |
 
 **Short notes** (29 to prepare, 3 batches)
 
