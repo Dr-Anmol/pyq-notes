@@ -133,16 +133,16 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 4 · Long questions 1/4 | Oral drugs; Glucocorticoids; Contraceptives; Ketoacidosis | HOR-A1, HOR-A2 (+A10), HOR-A3, HOR-A4 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 36 pages with night-before) |
 | 4 · Long questions 2/4 | Hyperthyroidism; Insulin; Contraceptives; Oral drugs | HOR-A5, HOR-A6, HOR-A7, HOR-A8 (+A15) | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 43 pages with night-before) |
-| 4 · Long questions 3/4 | Hypothyroidism; Ketoacidosis; Insulin; Glucocorticoids | HOR-A9, HOR-A11 (+A17), HOR-A12, HOR-A13 | IN PROGRESS (write, 01 Jan 2027, 10:33 IST) |
-| 4 · Long questions 4/4 | Insulin; Hyperthyroidism; Antiemetics; Peptic ulcer | HOR-A14, HOR-A16, GIT-A1, GIT-A2 (+A3, A4) | IN PROGRESS (write, 01 Jan 2027, 10:23 IST) |
+| 4 · Long questions 3/4 | Hypothyroidism; Ketoacidosis; Insulin; Glucocorticoids | HOR-A9, HOR-A11 (+A17), HOR-A12, HOR-A13 | IN PROGRESS (write, 01 Jan 2027, 10:39 IST) |
+| 4 · Long questions 4/4 | Insulin; Hyperthyroidism; Antiemetics; Peptic ulcer | HOR-A14, HOR-A16, GIT-A1, GIT-A2 (+A3, A4) | IN PROGRESS (write, 01 Jan 2027, 10:40 IST) |
 
 **Explain why** (22 to prepare, 3 batches)
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
 | 4 · Explain why 1/3 | SERMs; Oral drugs; Oxytocics; Long-term steroids; Osteoporosis; Hyperthyroidism | HOR-B1, HOR-B2, HOR-B3 (+B5, B9), HOR-B4 (+B18), HOR-B6 (+B14), HOR-B7, HOR-B8 (+B13), HOR-B10 | IN PROGRESS (write, 01 Jan 2027, 10:35 IST) |
-| 4 · Explain why 2/3 | Glucocorticoids; SERMs; Osteoporosis; Oxytocics; Sildenafil; Ketoacidosis; Contraceptives; Hypothyroidism | HOR-B11, HOR-B12, HOR-B15, HOR-B16, HOR-B17, HOR-B19, HOR-B20, HOR-B21 | IN PROGRESS (write, 01 Jan 2027, 10:23 IST) |
-| 4 · Explain why 3/3 | Transplant drugs; Glucocorticoids; Osteoporosis; Antiemetics; Prokinetics; Antidotes | HOR-B22, HOR-B23, HOR-B24, GIT-B1, GIT-B2, MISC-B1 | IN PROGRESS (write, 01 Jan 2027, 10:33 IST) |
+| 4 · Explain why 2/3 | Glucocorticoids; SERMs; Osteoporosis; Oxytocics; Sildenafil; Ketoacidosis; Contraceptives; Hypothyroidism | HOR-B11, HOR-B12, HOR-B15, HOR-B16, HOR-B17, HOR-B19, HOR-B20, HOR-B21 | IN PROGRESS (write, 01 Jan 2027, 10:40 IST) |
+| 4 · Explain why 3/3 | Transplant drugs; Glucocorticoids; Osteoporosis; Antiemetics; Prokinetics; Antidotes | HOR-B22, HOR-B23, HOR-B24, GIT-B1, GIT-B2, MISC-B1 | IN PROGRESS (write, 01 Jan 2027, 10:38 IST) |
 
 **Mechanism** (25 to prepare, 3 batches)
 
