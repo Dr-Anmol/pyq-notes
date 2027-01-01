@@ -52,7 +52,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 | 1 · Short notes 1/5 | Pharmacovigilance; Bioavailability; Antagonism; Distribution; Receptors; Essential drugs; Tolerance; Clearance, half-life | GEN-D1, GEN-D2, GEN-D3, GEN-D4, GEN-D5, GEN-D6, GEN-D7, GEN-D8 (+D36), GEN-D9 | READY TO BUILD (full depth, new blocks in; photos being collected, 1 Jan 2027, 13:43 IST) |
 | 1 · Short notes 2/5 | Sources, names; Metabolism; Antagonism; Essential drugs; Clinical trials; Clearance, half-life | GEN-D10, GEN-D11, GEN-D12, GEN-D13, GEN-D14, GEN-D15, GEN-D16, GEN-D17, GEN-D18 | READY TO BUILD (full depth, new blocks in; photos in, 1 Jan 2027) |
 | 1 · Short notes 3/5 | Distribution; Essential drugs; Receptors; Antagonism; Metabolism; Sources, names | GEN-D19, GEN-D20, GEN-D21, GEN-D22, GEN-D23, GEN-D24, GEN-D25, GEN-D26, GEN-D27 | READY TO BUILD; photos being collected (01 Jan 2027, 13:52 IST) |
-| 1 · Short notes 4/5 | Receptors; Modifying factors; Metabolism; Clearance, half-life; Essential drugs; Routes; Tolerance | GEN-D28, GEN-D29, GEN-D30, GEN-D31, GEN-D32, GEN-D33, GEN-D34, GEN-D35, GEN-D37 | READY TO BUILD (photos being collected, 01 Jan 2027, 13:53 IST) |
+| 1 · Short notes 4/5 | Receptors; Modifying factors; Metabolism; Clearance, half-life; Essential drugs; Routes; Tolerance | GEN-D28, GEN-D29, GEN-D30, GEN-D31, GEN-D32, GEN-D33, GEN-D34, GEN-D35, GEN-D37 | READY TO BUILD (full depth, new blocks in; photos in, 1 Jan 2027) |
 | 1 · Short notes 5/5 | Routes; Atropine; Myasthenia gravis; Glaucoma; Asthma drugs; Cough | GEN-D38, ANS-D1 (+D4), ANS-D2, ANS-D3, ANS-D5, RS-D1, RS-D2, RS-D3 | READY TO BUILD (full depth, new blocks in); photos being collected (01 Jan 2027, 13:49 IST) |
 
 ### Pharma Unit 2 (CVS + KID + BLD)
