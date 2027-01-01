@@ -49,7 +49,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 1 · Short notes 1/5 | Pharmacovigilance; Bioavailability; Antagonism; Distribution; Receptors; Essential drugs; Tolerance; Clearance, half-life | GEN-D1, GEN-D2, GEN-D3, GEN-D4, GEN-D5, GEN-D6, GEN-D7, GEN-D8 (+D36), GEN-D9 | READY TO BUILD (full depth, new blocks in) |
+| 1 · Short notes 1/5 | Pharmacovigilance; Bioavailability; Antagonism; Distribution; Receptors; Essential drugs; Tolerance; Clearance, half-life | GEN-D1, GEN-D2, GEN-D3, GEN-D4, GEN-D5, GEN-D6, GEN-D7, GEN-D8 (+D36), GEN-D9 | READY TO BUILD (full depth, new blocks in; photos being collected, 1 Jan 2027, 13:32 IST) |
 | 1 · Short notes 2/5 | Sources, names; Metabolism; Antagonism; Essential drugs; Clinical trials; Clearance, half-life | GEN-D10, GEN-D11, GEN-D12, GEN-D13, GEN-D14, GEN-D15, GEN-D16, GEN-D17, GEN-D18 | READY TO BUILD (full depth, new blocks in); photos being collected, 01 Jan 2027, 13:31 IST |
 | 1 · Short notes 3/5 | Distribution; Essential drugs; Receptors; Antagonism; Metabolism; Sources, names | GEN-D19, GEN-D20, GEN-D21, GEN-D22, GEN-D23, GEN-D24, GEN-D25, GEN-D26, GEN-D27 | READY TO BUILD; photos being collected (01 Jan 2027, 13:31 IST) |
 | 1 · Short notes 4/5 | Receptors; Modifying factors; Metabolism; Clearance, half-life; Essential drugs; Routes; Tolerance | GEN-D28, GEN-D29, GEN-D30, GEN-D31, GEN-D32, GEN-D33, GEN-D34, GEN-D35, GEN-D37 | READY TO BUILD (photos being collected, 01 Jan 2027, 13:31 IST) |
@@ -113,7 +113,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 
 | Batch | Topics | Codes (+ rewordings covered) | Status |
 |---|---|---|---|
-| 3 · Mechanism 1/3 | Lithium; IV anaesthetics; Antidepressants; Benzodiazepines; Premedication; Naloxone, methadone; Local anaesthetics; Morphine | CNS-C1, CNS-C2, CNS-C3, CNS-C4, CNS-C5, CNS-C6, CNS-C7 (+C10), CNS-C8 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 48 pages with night-before) |
+| 3 · Mechanism 1/3 | Lithium; IV anaesthetics; Antidepressants; Benzodiazepines; Premedication; Naloxone, methadone; Local anaesthetics; Morphine | CNS-C1, CNS-C2, CNS-C3, CNS-C4, CNS-C5, CNS-C6, CNS-C7 (+C10), CNS-C8 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 48 pages with night-before) · dose check in progress (1 Jan 2027, 13:32 IST) |
 | 3 · Mechanism 2/3 | Muscle relaxants; Premedication; Antihistamines; Prostaglandins; Aspirin; Paracetamol; Gout | CNS-C9, CNS-C11, AUT-C1, AUT-C2, AUT-C3, AUT-C4 (+C10), AUT-C5, AUT-C6 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 48 pages with night-before) |
 | 3 · Mechanism 3/3 | Migraine; Gout; Rheumatoid arthritis; Aspirin | AUT-C7, AUT-C8, AUT-C9, AUT-C11, AUT-C12, AUT-C13 | READY TO BUILD (full depth, new blocks in; written 25 Dec 2026; all photos are in the library, every page test-built and looked at: 36 pages with night-before) |
 
