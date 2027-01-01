@@ -12,8 +12,9 @@ Short on purpose. The full log up to 22 Dec 2026 (photo lists, new charts and fa
 | Unit 5 (AMA) | 76 | 76 | 0 | 0 | 0 |
 | **All** | **435** | **435** | **0** | **0** | **21** |
 
-- **Next to build:** Unit 1 from the top of the table below, one batch at a time: collect the batch's photos (`python3 tools/photos.py needs FILES`, then all sources: START.md section 3), build, look at every page, send the PDF.
-- **Next to write:** Units 1 to 4 are fully written. All 11 Unit 5 batches were started together on 1 Jan 2027; the last ones are the Unit 5 rows below that still say IN PROGRESS. After them pharma has nothing left to write.
+- **Next to build:** Unit 1 from the top of the table below, one batch at a time: build, look at every page, send the PDF. Built so far: Unit 1 Long questions 1/4 to 4/4; 59 batches to go. All photos are in for every batch (1 Jan 2027), so no photo collecting is needed. One small photo was left out: the montelukast granules sachet in RS-B7.
+- **Pages to look at when building** (fit only checked approximately on 1 Jan 2027): GEN-B6 and GEN-B7 exam pages, and GEN-B7 page 1 (the chart's bottom line is wider than its box); GEN-D4 exam page; GEN-D21 page 2; ANS-B6, ANS-B11 and ANS-B12 page 5; ANS-B16 and RS-B8 exam pages; ANS-C2 page 5; RS-D2 page 5; CVS-A1 page 5; KID-C1 page 5; BLD-D4, CNS-C5, CNS-B5 and CNS-B8 last page; AUT-D1 page 4; AMA-C8 page 4; AMA-C11 page 4; AMA-D28 page 3.
+- **Next to write:** nothing. All 63 batches are written.
 - **New blocks, 22 Dec 2026:** all 108 full-depth files got a viva box, look-alikes, a fuller night-before page and a "Since KDT8" line; 69 got a report or prescription to read. Every page was test-built with `--placeholders`: nothing overflows once the photos are in. PDFs built before this date (Long Batch 1 on 20 Dec, Long Batch 2 on 21 Dec, the samples) don't have them.
 - Who does what, and how to claim a batch: START.md, "How the work is split".
 
