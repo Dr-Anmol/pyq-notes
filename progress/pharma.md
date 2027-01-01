@@ -176,7 +176,7 @@ Codes are lead questions; rewordings in brackets are answered on the lead's page
 |---|---|---|---|
 | 5 · Explain why 1/3 | Antimalarials; Amoebiasis; Other beta-lactams; Cytotoxic drugs; TB drugs; Tetracyclines | AMA-B1 (+B13), AMA-B2, AMA-B3 (+B24), AMA-B4, AMA-B5, AMA-B6, AMA-B7, AMA-B8 | IN PROGRESS (write, 01 Jan 2027, 12:24 IST) |
 | 5 · Explain why 2/3 | Aminoglycosides; Leprosy; Primaquine; Amoebiasis; Cotrimoxazole; Fluoroquinolones | AMA-B9, AMA-B10, AMA-B11 (+B23), AMA-B12, AMA-B14, AMA-B15, AMA-B16, AMA-B17 | IN PROGRESS (write, 01 Jan 2027, 12:26 IST) |
-| 5 · Explain why 3/3 | Rifampicin; Tetracyclines; Chloroquine; Penicillin; Macrolides; Amoebiasis | AMA-B18, AMA-B19, AMA-B20, AMA-B21, AMA-B22, AMA-B25 | IN PROGRESS (write, 01 Jan 2027, 12:25 IST) |
+| 5 · Explain why 3/3 | Rifampicin; Tetracyclines; Chloroquine; Penicillin; Macrolides; Amoebiasis | AMA-B18, AMA-B19, AMA-B20, AMA-B21, AMA-B22, AMA-B25 | IN PROGRESS (write, 01 Jan 2027, 12:27 IST) |
 
 **Mechanism** (14 to prepare, 2 batches)
 
