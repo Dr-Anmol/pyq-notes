@@ -3631,3 +3631,5 @@ yaws_leg: {"file": "PMC7066816/40249_2020_641_Fig2_HTML.jpg", "author": "Okine e
 yellow_oleander_flower: {"file": "INAT:55699871/88709192", "author": "Ajay, iNaturalist", "license": "CC BY, cropped", "desc": "Yellow oleander (Cascabela thevetia) in flower, Bengaluru", "tags": ["oleander", "cardiac-glycoside", "poison", "india"]}
 yellow_oleander_fruit: {"file": "INAT:69113709/112077106", "author": "Joey Santore, iNaturalist", "license": "CC BY", "desc": "Yellow oleander: green fruit holding the poisonous seeds", "tags": ["oleander", "cardiac-glycoside", "poison"]}
 zolpidem_10: {"file": "File:Kc-zolpidem-10mg.jpg", "author": "Freakinout", "license": "CC0", "desc": "Zolpidem 10 mg tablets", "tags": ["zolpidem", "hypnotic", "z-drug"]}
+pharma_hor_d1_raloxifene: {"file": "File:Rolaxifene.jpg", "author": "Bill Branson", "license": "Public domain", "desc": "Raloxifene (Evista) tablets", "tags": ["raloxifene", "serm", "tablet"]}
+pharma_hor_d1_er: {"file": "File:3ert.png", "author": "Boghog (talk) (Uploads)", "license": "Public domain", "desc": "Tamoxifen sitting in the oestrogen receptor (X-ray model)", "tags": ["tamoxifen", "oestrogen-receptor", "structure"]}
